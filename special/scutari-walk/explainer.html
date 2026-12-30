@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1855 长廊 · 1854.04—1856.03 ｜ 考据与复算</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#14120e;color:#3b271b;font:clamp(16px,1.18vw,22px)/1.9 "Noto Serif CJK SC","Songti SC",serif}main{margin:auto;width:min(100%,57em);padding:4% 6%;background:linear-gradient(106deg,#d0ac7c,#f4e5ca 12%,#f7e8ce 57%,#dfc29c);box-shadow:0 0 6em #000}
+header,footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1em;border-block:3px double #957648;padding:.68em 0;color:#694629}a{color:#81321e;text-underline-offset:.23em}a:hover{color:#c34b21}
+h1,h2{line-height:1.5}h1{font-size:1.95em;letter-spacing:.04em;margin:1.35em 0 .5em}h2{font-size:1.35em;color:#733624;margin:1.8em 0 .7em}
+blockquote{margin:1em 0;border-left:.2em solid #a2673a;padding:.6em 1.2em;background:#af6b2212}
+img{width:100%;border:4px double #8f754c;display:block}figure{margin:1.4em 0}figcaption,small{font-size:.86em;color:#694629}
+table{border-collapse:collapse;width:100%;text-align:left}td,th{border-bottom:1px solid #a9885c;padding:.45em .5em}th{background:#694729;color:#f6e1be;font-weight:normal}
+code{overflow-wrap:anywhere;font-size:.91em}footer{margin-top:3em}span{white-space:nowrap}
+@media(max-width:660px){main{padding:1.2em}h1{font-size:1.55em}table{font-size:.88em}}
+</style></head>
+<body><main>
+<header><b>格物工坊　/　智能媒体　M–III</b><a href="./">回到长廊</a><a href="../../labs/lie-factor/">到微台复算</a></header>
+<h1>1855 长廊 <span>· 1854.04—1856.03</span></h1>
+<blockquote>本表记录的是英军东方军各医院 24 个月的合并月度统计（年化每千人死亡率 = 当月死亡人数 × 12000 ÷ 当月平均兵力）；24 拱红砖长廊属于当代建筑化空间演绎，不代称斯库台里单一医院数据。</blockquote>
+<figure><img src="assets/previews/game.webp" alt="第十拱的三色玫瑰扇面与1855年1月月牌"><figcaption>第 10 拱。看过靛蓝扇面，再读右边的兵力与人数。靛蓝表示疫病，朱色表示战伤，暖灰表示其他。</figcaption></figure>
+<h2>一月的 1022.8 从哪里来？</h2>
+<p>1855 年 1 月平均兵力 32,393 人，疫病死亡 2,761 人。把一个月的比率按相同强度折算成十二个月，再换算到每千人，得到 2761 × 12000 ÷ 32393 ≈ 1022.8。当月的比例约为 8.52%。把年化率当成当月比例，会读出完全不同的结论。</p>
+<h2>两把尺，哪把让扇面说实话？</h2>
+<p>三个扇面都有 30° 的圆心角，从同一圆心起算。面积为 πr² ÷ 12。长廊以每千人 100 对应 0.57 米，半径取 0.57 × √(v ÷ 100) 米。按 L 后，赭红虚影改用 0.57 × (v ÷ 100) 米。同一个一月，前者约 1.82 米，后者约 5.83 米。</p>
+<p>谎言因子 LF =（视觉比值 − 1）÷（数据比值 − 1）。在长廊按 X，比较当月疫病率与基准 100，用扇面自身的面积测量。不同距离下的屏幕像素还受透视影响。</p>
+<table><thead><tr><th>微台的乙与甲</th><th>半径比</th><th>面积比</th><th>LF</th></tr></thead><tbody>
+<tr><td>开方编码</td><td>4 / 3</td><td>16 / 9</td><td>1.000</td></tr>
+<tr><td>线性半径</td><td>16 / 9</td><td>256 / 81</td><td>2.778</td></tr></tbody></table>
+<p>例中甲为 9，乙为 16。错误编码的计算是 (256/81 − 1) ÷ (16/9 − 1) ≈ 2.778。微台把两组各自最大的半径画到同一刻度顶端，组内比例保持不变。换一个数对，线性半径的 LF 也会变。</p>
+<p>柱图的基线为两月较小值乘截断比例。若甲为 a、乙为 b、基线为 c，视觉比就是 (b − c) ÷ (a − c)，真实比为 b ÷ a。透视实验则把两根 1.6 米的等高柱前后错开 2.5 米，用针孔投影比较端点的屏幕纵坐标差。近柱高度除以远柱高度再减一，便是相对误差。两柱真实比等于一，LF 分母为零，因而无定义。</p>
+<h2>跨过铜槛，别急着下结论</h2>
+<p>第一卷从 1854 年 4 月到 1855 年 3 月。第二卷从 1855 年 4 月到 1856 年 3 月。窗户变亮是展陈选择。判断数字如何变化，请停在下面四拱。</p>
+<table><thead><tr><th>停步</th><th>年月</th><th>年化每千人率</th></tr></thead><tbody>
+<tr><td><a href="./?mode=play&arch=15&still=1">15</a></td><td>1855-06</td><td>疫病从 171.8 回升至 247.6，战伤 64.5。</td></tr>
+<tr><td><a href="./?mode=play&arch=17&still=1">17</a></td><td>1855-08</td><td>疫病从 107.5 回升至 129.9。</td></tr>
+<tr><td><a href="./?mode=play&arch=18&still=1">18</a></td><td>1855-09</td><td>战伤 69.4 超过疫病 47.5。</td></tr>
+<tr><td><a href="./?mode=play&arch=20&still=1">20</a></td><td>1855-11</td><td>疫病从 32.8 回升至 56.4。</td></tr>
+</tbody></table>
+<h2>听数、验表、留影</h2>
+<p>弦鸣的目标频率是 65 加疫病年化率乘 0.094，单位为赫兹。每秒脉冲数为战伤年化率乘 0.038。C 切换声音字幕。打开台账会停下导览和声音。按 Shift + P 留一张带当月读数的明信片。</p>
+<p>按 Tab 翻到 1855 年 1 月，把内存副本中的 2761 改为 2762。重新计算所得指纹不符时，长廊停止显示。点还原，核验通过才继续。散列用来核对当前记录与课程基准是否一致，历史出处仍须查阅书目。</p>
+<code>2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f</code>
+<p><small>据 Florence Nightingale 1858 年英军卫生统计著作及所附东方军死因图。数据取自 HistData 的 Nightingale 公开转录，分卷为本展导览编号。详见 <a href="CREDITS.md">书目、数据与制作说明</a>。</small></p>
+<footer><span>信言不美，美言不信　《道德经》</span><a href="./?mode=watch">从第一拱听起　↗</a></footer>
+</main>
+<script>if(new URLSearchParams(location.search).get('base')==='project')for(const a of document.links){const url=new URL(a.href);url.searchParams.set('base','project');a.href=url.href}</script></body></html>

@@ -1,0 +1,10 @@
+{
+  "title": "查六月反弹",
+  "entry": "./index.html?mode=play&arch=15&tier=med&xray=1&still=1",
+  "mode": "play",
+  "arch": 15,
+  "still": true,
+  "tier": "med",
+  "xray": true,
+  "optics": {"volume": 0.68, "bloom": 0.29, "dust": 0.53, "vignette": 0.43}
+}

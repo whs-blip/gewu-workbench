@@ -1,0 +1,5 @@
+{
+  "title":"从峰值走向第二卷",
+  "entry":"./index.html?manual=1&mode=watch&tier=med",
+  "steps":[["advance",5],["render"],["goToArch",10],["setXray",true],["render"],["setLinearGhost",true],["render"],["setLinearGhost",false],["goToArch",12],["render"],["goToArch",13],["render"],["goToArch",15],["render"],["goToArch",17],["render"],["goToArch",18],["render"],["goToArch",20],["render"],["book",true],["triggerTamper"],["restoreLedger"],["book",false],["setStill",true],["render"]]
+}

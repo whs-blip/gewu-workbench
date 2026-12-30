@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>1855 长廊 · 1854.04—1856.03 | 格物工坊</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head><body>
+<main id="room"><canvas id="world" tabindex="0" aria-label="二十四拱长廊，拖动观察，方向键行走"></canvas>
+<div id="hud" hidden>
+<section id="menu">
+ <header><b class="mark">格物</b>　格物工坊　 /　智能媒体　 M–III</header>
+ <div class="front"><div class="name"><span>1855</span><h1>长廊</h1><em>1854.04—1856.03</em></div>
+ <nav><button data-do="play">步入长廊</button><button data-do="watch">纪录片导览</button><a href="../../labs/lie-factor/">谎言微台</a><button data-do="book">原档台账</button></nav></div>
+ <p class="source"></p><aside>预览　·　第 09 拱　/　1854 年 12 月</aside>
+</section>
+<section id="walk" hidden><div class="top"><button data-do="home">长廊</button><div id="months"></div><button id="mode" data-do="watch"></button><button id="still" data-do="still"></button><button data-do="book">台账 Tab</button><button data-do="xray">剖面 X</button></div>
+<div id="tag"></div><div id="narr"></div><div id="cc" role="status"></div>
+<div id="step"><button data-do="prev" aria-label="上一拱">←</button><button id="hint" data-do="ghost"></button><button data-do="next" aria-label="下一拱">→</button></div>
+<div id="xr" hidden><div class="yeartag">M–III　/　光学检验</div><h2>扇面与尺度</h2>
+<div class="where"></div><canvas width="850" height="335" id="compare"></canvas>
+<section id="measure"></section>
+<button data-do="ghost" id="switch"></button><div class="group" id="tiers"></div>
+<pre id="tele"></pre>
+<a href="../../labs/lie-factor/">去微台亲手复算　↗</a>
+</div></section>
+<footer>信言不美，美言不信　<small>《道德经》</small></footer>
+</div>
+<div id="folio" hidden><article>
+<section id="left"><h2>1858 石版原始台账</h2><p>原表转录　·　英军东方军　　死亡数为人，年化率为每千人</p>
+<table><thead><tr><th>年月</th><th>平均兵力</th><th>疫病</th><th>战伤</th><th>其他</th><th>疫病率</th><th>战伤率</th><th>其他率</th></tr></thead><tbody id="records"></tbody></table>
+<div class="seal"></div><code id="finger"></code></section>
+<section id="right"><button data-do="book" id="close">合卷　Tab</button><h2>原档核验</h2>
+<p class="source"></p><p id="description"></p>
+<div class="group"><button data-do="tamper">改坏 1855-01 的 1 字节</button><button data-do="restore">还原原表</button><button data-do="reload">重读文件</button></div>
+<div class="group"><button data-do="light">Q　光学</button><button data-do="sound">E　声场</button></div><div id="mix"></div>
+<p>拖动环视，WASD 行走，Q / E 转头。静步用 ← → 逐拱走。L 看错误半径，X 查读数，C 切声音字幕。P 暂停，H 净屏，Shift + P 留影。</p>
+<div class="group"><button data-do="still">静步开关</button><button data-do="cc">声音字幕</button><a href="explainer.html">考据与算式 ↗</a></div>
+</section></article></div>
+<div id="alarm" hidden role="alert">档案未通过校验，展陈已停用 <button data-do="restore">还原原表</button></div>
+<div id="load"><span>阅档　<b id="pct">0%</b></span><progress max="100" value="0"></progress><p>1858 原表　·　依每月平均兵力换算年化每千人死亡率</p></div>
+</main><script type="module" src="src/bootstrap.js"></script></body></html>
