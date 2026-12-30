@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>一碗险汤 · 端稳了！｜小满饭庄</title>
+<style>
+@font-face{font-family:man;src:url(runtime/brush.ttf)}
+*{box-sizing:border-box}body{margin:0;background:#f6ecd4;color:#402312;font:17px/1.8 'Songti SC',SimSun,'Noto Serif CJK SC',serif}
+header,footer,main{width:min(1120px,91%);margin:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:22px 0;flex-wrap:wrap}
+a{color:#17614d;text-decoration-thickness:1px;text-underline-offset:5px;font-weight:bold}
+header b,h1,h2,h3{font-family:man,serif;font-weight:400;line-height:1.18;margin:.3em 0}
+header b{font-size:28px}header nav{display:flex;gap:20px;align-items:center}nav a:last-child{background:#982f1d;color:#fff2d2;text-decoration:none;padding:8px 20px}
+section{padding:28px 0;border-top:1px solid #a87849}
+h1{font-size:clamp(47px,5.2vw,82px)}h2{font-size:clamp(32px,3.3vw,48px)}h3{font-size:28px}
+small{color:#91391e;font-weight:bold;letter-spacing:.1em}
+figure{margin:0}img{display:block;width:100%;border:1px solid #9d7a51}p{margin:13px 0}
+.duo{display:grid;grid-template-columns:1fr 1.33fr;gap:4.5%;align-items:center}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:3%}.tri a{font-size:16px}.tri img{margin:14px 0}figcaption{font-size:15px;color:#704831;margin:4px 0}
+strong{color:#9d341c}kbd{font:600 15px serif;color:#fff4da;background:#624027;padding:.25em .55em;border-radius:4px}
+footer{border-top:3px double #aa7d4a;font-size:14px}
+@media(max-width:800px){.duo,.tri{display:flex;flex-direction:column;align-items:stretch;gap:15px}header b{font-size:24px}}
+</style>
+<header><b>格物工坊　／　小满饭庄</b><nav><a href="../../labs/tray-inertia/index.html">去微台试手</a><a href="index.html">端起第一碗</a></nav></header>
+<main>
+<section class="duo">
+<div><small>第一篇　创新游戏　·　主案贰</small><h1>差一步，<br>这碗就洒了。</h1>
+<p>第一碗往下送。快到招手的船娘跟前，先松开手。看阿满的脚还往前挪了几步，再看碗里那道金边。</p>
+<p>用方向键或 WASD 移动。也可以按住鼠标拖动，或在手机左侧拖动。洒了按 <kbd>R</kbd> 再端一碗。</p>
+<a href="index.html?level=1&amp;watch">先看阿满跑一趟，随时接手</a></div>
+<figure><img src="assets/previews/dissolve.webp" alt="阿满转过桌角时，汤越过青花碗沿。"><figcaption>第三关　／　转角的凳子移出来时，急停会让汤向前扑。</figcaption></figure>
+</section>
+<section class="tri">
+<article><small>第五章　054–055</small><h3>脚停了，汤还在走</h3><p>把松手点往前挪一点，观察停位和汤面回摆。微台里把急停力调大，再看哪一条曲线先冒尖。</p><a href="evidence/four-states.png">看起步到重试四连帧</a></article>
+<article><small>第六章　065–066</small><h3>桌子往里挪一挪</h3><p>托盘一直宽 1.26 米。大厅通道宽 2.96 米，窄道只剩 1.80 米。贴中走时，每边还剩 27 厘米。第三关需在右转前观察移凳。</p><a href="evidence/levels-topdown.png">并排看三关平面</a></article>
+<article><small>第七章　074–075</small><h3>肩膀先给信儿</h3><p>按 <kbd>X</kbd> 打开判定框，先定格，再试右移 20 厘米。切进纸块画面，检查眼睛看到的位置和规则拦住的位置是否相合。</p><a href="evidence/xray-hitbox.png">读预警和救回波形</a></article>
+</section>
+<section class="duo"><figure><img src="assets/previews/xray.webp" alt="青色碰撞框与汤面波形对照"><figcaption>第七章图版取自窄道试验。右侧时间为另一组急转角回放。</figcaption></figure>
+<div><small>一秒走 120 个物理步</small><h2>什么时候还能救？</h2>
+<p>汤面倾到 11.5°，肩腕先动。到 17°，开始计 90 毫秒。朝汤涌起的方向补一次有效输入，托盘才赶得上。汤面的回摆另由加速度和阻尼计算。</p>
+<p>在游戏里按 <kbd>U</kbd>，越界后第 11 步才动，约 91.7 毫秒，<strong>晚了</strong>。按 <kbd>I</kbd> 再看一回，第 10 步就接，约 83.3 毫秒，稳住了。</p>
+<a href="evidence/video/端稳了_R2.3_差一步的补救.mp4">看两次输入的同步慢放</a></div></section>
+<section class="duo"><div><small>第八章　086–087</small><h2>拇指挡住了什么？</h2>
+<p>按 <kbd>Tab</kbd> 打开手记。开启遮挡模拟圈，比较直接跟随和上移目标。红点来自自动寻路脚本，紫点取自本机手动试玩。两组记录可以单独开关。</p>
+<p>游戏默认静音。<kbd>M</kbd> 开声，<kbd>B</kbd> 单独切配乐，<kbd>C</kbd> 看声音字幕。试试关掉声音和数字，只凭汤沿与手腕把下一碗送到。</p>
+<a href="evidence/touch-compare.png">放大同一落指点的仿真对照</a></div>
+<figure><img src="../../labs/tray-inertia/preview.webp" alt="三个滑行、时窗与盲测练习"><figcaption><a href="../../labs/tray-inertia/index.html">打开滑行、容错与惯性微台</a>　／　三项练习共用同一物理模型。</figcaption></figure></section>
+<section><small>放映架　／　固定输入驱动，含剪辑与混音</small><h2>从晚市看回手腕</h2><div class="tri">
+<a href="evidence/video/端稳了_R2.3_晚市实机.mp4">晚市实机　·　60 帧</a>
+<a href="evidence/video/端稳了_R2.3_新旧四倍慢放.mp4">新旧动作　·　四倍慢放</a>
+<a href="evidence/video/端稳了_R2.3_差一步的补救.mp4">差一步的补救　·　左右对照</a></div></section>
+</main>
+<footer><span>R2.3　·　图像、声音及部分程序由人工智能辅助制作。原创游戏教学模型。</span><a href="CREDITS.md">制作与来源</a><a href="index.html">回到小满饭庄</a></footer></html>
