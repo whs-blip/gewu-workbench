@@ -1,0 +1,427 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "日晷石苑 · 120 Hz 回放",
+  "description": "在第 t 步积分后、第 t + 1 步积分前，按 seq 顺序提交第 t 步输入。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "caseId",
+    "rate",
+    "camera",
+    "timeline"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "caseId": {
+      "const": "G-01"
+    },
+    "rate": {
+      "enum": [
+        0.1,
+        0.5,
+        1
+      ]
+    },
+    "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pos",
+        "target",
+        "ortho",
+        "zoom"
+      ],
+      "properties": {
+        "pos": {
+          "$ref": "#/$defs/vector"
+        },
+        "target": {
+          "$ref": "#/$defs/vector"
+        },
+        "ortho": {
+          "type": "boolean"
+        },
+        "zoom": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 12
+        }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "initial",
+        "events",
+        "end"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "initial": {
+          "$ref": "preset.schema.json"
+        },
+        "end": {
+          "$ref": "#/$defs/tick"
+        },
+        "events": {
+          "description": "src/timeline.js 验证 seq、tick 单调次序和时间上界。",
+          "type": "array",
+          "maxItems": 199999,
+          "items": {
+            "$ref": "#/$defs/event"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "vector": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": -200,
+        "exclusiveMaximum": 200
+      }
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4320000
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seq",
+        "tick",
+        "key",
+        "value"
+      ],
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 199998
+        },
+        "tick": {
+          "$ref": "#/$defs/tick"
+        },
+        "key": {
+          "type": "string",
+          "enum": [
+            "coyoteMs",
+            "fallGravityScale",
+            "lanternFn",
+            "lanternZeta",
+            "sunElevation",
+            "mirrorAngle",
+            "rhythmBpm",
+            "volume",
+            "cx",
+            "cy",
+            "cz",
+            "radius",
+            "azimuth",
+            "elevation",
+            "noise",
+            "burn",
+            "law",
+            "move",
+            "turn",
+            "action",
+            "select",
+            "camera",
+            "mirror"
+          ]
+        },
+        "value": {
+          "type": [
+            "number",
+            "array"
+          ]
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "key": {
+              "const": "coyoteMs"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/coyoteMs"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "fallGravityScale"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/fallGravityScale"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "lanternFn"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/lanternFn"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "lanternZeta"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/lanternZeta"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "sunElevation"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/sunElevation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "mirrorAngle"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/mirrorAngle"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "rhythmBpm"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/rhythmBpm"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "volume"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/volume"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cx"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cx"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cy"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cy"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cz"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cz"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "radius"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/radius"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "azimuth"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/azimuth"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "elevation"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/elevation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "noise"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/noise"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "burn"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/burn"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "law"
+            },
+            "value": {
+              "enum": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "move"
+            },
+            "value": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "number",
+                "minimum": -1,
+                "maximum": 1
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "turn"
+            },
+            "value": {
+              "enum": [
+                -1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "action"
+            },
+            "value": {
+              "const": 1
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "select"
+            },
+            "value": {
+              "enum": [
+                0,
+                1,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "camera"
+            },
+            "value": {
+              "enum": [
+                0,
+                1,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "mirror"
+            },
+            "value": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "prefixItems": [
+                {
+                  "enum": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "type": "number",
+                  "minimum": -90,
+                  "maximum": 90
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

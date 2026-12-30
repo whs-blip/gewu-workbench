@@ -1,0 +1,130 @@
+{
+  "seedIndex": {
+    "label": "格局种子",
+    "min": 0,
+    "max": 3,
+    "step": 1,
+    "default": 0,
+    "unit": "号"
+  },
+  "elevationScale": {
+    "label": "地形高差",
+    "min": 0.6,
+    "max": 1.6,
+    "step": 0.01,
+    "default": 1,
+    "unit": "×"
+  },
+  "maxJumpHeight": {
+    "label": "最大跳高",
+    "min": 0.6,
+    "max": 1.8,
+    "step": 0.01,
+    "default": 1.15,
+    "unit": "m"
+  },
+  "skylightAngle": {
+    "label": "天光斜角",
+    "min": 15,
+    "max": 55,
+    "step": 0.5,
+    "default": 30,
+    "unit": "°"
+  },
+  "beamDensity": {
+    "label": "光柱浓度",
+    "min": 0,
+    "max": 1.5,
+    "step": 0.01,
+    "default": 0.9,
+    "unit": "1"
+  },
+  "beaconGlow": {
+    "label": "信标亮度",
+    "min": 0.2,
+    "max": 2,
+    "step": 0.01,
+    "default": 1.15,
+    "unit": "×"
+  },
+  "shortcutOpen": {
+    "label": "吊桥状态",
+    "min": 0,
+    "max": 1,
+    "step": 1,
+    "default": 0,
+    "unit": "档"
+  },
+  "volume": {
+    "label": "声景音量",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "default": 48,
+    "unit": "%"
+  },
+  "cx": {
+    "label": "球心 X",
+    "min": -10,
+    "max": 10,
+    "step": 0.001,
+    "default": -1.95,
+    "unit": "m"
+  },
+  "cy": {
+    "label": "球心 Y",
+    "min": -5,
+    "max": 16,
+    "step": 0.001,
+    "default": 6.2,
+    "unit": "m"
+  },
+  "cz": {
+    "label": "球心 Z",
+    "min": -10,
+    "max": 10,
+    "step": 0.001,
+    "default": 0.65,
+    "unit": "m"
+  },
+  "radius": {
+    "label": "溶解半径",
+    "min": 0,
+    "max": 20,
+    "step": 0.01,
+    "default": 5.3,
+    "unit": "m"
+  },
+  "azimuth": {
+    "label": "法线方位",
+    "min": -180,
+    "max": 180,
+    "step": 1,
+    "default": 0,
+    "unit": "°"
+  },
+  "elevation": {
+    "label": "法线仰角",
+    "min": -90,
+    "max": 90,
+    "step": 1,
+    "default": 0,
+    "unit": "°"
+  },
+  "noise": {
+    "label": "边缘噪声",
+    "min": 0,
+    "max": 180,
+    "step": 0.1,
+    "default": 27,
+    "unit": "mm"
+  },
+  "burn": {
+    "label": "法向置换",
+    "min": 0,
+    "max": 20,
+    "step": 0.1,
+    "default": 2,
+    "unit": "mm"
+  }
+}

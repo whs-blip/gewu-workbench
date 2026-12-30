@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "caseId": "G-01",
+  "camera": {
+    "pos": [
+      -10.0798,
+      14.2713,
+      31.43756
+    ],
+    "target": [
+      0,
+      -0.05,
+      0.28
+    ],
+    "ortho": false,
+    "zoom": 1
+  },
+  "rate": 1,
+  "timeline": {
+    "version": 1,
+    "initial": {
+      "version": 1,
+      "caseId": "G-01",
+      "seed": 501,
+      "units": {
+        "coyoteMs": "ms",
+        "fallGravityScale": "×",
+        "lanternFn": "Hz",
+        "lanternZeta": "1",
+        "sunElevation": "°",
+        "mirrorAngle": "°",
+        "rhythmBpm": "BPM",
+        "volume": "%",
+        "cx": "m",
+        "cy": "m",
+        "cz": "m",
+        "radius": "m",
+        "azimuth": "°",
+        "elevation": "°",
+        "noise": "mm",
+        "burn": "mm"
+      },
+      "knobs": {
+        "coyoteMs": 120,
+        "fallGravityScale": 2.1,
+        "lanternFn": 2.2,
+        "lanternZeta": 0.38,
+        "sunElevation": 34,
+        "mirrorAngle": 0,
+        "rhythmBpm": 72,
+        "volume": 55,
+        "cx": -0.9,
+        "cy": 0.65,
+        "cz": 0.18,
+        "radius": 4.35,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 46,
+        "burn": 4
+      }
+    },
+    "events": [
+      {
+        "seq": 0,
+        "tick": 0,
+        "key": "law",
+        "value": 1
+      },
+      {
+        "seq": 1,
+        "tick": 0,
+        "key": "move",
+        "value": [
+          1,
+          0
+        ]
+      },
+      {
+        "seq": 2,
+        "tick": 56,
+        "key": "action",
+        "value": 1
+      },
+      {
+        "seq": 3,
+        "tick": 118,
+        "key": "action",
+        "value": 1
+      },
+      {
+        "seq": 4,
+        "tick": 196,
+        "key": "action",
+        "value": 1
+      },
+      {
+        "seq": 5,
+        "tick": 264,
+        "key": "move",
+        "value": [
+          0,
+          0
+        ]
+      }
+    ],
+    "end": 315
+  }
+}

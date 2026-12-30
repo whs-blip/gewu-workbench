@@ -1,0 +1,3103 @@
+{
+  "caseId": "G-02",
+  "revision": "R1",
+  "reviewed": false,
+  "spec": {
+    "stage": [
+      9.6,
+      9.6,
+      13.8
+    ],
+    "fov": 28,
+    "model": "graph and masonry",
+    "lightK": 5600,
+    "beaconK": 2600,
+    "Hz": 120
+  },
+  "shots": {
+    "game": {
+      "tick": 240,
+      "seconds": 2,
+      "pose": [
+        -1.525,
+        0,
+        3.05,
+        -1.5707963267948966,
+        0
+      ],
+      "route": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "knobs": {
+        "seedIndex": 0,
+        "elevationScale": 1,
+        "maxJumpHeight": 1.15,
+        "skylightAngle": 30,
+        "beamDensity": 0.9,
+        "beaconGlow": 1.15,
+        "shortcutOpen": 0,
+        "volume": 48,
+        "cx": -1.95,
+        "cy": 6.2,
+        "cz": 0.65,
+        "radius": 5.3,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 27,
+        "burn": 2
+      },
+      "backend": "WebGL2 · GLSL",
+      "source": "Blender · Draco / WebP",
+      "size": [
+        3840,
+        2160
+      ],
+      "camera": {
+        "ortho": false,
+        "pos": [
+          13.800000000000002,
+          17.300000000000004,
+          35.3
+        ],
+        "target": [
+          0,
+          5.24,
+          0
+        ],
+        "zoom": 1
+      },
+      "fov": 28,
+      "stats": {
+        "calls": 98,
+        "tri": 789068,
+        "renderCalls": null,
+        "tick": 240,
+        "seed": 1024,
+        "pass": true,
+        "steps": 21,
+        "stepsBase": 21,
+        "stepsShortcut": 15,
+        "saving": 28.571428571428573,
+        "nodes": 25,
+        "edges": 25,
+        "maxDelta": 1,
+        "visible": false,
+        "ratio": 0.5454545454545454,
+        "seen": 12,
+        "total": 22,
+        "bridge": 0,
+        "patched": false,
+        "patchVertices": 0,
+        "eye": [
+          -1.525,
+          1.6,
+          3.05
+        ],
+        "skin": "stone"
+      },
+      "path": "evidence/game.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "257231f4ffb91c2574e8d88d10dd31a5f9815eabbd18dd1bc65ccad6c950150d",
+      "bytes": 7722666
+    },
+    "dissolve": {
+      "tick": 240,
+      "seconds": 2,
+      "pose": [
+        -1.525,
+        0,
+        3.05,
+        -1.5707963267948966,
+        0
+      ],
+      "route": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "knobs": {
+        "seedIndex": 0,
+        "elevationScale": 1,
+        "maxJumpHeight": 1.15,
+        "skylightAngle": 30,
+        "beamDensity": 0.9,
+        "beaconGlow": 1.15,
+        "shortcutOpen": 0,
+        "volume": 48,
+        "cx": -1.95,
+        "cy": 6.2,
+        "cz": 0.65,
+        "radius": 5.3,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 27,
+        "burn": 2
+      },
+      "backend": "WebGL2 · GLSL",
+      "source": "Blender · Draco / WebP",
+      "size": [
+        3840,
+        2160
+      ],
+      "camera": {
+        "ortho": false,
+        "pos": [
+          13.800000000000002,
+          17.300000000000004,
+          35.3
+        ],
+        "target": [
+          0,
+          5.24,
+          0
+        ],
+        "zoom": 1
+      },
+      "fov": 28,
+      "stats": {
+        "calls": 98,
+        "tri": 789068,
+        "renderCalls": null,
+        "tick": 240,
+        "seed": 1024,
+        "pass": true,
+        "steps": 21,
+        "stepsBase": 21,
+        "stepsShortcut": 15,
+        "saving": 28.571428571428573,
+        "nodes": 25,
+        "edges": 25,
+        "maxDelta": 1,
+        "visible": false,
+        "ratio": 0.5454545454545454,
+        "seen": 12,
+        "total": 22,
+        "bridge": 0,
+        "patched": false,
+        "patchVertices": 0,
+        "eye": [
+          -1.525,
+          1.6,
+          3.05
+        ],
+        "skin": "dissolve"
+      },
+      "path": "evidence/dissolve.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "12e21759ef951a3a94e372ad73e59d418fdd4b311646815ceecb37c41b272d4f",
+      "bytes": 6811075
+    },
+    "xray": {
+      "tick": 240,
+      "seconds": 2,
+      "pose": [
+        -1.525,
+        0,
+        3.05,
+        -1.5707963267948966,
+        0
+      ],
+      "route": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "knobs": {
+        "seedIndex": 0,
+        "elevationScale": 1,
+        "maxJumpHeight": 1.15,
+        "skylightAngle": 30,
+        "beamDensity": 0.9,
+        "beaconGlow": 1.15,
+        "shortcutOpen": 0,
+        "volume": 48,
+        "cx": -1.95,
+        "cy": 6.2,
+        "cz": 0.65,
+        "radius": 5.3,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 27,
+        "burn": 2
+      },
+      "backend": "WebGL2 · GLSL",
+      "source": "Blender · Draco / WebP",
+      "size": [
+        3840,
+        2160
+      ],
+      "camera": {
+        "ortho": false,
+        "pos": [
+          13.800000000000002,
+          17.300000000000004,
+          35.3
+        ],
+        "target": [
+          0,
+          5.24,
+          0
+        ],
+        "zoom": 1
+      },
+      "fov": 28,
+      "stats": {
+        "calls": 35,
+        "tri": 11106,
+        "renderCalls": null,
+        "tick": 240,
+        "seed": 1024,
+        "pass": true,
+        "steps": 21,
+        "stepsBase": 21,
+        "stepsShortcut": 15,
+        "saving": 28.571428571428573,
+        "nodes": 25,
+        "edges": 25,
+        "maxDelta": 1,
+        "visible": false,
+        "ratio": 0.5454545454545454,
+        "seen": 12,
+        "total": 22,
+        "bridge": 0,
+        "patched": false,
+        "patchVertices": 0,
+        "eye": [
+          -1.525,
+          1.6,
+          3.05
+        ],
+        "skin": "xray"
+      },
+      "path": "evidence/xray.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "972dd430ecffa7a1598b474969cc082cac22c481a3c8297138ff821ca59fd1f7",
+      "bytes": 7656053
+    }
+  },
+  "capture": {
+    "software": true,
+    "errors": [],
+    "warnings": [],
+    "external": [],
+    "result": {
+      "config": {
+        "backend": "WebGL2 · GLSL",
+        "asset": "Blender · Draco / WebP",
+        "size": [
+          3840,
+          2160
+        ],
+        "metrics": {
+          "calls": 98,
+          "tri": 789068,
+          "renderCalls": null,
+          "tick": 240,
+          "seed": 1024,
+          "pass": true,
+          "steps": 21,
+          "stepsBase": 21,
+          "stepsShortcut": 15,
+          "saving": 28.571428571428573,
+          "nodes": 25,
+          "edges": 25,
+          "maxDelta": 1,
+          "visible": false,
+          "ratio": 0.5454545454545454,
+          "seen": 12,
+          "total": 22,
+          "bridge": 0,
+          "patched": false,
+          "patchVertices": 0,
+          "eye": [
+            -1.525,
+            1.6,
+            3.05
+          ],
+          "skin": "stone"
+        },
+        "browser": "158.0.8127.0"
+      },
+      "frames": [
+        {
+          "mode": "game",
+          "tick": 240,
+          "seconds": 2,
+          "pose": [
+            -1.525,
+            0,
+            3.05,
+            -1.5707963267948966,
+            0
+          ],
+          "route": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "knobs": {
+            "seedIndex": 0,
+            "elevationScale": 1,
+            "maxJumpHeight": 1.15,
+            "skylightAngle": 30,
+            "beamDensity": 0.9,
+            "beaconGlow": 1.15,
+            "shortcutOpen": 0,
+            "volume": 48,
+            "cx": -1.95,
+            "cy": 6.2,
+            "cz": 0.65,
+            "radius": 5.3,
+            "azimuth": 0,
+            "elevation": 0,
+            "noise": 27,
+            "burn": 2
+          },
+          "backend": "WebGL2 · GLSL",
+          "source": "Blender · Draco / WebP",
+          "size": [
+            3840,
+            2160
+          ],
+          "camera": {
+            "ortho": false,
+            "pos": [
+              13.800000000000002,
+              17.300000000000004,
+              35.3
+            ],
+            "target": [
+              0,
+              5.24,
+              0
+            ],
+            "zoom": 1
+          },
+          "fov": 28,
+          "stats": {
+            "calls": 98,
+            "tri": 789068,
+            "renderCalls": null,
+            "tick": 240,
+            "seed": 1024,
+            "pass": true,
+            "steps": 21,
+            "stepsBase": 21,
+            "stepsShortcut": 15,
+            "saving": 28.571428571428573,
+            "nodes": 25,
+            "edges": 25,
+            "maxDelta": 1,
+            "visible": false,
+            "ratio": 0.5454545454545454,
+            "seen": 12,
+            "total": 22,
+            "bridge": 0,
+            "patched": false,
+            "patchVertices": 0,
+            "eye": [
+              -1.525,
+              1.6,
+              3.05
+            ],
+            "skin": "stone"
+          },
+          "path": "evidence/game.png",
+          "width": 3840,
+          "height": 2160,
+          "sha256": "257231f4ffb91c2574e8d88d10dd31a5f9815eabbd18dd1bc65ccad6c950150d",
+          "bytes": 7722666,
+          "metrics": {
+            "calls": 98,
+            "tri": 789068,
+            "renderCalls": null,
+            "tick": 240,
+            "seed": 1024,
+            "pass": true,
+            "steps": 21,
+            "stepsBase": 21,
+            "stepsShortcut": 15,
+            "saving": 28.571428571428573,
+            "nodes": 25,
+            "edges": 25,
+            "maxDelta": 1,
+            "visible": false,
+            "ratio": 0.5454545454545454,
+            "seen": 12,
+            "total": 22,
+            "bridge": 0,
+            "patched": false,
+            "patchVertices": 0,
+            "eye": [
+              -1.525,
+              1.6,
+              3.05
+            ],
+            "skin": "stone"
+          },
+          "preview": "assets/previews/game.webp"
+        },
+        {
+          "mode": "dissolve",
+          "tick": 240,
+          "seconds": 2,
+          "pose": [
+            -1.525,
+            0,
+            3.05,
+            -1.5707963267948966,
+            0
+          ],
+          "route": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "knobs": {
+            "seedIndex": 0,
+            "elevationScale": 1,
+            "maxJumpHeight": 1.15,
+            "skylightAngle": 30,
+            "beamDensity": 0.9,
+            "beaconGlow": 1.15,
+            "shortcutOpen": 0,
+            "volume": 48,
+            "cx": -1.95,
+            "cy": 6.2,
+            "cz": 0.65,
+            "radius": 5.3,
+            "azimuth": 0,
+            "elevation": 0,
+            "noise": 27,
+            "burn": 2
+          },
+          "backend": "WebGL2 · GLSL",
+          "source": "Blender · Draco / WebP",
+          "size": [
+            3840,
+            2160
+          ],
+          "camera": {
+            "ortho": false,
+            "pos": [
+              13.800000000000002,
+              17.300000000000004,
+              35.3
+            ],
+            "target": [
+              0,
+              5.24,
+              0
+            ],
+            "zoom": 1
+          },
+          "fov": 28,
+          "stats": {
+            "calls": 98,
+            "tri": 789068,
+            "renderCalls": null,
+            "tick": 240,
+            "seed": 1024,
+            "pass": true,
+            "steps": 21,
+            "stepsBase": 21,
+            "stepsShortcut": 15,
+            "saving": 28.571428571428573,
+            "nodes": 25,
+            "edges": 25,
+            "maxDelta": 1,
+            "visible": false,
+            "ratio": 0.5454545454545454,
+            "seen": 12,
+            "total": 22,
+            "bridge": 0,
+            "patched": false,
+            "patchVertices": 0,
+            "eye": [
+              -1.525,
+              1.6,
+              3.05
+            ],
+            "skin": "dissolve"
+          },
+          "path": "evidence/dissolve.png",
+          "width": 3840,
+          "height": 2160,
+          "sha256": "12e21759ef951a3a94e372ad73e59d418fdd4b311646815ceecb37c41b272d4f",
+          "bytes": 6811075,
+          "metrics": {
+            "calls": 98,
+            "tri": 789068,
+            "renderCalls": null,
+            "tick": 240,
+            "seed": 1024,
+            "pass": true,
+            "steps": 21,
+            "stepsBase": 21,
+            "stepsShortcut": 15,
+            "saving": 28.571428571428573,
+            "nodes": 25,
+            "edges": 25,
+            "maxDelta": 1,
+            "visible": false,
+            "ratio": 0.5454545454545454,
+            "seen": 12,
+            "total": 22,
+            "bridge": 0,
+            "patched": false,
+            "patchVertices": 0,
+            "eye": [
+              -1.525,
+              1.6,
+              3.05
+            ],
+            "skin": "dissolve"
+          },
+          "preview": "assets/previews/dissolve.webp"
+        },
+        {
+          "mode": "xray",
+          "tick": 240,
+          "seconds": 2,
+          "pose": [
+            -1.525,
+            0,
+            3.05,
+            -1.5707963267948966,
+            0
+          ],
+          "route": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "knobs": {
+            "seedIndex": 0,
+            "elevationScale": 1,
+            "maxJumpHeight": 1.15,
+            "skylightAngle": 30,
+            "beamDensity": 0.9,
+            "beaconGlow": 1.15,
+            "shortcutOpen": 0,
+            "volume": 48,
+            "cx": -1.95,
+            "cy": 6.2,
+            "cz": 0.65,
+            "radius": 5.3,
+            "azimuth": 0,
+            "elevation": 0,
+            "noise": 27,
+            "burn": 2
+          },
+          "backend": "WebGL2 · GLSL",
+          "source": "Blender · Draco / WebP",
+          "size": [
+            3840,
+            2160
+          ],
+          "camera": {
+            "ortho": false,
+            "pos": [
+              13.800000000000002,
+              17.300000000000004,
+              35.3
+            ],
+            "target": [
+              0,
+              5.24,
+              0
+            ],
+            "zoom": 1
+          },
+          "fov": 28,
+          "stats": {
+            "calls": 35,
+            "tri": 11106,
+            "renderCalls": null,
+            "tick": 240,
+            "seed": 1024,
+            "pass": true,
+            "steps": 21,
+            "stepsBase": 21,
+            "stepsShortcut": 15,
+            "saving": 28.571428571428573,
+            "nodes": 25,
+            "edges": 25,
+            "maxDelta": 1,
+            "visible": false,
+            "ratio": 0.5454545454545454,
+            "seen": 12,
+            "total": 22,
+            "bridge": 0,
+            "patched": false,
+            "patchVertices": 0,
+            "eye": [
+              -1.525,
+              1.6,
+              3.05
+            ],
+            "skin": "xray"
+          },
+          "path": "evidence/xray.png",
+          "width": 3840,
+          "height": 2160,
+          "sha256": "972dd430ecffa7a1598b474969cc082cac22c481a3c8297138ff821ca59fd1f7",
+          "bytes": 7656053,
+          "metrics": {
+            "calls": 35,
+            "tri": 11106,
+            "renderCalls": null,
+            "tick": 240,
+            "seed": 1024,
+            "pass": true,
+            "steps": 21,
+            "stepsBase": 21,
+            "stepsShortcut": 15,
+            "saving": 28.571428571428573,
+            "nodes": 25,
+            "edges": 25,
+            "maxDelta": 1,
+            "visible": false,
+            "ratio": 0.5454545454545454,
+            "seen": 12,
+            "total": 22,
+            "bridge": 0,
+            "patched": false,
+            "patchVertices": 0,
+            "eye": [
+              -1.525,
+              1.6,
+              3.05
+            ],
+            "skin": "xray"
+          },
+          "preview": "assets/previews/xray.webp"
+        }
+      ]
+    }
+  },
+  "probes": {
+    "software": true,
+    "errors": [],
+    "warnings": [],
+    "external": [],
+    "result": {
+      "P1": [
+        {
+          "seed": 1024,
+          "hash": "60bc0755a48dfa21e4d9220d871573d0220d2dc101c99ce469aa5e9e43a268cb",
+          "pass": true,
+          "nodes": 25,
+          "edges": 25
+        },
+        {
+          "seed": 2048,
+          "hash": "2a3bd8bcf7a5c62317ffd0610dfa87200820cb71637bb16b69f994c9c80e584d",
+          "pass": true,
+          "nodes": 29,
+          "edges": 30
+        },
+        {
+          "seed": 4096,
+          "hash": "89c78013b90c51f08c13ad27c344d3a0a43cf4cabad7bda7c88588ab0778fd95",
+          "pass": true,
+          "nodes": 32,
+          "edges": 32
+        }
+      ],
+      "P2": [
+        {
+          "seed": 1024,
+          "stepsBase": 21,
+          "stepsShortcut": 15,
+          "saving": 28.571428571428573,
+          "oneWay": true
+        },
+        {
+          "seed": 2048,
+          "stepsBase": 19,
+          "stepsShortcut": 18,
+          "saving": 5.2631578947368425,
+          "oneWay": true
+        },
+        {
+          "seed": 4096,
+          "stepsBase": 27,
+          "stepsShortcut": 18,
+          "saving": 33.333333333333336,
+          "oneWay": true
+        }
+      ],
+      "P3": {
+        "seed": 9999,
+        "before": false,
+        "from": [
+          1.525,
+          4,
+          -1.525
+        ],
+        "to": [
+          1.525,
+          6.495075,
+          3.05
+        ],
+        "dy": 2.495075,
+        "added": 2,
+        "after": true,
+        "steps": 21,
+        "undo": false
+      },
+      "P4": {
+        "seed": 1024,
+        "scale": 1.6,
+        "dy": 1.489154,
+        "limit": 1.15,
+        "pass": false
+      },
+      "P5": {
+        "clear": true,
+        "behind": false,
+        "blocker": "Portals",
+        "hit": [
+          -2.0244297532060878,
+          9.790403997253541,
+          -1.9165655961549588
+        ],
+        "clearEye": [
+          -2.7,
+          9.6,
+          -1.65
+        ],
+        "hiddenEye": [
+          -1.7945652173913045,
+          9.6,
+          -1.65
+        ],
+        "target": [
+          -2.7,
+          10.35,
+          -2.7
+        ]
+      },
+      "P6": {
+        "tick": 1417,
+        "positions": 1417,
+        "maxError": 0,
+        "goal": 21,
+        "replay": true
+      }
+    }
+  },
+  "cycles": {
+    "software": true,
+    "errors": [],
+    "warnings": [],
+    "external": [],
+    "result": {
+      "config": {
+        "backend": "WebGL2 · GLSL",
+        "asset": "Blender · Draco / WebP",
+        "metrics": {
+          "calls": 98,
+          "tri": 789068,
+          "renderCalls": null,
+          "tick": 0,
+          "seed": 1024,
+          "pass": true,
+          "steps": 21,
+          "stepsBase": 21,
+          "stepsShortcut": 15,
+          "saving": 28.571428571428573,
+          "nodes": 25,
+          "edges": 25,
+          "maxDelta": 1,
+          "visible": false,
+          "ratio": 0.5454545454545454,
+          "seen": 12,
+          "total": 22,
+          "bridge": 0,
+          "patched": false,
+          "patchVertices": 0,
+          "eye": [
+            -1.525,
+            1.6,
+            3.05
+          ],
+          "skin": "stone"
+        },
+        "canvas": [
+          268,
+          75
+        ],
+        "quality": "low",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+      },
+      "samples": [
+        {
+          "before": {
+            "geometries": 40,
+            "textures": 36
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 107,
+          "releasedTargets": 107,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 39,
+            "textures": 36
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 107,
+          "releasedTargets": 107,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 39,
+            "textures": 36
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 107,
+          "releasedTargets": 107,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 39,
+            "textures": 36
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 107,
+          "releasedTargets": 107,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 39,
+            "textures": 36
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 107,
+          "releasedTargets": 107,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 39,
+            "textures": 36
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 107,
+          "releasedTargets": 107,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 39,
+            "textures": 36
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 107,
+          "releasedTargets": 107,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 39,
+            "textures": 36
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 107,
+          "releasedTargets": 107,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 39,
+            "textures": 36
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 107,
+          "releasedTargets": 107,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 39,
+            "textures": 36
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 107,
+          "releasedTargets": 107,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        }
+      ]
+    }
+  },
+  "backends": {
+    "software": true,
+    "errors": [],
+    "warnings": [
+      "[.WebGL-0x298400ae4a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+      "[.WebGL-0x298400ae4a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+      "[.WebGL-0x298400ae4a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+      "[.WebGL-0x298400ae4a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now. (this message will no longer repeat)"
+    ],
+    "external": [],
+    "result": [
+      {
+        "info": {
+          "backend": "WebGPU · TSL",
+          "asset": "Blender · Draco / WebP",
+          "metrics": {
+            "calls": 99,
+            "tri": 791051,
+            "renderCalls": 52,
+            "tick": 0,
+            "seed": 1024,
+            "pass": true,
+            "steps": 21,
+            "stepsBase": 21,
+            "stepsShortcut": 15,
+            "saving": 28.571428571428573,
+            "nodes": 25,
+            "edges": 25,
+            "maxDelta": 1,
+            "visible": false,
+            "ratio": 0.5454545454545454,
+            "seen": 12,
+            "total": 22,
+            "bridge": 0,
+            "patched": false,
+            "patchVertices": 0,
+            "eye": [
+              -1.525,
+              1.6,
+              3.05
+            ],
+            "skin": "stone"
+          }
+        },
+        "status": {
+          "label": "WebGPU · TSL",
+          "source": "Blender · Draco / WebP",
+          "version": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+          "boot": {
+            "calls": 68,
+            "tri": 528213,
+            "renderCalls": 48,
+            "tick": 0,
+            "seed": 1024,
+            "pass": true,
+            "steps": 21,
+            "stepsBase": 21,
+            "stepsShortcut": 15,
+            "saving": 28.571428571428573,
+            "nodes": 25,
+            "edges": 25,
+            "maxDelta": 1,
+            "visible": false,
+            "ratio": 0.5454545454545454,
+            "seen": 12,
+            "total": 22,
+            "bridge": 0,
+            "patched": false,
+            "patchVertices": 0,
+            "eye": [
+              -1.525,
+              1.6,
+              3.05
+            ],
+            "skin": "stone"
+          },
+          "stone": {
+            "stats": {
+              "calls": 99,
+              "tri": 791051,
+              "renderCalls": 52,
+              "tick": 0,
+              "seed": 1024,
+              "pass": true,
+              "steps": 21,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.5454545454545454,
+              "seen": 12,
+              "total": 22,
+              "bridge": 0,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "stone"
+            },
+            "first": {
+              "clear": true,
+              "behind": false,
+              "blocker": "Portals",
+              "hit": [
+                -2.0244297532060878,
+                9.790403997253541,
+                -1.9165655961549588
+              ],
+              "clearEye": [
+                -2.7,
+                9.6,
+                -1.65
+              ],
+              "hiddenEye": [
+                -1.7945652173913045,
+                9.6,
+                -1.65
+              ],
+              "target": [
+                -2.7,
+                10.35,
+                -2.7
+              ]
+            },
+            "msSubmit": 1067,
+            "msComplete": 34119.39999999851,
+            "geometry": 39,
+            "textures": 38,
+            "landing": "82aa9db2-8cb7-4850-bb7f-7fdd8d02a34b",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.46425769455160537,
+              -0.8857001710791459,
+              0,
+              0,
+              0.8857001710791459,
+              0.46425769455160537,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "open": {
+            "stats": {
+              "calls": 99,
+              "tri": 799499,
+              "renderCalls": 56,
+              "tick": 144,
+              "seed": 1024,
+              "pass": true,
+              "steps": 15,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.6875,
+              "seen": 11,
+              "total": 16,
+              "bridge": 1,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "stone"
+            },
+            "first": null,
+            "msSubmit": 5116.39999999851,
+            "msComplete": 20143.10000000149,
+            "geometry": 39,
+            "textures": 38,
+            "landing": "82aa9db2-8cb7-4850-bb7f-7fdd8d02a34b",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.962440581608133,
+              0.271492406659558,
+              0,
+              0,
+              -0.271492406659558,
+              0.962440581608133,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "broken": {
+            "stats": {
+              "calls": 100,
+              "tri": 790923,
+              "renderCalls": 60,
+              "tick": 144,
+              "seed": 9999,
+              "pass": false,
+              "steps": null,
+              "stepsBase": null,
+              "stepsShortcut": null,
+              "saving": null,
+              "nodes": 23,
+              "edges": 23,
+              "maxDelta": 2.495075,
+              "visible": false,
+              "ratio": null,
+              "seen": 0,
+              "total": 0,
+              "bridge": 1,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "stone"
+            },
+            "first": null,
+            "msSubmit": 937,
+            "msComplete": 15696.10000000149,
+            "geometry": 40,
+            "textures": 38,
+            "landing": "7fa4a7f4-c5e5-4a28-907a-847300ea9e3f",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.962440581608133,
+              0.271492406659558,
+              0,
+              0,
+              -0.271492406659558,
+              0.962440581608133,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "repair": {
+            "stats": {
+              "calls": 102,
+              "tri": 801179,
+              "renderCalls": 64,
+              "tick": 144,
+              "seed": 9999,
+              "pass": true,
+              "steps": 15,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.6875,
+              "seen": 11,
+              "total": 16,
+              "bridge": 1,
+              "patched": true,
+              "patchVertices": 4032,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "stone"
+            },
+            "first": null,
+            "msSubmit": 2288,
+            "msComplete": 13783.79999999702,
+            "geometry": 40,
+            "textures": 38,
+            "landing": "64dd08d8-18e2-4c15-bc3f-196fbc248d2d",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.962440581608133,
+              0.271492406659558,
+              0,
+              0,
+              -0.271492406659558,
+              0.962440581608133,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "plaster": {
+            "stats": {
+              "calls": 99,
+              "tri": 799499,
+              "renderCalls": 68,
+              "tick": 144,
+              "seed": 1024,
+              "pass": true,
+              "steps": 15,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.6875,
+              "seen": 11,
+              "total": 16,
+              "bridge": 1,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "plaster"
+            },
+            "first": null,
+            "msSubmit": 7585.20000000298,
+            "msComplete": 34539.30000000447,
+            "geometry": 39,
+            "textures": 40,
+            "landing": "7d570fb2-a165-41e0-af7c-e7ed3c1f71d6",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.962440581608133,
+              0.271492406659558,
+              0,
+              0,
+              -0.271492406659558,
+              0.962440581608133,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "plane": {
+            "stats": {
+              "calls": 99,
+              "tri": 799499,
+              "renderCalls": 72,
+              "tick": 144,
+              "seed": 1024,
+              "pass": true,
+              "steps": 15,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.6875,
+              "seen": 11,
+              "total": 16,
+              "bridge": 1,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "dissolve"
+            },
+            "first": null,
+            "msSubmit": 762.1999999955297,
+            "msComplete": 15845.10000000149,
+            "geometry": 39,
+            "textures": 40,
+            "landing": "7d570fb2-a165-41e0-af7c-e7ed3c1f71d6",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.962440581608133,
+              0.271492406659558,
+              0,
+              0,
+              -0.271492406659558,
+              0.962440581608133,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "xray": {
+            "stats": {
+              "calls": 36,
+              "tri": 543741,
+              "renderCalls": 74,
+              "tick": 144,
+              "seed": 1024,
+              "pass": true,
+              "steps": 15,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.6875,
+              "seen": 11,
+              "total": 16,
+              "bridge": 1,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "xray"
+            },
+            "first": null,
+            "msSubmit": 347.6000000014901,
+            "msComplete": 10744.89999999851,
+            "geometry": 41,
+            "textures": 40,
+            "landing": "7d570fb2-a165-41e0-af7c-e7ed3c1f71d6",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.962440581608133,
+              0.271492406659558,
+              0,
+              0,
+              -0.271492406659558,
+              0.962440581608133,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          }
+        }
+      },
+      {
+        "info": {
+          "backend": "WebGL2 · GLSL",
+          "asset": "Blender · Draco / WebP",
+          "metrics": {
+            "calls": 98,
+            "tri": 789068,
+            "renderCalls": null,
+            "tick": 0,
+            "seed": 1024,
+            "pass": true,
+            "steps": 21,
+            "stepsBase": 21,
+            "stepsShortcut": 15,
+            "saving": 28.571428571428573,
+            "nodes": 25,
+            "edges": 25,
+            "maxDelta": 1,
+            "visible": false,
+            "ratio": 0.5454545454545454,
+            "seen": 12,
+            "total": 22,
+            "bridge": 0,
+            "patched": false,
+            "patchVertices": 0,
+            "eye": [
+              -1.525,
+              1.6,
+              3.05
+            ],
+            "skin": "stone"
+          }
+        },
+        "status": {
+          "label": "WebGL2 · GLSL",
+          "source": "Blender · Draco / WebP",
+          "version": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+          "boot": {
+            "calls": 98,
+            "tri": 789068,
+            "renderCalls": null,
+            "tick": 0,
+            "seed": 1024,
+            "pass": true,
+            "steps": 21,
+            "stepsBase": 21,
+            "stepsShortcut": 15,
+            "saving": 28.571428571428573,
+            "nodes": 25,
+            "edges": 25,
+            "maxDelta": 1,
+            "visible": false,
+            "ratio": 0.5454545454545454,
+            "seen": 12,
+            "total": 22,
+            "bridge": 0,
+            "patched": false,
+            "patchVertices": 0,
+            "eye": [
+              -1.525,
+              1.6,
+              3.05
+            ],
+            "skin": "stone"
+          },
+          "stone": {
+            "stats": {
+              "calls": 98,
+              "tri": 789068,
+              "renderCalls": null,
+              "tick": 0,
+              "seed": 1024,
+              "pass": true,
+              "steps": 21,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.5454545454545454,
+              "seen": 12,
+              "total": 22,
+              "bridge": 0,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "stone"
+            },
+            "first": {
+              "clear": true,
+              "behind": false,
+              "blocker": "Portals",
+              "hit": [
+                -2.0244297532060878,
+                9.790403997253541,
+                -1.9165655961549588
+              ],
+              "clearEye": [
+                -2.7,
+                9.6,
+                -1.65
+              ],
+              "hiddenEye": [
+                -1.7945652173913045,
+                9.6,
+                -1.65
+              ],
+              "target": [
+                -2.7,
+                10.35,
+                -2.7
+              ]
+            },
+            "msSubmit": 1144.6000000014901,
+            "msComplete": 1506,
+            "geometry": 39,
+            "textures": 36,
+            "landing": "d87bce9f-5d1a-41d6-9b88-782a6f715723",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.46425769455160537,
+              -0.8857001710791459,
+              0,
+              0,
+              0.8857001710791459,
+              0.46425769455160537,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "open": {
+            "stats": {
+              "calls": 98,
+              "tri": 797516,
+              "renderCalls": null,
+              "tick": 144,
+              "seed": 1024,
+              "pass": true,
+              "steps": 15,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.6875,
+              "seen": 11,
+              "total": 16,
+              "bridge": 1,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "stone"
+            },
+            "first": null,
+            "msSubmit": 2905.5,
+            "msComplete": 2905.5,
+            "geometry": 39,
+            "textures": 36,
+            "landing": "d87bce9f-5d1a-41d6-9b88-782a6f715723",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.962440581608133,
+              0.271492406659558,
+              0,
+              0,
+              -0.271492406659558,
+              0.962440581608133,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "broken": {
+            "stats": {
+              "calls": 99,
+              "tri": 788940,
+              "renderCalls": null,
+              "tick": 144,
+              "seed": 9999,
+              "pass": false,
+              "steps": null,
+              "stepsBase": null,
+              "stepsShortcut": null,
+              "saving": null,
+              "nodes": 23,
+              "edges": 23,
+              "maxDelta": 2.495075,
+              "visible": false,
+              "ratio": null,
+              "seen": 0,
+              "total": 0,
+              "bridge": 1,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "stone"
+            },
+            "first": null,
+            "msSubmit": 1031.6000000014901,
+            "msComplete": 1031.6000000014901,
+            "geometry": 40,
+            "textures": 36,
+            "landing": "66281320-2fa8-4484-8ce7-1e18819a4cab",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.962440581608133,
+              0.271492406659558,
+              0,
+              0,
+              -0.271492406659558,
+              0.962440581608133,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "repair": {
+            "stats": {
+              "calls": 101,
+              "tri": 799196,
+              "renderCalls": null,
+              "tick": 144,
+              "seed": 9999,
+              "pass": true,
+              "steps": 15,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.6875,
+              "seen": 11,
+              "total": 16,
+              "bridge": 1,
+              "patched": true,
+              "patchVertices": 4032,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "stone"
+            },
+            "first": null,
+            "msSubmit": 1676.3999999985099,
+            "msComplete": 1676.3999999985099,
+            "geometry": 40,
+            "textures": 36,
+            "landing": "3464f111-1928-4c80-bd3a-7053dc78efdf",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.962440581608133,
+              0.271492406659558,
+              0,
+              0,
+              -0.271492406659558,
+              0.962440581608133,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "plaster": {
+            "stats": {
+              "calls": 98,
+              "tri": 797516,
+              "renderCalls": null,
+              "tick": 144,
+              "seed": 1024,
+              "pass": true,
+              "steps": 15,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.6875,
+              "seen": 11,
+              "total": 16,
+              "bridge": 1,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "plaster"
+            },
+            "first": null,
+            "msSubmit": 4313.69999999553,
+            "msComplete": 4313.69999999553,
+            "geometry": 39,
+            "textures": 37,
+            "landing": "0667b7f7-7239-4de7-9447-f26c7bbbb1cd",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.962440581608133,
+              0.271492406659558,
+              0,
+              0,
+              -0.271492406659558,
+              0.962440581608133,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "plane": {
+            "stats": {
+              "calls": 98,
+              "tri": 797516,
+              "renderCalls": null,
+              "tick": 144,
+              "seed": 1024,
+              "pass": true,
+              "steps": 15,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.6875,
+              "seen": 11,
+              "total": 16,
+              "bridge": 1,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "dissolve"
+            },
+            "first": null,
+            "msSubmit": 128.89999999850988,
+            "msComplete": 129,
+            "geometry": 39,
+            "textures": 37,
+            "landing": "0667b7f7-7239-4de7-9447-f26c7bbbb1cd",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.962440581608133,
+              0.271492406659558,
+              0,
+              0,
+              -0.271492406659558,
+              0.962440581608133,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "xray": {
+            "stats": {
+              "calls": 35,
+              "tri": 9474,
+              "renderCalls": null,
+              "tick": 144,
+              "seed": 1024,
+              "pass": true,
+              "steps": 15,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.6875,
+              "seen": 11,
+              "total": 16,
+              "bridge": 1,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "xray"
+            },
+            "first": null,
+            "msSubmit": 404.19999999552965,
+            "msComplete": 404.19999999552965,
+            "geometry": 40,
+            "textures": 37,
+            "landing": "0667b7f7-7239-4de7-9447-f26c7bbbb1cd",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.962440581608133,
+              0.271492406659558,
+              0,
+              0,
+              -0.271492406659558,
+              0.962440581608133,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          }
+        }
+      },
+      {
+        "info": {
+          "backend": "WebGL2 · TSL",
+          "asset": "程序网格 / WebP",
+          "metrics": {
+            "calls": 99,
+            "tri": 791051,
+            "renderCalls": 52,
+            "tick": 0,
+            "seed": 1024,
+            "pass": true,
+            "steps": 21,
+            "stepsBase": 21,
+            "stepsShortcut": 15,
+            "saving": 28.571428571428573,
+            "nodes": 25,
+            "edges": 25,
+            "maxDelta": 1,
+            "visible": false,
+            "ratio": 0.5454545454545454,
+            "seen": 12,
+            "total": 22,
+            "bridge": 0,
+            "patched": false,
+            "patchVertices": 0,
+            "eye": [
+              -1.525,
+              1.6,
+              3.05
+            ],
+            "skin": "plaster"
+          }
+        },
+        "status": {
+          "label": "WebGL2 · TSL",
+          "source": "程序网格 / WebP",
+          "version": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+          "boot": {
+            "calls": 68,
+            "tri": 528213,
+            "renderCalls": 48,
+            "tick": 0,
+            "seed": 1024,
+            "pass": true,
+            "steps": 21,
+            "stepsBase": 21,
+            "stepsShortcut": 15,
+            "saving": 28.571428571428573,
+            "nodes": 25,
+            "edges": 25,
+            "maxDelta": 1,
+            "visible": false,
+            "ratio": 0.5454545454545454,
+            "seen": 12,
+            "total": 22,
+            "bridge": 0,
+            "patched": false,
+            "patchVertices": 0,
+            "eye": [
+              -1.525,
+              1.6,
+              3.05
+            ],
+            "skin": "stone"
+          },
+          "plaster": {
+            "stats": {
+              "calls": 99,
+              "tri": 791051,
+              "renderCalls": 52,
+              "tick": 0,
+              "seed": 1024,
+              "pass": true,
+              "steps": 21,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.5454545454545454,
+              "seen": 12,
+              "total": 22,
+              "bridge": 0,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "plaster"
+            },
+            "first": null,
+            "msSubmit": 9010.20000000298,
+            "msComplete": 9018.30000000447,
+            "geometry": 39,
+            "textures": 40,
+            "landing": "63a3a635-77ff-4a53-a244-dbd3434c7a3c",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.46425769455160537,
+              -0.8857001710791459,
+              0,
+              0,
+              0.8857001710791459,
+              0.46425769455160537,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          },
+          "plane": {
+            "stats": {
+              "calls": 99,
+              "tri": 791051,
+              "renderCalls": 56,
+              "tick": 0,
+              "seed": 1024,
+              "pass": true,
+              "steps": 21,
+              "stepsBase": 21,
+              "stepsShortcut": 15,
+              "saving": 28.571428571428573,
+              "nodes": 25,
+              "edges": 25,
+              "maxDelta": 1,
+              "visible": false,
+              "ratio": 0.5454545454545454,
+              "seen": 12,
+              "total": 22,
+              "bridge": 0,
+              "patched": false,
+              "patchVertices": 0,
+              "eye": [
+                -1.525,
+                1.6,
+                3.05
+              ],
+              "skin": "dissolve"
+            },
+            "first": null,
+            "msSubmit": 328.8999999985099,
+            "msComplete": 328.8999999985099,
+            "geometry": 39,
+            "textures": 40,
+            "landing": "63a3a635-77ff-4a53-a244-dbd3434c7a3c",
+            "beam": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.46425769455160537,
+              -0.8857001710791459,
+              0,
+              0,
+              0.8857001710791459,
+              0.46425769455160537,
+              0,
+              3.05,
+              4,
+              -0.9099999999999999,
+              1
+            ],
+            "player": [
+              -1.525,
+              0.009,
+              3.05
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "linux",
+    "architecture": "x64",
+    "browser": "158.0.8127.0"
+  },
+  "gltfReport": "evidence/gltf-validator.json",
+  "numeric": {
+    "caseId": "G-02",
+    "revision": "R1",
+    "Hz": 120,
+    "rates": [
+      {
+        "rate": 30,
+        "tick": 1800,
+        "node": 21,
+        "foot": 49
+      },
+      {
+        "rate": 60,
+        "tick": 1800,
+        "node": 21,
+        "foot": 49
+      },
+      {
+        "rate": 120,
+        "tick": 1800,
+        "node": 21,
+        "foot": 49
+      }
+    ],
+    "configurations": 144,
+    "patch": {
+      "before": 0,
+      "after": 2160
+    },
+    "P1": [
+      {
+        "seed": 1024,
+        "hash": "60bc0755a48dfa21e4d9220d871573d0220d2dc101c99ce469aa5e9e43a268cb",
+        "pass": true,
+        "nodes": 25,
+        "edges": 25
+      },
+      {
+        "seed": 2048,
+        "hash": "2a3bd8bcf7a5c62317ffd0610dfa87200820cb71637bb16b69f994c9c80e584d",
+        "pass": true,
+        "nodes": 29,
+        "edges": 30
+      },
+      {
+        "seed": 4096,
+        "hash": "89c78013b90c51f08c13ad27c344d3a0a43cf4cabad7bda7c88588ab0778fd95",
+        "pass": true,
+        "nodes": 32,
+        "edges": 32
+      }
+    ],
+    "P2": [
+      {
+        "seed": 1024,
+        "stepsBase": 21,
+        "stepsShortcut": 15,
+        "saving": 28.571428571428573,
+        "oneWay": true
+      },
+      {
+        "seed": 2048,
+        "stepsBase": 19,
+        "stepsShortcut": 18,
+        "saving": 5.2631578947368425,
+        "oneWay": true
+      },
+      {
+        "seed": 4096,
+        "stepsBase": 27,
+        "stepsShortcut": 18,
+        "saving": 33.333333333333336,
+        "oneWay": true
+      }
+    ],
+    "P3": {
+      "seed": 9999,
+      "before": false,
+      "from": [
+        1.525,
+        4,
+        -1.525
+      ],
+      "to": [
+        1.525,
+        6.495075,
+        3.05
+      ],
+      "dy": 2.495075,
+      "added": 2,
+      "after": true,
+      "steps": 21,
+      "undo": false
+    },
+    "P4": {
+      "seed": 1024,
+      "scale": 1.6,
+      "dy": 1.489154,
+      "limit": 1.15,
+      "pass": false
+    },
+    "P5": {
+      "clear": true,
+      "behind": false,
+      "blocker": "Portals",
+      "hit": [
+        -2.0244297532060878,
+        9.790403997253541,
+        -1.9165655961549588
+      ],
+      "clearEye": [
+        -2.7,
+        9.6,
+        -1.65
+      ],
+      "hiddenEye": [
+        -1.7945652173913045,
+        9.6,
+        -1.65
+      ],
+      "target": [
+        -2.7,
+        10.35,
+        -2.7
+      ]
+    },
+    "P6": {
+      "tick": 1417,
+      "positions": 1417,
+      "maxError": 0,
+      "goal": 21,
+      "replay": true
+    }
+  },
+  "sources": {
+    "CREDITS.md": "61d67a59d54f9e0a78a33d2befe1ce41d17733675baed7c021aa43d7f73b50e6",
+    "KNOBS.json": "05e9a4da1c9a0b662696d63e2b0f8d74b07073d4ffcb17a446f3f17ebfb6ab45",
+    "README.md": "d66e99f5831b570677875178cb92173ed2303013cd56082f7f6b42411b88df45",
+    "SKILL.md": "557f6cea9d06be05cebb864659bf170b67b796cf45605ad80005701a01f7827d",
+    "explainer.html": "b384ef6db1022019b4897a5dfc4dee55cd65a682030eb1746b4c52e6d9f97b5e",
+    "live.html": "dd7b90e320f4649ca1a4ca0bdb768b37c2e37d725fa611cd98ac6b77ebbd6859",
+    "register.mjs": "4c387244c71e8c7ee86707aaa1690032bcaf7efddf9986dfa84a31779d417064",
+    "start.bat": "27374ae3d25ffabe0185351a59887d265a17ecfc03ca526e1a0e44c74d501bd8",
+    "start.command": "ea17f3f872e43e8d099687221a3f84b17d432041aeebfdd32e2f8386d4eadd78",
+    "start.mjs": "931fc78e1b40b443b3b60b75ee600c11682afb7d955902908a3d296a6a35abbf",
+    "unit.mjs": "0d31560f81b15ce1d511d4c6ea8e55c3686a1b755b49cb702d102e8585781580",
+    "verify.mjs": "aa4b52366a95a8d5f98f0779652bbebc4f183a76bc61b23bdc6513fc90b6832c",
+    "workbench-check.mjs": "b05347ce4e6a568b261ad0fa7d4b3500ae3436ac317ae9ee369e37719bc1c409",
+    "src/assembly.js": "82fab2bbb2faf9a246134581f3402df20ccf6a864c8c50976796050425657d8f",
+    "src/atlas.js": "b63ed2ad35f9eb368559caf2c37d156a05190f1948d7e5a5f1b903dd4b4e5016",
+    "src/audio.js": "a45dd9ec7c9eb69a5f35893ffc45061e3f4c15633155183612bdc2def69e25dc",
+    "src/checks.js": "4d7506806bb31ff8386b26c8084c754e36a4bdf49cdc5e371aed149e08c7e0f9",
+    "src/cutter.js": "10b0fcc79a495575d620122e805d19b2c15f3afffff2a58dbc88a2d11bafdb21",
+    "src/hoist.js": "138c6a701d9c9f78e11cfa345f7e1b68635056038d2a01d158b4a8a546009f37",
+    "src/lesson-reader.css": "e2d642d8ba7e7dfc1f76ab088e4bf7ea2a2bcd846711ba5da3ce93c49954a39e",
+    "src/lesson-reader.js": "d48b71b37050c093a69acf154a8eb92ce0cb044748089834cdf35cd3c888c6cf",
+    "src/lesson.css": "755f9021ec4998a4390a881cdd1dadfc19dc21508aaf19775e9b9764ad82721e",
+    "src/lesson.js": "336c59830fc3ee415edb4239b8da17d8faa301419dd6dc670a162fa60a25f28c",
+    "src/level.js": "92ff4251ef7b335b4f4942f795ffde44bf75f8104ce9b89ea1c4e35280713d5b",
+    "src/light.js": "2d0afa61c31a2c1ec2409312870f96d8902a0904f9b88c93e7ae76a36e4b5ab9",
+    "src/main.js": "4776706480fb13700022fcc93d553c219c842069ace1ba33c631bc575a60ae93",
+    "src/orbit.js": "d695a4b856895f9f5b1d41fa73a185d9dfedeaa8a433794d22337b04b8719183",
+    "src/paths.js": "812a2c25a94b450fe0bc7f472777fce914cdc0d14ac7d7d6c86ec22caad45c28",
+    "src/player.js": "3089760c0762eeccdd51a53a5bd84cc620450c38f3cd9b3b79c3b123f1c52291",
+    "src/relic.js": "816376bc4dce3b739ea852735fd76aa4767b54f1422847515c331e597740caaf",
+    "src/scene.js": "d4015edd4f82ea6af565e8c894ad3417c3b286e6e412f27259e69461a8e339ec",
+    "src/section.js": "31827dcd0138c37b1dfce91d9c39241ccc6daa29d3e732aa80e46233ce47e8e5",
+    "src/sight.js": "5e61177b828d95041094e957e4a67c01b7a04bd25f5f009cff56fc3119dbc911",
+    "src/stairs.js": "84da6373f258eef4de980a2826fa93e266559eb61c0464d8522fc8fdf29a8365",
+    "src/timeline.js": "be7d3cd223e250f612a528556fa039f8b27f6b0cdbab0e841dbe52f1f96de40d",
+    "src/tower-form.js": "ff55ec9659c67521c74a77932940f2806bc50cc0e30b6b6257977042f92582e2",
+    "src/tower.js": "0102de88bc8285780794bc2e04dbded93270122aea63c23c01634e45a2015afe",
+    "schemas/preset.schema.json": "ceedafefc5a22ed953923b70f6853a95241ddf98197fcb88a0fbbe709e6f8e17",
+    "schemas/replay.schema.json": "af0fc36becd07e385f574c17316fe337739abc93a8ec6261369906b31ae2230a",
+    "examples/plate-240.json": "8994bcef8a317186a47e30167b72667fbbd9790050bcc385bb141fb95068f048",
+    "examples/preset.json": "6622d4254350bb046f40443f8fe567defbe4632ce9b9b9d3827127e130f3600f",
+    "examples/replay.json": "d615b8282ac6e92db3d31d7717fc15d54ef7aef36ee200a513166ef1ca2bc592",
+    "assets/REBUILD.md": "b5812cb90f159df13a76e2bb4b129985ab143d042c37f8f5d8daaafa54e7eeb7",
+    "assets/asset-manifest.json": "34e144e3f5b2d0bd901a210016a665222a9318d0455a043476e76346e10dfeaf",
+    "assets/build_assets.py": "5fb6ce2055ad05e78bd577ca2f69048d4e723d12c8e2e02516eba8cb2f84ac91",
+    "assets/compress.mjs": "f8c23e33191d3a4bc3647172da2d81ce073b77c3b285a8ad45f965af0fe33c84",
+    "assets/geometry.mjs": "83db4608de7fa6cd3b970a11d7e0a68282fc7456787940e2d4c56240d7000fa2",
+    "assets/resolver.mjs": "a6ffef4940341f87bdf6cf1fb84200f54b90a810361617ddad4391d2cedd6708",
+    "assets/slumber_tower.blend": "223fb11839fd9392325a8f2974f5e688688bb54497653f50dfd8d4a4be492d2b",
+    "assets/slumber_tower.glb": "b121bf7d35d3ff054d0b625ec2b09fa6a3d4765fbf51854a96f03e3f318bec97",
+    "assets/textures.py": "52e907e2925c631915419483265bbf603307c76570707eeeb21bd48c7bb671b2",
+    "assets/vertex-ao.bin": "5621c64b4be277de177dff8133df4c1760e601cfde49b9ad54050340a0250f05",
+    "assets/textures/bark-color.webp": "488bf6418a0aa62e59e6f728435fdfc2cd4cddf7df068bee122443ec2f1496ca",
+    "assets/textures/bark-normal.webp": "564b87d5fdac032e24b985952d16a3f9368602610482c0645dc025db31aecf99",
+    "assets/textures/bark-surface.webp": "89a7ebf71df88610ce563a77f06c6d8addd5b11aa71e97a8e54116efca40433c",
+    "assets/textures/bronze-color.webp": "d4f1b92f03e5c314c280bb6fe3ae5a079aff4dace17b9189dcc170b61bc59874",
+    "assets/textures/bronze-normal.webp": "3a05134af8cd2db14ff3f94c986ebe44d25d9aff4c87b3ee438342251cb44ffb",
+    "assets/textures/bronze-surface.webp": "d62de4876c3a0f359ad5de2be0009e38787e105ec3b094b97d22f50569e3c4fa",
+    "assets/textures/chalk-color.webp": "709a816185ed4e8f51dbc295c3140389aa3c480c83dd92c2b05535069a4426a1",
+    "assets/textures/chalk-normal.webp": "e16b280b31138c742944c83ff16a0da1a2de2f24443b8f267a01ab5afe327923",
+    "assets/textures/chalk-surface.webp": "cb7e382bfef161f5d859da92f86541a778e816b8ddc7b60ef97900a91e97b91f",
+    "assets/textures/limestone-color.webp": "cf68574b80c9afed471b9cfee5895c3a95ee5e1af9e4e1e93ac95aea03857f7f",
+    "assets/textures/limestone-normal.webp": "43f48f4c03baf1f2002e6dd231d4d2e855f8ab5a703de33a532e7e9247271ccc",
+    "assets/textures/limestone-surface.webp": "f324087325a5636a3f9f4362dba70250403c64e009f0bc2b807571d90176afb1",
+    "assets/textures/marl-color.webp": "6dcfdb80680c915c1033e47241cd820aad0272ac87ab577a6a1453ba1c8ed0ac",
+    "assets/textures/marl-normal.webp": "0d333c6596bb657c76754d4e9704dadc23b78dc5771f2e91c888fbfd17d60511",
+    "assets/textures/marl-surface.webp": "82f0481c3e65ea14a732da7b2ffa35d9a3dc90cd4ea92e029da35be5ac1a8b30",
+    "assets/previews/dissolve.webp": "0244f41fdb6396f318c7476de22de71ec46ec85f0b9236affbe9c4ee69ba8acd",
+    "assets/previews/game.webp": "b87cbc2e9d147ec2e5e718525a14902cb571088a9678f7b2cd9c300daa9e438b",
+    "assets/previews/xray.webp": "224865a36e5118a16f5cea0229436f5eff6198c90041d38c4cb8a0452acf1eb3"
+  },
+  "manifest": {
+    "CREDITS.md": {
+      "sha256": "61d67a59d54f9e0a78a33d2befe1ce41d17733675baed7c021aa43d7f73b50e6",
+      "bytes": 2709
+    },
+    "KNOBS.json": {
+      "sha256": "05e9a4da1c9a0b662696d63e2b0f8d74b07073d4ffcb17a446f3f17ebfb6ab45",
+      "bytes": 2121
+    },
+    "README.md": {
+      "sha256": "d66e99f5831b570677875178cb92173ed2303013cd56082f7f6b42411b88df45",
+      "bytes": 8164
+    },
+    "SKILL.md": {
+      "sha256": "557f6cea9d06be05cebb864659bf170b67b796cf45605ad80005701a01f7827d",
+      "bytes": 3553
+    },
+    "explainer.html": {
+      "sha256": "b384ef6db1022019b4897a5dfc4dee55cd65a682030eb1746b4c52e6d9f97b5e",
+      "bytes": 9332
+    },
+    "live.html": {
+      "sha256": "dd7b90e320f4649ca1a4ca0bdb768b37c2e37d725fa611cd98ac6b77ebbd6859",
+      "bytes": 11332
+    },
+    "register.mjs": {
+      "sha256": "4c387244c71e8c7ee86707aaa1690032bcaf7efddf9986dfa84a31779d417064",
+      "bytes": 5989
+    },
+    "start.bat": {
+      "sha256": "27374ae3d25ffabe0185351a59887d265a17ecfc03ca526e1a0e44c74d501bd8",
+      "bytes": 213
+    },
+    "start.command": {
+      "sha256": "ea17f3f872e43e8d099687221a3f84b17d432041aeebfdd32e2f8386d4eadd78",
+      "bytes": 273
+    },
+    "start.mjs": {
+      "sha256": "931fc78e1b40b443b3b60b75ee600c11682afb7d955902908a3d296a6a35abbf",
+      "bytes": 529
+    },
+    "unit.mjs": {
+      "sha256": "0d31560f81b15ce1d511d4c6ea8e55c3686a1b755b49cb702d102e8585781580",
+      "bytes": 4454
+    },
+    "verify.mjs": {
+      "sha256": "aa4b52366a95a8d5f98f0779652bbebc4f183a76bc61b23bdc6513fc90b6832c",
+      "bytes": 13029
+    },
+    "workbench-check.mjs": {
+      "sha256": "b05347ce4e6a568b261ad0fa7d4b3500ae3436ac317ae9ee369e37719bc1c409",
+      "bytes": 8716
+    },
+    "src/assembly.js": {
+      "sha256": "82fab2bbb2faf9a246134581f3402df20ccf6a864c8c50976796050425657d8f",
+      "bytes": 657
+    },
+    "src/atlas.js": {
+      "sha256": "b63ed2ad35f9eb368559caf2c37d156a05190f1948d7e5a5f1b903dd4b4e5016",
+      "bytes": 3090
+    },
+    "src/audio.js": {
+      "sha256": "a45dd9ec7c9eb69a5f35893ffc45061e3f4c15633155183612bdc2def69e25dc",
+      "bytes": 5204
+    },
+    "src/checks.js": {
+      "sha256": "4d7506806bb31ff8386b26c8084c754e36a4bdf49cdc5e371aed149e08c7e0f9",
+      "bytes": 3866
+    },
+    "src/cutter.js": {
+      "sha256": "10b0fcc79a495575d620122e805d19b2c15f3afffff2a58dbc88a2d11bafdb21",
+      "bytes": 3631
+    },
+    "src/hoist.js": {
+      "sha256": "138c6a701d9c9f78e11cfa345f7e1b68635056038d2a01d158b4a8a546009f37",
+      "bytes": 4582
+    },
+    "src/lesson-reader.css": {
+      "sha256": "e2d642d8ba7e7dfc1f76ab088e4bf7ea2a2bcd846711ba5da3ce93c49954a39e",
+      "bytes": 6531
+    },
+    "src/lesson-reader.js": {
+      "sha256": "d48b71b37050c093a69acf154a8eb92ce0cb044748089834cdf35cd3c888c6cf",
+      "bytes": 9231
+    },
+    "src/lesson.css": {
+      "sha256": "755f9021ec4998a4390a881cdd1dadfc19dc21508aaf19775e9b9764ad82721e",
+      "bytes": 6100
+    },
+    "src/lesson.js": {
+      "sha256": "336c59830fc3ee415edb4239b8da17d8faa301419dd6dc670a162fa60a25f28c",
+      "bytes": 11290
+    },
+    "src/level.js": {
+      "sha256": "92ff4251ef7b335b4f4942f795ffde44bf75f8104ce9b89ea1c4e35280713d5b",
+      "bytes": 4453
+    },
+    "src/light.js": {
+      "sha256": "2d0afa61c31a2c1ec2409312870f96d8902a0904f9b88c93e7ae76a36e4b5ab9",
+      "bytes": 4184
+    },
+    "src/main.js": {
+      "sha256": "4776706480fb13700022fcc93d553c219c842069ace1ba33c631bc575a60ae93",
+      "bytes": 1875
+    },
+    "src/orbit.js": {
+      "sha256": "d695a4b856895f9f5b1d41fa73a185d9dfedeaa8a433794d22337b04b8719183",
+      "bytes": 388
+    },
+    "src/paths.js": {
+      "sha256": "812a2c25a94b450fe0bc7f472777fce914cdc0d14ac7d7d6c86ec22caad45c28",
+      "bytes": 1970
+    },
+    "src/player.js": {
+      "sha256": "3089760c0762eeccdd51a53a5bd84cc620450c38f3cd9b3b79c3b123f1c52291",
+      "bytes": 2892
+    },
+    "src/relic.js": {
+      "sha256": "816376bc4dce3b739ea852735fd76aa4767b54f1422847515c331e597740caaf",
+      "bytes": 1892
+    },
+    "src/scene.js": {
+      "sha256": "d4015edd4f82ea6af565e8c894ad3417c3b286e6e412f27259e69461a8e339ec",
+      "bytes": 8291
+    },
+    "src/section.js": {
+      "sha256": "31827dcd0138c37b1dfce91d9c39241ccc6daa29d3e732aa80e46233ce47e8e5",
+      "bytes": 4057
+    },
+    "src/sight.js": {
+      "sha256": "5e61177b828d95041094e957e4a67c01b7a04bd25f5f009cff56fc3119dbc911",
+      "bytes": 3640
+    },
+    "src/stairs.js": {
+      "sha256": "84da6373f258eef4de980a2826fa93e266559eb61c0464d8522fc8fdf29a8365",
+      "bytes": 4744
+    },
+    "src/timeline.js": {
+      "sha256": "be7d3cd223e250f612a528556fa039f8b27f6b0cdbab0e841dbe52f1f96de40d",
+      "bytes": 8328
+    },
+    "src/tower-form.js": {
+      "sha256": "ff55ec9659c67521c74a77932940f2806bc50cc0e30b6b6257977042f92582e2",
+      "bytes": 18420
+    },
+    "src/tower.js": {
+      "sha256": "0102de88bc8285780794bc2e04dbded93270122aea63c23c01634e45a2015afe",
+      "bytes": 3394
+    },
+    "schemas/preset.schema.json": {
+      "sha256": "ceedafefc5a22ed953923b70f6853a95241ddf98197fcb88a0fbbe709e6f8e17",
+      "bytes": 4637
+    },
+    "schemas/replay.schema.json": {
+      "sha256": "af0fc36becd07e385f574c17316fe337739abc93a8ec6261369906b31ae2230a",
+      "bytes": 7641
+    },
+    "examples/plate-240.json": {
+      "sha256": "8994bcef8a317186a47e30167b72667fbbd9790050bcc385bb141fb95068f048",
+      "bytes": 1216
+    },
+    "examples/preset.json": {
+      "sha256": "6622d4254350bb046f40443f8fe567defbe4632ce9b9b9d3827127e130f3600f",
+      "bytes": 756
+    },
+    "examples/replay.json": {
+      "sha256": "d615b8282ac6e92db3d31d7717fc15d54ef7aef36ee200a513166ef1ca2bc592",
+      "bytes": 1422
+    },
+    "evidence/capture.json": {
+      "sha256": "83458b6e2f614c116d6e9dc1928f90c0de50ccebe9feb69dd1e80c205ab455ee",
+      "bytes": 6307
+    },
+    "evidence/dissolve.png": {
+      "sha256": "12e21759ef951a3a94e372ad73e59d418fdd4b311646815ceecb37c41b272d4f",
+      "bytes": 6811075
+    },
+    "evidence/game.png": {
+      "sha256": "257231f4ffb91c2574e8d88d10dd31a5f9815eabbd18dd1bc65ccad6c950150d",
+      "bytes": 7722666
+    },
+    "evidence/gltf-validator.json": {
+      "sha256": "8470ebf1df4eb96b254cabba0f146557b92e9c7ab086d17684249babf202036c",
+      "bytes": 9511
+    },
+    "evidence/nodes.json": {
+      "sha256": "e6ccf41b75aa70db8c2137b29b4587febf363121bbc57d4d895e3fd232d6b31d",
+      "bytes": 4041
+    },
+    "evidence/webgl.json": {
+      "sha256": "8416b0ddd56f40f08faa7831f0d8697234a4af6d5f76816d2dc82c2d31eb4d8c",
+      "bytes": 9630
+    },
+    "evidence/webgpu.json": {
+      "sha256": "fc4b57093ac92dd8df5c1cce92f1f64b6732405b092b7887360141aff3f04cb8",
+      "bytes": 9617
+    },
+    "evidence/workbench.json": {
+      "sha256": "15404b035418185cb789d0c6a30751c4898420c7a30b15cb709f1f4e9b65cbb2",
+      "bytes": 9411
+    },
+    "evidence/xray.png": {
+      "sha256": "972dd430ecffa7a1598b474969cc082cac22c481a3c8297138ff821ca59fd1f7",
+      "bytes": 7656053
+    },
+    "assets/REBUILD.md": {
+      "sha256": "b5812cb90f159df13a76e2bb4b129985ab143d042c37f8f5d8daaafa54e7eeb7",
+      "bytes": 5638
+    },
+    "assets/asset-manifest.json": {
+      "sha256": "34e144e3f5b2d0bd901a210016a665222a9318d0455a043476e76346e10dfeaf",
+      "bytes": 6669
+    },
+    "assets/build_assets.py": {
+      "sha256": "5fb6ce2055ad05e78bd577ca2f69048d4e723d12c8e2e02516eba8cb2f84ac91",
+      "bytes": 15186
+    },
+    "assets/compress.mjs": {
+      "sha256": "f8c23e33191d3a4bc3647172da2d81ce073b77c3b285a8ad45f965af0fe33c84",
+      "bytes": 1908
+    },
+    "assets/geometry.mjs": {
+      "sha256": "83db4608de7fa6cd3b970a11d7e0a68282fc7456787940e2d4c56240d7000fa2",
+      "bytes": 3214
+    },
+    "assets/resolver.mjs": {
+      "sha256": "a6ffef4940341f87bdf6cf1fb84200f54b90a810361617ddad4391d2cedd6708",
+      "bytes": 416
+    },
+    "assets/slumber_tower.blend": {
+      "sha256": "223fb11839fd9392325a8f2974f5e688688bb54497653f50dfd8d4a4be492d2b",
+      "bytes": 18644476
+    },
+    "assets/slumber_tower.glb": {
+      "sha256": "b121bf7d35d3ff054d0b625ec2b09fa6a3d4765fbf51854a96f03e3f318bec97",
+      "bytes": 10587648
+    },
+    "assets/textures.py": {
+      "sha256": "52e907e2925c631915419483265bbf603307c76570707eeeb21bd48c7bb671b2",
+      "bytes": 2977
+    },
+    "assets/vertex-ao.bin": {
+      "sha256": "5621c64b4be277de177dff8133df4c1760e601cfde49b9ad54050340a0250f05",
+      "bytes": 222239
+    },
+    "assets/textures/bark-color.webp": {
+      "sha256": "488bf6418a0aa62e59e6f728435fdfc2cd4cddf7df068bee122443ec2f1496ca",
+      "bytes": 274470
+    },
+    "assets/textures/bark-normal.webp": {
+      "sha256": "564b87d5fdac032e24b985952d16a3f9368602610482c0645dc025db31aecf99",
+      "bytes": 1006428
+    },
+    "assets/textures/bark-surface.webp": {
+      "sha256": "89a7ebf71df88610ce563a77f06c6d8addd5b11aa71e97a8e54116efca40433c",
+      "bytes": 224652
+    },
+    "assets/textures/bronze-color.webp": {
+      "sha256": "d4f1b92f03e5c314c280bb6fe3ae5a079aff4dace17b9189dcc170b61bc59874",
+      "bytes": 367986
+    },
+    "assets/textures/bronze-normal.webp": {
+      "sha256": "3a05134af8cd2db14ff3f94c986ebe44d25d9aff4c87b3ee438342251cb44ffb",
+      "bytes": 891632
+    },
+    "assets/textures/bronze-surface.webp": {
+      "sha256": "d62de4876c3a0f359ad5de2be0009e38787e105ec3b094b97d22f50569e3c4fa",
+      "bytes": 347210
+    },
+    "assets/textures/chalk-color.webp": {
+      "sha256": "709a816185ed4e8f51dbc295c3140389aa3c480c83dd92c2b05535069a4426a1",
+      "bytes": 259570
+    },
+    "assets/textures/chalk-normal.webp": {
+      "sha256": "e16b280b31138c742944c83ff16a0da1a2de2f24443b8f267a01ab5afe327923",
+      "bytes": 1219888
+    },
+    "assets/textures/chalk-surface.webp": {
+      "sha256": "cb7e382bfef161f5d859da92f86541a778e816b8ddc7b60ef97900a91e97b91f",
+      "bytes": 198542
+    },
+    "assets/textures/limestone-color.webp": {
+      "sha256": "cf68574b80c9afed471b9cfee5895c3a95ee5e1af9e4e1e93ac95aea03857f7f",
+      "bytes": 313262
+    },
+    "assets/textures/limestone-normal.webp": {
+      "sha256": "43f48f4c03baf1f2002e6dd231d4d2e855f8ab5a703de33a532e7e9247271ccc",
+      "bytes": 1473766
+    },
+    "assets/textures/limestone-surface.webp": {
+      "sha256": "f324087325a5636a3f9f4362dba70250403c64e009f0bc2b807571d90176afb1",
+      "bytes": 260398
+    },
+    "assets/textures/marl-color.webp": {
+      "sha256": "6dcfdb80680c915c1033e47241cd820aad0272ac87ab577a6a1453ba1c8ed0ac",
+      "bytes": 267904
+    },
+    "assets/textures/marl-normal.webp": {
+      "sha256": "0d333c6596bb657c76754d4e9704dadc23b78dc5771f2e91c888fbfd17d60511",
+      "bytes": 1383112
+    },
+    "assets/textures/marl-surface.webp": {
+      "sha256": "82f0481c3e65ea14a732da7b2ffa35d9a3dc90cd4ea92e029da35be5ac1a8b30",
+      "bytes": 278816
+    },
+    "assets/previews/dissolve.webp": {
+      "sha256": "0244f41fdb6396f318c7476de22de71ec46ec85f0b9236affbe9c4ee69ba8acd",
+      "bytes": 117150
+    },
+    "assets/previews/game.webp": {
+      "sha256": "b87cbc2e9d147ec2e5e718525a14902cb571088a9678f7b2cd9c300daa9e438b",
+      "bytes": 151306
+    },
+    "assets/previews/xray.webp": {
+      "sha256": "224865a36e5118a16f5cea0229436f5eff6198c90041d38c4cb8a0452acf1eb3",
+      "bytes": 190538
+    }
+  },
+  "bindings": {
+    "seen": {
+      "seedIndex": [
+        0,
+        1,
+        0
+      ],
+      "elevationScale": [
+        1,
+        1.01,
+        1
+      ],
+      "maxJumpHeight": [
+        1.15,
+        1.16,
+        1.15
+      ],
+      "skylightAngle": [
+        30,
+        30.5,
+        30
+      ],
+      "beamDensity": [
+        0.9,
+        0.91,
+        0.9
+      ],
+      "beaconGlow": [
+        1.15,
+        1.16,
+        1.15
+      ],
+      "shortcutOpen": [
+        0,
+        1,
+        0
+      ],
+      "volume": [
+        48,
+        49,
+        48
+      ],
+      "cx": [
+        -1.95,
+        -1.949,
+        -1.95
+      ],
+      "cy": [
+        6.2,
+        6.201,
+        6.2
+      ],
+      "cz": [
+        0.65,
+        0.651,
+        0.65
+      ],
+      "radius": [
+        5.3,
+        5.31,
+        5.3
+      ],
+      "azimuth": [
+        0,
+        1,
+        0
+      ],
+      "elevation": [
+        0,
+        1,
+        0
+      ],
+      "noise": [
+        27,
+        27.1,
+        27
+      ],
+      "burn": [
+        2,
+        2.1,
+        2
+      ]
+    },
+    "same": true,
+    "tick": 2
+  },
+  "lesson": {
+    "surfaces": [
+      "plaster",
+      "scan",
+      "stone"
+    ],
+    "cameras": 5,
+    "seeds": [
+      {
+        "seed": 1024,
+        "pass": true,
+        "steps": 21
+      },
+      {
+        "seed": 2048,
+        "pass": true,
+        "steps": 19
+      },
+      {
+        "seed": 4096,
+        "pass": true,
+        "steps": 27
+      },
+      {
+        "seed": 9999,
+        "pass": false,
+        "steps": null
+      }
+    ],
+    "fail": {
+      "seed": 9999,
+      "at": [
+        1.525,
+        4,
+        -1.525
+      ],
+      "tri": 780492,
+      "nodes": 23
+    },
+    "repaired": {
+      "steps": 21,
+      "nodes": 25,
+      "tri": 790748
+    },
+    "bridge": [
+      21,
+      15
+    ],
+    "key": [
+      -1.9160256410256409,
+      0.011433023156680811,
+      3.05
+    ],
+    "march": [
+      -3.05,
+      0.9546572959268054,
+      1.3170454545454544
+    ],
+    "pins": [
+      "01　拓扑　/　连通性#1024   PASS环廊叠井　可达 25 / 25",
+      "02　捷径　/　BFS 步数闭 21  /  开 15单向通行　节省 28.57%",
+      "03　垂直剖面　/　跳高Δy 1.00 m最大跳高 1.15 m",
+      "04　视线　/　瞭望与庇护信标遮挡露头 54.55%　12 / 22"
+    ],
+    "pick": {
+      "target": 11,
+      "hit": 11
+    },
+    "profile": "高程与视线　翠绿直视 · 琥珀遮挡　12 / 22 可见　捷径节省 28.57%",
+    "voices": 4
+  },
+  "deviceNote": "同一机位与第 240 步，倍率、太阳角度、桥态与起点采用默认值。提交数含渲染器实际计入的阴影通道。软件渲染数据不代表独显帧率。"
+}

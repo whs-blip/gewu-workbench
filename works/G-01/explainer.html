@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日晷石苑 · 晴昼五律机关台 · 原理与实验</title>
+<link rel="icon" href="../../mark.svg"><link rel="stylesheet" href="./src/lesson-reader.css">
+</head>
+<body>
+<header><a class="mast" href="../../portal/"><img src="../../mark.svg" alt="" width="28"><b id="brand"></b></a>
+<nav aria-label="原理导航"><a href="#laws">五律</a><a href="#lab">手感</a><a href="#history">街机史</a><a href="#audit">验算</a></nav>
+<a class="back" id="studio" href="./live.html">进入石苑 ↗</a></header>
+<main>
+<div class="lead">
+<div>
+<small>G-01　 /　 第五章　游戏机制</small>
+<h1>日晷石苑</h1>
+<p class="subtitle">晴昼五律机关台</p>
+<p>踏出断桥后，还能起跳吗？三镜合焦，石门何时升起？行者隐入柱影，守卫的视线在哪里被截断？</p>
+<blockquote>万物负阴而抱阳，冲气以为和<cite>《道德经》第四十二章</cite></blockquote>
+</div>
+<figure class="hero">
+<img id="plate" width="1600" height="900" src="./assets/previews/game.webp" alt="晴昼石苑与铜镜光路">
+<figcaption><div class="row"><button data-shot="game" aria-pressed="true">实景</button><button data-shot="dissolve">溶解</button><button data-shot="xray">透视</button></div><span>同一步实机清样</span></figcaption>
+</figure>
+</div>
+<article id="laws">
+<div><small>01　 /　 LOCAL RULES</small><h2>规则怎样长出变化</h2><p>在康威的生命游戏里，每格只需数身边的八个位置。所有格子根据上一代同时更新。把更新结果直接写回还没检查完的旧网格，图案就会依赖扫描顺序。</p></div>
+<section>
+<h3>康威生命游戏的四条规则</h3>
+<ol><li>活格周围不足两个活邻居，下一代死亡。</li><li>活格周围有两个或三个活邻居，下一代存活。</li><li>活格周围有四个或更多活邻居，下一代死亡。</li><li>死格周围恰有三个活邻居，下一代复活。其他死格保持死亡。</li></ol>
+<div class="lab">
+<div class="bar"><b>同步更新</b><output id="population"></output></div>
+<canvas id="life" width="840" height="350" tabindex="0" aria-label="点击切换格子。方向键移动焦点，空格切换。"></canvas>
+<div class="row"><button id="goLife">连播</button><button id="stepLife">下一代</button><button id="resetLife">恢复初态</button><button id="clearLife">清空</button></div>
+</div>
+<p class="note">画板截取有限区域，外边界恒为空。先让三枚相邻的横格走两步，再点亮其中一侧的一格，试着预测接下来的形状。</p>
+<h3>同一双手，换一条判据</h3>
+<p>石苑让玩家保留熟悉的手势。按 1–5 切换机关，WASD 移动，按住画面右下的方向键也能走。空格始终执行当前最重要的动作。想先观察时，选一律后按“演示当前律”，工作台会从定稿配方重放输入。</p>
+<table><thead><tr><th>选择</th><th>空格</th><th>Q / E</th><th>达成条件</th></tr></thead>
+<tbody>
+<tr><td>01 越障</td><td>跳跃</td><td>换视距</td><td>从左向右，按序跨过三道断口。</td></tr>
+<tr><td>02 折光</td><td>换镜</td><td>偏航 ±1°</td><td>使光束依次命中三镜和接收盘，等门升起。</td></tr>
+<tr><td>03 余烬</td><td>落袋</td><td>改倍率</td><td>捡起余烬，12 秒内回中央水槽锁定得分。</td></tr>
+<tr><td>04 潜行</td><td>切换轻步</td><td>换视距</td><td>穿过石门，避免连续暴露 350 ms。</td></tr>
+<tr><td>05 节律</td><td>共鸣</td><td>换视距</td><td>随日晷连续命中四拍。</td></tr>
+</tbody></table>
+</section></article>
+<article id="lab">
+<div><small>02　 /　 TIME WINDOW</small><h2>离崖以后，还能起跳吗</h2><p>从地面走向缺口时，脚尖和边缘相交的时刻可能落在两个物理步之间。引擎用越过边缘的位移比例求离地时间，再判断玩家按键是否有效。</p></div>
+<section>
+<div class="lab">
+<div class="bar"><b>断桥慢动作切片</b><output id="graceState"></output></div>
+<canvas id="graceView" width="1000" height="380" aria-label="实际离崖位置、延长踏板和跳跃轨迹"></canvas>
+<label>下键时刻 <input type="range" id="pressTick" min="47" max="71" value="56"><output id="delay"></output></label>
+<label>宽容时限 <input type="range" id="limit" min="0" max="220" value="120"><output id="limitText"></output></label>
+<div class="row"><button id="slow">逐步慢放</button><button id="early">80 ms</button><button id="late">超过 150 ms</button></div>
+</div>
+<p>默认允许走出边缘后 120 ms 内补按跳跃，这段时间叫“土狼时间”。落地前的输入处理方向相反。早按的动作可以保留 100 ms，落地时若仍有效就立即起跳。预测轨迹沿用本章的 1/120 s 物理子步，横纵比例一致。</p>
+<p>初速度为 <span id="impulse"></span>，上升重力为 18 m/s²，下落重力默认乘 2.1。以同高起落为例，顶点高度为 v₀²/(2g)，上升和下落所需时间分别为 v₀/g 和 v₀/(g√2.1)。实际跳台有高差，验收时要单独核对落点高度。</p>
+<h3>右腕的风灯</h3>
+<p class="formula">θ̈ + 2ζωₙθ̇ + ωₙ²θ = −a<sub>h</sub>/L</p>
+<p>取 ωₙ = 2πfₙ，L = 0.42 m。把每个子步的水平加速度视为常量，直接求解这段时间的线性方程。松开摆锤，可以看到角位移与角速度如何一起回到零。</p>
+<div class="lab">
+<div class="bar"><b>拖动摆锤，再松手</b><output id="bobState"></output></div>
+<canvas id="phase" width="1000" height="460" aria-label="风灯和角度、角速度相图。可拖动左侧摆锤。"></canvas>
+<label>频率 fₙ <input type="range" min=".8" max="5" step=".05" value="2.2" id="fn"><output id="fnText"></output></label>
+<label>阻尼比 ζ <input type="range" min=".15" max="1.8" step=".01" value=".38" id="zeta"><output id="zetaText"></output></label>
+<div class="row"><button id="release">从 22° 释放</button><button data-z=".38">欠阻尼</button><button data-z="1">临界</button><button data-z="1.5">过阻尼</button></div>
+</div>
+<p class="note">改变阻尼比时从同一角度释放。欠阻尼会穿过零点，临界与过阻尼在这里都从静止释放，前者回正更快。工作台的分析器同时显示运动中的摆角曲线、相图和当前机关的判据。</p>
+</section></article>
+<article>
+<div><small>03　 /　 GEOMETRY</small><h2>光路与视野共用的几何</h2><p>律二计算光束在镜面上的反射，律四计算守卫的视线在何处被挡住。两者都要找出射线最先碰到的物体。</p></div>
+<section>
+<h3>让铜镜的法线平分夹角</h3>
+<p class="formula">r = d − 2(d · n)n</p>
+<p>入射方向 d 和镜面法线 n 都取单位向量。每段射线选择最近的正向交点，镜面交点还要落在半径 0.56 m 的镜盘内。第一座镜子的零位会随太阳高度补偿，旋钮控制绕竖轴的偏航偏移。切入律二后，第二、三座镜子故意错开。靠近可选镜，也可用空格切换，在 Game 视口横拖镜盘调节。</p>
+<div class="lab">
+<div class="bar"><b>三镜俯视光路</b><output id="lightState"></output></div>
+<canvas id="optics" width="1000" height="440" aria-label="铜镜、接收盘和实际反射线的俯视投影"></canvas>
+<label>第一镜 <input type="range" min="-12" max="12" value="0" step=".1" id="angle"><output id="angleText"></output></label>
+<div class="row"><button id="aligned">零位</button><button id="skew">偏离 5°</button></div>
+</div>
+<h3>看得见扇区，也要看得见人</h3>
+<p>进入潜行时，三镜自动复位。此时偏转主镜仍能关门。两座守卫各用 32 条三维射线，覆盖中心线两边各 18°。遇到石墙或立柱，射线止于最近的交点。检测行者时，再向其上身单独发一条射线，以免人刚好落在两根显示线之间。连按几次单步，观察守卫转头和遮挡边界。</p>
+<h3>一次节拍只记一次判定</h3>
+<p>律五默认每分钟 72 拍，间隔约 833.3 ms，恰好是 100 个模拟步。误差在 ±130 ms 以内算命中，负号为早，正号为迟。错过窗口也计入已判拍数。连续命中遇失误清零，命中率按命中拍数除以已判拍数计算。显示的是模拟时间差，音箱和输入设备本身的延迟需要另行测量。</p>
+</section></article>
+<article id="history">
+<div><small>04　 /　 ARCADE</small><h2>街机黄金时代的三个选择</h2><p>阅读 Andrew Williams 的《数字游戏史》第四章，再把三项设计放回石苑。以下的操作分工和奖励倍率由本章设定。</p></div>
+<section>
+<h3>1983　《浩劫少校》</h3>
+<p>在 Atari 的 <i>Major Havoc</i> 中，同一个 FIRE / JUMP 键在太空段负责射击，进入迷宫后负责跳跃。这里把跨场景复用输入的做法扩展为“零废键”练习。五律中，空间位置不断变化，手指仍能找到同一枚动作键。</p>
+<h3>1983–1984　《我，机器人》</h3>
+<p>戴夫·瑟勒（Dave Theurer）设计的 <i>I, Robot</i> 允许玩家从俯瞰逐渐切到贴地视角。Atari 的操作手册说明，地面视角下射击敌人可以获得更多分数。在律三里，我们把这条权衡移到拾取余烬的瞬间。靠近可多得分，代价是更难同时看清回程。</p>
+<div class="lab">
+<div class="bar"><b>同一枚余烬</b><output id="risk"></output></div>
+<div class="row" id="prices"></div>
+<p class="note">选择视距，比较第一枚余烬的拾取得分。距离由石槽祭坛和余烬的水平坐标算得。拾取时逐枚取整，之后改变视距不重算已经携带的分数。</p>
+</div>
+<h3>1978 / 1980　让声音承担信息</h3>
+<p>《太空侵略者》用逐渐加快的四音动机加强逼近感，《吃豆人》用进食声回应逐颗拾取。石苑给戒备程度配了一段原创低音脉冲。越靠近警戒线，脉冲越密。按拍成功时，金环、水纹和编磬泛音来自同一个命中事件。</p>
+<p>试着把节奏设为 72 BPM。每拍相隔 60 ÷ 72 秒，恰好是 100 个物理子步。按下空格时，引擎从当前拍数中减去最接近的整数拍，再乘以每拍的毫秒数。负值表示偏早，正值表示偏晚。偏差绝对值不超过 130 ms 就算命中，每拍只判一次。</p>
+</section></article>
+<article id="audit">
+<div><small>05　 /　 PROBES</small><h2>亲手复跑六组反例</h2><p>测试在本机调用同一套仿真函数。每行报告对应的判据和测量值，能把失效的规则定位到具体步骤。</p>
+<button id="run">运行 P1–P6</button></div>
+<section><div id="results" aria-live="polite"></div><p class="note">验收同时检查成功和拒绝两种结果。例如，偏离 5° 后门不升起，表示测试通过。</p></section></article>
+<footer><h2>资料与版本</h2>
+<p>Andrew Williams, <i>History of Digital Games: Developments in Art, Design and Interaction</i>. CRC Press, 2017, ch. 4, “The Golden Age Arcade (1978–1984)”, pp. 71–89 选读。双用按钮见 <i>Major Havoc</i> 的 FIRE / JUMP 控件记录。视角收益见 Atari, <i>I, Robot Operator’s Manual</i>, “Game Overview / Changing Perspective”。Museum of the Game 将该机列入 1983 年生产记录，MobyGames 将街机发行记为 1984 年 6 月。</p>
+<p>生命游戏由 John Horton Conway 设计，参见 Martin Gardner 于 1970 年 10 月在 <i>Scientific American</i> 的 Mathematical Games 栏目所作介绍。古文用《道德经》第四十二章通行本。所有程序图、声景及奖励参数均为本章制作。</p>
+<a href="#top">返回页首 ↑</a></footer>
+</main>
+<script type="module" src="./src/lesson-reader.js"></script>
+</body></html>

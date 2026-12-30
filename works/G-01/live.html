@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日晷石苑 · 共享调试工作台</title>
+<link rel="icon" href="../../mark.svg"><link rel="stylesheet" href="../../shared/engine-shell.css">
+<script type="importmap">
+{"imports":{"three/addons/controls/OrbitControls.js":"./src/orbit.js","three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}
+</script>
+<link rel="stylesheet" href="./src/lesson.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../../portal/index.html" title="返回课程门户"><img src="../../mark.svg" alt="">日晷石苑</a>
+  <nav id="modes" aria-label="视口模式">
+    <button data-mode="scene" data-icon="cube">Scene<span> 自由调试</span></button>
+    <button data-mode="game" data-icon="camera">Game<span> 导演机位</span></button>
+    <button data-mode="dissolve" data-icon="split">Dissolve<span> 空间溶解</span></button>
+    <a id="explain" href="./explainer.html" target="_blank" rel="noopener" data-icon="book">原理<span>长文</span></a>
+  </nav>
+  <div class="transport">
+    <button id="play" title="播放" data-icon="play"></button>
+    <button id="pause" title="暂停" data-icon="pause"></button>
+    <button id="step" title="单步 +16.67 ms" data-icon="step"></button>
+    <select id="rate" aria-label="播放速度"><option value=".1">0.1×</option><option value=".5">0.5×</option><option value="1" selected>1×</option></select>
+  </div>
+  <div class="headEnd">
+    <button id="audio" title="声音开关" data-icon="muted"></button>
+    <select id="quality" aria-label="画质"><option value="high">高画质</option><option value="medium">中画质</option><option value="low">低画质</option></select>
+    <button id="hide" title="隐藏界面 · H" data-icon="full"></button>
+    <a href="../../portal/" data-icon="grid" title="课程门户" id="home"></a>
+    <button id="dockToggle" data-icon="dock" title="展开或收起面板"></button>
+  </div>
+</header>
+<main>
+  <section class="workspace">
+    <div class="viewbar">
+      <select id="channel" aria-label="材质通道"><option value="pbr">Shaded PBR</option><option value="wire">Wireframe 线框</option><option value="albedo">Albedo 基础色</option><option value="normal">Normal 世界法线</option><option value="roughness">Roughness 粗糙度</option><option value="ao">AO 遮蔽</option></select>
+      <button id="light" data-icon="sun">光照</button>
+      <button id="fog" data-icon="fog">雾效</button>
+      <button id="xray" title="X-Ray · X" data-icon="layers">透视</button>
+      <span class="grow"></span>
+      <button id="resetCamera" data-icon="focus" title="重置机位">归位</button>
+      <select id="backend" aria-label="渲染路径"><option value="auto">自动选择</option><option value="webgpu">WebGPU · TSL</option><option value="webgl">WebGL2 · GLSL</option><option value="nodes">WebGL2 · TSL</option></select>
+    </div>
+    <div id="viewport" tabindex="0" role="region" aria-label="日晷石苑三维视口，WASD 移动，空格动作，1 至 5 切换机制，H 隐藏或恢复界面">
+      <div id="stage"></div>
+      <canvas id="survey" hidden aria-label="镜面入射角、风灯摆角、延长踏板和传动齿比的实测标注"></canvas>
+      <div id="poem">万物负阴而抱阳，冲气以为和　《道德经》第四十二章</div>
+      <div class="hud" id="goal"><b id="goalMode"></b><span id="objective"></span></div>
+      <div id="tools" class="hud">
+        <button data-key="q" title="漫游" data-icon="hand"></button><button data-key="w" title="移动节点" data-icon="move"></button><button data-key="e" title="旋转节点" data-icon="rotate"></button><button data-key="r" title="R 缩放" data-icon="scale"></button><button data-key="f" title="聚焦选中节点" data-icon="focus"></button>
+      </div>
+      <div id="orientation" class="hud"><svg viewBox="-44 -44 88 88" aria-label="点击坐标轴切换机位"></svg><button id="projection" title="透视或正交投影">Persp</button></div>
+      <div id="stats" class="hud"><div class="perf"><b id="fps">—</b> FPS <span id="ms">—</span></div><canvas id="hist" width="284" height="48"></canvas><div>绘制 <b id="calls">—</b>　面数 <b id="tri">—</b></div></div>
+      <div class="actions hud">
+        <button id="minus" title="切换视距 / 向左旋镜"><kbd>Q</kbd><span>近</span></button>
+        <button id="strike" title="当前律动作 · 空格"><span id="act">跳跃</span> <kbd>Space</kbd></button>
+        <button id="plus" title="切换视距 / 向右旋镜"><span>远</span><kbd>E</kbd></button>
+      </div>
+      <div id="pad" class="hud" aria-label="按住移动">
+        <button data-move="w" title="向后场走">W</button>
+        <button data-move="a" title="向左走">A</button>
+        <button data-move="s" title="向前场走">S</button>
+        <button data-move="d" title="向右走">D</button>
+      </div>
+      <div id="event" aria-live="polite" class="hud"></div>
+      <div id="loading" role="status">正在装配日晷石苑…</div>
+      <div id="toast" role="status" hidden></div>
+    </div>
+    <section id="drawer">
+      <div class="tabs"><button data-pane="console" data-icon="terminal">控制台 <span>Console</span></button><button data-pane="timeline" data-icon="time">时间轴 <span>Timeline</span></button><button data-pane="profiler" data-icon="chart">分析器 <span>Profiler</span></button><span class="grow"></span><button id="fold" data-icon="up" title="切换抽屉"></button></div>
+      <div class="pane" id="console" hidden><div class="filters"><button data-level="all">全部</button><button data-level="info">信息</button><button data-level="warn">警告</button><button data-level="error">错误</button><button id="clear">清空</button></div><div id="messages"></div></div>
+      <div class="pane" id="timeline" hidden>
+        <div class="filters"><button id="saveSnap">＋ 快照</button><button id="rewind">从头重放</button><button id="saveReplay">导出回放</button><button id="loadReplay">导入回放</button><output id="tick"></output></div>
+        <input type="range" min="0" max="0" value="0" step="1" id="seek" aria-label="回到模拟步">
+        <div id="snaps"></div>
+      </div>
+      <div class="pane" id="profiler" hidden>
+        <output id="measure"></output>
+        <canvas id="wave" aria-label="摆角响应、相空间轨迹与机制标尺"></canvas>
+      </div>
+    </section>
+  </section>
+  <aside>
+    <section id="lab">
+      <div class="line"><strong>晴昼五律机关台</strong><span id="status"></span></div>
+      <div class="meters">
+        <div>当前律<output id="current"></output></div>
+        <div>风灯 θ<output id="angle"></output></div>
+        <div><span id="criterion"></span><output id="judge"></output></div>
+      </div>
+      <div class="cluster" id="laws" aria-label="机关律">
+        <button data-law="1" title="空间越障"><small>01</small>越障</button>
+        <button data-law="2" title="日晷折光"><small>02</small>折光</button>
+        <button data-law="3" title="日影余烬"><small>03</small>余烬</button>
+        <button data-law="4" title="石像鬼潜行"><small>04</small>潜行</button>
+        <button data-law="5" title="沙漏共鸣"><small>05</small>节律</button>
+      </div>
+      <div id="readings"><div id="detail"></div><div class="track"><i></i></div></div>
+      <div id="lenses" aria-label="观察机位" class="cluster">
+        <button data-cam="court" title="悬浮石苑全景">全景</button>
+        <button data-cam="edge" title="断桥踏空">断桥</button>
+        <button data-cam="light" title="铜镜光路">光路</button>
+        <button data-cam="watch" title="石像鬼视野">守卫</button>
+        <button data-cam="gear" title="地底齿轮">齿轮</button>
+      </div>
+      <div id="cameraDistance" class="cluster" aria-label="实玩视距">
+        <button data-distance="0" title="近距险景，余烬收益 1.6 倍">近景</button>
+        <button data-distance="1" title="基准视角，余烬收益 1.0 倍">基准</button>
+        <button data-distance="2" title="俯瞰全景，余烬收益 0.7 倍">俯瞰</button>
+      </div>
+      <div class="line" id="demoLine">
+        <button id="demo" data-icon="play" title="演示当前律确定性回放">演示当前律</button>
+        <button id="freeze" title="切至越障并定格在宽容窗内">踏空定格</button>
+        <button id="reset" title="重置配方内的场景和时间轴" data-icon="undo"></button>
+      </div>
+    </section>
+    <details id="treePanel">
+      <summary><i data-icon="tree"></i>层级 <span>Hierarchy</span><small id="nodeCount"></small></summary>
+      <label class="search" data-icon="search"><input id="search" placeholder="搜索场景节点" aria-label="搜索场景节点"></label>
+      <div id="tree"></div>
+    </details>
+    <details id="inspector" open>
+      <summary><i data-icon="sliders"></i>检视器 <span>Inspector</span></summary>
+      <div id="selection" hidden></div>
+      <div id="knobs">
+        <div class="presets"><select id="recipe" aria-label="预置配方"><option value="baseline">晴昼 · 定稿参数</option><option value="grace">长宽容窗</option><option value="agile">敏捷下落</option><option value="critical">临界阻尼</option><option value="trail">过阻尼</option><option value="cut">球切 · 石苑</option><option value="custom" disabled>自定义配方</option></select><button id="copy" data-icon="link" title="复制配方链接"></button><button id="import" data-icon="import" title="导入配方"></button><button id="export" data-icon="export" title="导出配方"></button></div>
+        <h3>手感与机关</h3><div id="primary"></div>
+        <details id="cutPanel"><summary>空间溶解</summary>
+          <div class="choice"><button id="sphere">球形</button><button id="plane">平面</button><button id="dragCenter" data-icon="move">拖动中心</button></div>
+          <div id="cutKnobs"></div>
+        </details>
+        <details id="soundPanel"><summary>石苑声部</summary><div id="sounds"></div></details>
+        <p class="help">拖入 preset.json 或 replay.json 可恢复记录。H 纯净观画，X 透视，1–5 切换机关。</p>
+      </div>
+    </details>
+  </aside>
+</main>
+<footer><span id="engine">初始化</span><span id="source"></span><span class="grow"></span><span id="hitCount"></span><span id="sim"></span><span id="pixels"></span></footer>
+<input hidden id="file" type="file" accept=".json">
+<script>
+if(location.protocol==='file:')document.getElementById('loading').textContent='请先运行 start.command 或 start.bat，再从本机网址打开日晷石苑。';
+else import('./src/main.js').catch(e=>{console.error(e);const el=document.getElementById('loading');el.hidden=false;el.textContent='启动未完成 · '+e.message+'。请检查控制台，或切换 WebGL2。'});
+</script></body></html>

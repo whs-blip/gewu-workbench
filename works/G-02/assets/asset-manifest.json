@@ -1,0 +1,279 @@
+{
+  "scene": "SlumberTower",
+  "authoring": "Blender 4.3.2",
+  "unit": "m",
+  "up": "Y",
+  "width": 9.6,
+  "depth": 9.6,
+  "height": 13.8,
+  "layers": [
+    "Foundation",
+    "Arcades",
+    "Oculus",
+    "Dormancy"
+  ],
+  "triangles": 217610,
+  "vertices": 222239,
+  "ao": {
+    "format": "u8 linear, one value per original vertex",
+    "samples": 12,
+    "radius": 0.23
+  },
+  "draco": true,
+  "meshes": {
+    "StripStone": {
+      "start": 0,
+      "count": 6272,
+      "triangles": 3360,
+      "layer": "Foundation",
+      "material": "StripStonePBR"
+    },
+    "Mortar": {
+      "start": 6272,
+      "count": 112,
+      "triangles": 60,
+      "layer": "Foundation",
+      "material": "MortarPBR"
+    },
+    "Pavement": {
+      "start": 6384,
+      "count": 11200,
+      "triangles": 6000,
+      "layer": "Foundation",
+      "material": "PavementPBR"
+    },
+    "Piers": {
+      "start": 17584,
+      "count": 30296,
+      "triangles": 16236,
+      "layer": "Arcades",
+      "material": "PiersPBR"
+    },
+    "Voussoirs": {
+      "start": 47880,
+      "count": 5904,
+      "triangles": 2952,
+      "layer": "Arcades",
+      "material": "VoussoirsPBR"
+    },
+    "Cornices": {
+      "start": 53784,
+      "count": 58352,
+      "triangles": 31260,
+      "layer": "Arcades",
+      "material": "CornicesPBR"
+    },
+    "Mouldings": {
+      "start": 112136,
+      "count": 20410,
+      "triangles": 33024,
+      "layer": "Arcades",
+      "material": "MouldingsPBR"
+    },
+    "Colonnettes": {
+      "start": 132546,
+      "count": 10521,
+      "triangles": 16832,
+      "layer": "Arcades",
+      "material": "ColonnettesPBR"
+    },
+    "AltarLedge": {
+      "start": 143067,
+      "count": 1120,
+      "triangles": 600,
+      "layer": "Arcades",
+      "material": "AltarLedgePBR"
+    },
+    "Drum": {
+      "start": 144187,
+      "count": 3984,
+      "triangles": 1992,
+      "layer": "Oculus",
+      "material": "DrumPBR"
+    },
+    "Ribs": {
+      "start": 148171,
+      "count": 2064,
+      "triangles": 1032,
+      "layer": "Oculus",
+      "material": "RibsPBR"
+    },
+    "RibEdges": {
+      "start": 150235,
+      "count": 3646,
+      "triangles": 6030,
+      "layer": "Oculus",
+      "material": "RibEdgesPBR"
+    },
+    "Debris": {
+      "start": 153881,
+      "count": 24150,
+      "triangles": 30720,
+      "layer": "Dormancy",
+      "material": "DebrisPBR"
+    },
+    "Vines": {
+      "start": 178031,
+      "count": 39792,
+      "triangles": 61992,
+      "layer": "Dormancy",
+      "material": "VinesPBR"
+    },
+    "Lichens": {
+      "start": 217823,
+      "count": 4416,
+      "triangles": 5520,
+      "layer": "Dormancy",
+      "material": "LichensPBR"
+    }
+  },
+  "blenderLayout": {
+    "Layout_Landings": {
+      "vertices": 24416,
+      "triangles": 13080
+    },
+    "Layout_Corbels": {
+      "vertices": 18130,
+      "triangles": 9776
+    },
+    "Layout_Portals": {
+      "vertices": 12272,
+      "triangles": 6500
+    },
+    "Layout_Boards": {
+      "vertices": 2016,
+      "triangles": 1080
+    },
+    "Layout_Ties": {
+      "vertices": 4120,
+      "triangles": 2184
+    },
+    "Layout_Saddles": {
+      "vertices": 1692,
+      "triangles": 952
+    },
+    "Layout_Weights": {
+      "vertices": 480,
+      "triangles": 264
+    },
+    "Layout_Chains": {
+      "vertices": 2700,
+      "triangles": 3840
+    },
+    "Layout_WinchDrum": {
+      "vertices": 1416,
+      "triangles": 1332
+    },
+    "Layout_Sanctum": {
+      "vertices": 2226,
+      "triangles": 2060
+    },
+    "Layout_Crown": {
+      "vertices": 2433,
+      "triangles": 2272
+    },
+    "Layout_Beacon": {
+      "vertices": 311,
+      "triangles": 488
+    }
+  },
+  "tiles": [
+    "bark",
+    "bronze",
+    "chalk",
+    "limestone",
+    "marl"
+  ],
+  "files": [
+    {
+      "path": "slumber_tower.blend",
+      "bytes": 18644476,
+      "sha256": "223fb11839fd9392325a8f2974f5e688688bb54497653f50dfd8d4a4be492d2b"
+    },
+    {
+      "path": "slumber_tower.glb",
+      "bytes": 10587648,
+      "sha256": "b121bf7d35d3ff054d0b625ec2b09fa6a3d4765fbf51854a96f03e3f318bec97"
+    },
+    {
+      "path": "vertex-ao.bin",
+      "bytes": 222239,
+      "sha256": "5621c64b4be277de177dff8133df4c1760e601cfde49b9ad54050340a0250f05"
+    },
+    {
+      "path": "textures/bark-color.webp",
+      "bytes": 274470,
+      "sha256": "488bf6418a0aa62e59e6f728435fdfc2cd4cddf7df068bee122443ec2f1496ca"
+    },
+    {
+      "path": "textures/bark-normal.webp",
+      "bytes": 1006428,
+      "sha256": "564b87d5fdac032e24b985952d16a3f9368602610482c0645dc025db31aecf99"
+    },
+    {
+      "path": "textures/bark-surface.webp",
+      "bytes": 224652,
+      "sha256": "89a7ebf71df88610ce563a77f06c6d8addd5b11aa71e97a8e54116efca40433c"
+    },
+    {
+      "path": "textures/bronze-color.webp",
+      "bytes": 367986,
+      "sha256": "d4f1b92f03e5c314c280bb6fe3ae5a079aff4dace17b9189dcc170b61bc59874"
+    },
+    {
+      "path": "textures/bronze-normal.webp",
+      "bytes": 891632,
+      "sha256": "3a05134af8cd2db14ff3f94c986ebe44d25d9aff4c87b3ee438342251cb44ffb"
+    },
+    {
+      "path": "textures/bronze-surface.webp",
+      "bytes": 347210,
+      "sha256": "d62de4876c3a0f359ad5de2be0009e38787e105ec3b094b97d22f50569e3c4fa"
+    },
+    {
+      "path": "textures/chalk-color.webp",
+      "bytes": 259570,
+      "sha256": "709a816185ed4e8f51dbc295c3140389aa3c480c83dd92c2b05535069a4426a1"
+    },
+    {
+      "path": "textures/chalk-normal.webp",
+      "bytes": 1219888,
+      "sha256": "e16b280b31138c742944c83ff16a0da1a2de2f24443b8f267a01ab5afe327923"
+    },
+    {
+      "path": "textures/chalk-surface.webp",
+      "bytes": 198542,
+      "sha256": "cb7e382bfef161f5d859da92f86541a778e816b8ddc7b60ef97900a91e97b91f"
+    },
+    {
+      "path": "textures/limestone-color.webp",
+      "bytes": 313262,
+      "sha256": "cf68574b80c9afed471b9cfee5895c3a95ee5e1af9e4e1e93ac95aea03857f7f"
+    },
+    {
+      "path": "textures/limestone-normal.webp",
+      "bytes": 1473766,
+      "sha256": "43f48f4c03baf1f2002e6dd231d4d2e855f8ab5a703de33a532e7e9247271ccc"
+    },
+    {
+      "path": "textures/limestone-surface.webp",
+      "bytes": 260398,
+      "sha256": "f324087325a5636a3f9f4362dba70250403c64e009f0bc2b807571d90176afb1"
+    },
+    {
+      "path": "textures/marl-color.webp",
+      "bytes": 267904,
+      "sha256": "6dcfdb80680c915c1033e47241cd820aad0272ac87ab577a6a1453ba1c8ed0ac"
+    },
+    {
+      "path": "textures/marl-normal.webp",
+      "bytes": 1383112,
+      "sha256": "0d333c6596bb657c76754d4e9704dadc23b78dc5771f2e91c888fbfd17d60511"
+    },
+    {
+      "path": "textures/marl-surface.webp",
+      "bytes": 278816,
+      "sha256": "82f0481c3e65ea14a732da7b2ffa35d9a3dc90cd4ea92e029da35be5ac1a8b30"
+    }
+  ]
+}
