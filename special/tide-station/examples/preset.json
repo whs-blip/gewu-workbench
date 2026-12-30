@@ -1,0 +1,19 @@
+{
+  "name": "壹号闸初值",
+  "mode": "play",
+  "stage": "single-gate",
+  "tier": "med",
+  "seed": 32851,
+  "zeta": 0.72,
+  "slope": 1,
+  "xray": 0,
+  "daily": 0,
+  "optics": {
+    "drops": 0.19,
+    "vignette": 0.48,
+    "dispersion": 0.08,
+    "bloom": 0.26,
+    "volume": 0.41,
+    "lightning": 0.3
+  }
+}

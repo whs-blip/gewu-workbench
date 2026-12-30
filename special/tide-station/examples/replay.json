@@ -1,0 +1,7 @@
+{
+  "name":"一道闸，第一次存分",
+  "query":"?mode=play&stage=single-gate&manual=1&seed=32851",
+  "unit":"seconds",
+  "events":[[0,"arm"],[1.8,"fireAtNearest"],[4.9,"fireAtNearest"],[5.3,"bank"]],
+  "expected":{"banked":600,"pending":0,"multiplier":1}
+}

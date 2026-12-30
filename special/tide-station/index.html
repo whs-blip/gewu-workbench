@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>子夜水闸 · 观澜守夜 | 格物工坊</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body><main id="frame"><canvas id="stage" tabindex="0" aria-label="守闸实景"></canvas>
+<section id="hud">
+<div id="landing">
+<div class="brand"><i>格物</i>　格物工坊　 ·　G-I　<a class="back-portal" href="../../portal/index.html">← 返回总门户</a></div>
+<div class="emblem"><span>子 夜 水 闸　 ·　守 夜</span><img src="assets/title.svg" alt="观澜"><i>水衡</i></div>
+<nav id="links"><button data-mode="play">守　闸</button><button data-mode="watch">观摩接管</button><button data-mode="explore">建筑漫游</button><button data-do="book">守闸卷</button><a href="../../labs/recoil-risk/">临界微台</a></nav>
+<aside id="brief" aria-label="本案课眼与玩法说明">
+  <strong>第 5 章课眼 · 手感阻尼 × 风险止盈</strong>
+  <p>① 按<b>空格</b>拉闸放水，<b>左键/空格</b>打掉水里飘来的发光圆环攒「待入账分」并叠倍率（×1→×8）；<br>② 漏掉 1 个撞到闸门，<b>未存进库的待入账分全部清零</b>——随时抉择按 <b>B 存分落袋</b>，还是冒险多打两枪；按 <b>X</b> 查看背后的准星回弹与期望曲线。</p>
+</aside>
+</div>
+<div id="bar" hidden><button data-do="home" title="回到入口">观澜</button><button data-do="phase" id="phase"></button><button data-do="book">守闸卷 <kbd>Tab</kbd></button><button data-do="xray">剖面 <kbd>X</kbd></button><button data-do="daily" id="daily">今日同种</button><a class="back-portal" href="../../portal/index.html">总门户</a></div>
+<div id="reticle" hidden></div><button id="tip" hidden></button>
+<div id="quote">观水有术，必观其澜 <small>　《孟子·尽心上》</small></div>
+<div id="sub" role="status" aria-live="polite"></div><div id="state"></div>
+<div id="touch" hidden><button data-do="fire">稳控</button><button data-do="bank">存分</button><button data-do="tool">换挡</button><button data-do="over">过载</button></div>
+<section id="xray" hidden><h2>稳控仪剖面　<kbd>X</kbd></h2>
+<label>回弹阻尼 ζ　<output id="zValue"></output><input type="range" min=".15" max="1.35" step=".01" id="z"></label><canvas id="scope" width="1360" height="540"></canvas><canvas id="riskChart" width="1360" height="540"></canvas>
+<p id="prediction"></p><details open><summary>实测工况</summary><pre id="metrics"></pre></details><a href="../../labs/recoil-risk/">打开临界微台　↗</a></section>
+</section>
+<div id="vellum" hidden><article><button class="close" data-do="book">合卷　Tab</button><h1>子夜水闸考据与守闸卷</h1>
+<div class="pages"><section>
+<h3>壹　先看水，再开闸</h3><p>水闸上下游的水位都要看。闸门下的水流很急，闸后的消力池用来消减水流的能量。这里的水位和倒计时只管游戏。</p>
+<svg viewBox="0 0 335 103" stroke="#61452e" stroke-width="1.3" fill="none" aria-label="稳控仪剖面"><path d="M8 43H275V77H8ZM105 43L127 29H246V79M73 41V22H138L154 43M196 76L206 94H245V79M50 55H305V68H50Z"/><g id="fins"></g><path d="M69 27L25 12H8M209 40L240 10H274M252 59L297 39H327" /><g stroke="none" fill="#50311c" font-size="11"><text x="57" y="13">谐振环</text><text x="254" y="11">滑套</text><text x="279" y="34">倍率窗</text></g></svg>
+<p><b>空格 / F / J</b> 拉闸。拖动转头，也可用方向键或 Q E。W A S D 漫步。左键点金核得双分，空格对准星发射。<b>B</b> 存分，过载电量留着。</p>
+<p>三闸时按 <b>1</b> 定流，<b>2</b> 投锚减速，<b>3 / G</b> 抛导流标。连到 ×5 开始充能，满后按 <b>T</b> 缓流 7.5 秒。手柄右摇杆转头，扳机稳控，A 存分。</p>
+<p><b>C</b> 声音字幕　<b>H</b> 隐去界面　<b>Shift P</b> 留影　<b>P</b> 暂停　<b>L</b> 锁定鼠标　<b>Esc</b> 解锁</p>
+<a href="explainer.html">查阅原理与考据 ↗</a></section><section>
+<h3>贰　调光</h3><div id="lens"></div><h3>叁　听水</h3><div id="mix"></div>
+<div id="choices"><select id="tier" aria-label="画质"><option value="high">高 · 精细</option><option value="med">中 · 均衡</option><option value="low">低 · 省载</option></select><button data-do="still" id="still">静止档 Still</button><button data-do="captions" id="cc">字幕开</button></div>
+</section></div></article></div>
+<div id="loading"><div><small>格物工坊　 /　 子夜水闸</small><h1>启闸　<span id="pct">0</span>%</h1><progress max="100" value="0"></progress><p>过闸流量，须与上下游水位相适应。</p></div></div></main><script type="module" src="src/bootstrap.js"></script></body></html>
