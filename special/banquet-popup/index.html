@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一拉就开席 · 格物工坊</title><link rel="stylesheet" href="book.css"></head>
+<body>
+<canvas id="desk" aria-label="拖动纸页翻书，拖动柿红拉片或直接拨转圆桌"></canvas>
+<header class="head"><div class="brand"><span class="stamp">格物<br>工坊</span><div><h1>一拉就开席</h1><small>三折成席　 /　家宴立体书</small></div></div>
+<nav class="links"><button id="sound" class="paper" aria-pressed="true">纸声开</button><button id="diary" class="paper">工艺卷 <small>Tab</small></button><a class="paper" href="print/banquet_popup_1to1.svg" download>刀模 1∶1 ↓</a><a class="tape" href="../../labs/paper-fold/">折纸微台 ↗</a></nav></header>
+<div id="views"><button id="tour" aria-label="连续演示三跨页">▷ 看一遍</button><button id="cam" title="V 切换机位">席间近看</button></div>
+<div id="sub"><span id="story"></span><button id="return">收起 ×</button></div>
+<div id="reading"><span id="index"></span><h2 id="title"></h2><span id="caption"></span></div>
+<footer id="tray" class="paper">
+<div class="row"><button id="prev" aria-label="前一跨页">←</button><div class="seg" id="chap"><button>入座</button><button>上菜</button><button>开席</button></div><button id="next" aria-label="下一跨页">→</button></div>
+<div class="row"><button id="close">合书</button><input type="range" id="angle" min="0" max="180" value="180" aria-label="书页开合角"><output id="degrees">180°</output></div>
+<div class="row seg" id="samples" title="按 X 切换"><button>彩样</button><button>白样</button><button>印前分层</button></div>
+</footer>
+<div id="layerbox" class="paper" hidden><h3>套准检查</h3><label><input type="checkbox" checked> 画　套色插画</label><label><input type="checkbox" checked> 切　实黑刀线</label><label><input type="checkbox" checked> 折　蓝色压痕</label><label><input type="checkbox" checked> 粘　斜线胶位</label><label><input type="checkbox"> 刀模右移 9 mm</label><small></small></div>
+<div id="legend" hidden><button>×</button><small></small><h2></h2><p></p></div>
+<div id="labels"></div><div id="hint"></div><button id="action" class="tape">拉一拉</button><div id="credit">格物工坊　·　AI 辅助插画与数字纸样　/　R2</div>
+<dialog id="journal"><iframe title="家宴田野与印装工艺卷" src="explainer.html"></iframe><button id="exit">收卷 ×</button></dialog>
+<div id="loading" class="paper ma">正在铺开棉纸……</div>
+<script type="module" src="runtime/book.mjs"></script></body></html>

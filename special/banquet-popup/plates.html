@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-CN"><head><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>纸艺试排图鉴 · 格物工坊</title><link rel=stylesheet href=book.css>
+<style>
+body{background:#f2e8d3 url(runtime/grain.svg);padding:3.4vh 4vw 0;font-size:clamp(14px,1.15vw,27px)}header,footer,nav{display:flex;align-items:center;gap:1em}
+header nav{margin-left:auto}header{height:9vh}h1{font-size:2.12em}footer{height:6vh;font-size:.75em;justify-content:space-between}
+main{height:78vh;margin-top:2vh;display:grid;gap:1.4vw;grid-template-columns:repeat(3,1fr)}
+section{padding:1.2em;display:flex;flex-direction:column;justify-content:space-between;min-width:0;min-height:0}
+h2{font-size:1.48em}h2 span{color:#c04122}p{font-size:.91em;line-height:1.8}
+.plates{display:grid;height:65%;grid-template-rows:1fr 1fr;gap:.75em}.view{position:relative;min-height:0}.view+.view{border-top:1px dashed #c7ad88}.tagline{position:absolute;top:0;left:0;font-size:.75em;color:#275f7f;letter-spacing:.05em}
+.tape{font-size:1em}nav{font-size:.87em}.case{grid-template-columns:1.35fr 1fr}
+.photo{position:relative;width:100%;aspect-ratio:16/9;background:url(assets/slide.webp) center / cover;box-shadow:0 4px 14px #80522c24}
+.photo svg{position:absolute;inset:0;width:100%;height:100%}
+.pack{display:grid;grid-template-columns:1fr 1fr;height:80%;gap:1em;align-items:center}.pack section{padding:0;position:relative;align-items:center}.pack span{font-family:Ma;font-size:1.14em}
+.pack svg{width:100%;height:100%}
+small{color:#875234}a{color:#944526}
+@media(max-width:900px),(max-aspect-ratio:6/5){main,.case{display:block;height:auto}header{flex-wrap:wrap;height:auto}section{margin:20px auto;min-height:50vh}.plates{height:54vh}.pack section{min-height:14vh}footer{height:auto}h1{font-size:1.65em}}
+</style></head><body>
+<header><span class="stamp">格物<br>工坊</span><div><div class="eyebrow" id="label"></div><h1></h1></div><nav><a href="../../labs/paper-fold/">折纸微台</a><a href="./">家宴立体书</a><a id="other" class="tape"></a></nav></header><main></main>
+<footer><span>智能艺术与创新设计　 /　第三篇　·　无电纸艺</span><span>AI 辅助插画与数字纸样　·　图示为结构推演，未作实物试验</span></footer>
+<script type=module>
+import {mechanism} from './runtime/drawing.mjs'
+const $=k=>document.querySelector(k),wear=location.search.includes('wear')
+$('h1').textContent=wear?'装订以后，还能顺利再开一次吗？':'三种纸机关，合起来是什么样？'
+$('#label').textContent=wear?'第十六章　 /　178 – 179　　复开与装帧':'第十四章　 /　156 – 157　　实验 14C'
+$('#other').textContent=wear?'查看白样 ↗':'检查包装 ↗'
+$('#other').href=wear?'plates.html':'plates.html?view=wear-packaging'
+if(!wear)for(let i=0;i<3;i++){
+ let titles=['弹起　·　V 形折脊','抽拉　·　上菜条','旋转　·　团圆桌'],foot=['沿两侧蓝线压出折脚，试着让中脊向上。合拢时，两片三角形应贴进同一平面。','把止折线故意外移 10 mm。原来只有 2 mm 余边，纸端越出 8 mm。移回折线再合书。','拨回起点，让转盘的直径折线对准书脊。先对线，再缓慢合拢，看轴帽会不会压出印子。']
+ $('main').innerHTML+='<section class="paper"><h2><span>'+['壹','贰','叁'][i]+'</span>　'+titles[i]+'</h2><div class="plates"><div class="view">'+mechanism(i,180,.84)+'<span class="tagline">180°　展开</span></div><div class="view">'+mechanism(i,0,.84,i===1)+'<span class="tagline">0°　'+(i===1?'错折':'复位')+'</span></div></div><p>'+foot[i]+'</p></section>'
+}
+function pack(i){
+if(i===3)return '<svg viewBox="0 0 300 184"><g stroke="#785537" stroke-width="1.5"><path d="M22 42L150 59 281 34V163L150 181 22 166Z" fill="#ac4125"/><path d="M24 35L150 51 278 28V156L150 174 24 157Z" fill="#fff8e3"/><path d="M150 51V174" stroke-dasharray="5 3"/><path d="M57 37L150 48 242 34V95L150 108 57 94Z" fill="#e4a85f"/><path d="M99 43V96 M199 40V101 M59 65L151 77 242 64" stroke="#a43d23" stroke-width="5"/><path d="M81 106Q146 192 222 106V117Q151 200 81 117Z" fill="#bb4823"/><path d="M81 106H222Q151 183 81 106Z" fill="#e19b59"/><path d="M223 132L294 125V141L223 148Z" fill="#c44b23"/></g></svg>'
+
+let x=[0,0,33,72][i]
+return '<svg viewBox="0 0 300 184"><g transform="translate(0,22) skewY(-6)" stroke="#744129" stroke-width="1.2">'+
+'<path d="M33 36 L65 19 H214 L182 36Z" fill="#efe0bc"/><path d="M33 36 H182 V155 H33Z" fill="#dbcba4"/>'+
+'<g transform="translate('+x+',0)"><rect x="40" y="32" width="158" height="117" rx="3" fill="#e3bf8b"/><rect x="39" y="23" width="158" height="119" rx="3" fill="#bd4329"/><rect x="48" y="31" width="140" height="102" fill="none" stroke="#edaf4c"/><circle cx="118" cy="83" r="42" fill="#fff3cc"/><text x="118" y="90" text-anchor="middle" style="font:18px Ma;fill:#aa3319;stroke:none">一拉就开席</text></g>'+
+(i?'<path d="M24 21 H182 V65 Q153 84 182 103 V153 H24Z" fill="#568674"/><path d="M35 32 H161 V53 M35 32 V140 H161 V118" stroke="#eac973" fill="none"/><text x="88" y="95" text-anchor="middle" style="font:24px Ma;fill:#fffcf3;stroke:none">家宴</text>':'')+
+(i>=2?'<path d="M213 76 H275 L257 63 M275 76 L257 89" stroke="#b52d13" stroke-width="5" fill="none"/>':'')+'</g></svg>'
+}
+if(wear){
+$('main').className='case'
+$('main').innerHTML='<section class="paper"><h2><span>壹</span>　频繁拉动，先查两处</h2><div class="photo"><svg viewBox="0 0 960 540" fill="none" stroke="#a12e17" stroke-width="2.5"><circle cx="703" cy="409" r="22"/><path d="M703 431 L681 479 H581"/><circle cx="830" cy="417" r="20"/><path d="M847 407 L891 353 V322"/><g stroke="none" fill="#842210" style="font:25px Ma"><text x="474" y="486">槽口磨白</text><text x="800" y="308">拉端起毛</text></g></svg></div><p>从侧面看纸边，指尖顺着拉片走一遍。发现白痕、翘胶或阻力变化，就在当次记录里注明位置。</p><small>圈注为待检位置。实物 20 次开合记录见工艺卷。</small></section><section class="paper"><h2><span>贰</span>　让书口避开封套的折边</h2><div class="pack">'+['①　收片合书','②　顺脊入套','③　捏住缺口','④　取出复开'].map((k,i)=>'<section>'+pack(i)+'<span>'+k+'</span></section>').join('')+'</div><p>封套按样书最大厚度留量。重新展开时，先看书脊，再试拉片能否原路返回。</p></section>'}
+</script></body></html>

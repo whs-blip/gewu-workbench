@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="420mm" height="297mm" viewBox="0 0 420 297">
+<title>一拉就开席 · 1:1 结构白样 · A3 / R2</title><defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="2" height="2"><path d="M 0 2 L 2 0" stroke="#638c6d" stroke-width="0.22"/></pattern></defs>
+<g id="Glue" inkscape:groupmode="layer" inkscape:label="Glue" stroke="#638c6d" stroke-width="0.15" fill="url(#hatch)">
+<g transform="translate(0 0)">
+<path id="s2-glue-seatV-1" d="M 170 145 L 146 167 L 142.1 162.75 L 166.1 140.75 Z"/>
+<path id="s2-glue-foot-1" d="M 120 190 L 148 190 L 148 197 L 120 197 Z"/>
+<path id="s2-glue-home-1" d="M 70 52 L 162 52 L 162 59 L 70 59 Z"/>
+<path id="s2-glue-seatV1" d="M 170 145 L 194 167 L 197.9 162.75 L 173.9 140.75 Z"/>
+<path id="s2-glue-foot1" d="M 192 190 L 220 190 L 220 197 L 192 197 Z"/>
+<path id="s2-glue-home1" d="M 178 52 L 270 52 L 270 59 L 178 59 Z"/>
+</g>
+</g>
+<g id="Fold" inkscape:groupmode="layer" inkscape:label="Fold" stroke="#2e5c8a" stroke-width="0.15" fill="none" stroke-dasharray="2,1">
+<g transform="translate(0 0)">
+<path id="s2-fold-spine" d="M 170 39 L 170 249"/>
+</g>
+</g>
+<g id="Cut" inkscape:groupmode="layer" inkscape:label="Cut" stroke="#181818" stroke-width="0.15" fill="none">
+<g transform="translate(0 0)">
+<path id="s2-cut-base" d="M 20 39 L 320 39 L 320 199 L 319.1498 199.0278 L 318.3032 199.1112 L 317.4638 199.2498 L 316.6354 199.443 L 315.8213 199.6899 L 315.0251 199.9896 L 314.2502 200.3407 L 313.5 200.7417 L 312.7776 201.1909 L 312.0861 201.6864 L 311.4285 202.2261 L 310.8076 202.8076 L 310.2261 203.4285 L 309.6864 204.0861 L 309.1909 204.7776 L 308.7417 205.5 L 308.3407 206.2502 L 307.9896 207.0251 L 307.6899 207.8213 L 307.443 208.6354 L 307.2498 209.4638 L 307.1112 210.3032 L 307.0278 211.1498 L 307 212 L 307.0278 212.8502 L 307.1112 213.6968 L 307.2498 214.5362 L 307.443 215.3646 L 307.6899 216.1787 L 307.9896 216.9749 L 308.3407 217.7498 L 308.7417 218.5 L 309.1909 219.2224 L 309.6864 219.9139 L 310.2261 220.5715 L 310.8076 221.1924 L 311.4285 221.7739 L 312.0861 222.3136 L 312.7776 222.8091 L 313.5 223.2583 L 314.2502 223.6593 L 315.0251 224.0104 L 315.8213 224.3101 L 316.6354 224.557 L 317.4638 224.7502 L 318.3032 224.8888 L 319.1498 224.9722 L 320 225 L 320 249 L 20 249 Z"/>
+<path id="s2-cut-guide85" d="M 255 202 L 255.68 202 L 255.68 222 L 255 222 Z"/>
+<path id="s2-cut-guide116" d="M 286 202 L 286.68 202 L 286.68 222 L 286 222 Z"/>
+<path id="s2-cut-slider" d="M 20 261 L 134 261 L 134 278 L 20 278 Z"/>
+<path id="s2-cut-stop" d="M 332 216 L 341 216 L 341 240 L 332 240 Z"/>
+</g>
+</g>
+<g id="Annotations" font-family="Noto Sans CJK SC, sans-serif" fill="#181818">
+<g transform="translate(0 0)"><text x="20" y="20" font-size="6">一拉就开席　/　02　跨页基底　/　半席与上菜</text><text x="250" y="19" font-size="4">A3　420 × 297 mm　·　250 g/m²　·　100%</text><text x="20" y="287" font-size="3.4">装订 01 → 02 → 03　/　黑实线切　蓝虚线压　绿斜线粘　/　隐藏 Annotations 后逐层输出　·　AI 辅助结构设计</text><text x="337" y="277" font-size="3.5">校准 50 mm</text><line x1="337" y1="282" x2="387" y2="282" stroke="#181818" stroke-width=".2"/><text x="143" y="271" font-size="3.4">上菜条 114 × 17　·　行程 36　·　右端画箭头，背贴止挡</text><text x="347" y="230" font-size="3.4">行程止挡</text><text x="330" y="166" font-size="3.4">展开 300 × 210 mm</text><text x="330" y="174" font-size="3.4">合页 150 × 210 mm</text><text x="330" y="188" font-size="3.4">先压中折，再装内件</text><text x="330" y="196" font-size="3.4">整套干合，最后粘背</text><text x="23" y="32" font-size="3.4">书头 ↑　左页</text><text x="268" y="32" font-size="3.4">右页　·　书口 →</text></g>
+</g></svg>
