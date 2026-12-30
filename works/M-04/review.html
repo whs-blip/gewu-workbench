@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>清水美术馆 · 建筑与工效试片册　M-04</title>
+<style>
+:root{color-scheme:light;--wall:#f1f0ec;--ink:#22272a;--mid:#525d60;--rule:#b9bcb8;--brass:#815323;--thin:#d8d9d3;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace;--song:"Songti SC","Noto Serif CJK SC",SimSun,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:15px/1.64 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+::selection{color:white;background:#5a6267}
+header,footer,main{width:min(91vw,1420px);margin:auto}
+header,nav,footer,.bar,.controls,.tools,figcaption{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header,footer{padding:16px 0;color:var(--mid);font-size:13px}
+header{border-bottom:1px solid var(--rule)}
+.brand{display:inline-flex;align-items:center;gap:15px}
+.brand:before{content:"";width:15px;height:20px;display:block;border-left:4px solid var(--ink);border-right:1px solid var(--ink);background:linear-gradient(116deg,transparent 42%,#b98541 44% 50%,transparent 51%)}
+.brand b{font-weight:650;letter-spacing:.14em;color:var(--ink)}
+code,em{font:12px/1.65 var(--mono);letter-spacing:.07em;color:var(--brass)}
+a{color:var(--brass);text-underline-offset:5px;text-decoration-color:#b69871}
+nav{gap:23px}
+a:hover{color:#192f39}
+button{padding:0;border:0;font:inherit;color:inherit;cursor:pointer;background:transparent}
+a,button{touch-action:manipulation}
+:focus-visible{outline:3px solid #9c652a;outline-offset:4px}
+.bar{align-items:end;gap:18px;padding:25px 0 21px}
+h1,h2{font-family:var(--song);font-weight:500;letter-spacing:.09em;line-height:1.2;margin:0}
+h1{font-size:clamp(33px,3.5vw,50px)}
+h2{font-size:clamp(24px,2.2vw,33px)}
+.sub,small,figcaption{color:var(--mid);font-size:13px}
+.sub{margin:8px 0 0}
+.tabs{display:flex;align-items:stretch;border:1px solid var(--rule)}
+.tabs button{font-size:14px;padding:10px 18px}
+.tabs button+button{border-left:1px solid var(--rule)}
+.tabs span{font:12px var(--mono);margin-right:11px;opacity:.84}
+.tabs [aria-pressed=true]{color:#fff;background:#272d30;box-shadow:inset 0 -3px #c99856}
+.tabs button:hover:not([aria-pressed=true]),dialog button:hover{background:#dcded9}
+.stage{width:min(100%,max(750px,122vh));margin:auto;position:relative}
+.screen{display:block;background:#1c1c1d;cursor:zoom-in;position:relative}
+.screen img,.detail img,dialog img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+figcaption{margin-top:13px}
+figcaption b{font-weight:600;margin-right:14px;color:var(--ink)}
+figcaption a{white-space:nowrap}
+section{margin-top:48px;border-top:1px solid var(--rule)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 19px}
+.detail{color:var(--ink);text-decoration:none;min-width:0}
+.detail img{cursor:zoom-in;background:#202124}
+.detail:hover img{outline:2px solid var(--brass);outline-offset:2px}
+.detail strong{display:flex;align-items:center;gap:13px;font-weight:550;margin:12px 0 4px}
+.detail strong:after{content:"↗";margin-left:auto;font-weight:400;color:var(--brass)}
+.detail small{display:block}
+.note{border-bottom:1px solid var(--rule);display:grid;grid-template-columns:1fr 2.1fr;gap:19px;padding:25px 0 28px}
+.note p{max-width:55em;font-size:14px;color:var(--mid);margin:0 0 .65em}
+.note a{font-size:14px}
+footer{padding-bottom:36px}
+dialog{padding:12px;background:var(--wall);border:0;width:min(95vw,145vh,1640px);max-width:97vw;max-height:96vh;color:var(--ink)}
+dialog::backdrop{background:#0d1011ed}
+.controls{padding-top:10px;font-size:14px}
+.tools{gap:7px}
+.tools button{border:1px solid var(--rule);min-height:38px;min-width:41px;padding:6px 12px}
+#open{margin-right:9px}
+@media(min-width:1050px){
+ .stage:before,.stage:after{content:"";width:9px;height:calc(100% - 42px);position:absolute;top:0;background:repeating-linear-gradient(transparent 0 23px,var(--rule) 23px 24px);border-block:1px solid var(--brass);pointer-events:none}
+ .stage:before{left:-16px}.stage:after{right:-16px}
+}
+@media(max-width:870px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tabs{width:100%}.tabs button{flex:1;padding:10px 3px}
+ .note{grid-template-columns:1fr}
+ .bar{padding:22px 0 16px}
+ section{margin-top:35px}
+}
+@media(max-width:560px){
+ .grid{grid-template-columns:1fr;gap:23px}
+ nav{gap:15px}.brand{gap:9px}header,footer{gap:10px;font-size:12px}
+ .tabs span{margin-right:6px}
+ .sub,small{font-size:12px}
+ figcaption{align-items:start;gap:5px}figcaption b{display:block}
+ .controls{gap:9px;font-size:13px}
+ dialog{padding:8px}
+}
+</style>
+</head>
+<body>
+<header id="top">
+<span class="brand"><b>格物工坊</b><code>M-04 / R1</code></span>
+<nav><a href="#details">六处特写</a><a href="./explainer.html">原理与实验 ↗</a></nav>
+</header>
+<main>
+<div class="bar">
+<div><h1>清水美术馆</h1><p class="sub">第十二章　狭缝光与具身工效舱　·　默认参数　<code>tick 360</code></p></div>
+<div class="tabs" role="group" aria-label="同一机位切换三态">
+<button aria-pressed="true"><span>01</span>作品态</button>
+<button aria-pressed="false"><span>02</span>溶解态</button>
+<button aria-pressed="false"><span>03</span>透视态</button>
+</div>
+</div>
+<figure class="stage">
+<a class="screen" href="evidence/game.png" target="_blank" rel="noopener" aria-label="新窗口查看当前 4K 试片">
+<img id="view" src="assets/previews/game.webp" alt="作品态，天光落在混凝土展厅内，观众站在两张长凳之间。" width="1600" height="900">
+</a>
+<figcaption><div aria-live="polite"><b id="mode">01　作品态</b><span id="desc">沿天光看向地面的铜线，再看人和宽幕之间的距离。</span></div><a id="original" href="evidence/game.png" target="_blank" rel="noopener">查看 3840 × 2160 原图 ↗</a></figcaption>
+</figure>
+<section id="details">
+<div class="bar"><h2>六处特写</h2><small>点图放大　·　← → 翻看　·　Esc 返回</small></div>
+<div class="grid">
+<a class="detail" href="assets/details/slit.webp"><img alt="狭缝天窗与斜射的光带" src="assets/details/slit.webp" width="1600" height="900"><strong><em>01</em>狭缝天光</strong><small>从厅内仰视采光口，观察光带如何掠过微孔橡木墙。</small></a>
+<a class="detail" href="assets/details/panel.webp"><img alt="主墙上的展幕与模板拼缝" src="assets/details/panel.webp" width="1600" height="900"><strong><em>02</em>宽幕尺度</strong><small>净宽 4.40 m，净高 2.10 m。幕下沿距地 0.95 m。</small></a>
+<a class="detail" href="assets/details/joint.webp"><img alt="右肩与抬臂关节近景" src="assets/details/joint.webp" width="1600" height="900"><strong><em>03</em>右肩与上臂</strong><small>从自然垂臂算起，上臂抬至 28°。与第六幅对照。</small></a>
+<a class="detail" href="assets/details/base.webp"><img alt="展厅地坪以下的隔振支座和影音线槽" src="assets/details/base.webp" width="1600" height="900"><strong><em>04</em>脚下的隔振层</strong><small>从剖面辨认弹簧支座，再找出两道分层敷设的线槽。</small></a>
+<a class="detail" href="assets/details/aisle.webp"><img alt="长凳和展幕之间的室内观展空间" src="assets/details/aisle.webp" width="1600" height="900"><strong><em>05</em>展厅内景</strong><small>从厅内侧后方看向主墙，比较观众眼高与幕顶的位置。</small></a>
+<a class="detail" href="assets/details/stress.webp"><img alt="抬臂 85 度、连续交互 180 秒的疲劳对照" src="assets/details/stress.webp" width="1600" height="900"><strong><em>06</em>疲劳对照</strong><small>抬臂 85°，连续交互 180 s。观察动作幅度与时长叠加后的变化。</small></a>
+</div>
+</section>
+<section class="note">
+<h2>读图基准</h2>
+<div><p>三张主片共用一个机位，定格在第 360 个物理步。按每秒 120 步换算，此刻为 3.00 秒。视点眼高 1.60 m，距幕 4.20 m，幕心标高 2.00 m。</p><p>抬臂角从竖直向下量起。第六幅将默认的 28°、45 s 改为 85°、180 s，供比较交互负荷。这里的持续时间是工效模型的输入，与拍摄时刻分别计量。估算结果只用于展项设计对照，不能据此评定个人健康状况。</p><a href="./explainer.html">查看视角和抬臂实验 ↗</a></div>
+</section>
+</main>
+<footer><span>本册可直接离线审片。交互场景请从总工程的本地服务打开。</span><a href="#top">回到篇首 ↑</a></footer>
+<dialog aria-labelledby="title">
+<img id="enlarged" alt="">
+<div class="controls"><span id="title" aria-live="polite"></span><span class="tools">
+<a id="open" target="_blank" rel="noopener">原图 ↗</a>
+<button id="prev" aria-label="上一幅">←</button>
+<button id="next" aria-label="下一幅">→</button>
+<button id="close" autofocus>关闭</button>
+</span></div>
+</dialog>
+<script>
+const $=s=>document.querySelector(s)
+const tabs=Array.from(document.querySelectorAll('.tabs button'))
+const cards=Array.from(document.querySelectorAll('.detail'))
+const shots=[
+ ['game','作品态','沿天光看向地面的铜线，再看人和宽幕之间的距离。'],
+ ['dissolve','溶解态','对照切边内外的材料、拼缝与白模尺度线。'],
+ ['xray','透视态','透过墙面和地坪，核对视点、幕缘与右肩的位置。']
+]
+const dialog=$('dialog')
+let active=0,current=0
+function change(i){
+ active=(i+shots.length)%shots.length
+ const [key,name,text]=shots[active]
+ tabs.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===active)))
+ $('#view').src='assets/previews/'+key+'.webp'
+ $('#view').alt=name+'，'+text
+ $('#mode').textContent='0'+(active+1)+'　'+name
+ $('#desc').textContent=text
+ $('.screen').href=$('#original').href='evidence/'+key+'.png'
+}
+function show(i){
+ current=(i+cards.length)%cards.length
+ const card=cards[current],img=card.querySelector('img')
+ $('#enlarged').src=$('#open').href=card.href
+ $('#enlarged').alt=img.alt
+ $('#title').textContent='0'+(current+1)+' / 06　'+card.querySelector('strong').lastChild.textContent
+ if(!dialog.open)dialog.showModal()
+}
+tabs.forEach((b,i)=>b.onclick=()=>change(i))
+cards.forEach((card,i)=>card.onclick=e=>{
+ if(!dialog.showModal||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return
+ e.preventDefault()
+ show(i)
+})
+$('#close').onclick=()=>dialog.close()
+$('#prev').onclick=()=>show(current-1)
+$('#next').onclick=()=>show(current+1)
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||!['ArrowLeft','ArrowRight'].includes(e.key))return
+ e.preventDefault()
+ const step=e.key==='ArrowRight'?1:-1
+ if(dialog.open)show(current+step)
+ else{
+  change(active+step)
+  if(tabs.includes(document.activeElement))tabs[active].focus()
+ }
+})
+</script>
+</body>
+</html>

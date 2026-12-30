@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清水美术馆 · 狭缝光与具身工效舱</title>
+<link rel="icon" href="../../mark.svg">
+<link rel="stylesheet" href="src/workbench.css"><link rel="stylesheet" href="src/lab.css">
+<script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}</script></head>
+<body class="pure" data-mode="game">
+<header class="chrome"><a href="../../portal/index.html" id="brand">格物工坊</a><b>清水美术馆</b>
+<nav id="modes"><button data-mode="scene">Scene</button><button data-mode="game">Game</button><button data-mode="dissolve">Dissolve</button><button data-mode="xray">透视 X</button><a href="./explainer.html" target="_blank" rel="noopener">原理 ↗</a></nav>
+<nav><button id="play">▶</button><button id="pause">Ⅱ</button><button id="step">单步</button><select id="rate" aria-label="倍速"><option value=".1">0.1×</option><option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option></select></nav>
+<nav><button id="sound">开声</button><select id="quality" aria-label="画质"><option value="high">高</option><option value="medium">中</option><option value="low">低</option></select><select id="path" aria-label="渲染路径"><option value="auto">自动后端</option><option value="webgpu">WebGPU · TSL</option><option value="webgl">WebGL2 · GLSL</option><option value="nodes">WebGL2 · TSL</option></select><button id="pure">隐藏 H</button><button id="full">全屏</button><button id="rail">检视</button></nav></header>
+<main id="view"><aside id="motto">官知止而神欲行　<span>《庄子·养生主》</span></aside><div id="stamp">AI 生成 · 教学演示</div>
+<div id="telemetry"></div>
+<div id="flow"></div><div id="labels"></div>
+<div id="warning" hidden></div>
+<nav class="chrome" id="poses"><button data-shot="wide">全景</button><button data-shot="slit">狭缝</button><button data-shot="panel">宽幕</button><button data-shot="joint">肩臂</button><button data-shot="base">隔震</button><button data-shot="aisle">内景</button></nav>
+<canvas id="gizmo" class="chrome" width="192" height="192" aria-label="点击坐标轴切换机位"></canvas>
+<div id="watch" class="chrome"><div id="stats"></div><canvas id="graph" width="328" height="58"></canvas></div></main>
+<aside id="inspector" class="chrome"><div id="deck"></div><nav id="actions"><button id="reset">归位 25°</button><button id="near">贴屏 1.8 m</button><button id="stress">抬臂压测</button></nav><div id="editor"></div>
+<details id="tree"><summary>Hierarchy　构件显隐</summary><div></div></details>
+<details open id="props"><summary>Inspector　光学与界面参数</summary>
+<nav><button id="slice">球形溶解</button><button id="preset">存配方</button><button id="record">存回放</button><button id="import">读入</button></nav>
+<input hidden id="pick" type="file" accept=".json">
+<div id="ranges"></div><small>支持拖入配方与回放。回放记录旋钮与演示事件。</small>
+</details></aside>
+<footer class="chrome"><nav id="tabs"><button data-pane="logs">Console</button><button data-pane="timeline">Timeline</button><button data-pane="profile">Profiler</button><button id="demo">演示回放</button><span id="counter"></span></nav>
+<section id="logs" hidden></section><section id="timeline" hidden><p>事件回放　·　120 Hz</p><input id="seek" type="range" min="0" max="1" value="0"><small>拖动时间轴恢复乐谱与姿态。回退后操作会开启新分支。</small></section>
+<section id="profile" hidden><span>青蓝　水平视角　　朱红　幕顶仰角　　米白　CE 消耗</span><canvas id="scope" width="1440" height="108"></canvas></section></footer>
+<div id="status" class="chrome"></div><div id="wait">卷 十 二　 ·　 清 水 美 术 馆<br>正在装配清水展厅与关节人偶</div>
+<script type="module" src="./src/main.js"></script></body></html>

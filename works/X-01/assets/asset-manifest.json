@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "caseId": "X-01",
+  "mesh": "gewumuseum.glb",
+  "units": "工作坐标 mm。鸟长 132，馆体为 1:100 模型，沿 X 加 165。运行时分组还原至米。",
+  "dimensions": [
+    132,
+    58,
+    112
+  ],
+  "axes": "X 长 Y 高 Z 宽",
+  "hall": [
+    16,
+    16
+  ],
+  "reference": {
+    "source": "中銅001540N000000000",
+    "object": "1935",
+    "photo": "637193",
+    "extentCm": [
+      34.5,
+      15,
+      29.3
+    ]
+  },
+  "compression": "KHR_draco_mesh_compression",
+  "bake": "24 directions BVH, one diffuse bounce, 177192 vertices, 104900 bounce hits",
+  "ao": "FU01 + uint32le count + N × (int16le xyz in .01 exchange unit, uint8 ambient + diffuse bounce)",
+  "files": [
+    {
+      "path": "Brush-License.txt",
+      "bytes": 4397,
+      "sha256": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08"
+    },
+    {
+      "path": "REBUILD.md",
+      "bytes": 4037,
+      "sha256": "b4d28bfa7fb7534df3a2b4ffe1185c9f9b992081dd50c2a386109445c4150e1b"
+    },
+    {
+      "path": "brush.woff",
+      "bytes": 292940,
+      "sha256": "3992bcf47342fda2bab016b5b32dacd78e20b2b3f5cd8d8130832aafd49fede6"
+    },
+    {
+      "path": "build_assets.py",
+      "bytes": 6027,
+      "sha256": "47956c1c929edc4b23d3896360b125027103f07f9d1b24f62e93a1d90453879e"
+    },
+    {
+      "path": "cast.webp",
+      "bytes": 132508,
+      "sha256": "4e3c44b6cde85e17e0a0a1ed8647869381ab7fa6ee55bc447d926efa62b52142"
+    },
+    {
+      "path": "char.webp",
+      "bytes": 441738,
+      "sha256": "4b5879f753c95fe95cc2e1c33e1130eec781a76f6cae59810eb7efc30abb1920"
+    },
+    {
+      "path": "diff.webp",
+      "bytes": 684992,
+      "sha256": "daf8c841c6046f985fd6291d982a13db12ef01fbeee1cacbd5ec5a393f0eeb82"
+    },
+    {
+      "path": "entrance.webp",
+      "bytes": 65564,
+      "sha256": "f8ec758648a6ee5854d26184601c982f3e23a9b6f7976d07af6431364da8c3c3"
+    },
+    {
+      "path": "export.mjs",
+      "bytes": 281,
+      "sha256": "ecf132a19a6f0a0449adae67c9e5a1b3d0348e453b97074efeb5e21203238f43"
+    },
+    {
+      "path": "floor.webp",
+      "bytes": 326856,
+      "sha256": "e124f5cdacef56b6bd4bc41d2846aad711744392780586f1ac88e09ec9ef33f5"
+    },
+    {
+      "path": "form.mjs",
+      "bytes": 15097,
+      "sha256": "44c09989052a56ed4ff31b6fdbc54d0ddb49645563de23bb8b6ab314ad51257b"
+    },
+    {
+      "path": "gewumuseum.blend",
+      "bytes": 12769654,
+      "sha256": "4f50329e82363adc1c5c52caa104bb8bf45f80fbcb7a6da60791a99e2d2a3c98"
+    },
+    {
+      "path": "gewumuseum.glb",
+      "bytes": 2029188,
+      "sha256": "bb64f279381ff8c626490431e2c8e364352fcd8a6e03027038480885f2b4c808"
+    },
+    {
+      "path": "hall.mjs",
+      "bytes": 3448,
+      "sha256": "5fb2ec9c0296754ce424275750a3b8d6067da438eea7ccd96a8e7753883e092d"
+    },
+    {
+      "path": "lime.webp",
+      "bytes": 146670,
+      "sha256": "5f0870b0066ad0656c84741a56c7baddcd2f1f3dc2ab454e7de15830fe53d9db"
+    },
+    {
+      "path": "mask.webp",
+      "bytes": 252124,
+      "sha256": "036db9e97247e05c87f9d78fa7afeb5c768215cea74917278a80edc91f640772"
+    },
+    {
+      "path": "nickel.webp",
+      "bytes": 55484,
+      "sha256": "1d18e0c82a0216075cef08f3f5a4edab7d3b8ade6c61650f53d2cbf0cabec268"
+    },
+    {
+      "path": "nor_gl.webp",
+      "bytes": 276204,
+      "sha256": "67cb56cbe8235d6df0ed3605da1c405ddbe7ce28b88408ede676371acc7a3158"
+    },
+    {
+      "path": "original.png",
+      "bytes": 129534,
+      "sha256": "46ae5a35e458a03bbfbe7ff8256a5c6310dec309ae7c4c16be9ad54a60915b39"
+    },
+    {
+      "path": "oxide.webp",
+      "bytes": 452870,
+      "sha256": "60ad19854fb05d787b93878af1f1982b1828162e7103111572499e703ccffafe"
+    },
+    {
+      "path": "painting.webp",
+      "bytes": 66664,
+      "sha256": "effecd4a6a7797c4ee2e49544341d5f07cac26830f2ef9ba01cbf4b08848c227"
+    },
+    {
+      "path": "paper.webp",
+      "bytes": 324570,
+      "sha256": "6359f184ca028ae2d79938eb420151c649751377fd04bd4d2f5d8711ab4f979c"
+    },
+    {
+      "path": "polish.webp",
+      "bytes": 240300,
+      "sha256": "4c081b602494d6581089436223a34bdbf1e6f55caefb3f9de579421ea61aae9d"
+    },
+    {
+      "path": "previews/bird.webp",
+      "bytes": 156630,
+      "sha256": "7616f7fbce7b054eccdd032099948b7ca3d1a31bf428bd29ae058b7c7d17496a"
+    },
+    {
+      "path": "previews/closeUI.webp",
+      "bytes": 124060,
+      "sha256": "22a3652d89c6e603d617b0a234123b9711d7ada4b00008840c952e703d5afde0"
+    },
+    {
+      "path": "previews/dissolve.webp",
+      "bytes": 100744,
+      "sha256": "8da8d0aebe113ac85d717d1d7ed6c8d7b72837a57670218b78dedcd4e01f8050"
+    },
+    {
+      "path": "previews/entryUI.webp",
+      "bytes": 88452,
+      "sha256": "c44916f6569a7c639748ecb959357d14f7132ec61f5ef029e4880a004c4f8728"
+    },
+    {
+      "path": "previews/folioUI.webp",
+      "bytes": 91610,
+      "sha256": "0a0dd248c164b3df6004e3a931ad75a1d3f3d346756339ca42425977c2331714"
+    },
+    {
+      "path": "previews/game.webp",
+      "bytes": 96900,
+      "sha256": "771a490852865592017de273f4058b6863151da910c0da34fa24e1f7dbf5a4fd"
+    },
+    {
+      "path": "previews/labUI.webp",
+      "bytes": 110948,
+      "sha256": "377e7b61ef7cdaa00c477dc52ff4c1c61252c309a00fedc8de2585aec87a54b9"
+    },
+    {
+      "path": "previews/phoneUI.webp",
+      "bytes": 45656,
+      "sha256": "412f600049b4ee99b763c2a40d77c2227d46ed4ad5e1a2a26a888d277f917f10"
+    },
+    {
+      "path": "previews/world.webp",
+      "bytes": 84198,
+      "sha256": "8db5a6fba1174e937bae087527b7d555b891165f0cbcbbba18c5e175e72bb286"
+    },
+    {
+      "path": "previews/xray.webp",
+      "bytes": 96418,
+      "sha256": "a79a2fad7e97e2f72a0e4c5ec39e26a368b68434593b80e1e7bf4da31b5d814a"
+    },
+    {
+      "path": "resolve.mjs",
+      "bytes": 259,
+      "sha256": "7990b1aab85ee42154ecf231dda1a0e94b1122660325ebeadaffa8b955e40b15"
+    },
+    {
+      "path": "roll.wav",
+      "bytes": 176444,
+      "sha256": "ae635e11a1526f7fb49d792f695d29b4430706d4b14ea69933e70f7bfcbac08e"
+    },
+    {
+      "path": "room.hdr",
+      "bytes": 1624482,
+      "sha256": "a258676673c09f07e26f4a62ff6695d2424b9bd33606feaca21cd4135c62f8d3"
+    },
+    {
+      "path": "rough.webp",
+      "bytes": 1155548,
+      "sha256": "a6f3da6aee5f95142cc6d3567c8a7be5f0c1bfe71c92f07e6cec9f962b9414e5"
+    },
+    {
+      "path": "scroll.webp",
+      "bytes": 850332,
+      "sha256": "292f4084e9fc5a4e5e76f29fe03cdc438795069f24fb56e9c5aeeec6fc302552"
+    },
+    {
+      "path": "sfx.mjs",
+      "bytes": 1237,
+      "sha256": "ada896255742af9988563c85464013939493d8982aecfd986162c74c69c7d007"
+    },
+    {
+      "path": "stone.webp",
+      "bytes": 290504,
+      "sha256": "63132ca13368fbc77421e8f1f9d37b8f6ec6a60f8c79b8dfa06a306d162fcb53"
+    },
+    {
+      "path": "tap.wav",
+      "bytes": 30032,
+      "sha256": "a931d431f9b4bc036586caebb3b4484b2a5e4313592ed2a7c75ac67ca383ec51"
+    },
+    {
+      "path": "textures.py",
+      "bytes": 1621,
+      "sha256": "b314580000bfa1413733c2c5d5a064310dca73f59f5ed9e4d99088a62d6b60a5"
+    },
+    {
+      "path": "threshold.webp",
+      "bytes": 88588,
+      "sha256": "a368b8332136ec226e7de1a5f61d587e2d6d63b97d7108866f2e20993227db57"
+    },
+    {
+      "path": "vertex-ao.bin",
+      "bytes": 1240352,
+      "sha256": "6c2b0999feecc0355d36dc1c3839e301fbe1dbf7b5e8f8fe08aae6a4f46068ea"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "hz": 120,
+  "tick": 2050,
+  "events": [
+    {
+      "at": 0,
+      "key": "scrollProgress",
+      "value": 0
+    },
+    {
+      "at": 120,
+      "key": "scrollProgress",
+      "value": 35
+    },
+    {
+      "at": 240,
+      "key": "viewDistance",
+      "value": 1.8
+    },
+    {
+      "at": 390,
+      "key": "viewDistance",
+      "value": 4.2
+    },
+    {
+      "at": 480,
+      "key": "armElevation",
+      "value": 85
+    },
+    {
+      "at": 480,
+      "key": "sessionSeconds",
+      "value": 180
+    },
+    {
+      "at": 590,
+      "key": "scrollProgress",
+      "value": 69
+    },
+    {
+      "at": 745,
+      "key": "sessionSeconds",
+      "value": 45
+    },
+    {
+      "at": 745,
+      "key": "armElevation",
+      "value": 25
+    },
+    {
+      "at": 850,
+      "key": "scrollProgress",
+      "value": 100
+    },
+    {
+      "at": 985,
+      "key": "kioskMode",
+      "value": 1
+    },
+    {
+      "at": 1890,
+      "key": "kioskMode",
+      "value": 0
+    },
+    {
+      "at": 1950,
+      "key": "scrollProgress",
+      "value": 35
+    }
+  ]
+}

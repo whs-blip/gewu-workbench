@@ -1,0 +1,341 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "id": {
+      "const": "M-04"
+    },
+    "version": {
+      "const": "R1"
+    },
+    "screen": {
+      "const": [
+        4.4,
+        2.1,
+        0.95,
+        -4.68
+      ]
+    },
+    "acts": {
+      "const": [
+        "静场",
+        "尺幅",
+        "共振",
+        "留白"
+      ]
+    },
+    "anchors": {
+      "const": [
+        0,
+        35,
+        69,
+        100
+      ]
+    },
+    "windows": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "properties": {
+          "from": {
+            "type": "string",
+            "minLength": 1
+          },
+          "to": {
+            "type": "string",
+            "minLength": 1
+          },
+          "track": {
+            "enum": [
+              "镜头",
+              "幕面",
+              "天光",
+              "声景"
+            ]
+          },
+          "begin": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "end": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          }
+        },
+        "required": [
+          "from",
+          "to",
+          "track",
+          "begin",
+          "end"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "keyframes": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "array",
+        "minItems": 9,
+        "maxItems": 9,
+        "items": {
+          "type": "number"
+        }
+      }
+    },
+    "assetHash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "assets": {
+      "type": "object",
+      "properties": {
+        "gallery": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "visitor": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "gallery",
+        "visitor"
+      ],
+      "additionalProperties": false
+    },
+    "stateHash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "output": {
+      "const": {
+        "width": 3840,
+        "height": 2160,
+        "fps": 60,
+        "hz": 120,
+        "ticks": 5760,
+        "ticksPerFrame": 2,
+        "frames": 2880,
+        "periodSeconds": 48
+      }
+    },
+    "current": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "enum": [
+            "interactive",
+            "kiosk"
+          ]
+        },
+        "tick": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "phase": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5759
+        },
+        "plane": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "progress": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "knobs": {
+          "$ref": "preset.schema.json#/properties/knobs"
+        }
+      },
+      "required": [
+        "mode",
+        "tick",
+        "phase",
+        "plane",
+        "progress",
+        "knobs"
+      ],
+      "additionalProperties": false
+    },
+    "cues": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "properties": {
+          "from": {
+            "type": "string",
+            "minLength": 1
+          },
+          "to": {
+            "type": "string",
+            "minLength": 1
+          },
+          "track": {
+            "enum": [
+              "镜头",
+              "幕面",
+              "天光",
+              "声景"
+            ]
+          },
+          "begin": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "end": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "forward": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5760
+            }
+          },
+          "reverse": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5760
+            }
+          }
+        },
+        "required": [
+          "from",
+          "to",
+          "track",
+          "begin",
+          "end",
+          "forward",
+          "reverse"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "cycle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "disclosure": {
+      "type": "object",
+      "properties": {
+        "standard": {
+          "const": "GB 45438—2025"
+        },
+        "explicit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "implicit": {
+          "type": "object",
+          "properties": {
+            "AIGC": {
+              "type": "object",
+              "properties": {
+                "Label": {
+                  "const": "1"
+                },
+                "ContentProducer": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "ProduceID": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "ReservedCode1": {
+                  "type": "string",
+                  "minLength": 0
+                },
+                "ContentPropagator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "PropagateID": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "ReservedCode2": {
+                  "type": "string",
+                  "minLength": 0
+                }
+              },
+              "required": [
+                "Label",
+                "ContentProducer",
+                "ProduceID",
+                "ReservedCode1",
+                "ContentPropagator",
+                "PropagateID",
+                "ReservedCode2"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "AIGC"
+          ],
+          "additionalProperties": false
+        },
+        "review": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "standard",
+        "explicit",
+        "implicit",
+        "review"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "title",
+    "id",
+    "version",
+    "screen",
+    "acts",
+    "anchors",
+    "windows",
+    "keyframes",
+    "assetHash",
+    "assets",
+    "stateHash",
+    "output",
+    "current",
+    "cues",
+    "cycle",
+    "disclosure"
+  ],
+  "additionalProperties": false
+}

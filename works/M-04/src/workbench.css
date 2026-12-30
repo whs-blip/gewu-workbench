@@ -1,0 +1,129 @@
+/* 格物工坊 · 第二篇经典档案调控台（同步 EngineShell v3.5 青瓷秘色 × 鎏金精密仪器美学） */
+*{box-sizing:border-box}
+html,body{
+  margin:0;width:100%;height:100%;overflow:hidden;
+  background:#080d11;color:#e8f1ef;
+  font:13px/1.48 'Noto Sans CJK SC','PingFang SC','Microsoft Yahei',system-ui,sans-serif;
+  font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;
+}
+body{--side:365px;--foot:56px;--top:46px;--line:rgba(157,224,206,.15);--jade:#8fdac6;--gold:#e8c28d}
+body.compact{--side:0px}
+body.drawer{--foot:220px}
+#view{position:fixed;inset:var(--top) var(--side) var(--foot) 0;background:radial-gradient(ellipse at 47% 42%,#1a1d21 0,#181b1f 43%,#0c0e11 92%);container-type:size;overflow:hidden}
+#stage{width:100%;height:100%;display:block;touch-action:none}
+.pure .chrome,[hidden],.compact #inspector{display:none!important}
+.pure #view{inset:0}
+#motto,#warning,#telemetry,#flow{position:absolute;pointer-events:none;display:none}
+body.pure[data-mode=game]:not(.detail) #motto{display:block;left:3cqw;bottom:3.7cqh;font:1.48cqh/1.93 'Noto Serif CJK SC',serif;color:#ded0af;letter-spacing:.12em;text-shadow:0 1px 3px #000}
+#motto span{font-size:.79em;color:#b8a282}
+#warning:not([hidden]){display:block;top:9%;left:50%;transform:translateX(-50%);color:#ffdabf;background:#661a11dc;border:1px solid #f96c42;border-radius:8px;padding:.42em 1.1em;font-size:min(2cqh,2cqw)}
+[data-mode=xray] #view{background:radial-gradient(ellipse at 45% 54%,#152030,#0b0d12 74%)}
+[data-mode=xray] #telemetry{display:block;inset:5.6cqh 3.2cqw;font-size:min(1.47cqh,1.34cqw)}
+#telemetry div{position:absolute;border-left:2px solid #86deda;padding:.45em 1.35em;background:linear-gradient(90deg,#0a212ad6,#0b151b33);letter-spacing:.18em;color:#abdbde;min-width:11.7em;border-radius:0 6px 6px 0}
+#telemetry div:nth-child(even){right:0;color:#e6cca0;border-color:#e5b67a}
+#telemetry div:nth-child(n+3){bottom:0}
+#telemetry strong{display:block;font:500 1.82em/1.6 "SFMono-Regular",ui-monospace,monospace;letter-spacing:.02em;color:#ecfaff}
+[data-mode=xray] #flow{display:flex;top:5cqh;left:50%;transform:translateX(-50%);gap:.48em;color:#8dafbc;align-items:center;font:1.48cqh/2 monospace}
+#flow span{padding:0 .75em;border:1px solid rgba(134,222,218,.35);border-radius:6px;white-space:nowrap;background:rgba(10,20,27,.86)}
+#flow .active{border-color:var(--gold);color:#ffe4b5;background:rgba(72,53,31,.82)}
+#wait{position:fixed;inset:0;background:#161a20;text-align:center;padding-top:41vh;color:#eed5aa;font:18px/2 serif}
+.chrome{font-size:12px;color:#e4efed}
+header,nav,footer,#deck,#poses,header a,button,select{display:flex;align-items:center}
+header,footer,#inspector,#status{position:fixed;background:#0e151a;border:1px solid var(--line)}
+header{
+  inset:0 0 auto;height:var(--top);padding:0 11px;justify-content:space-between;gap:9px;
+  background:linear-gradient(180deg,#18242b 0%,#111a20 100%);
+  border-width:0 0 1px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 4px 16px rgba(0,0,0,.28);
+  white-space:nowrap;overflow:auto hidden;scrollbar-width:thin;
+}
+nav{gap:4px}
+button,select,header nav a{
+  font:inherit;padding:4px 9px;
+  border:1px solid rgba(157,224,206,.18);
+  background:#0a1014;color:#cfe0de;border-radius:6px;
+  white-space:nowrap;cursor:pointer;min-height:27px;justify-content:center;
+  transition:background .15s ease,border-color .15s ease,color .15s ease;
+}
+button:hover,select:hover,header nav a:hover{background:rgba(143,218,198,.13);border-color:rgba(167,230,214,.38);color:#fff}
+button.active,button:active{
+  color:#fbe3bc;border-color:rgba(232,194,141,.48);
+  background:linear-gradient(180deg,rgba(232,194,141,.24),rgba(232,194,141,.1));
+}
+button:disabled{opacity:.45;cursor:default}
+a{text-decoration:none;color:var(--gold)}
+#brand{font-family:'Songti SC','STSong','Noto Serif CJK SC',serif;font-weight:600;font-size:14.5px;letter-spacing:.16em;color:var(--gold)}
+header b{font-size:13.5px;margin-right:auto;color:#dcebe9;font-weight:500}
+#inspector{
+  position:fixed;inset:var(--top) 0 24px auto;width:var(--side);
+  overflow:auto;scrollbar-width:thin;scrollbar-color:rgba(143,218,198,.26) transparent;
+  background:linear-gradient(180deg,#10181e 0%,#0c1317 100%);
+  border-width:0 0 0 1px;
+}
+#deck{
+  justify-content:space-between;padding:11px 13px;
+  background:linear-gradient(160deg,#152128,#0f171c);
+  border-bottom:1px solid var(--line);
+  font-size:11px;color:#95adab;
+}
+#deck strong{display:block;font:600 17px/1.45 "SFMono-Regular",ui-monospace,monospace;color:var(--gold)}
+#inspector>details{border-bottom:1px solid var(--line);padding:10px 13px}
+summary{cursor:pointer;font-weight:600;color:#eef6f4;letter-spacing:.03em}
+#props nav{margin:10px 0}
+#ranges label{display:grid;grid-template-columns:88px 1fr 62px;gap:6px;margin:7px 0;align-items:center;color:#c7d8d6}
+input{accent-color:var(--jade)}
+input[type=range]{width:100%;height:16px;cursor:ew-resize}
+#ranges output{text-align:right;color:var(--gold);font:500 11.5px "SFMono-Regular",ui-monospace,monospace}
+#tree label{display:block;margin-top:6px;color:#c7d8d6}
+footer{
+  bottom:24px;left:0;right:var(--side);height:calc(var(--foot) - 24px);
+  flex-flow:column;align-items:stretch;padding:3px 9px;gap:7px;
+  background:linear-gradient(180deg,#131d23,#0e161b);
+  border-width:1px 0 0;
+}
+footer button{border:none;background:transparent;padding:3px 9px;border-radius:5px}
+#counter{margin-left:auto;color:var(--jade);font-family:"SFMono-Regular",ui-monospace,monospace}
+footer section{flex:1;overflow:auto;background:#0b1116;border:1px solid var(--line);border-radius:6px;padding:7px 13px;font:11.5px/1.7 "SFMono-Regular",ui-monospace,monospace;color:#c3d6d5}
+#scope{display:block;width:100%;height:102px}
+#logs .error{color:#ff8f8f}
+#logs .warn{color:#f5c26b}
+#status{
+  bottom:0;height:24px;left:0;right:0;padding:2px 14px;
+  background:#090f13;border-width:1px 0 0;
+  font:11px/20px "SFMono-Regular",ui-monospace,monospace;color:#99bcb3;
+  white-space:nowrap;overflow:hidden;
+}
+#watch,#gizmo,#poses{position:absolute}
+#poses{
+  left:13px;top:14px;flex-flow:column;gap:4px;
+  padding:4px;border-radius:10px;
+  background:rgba(10,17,22,.74);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:1px solid rgba(167,226,210,.2);box-shadow:0 10px 26px rgba(0,0,0,.35);
+}
+#poses button{background:rgba(15,24,30,.78);border-color:rgba(157,224,206,.16);min-width:52px}
+#poses button:hover{background:rgba(143,218,198,.18);border-color:rgba(167,226,210,.4)}
+#gizmo{
+  top:9px;right:10px;width:86px;height:86px;cursor:pointer;border-radius:50%;
+  background:radial-gradient(circle,rgba(15,26,32,.72) 0%,rgba(9,16,20,.5) 65%,transparent 72%);
+}
+#watch{
+  bottom:13px;left:13px;padding:9px 11px;
+  background:rgba(10,17,22,.78);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);
+  border:1px solid rgba(167,226,210,.2);border-left:2.5px solid var(--jade);
+  border-radius:10px;width:190px;pointer-events:none;
+  box-shadow:0 10px 28px rgba(0,0,0,.38);
+}
+#stats{font:11px/1.56 "SFMono-Regular",ui-monospace,monospace;white-space:pre-line;color:#d6e8e6}
+#graph{width:166px;height:29px;margin-top:4px;border-radius:4px;background:rgba(5,10,13,.65)}
+body:not(.pure)[data-mode=xray] #telemetry{inset:15% 8% 20% 10%}
+body:not(.pure)[data-mode=xray] #flow{top:3%;font-size:1.2cqw}
+@media(max-width:960px){body{--side:320px}#watch{transform:scale(.8);transform-origin:left bottom}header b{display:none}#counter{font-size:10px}footer nav{overflow:auto hidden}#ranges label{grid-template-columns:84px 1fr 58px}#props nav button{padding:3px 5px}}
+@media(max-width:720px){body:not(.compact){--side:0px}#inspector{width:auto;inset:53% 0 var(--foot) 0}body:not(.compact):not(.pure) #view{bottom:47%}#gizmo{width:55px;height:55px}#poses{top:3px;left:4px;transform:scale(.76);transform-origin:top left}#watch{display:none}#counter{display:none}#motto{font-size:1.3cqh!important}}
+#actions{padding:8px 11px;background:rgba(13,20,25,.9);justify-content:space-between;border-bottom:1px solid var(--line);gap:5px}
+#actions button{flex:1}#deck strong{color:#9de0ce}
+#telemetry div{font-size:1.09em;letter-spacing:.05em;min-width:13.8em}
+#telemetry small{font-size:.85em}#telemetry div:nth-child(even){border-color:#88e2f2;color:#9be4ef}
+#telemetry strong{font-size:1.65em;color:#faf4e8}
+#flow span:first-child{color:#bdefff}#flow span:last-child{color:#ff9a87}
+body:not(.pure) #telemetry div{font-size:.89em}
+body:not(.pure)[data-mode=xray] #telemetry{inset:13% 2% 18% 7%}

@@ -1,0 +1,18 @@
+#stamp{position:absolute;bottom:1.6%;right:2.2%;background:#10161dce;color:#c2ced4;letter-spacing:.06em;font:1.45cqh/1.5 system-ui;padding:.2em .65em;pointer-events:none}
+#lab,#editor{font:12px/1.65 "Noto Sans CJK SC",system-ui,sans-serif}#editor section,#gate{padding:9px 11px;border-bottom:1px solid #3a4148;background:#1c2024}
+#editor .cap{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}#editor nav{display:flex;gap:5px;flex-wrap:wrap;margin:5px 0}
+#editor button{font-size:11.5px;padding:4px 7px;flex:1;white-space:nowrap}
+#editor nav.cues button{padding:2px}
+#editor .active,header .active,#actions button:hover{background:#244451;color:#bdeafa;border-color:#508196}
+#progress,#deck strong,#ranges output,#status{color:#a5d9f0}
+#editor summary{color:#f4f5f6}input{accent-color:#88c8de}
+#rows>div{display:flex;align-items:center}#rows label{width:3em}
+.strip{flex:1;position:relative;background:#10161a;height:10px}.strip i,.strip em{display:block;position:absolute;inset-block:1px;background:#88c8dc}.strip em{inset-block:-4px;background:#fff;width:2px;left:var(--x)}
+#rows>div:nth-child(2) i{background:#ff8455}#rows>div:nth-child(3) i{background:#ffdf90}#rows>div:nth-child(4) i{background:#81ceb9}
+#scrub{margin:4px 0}#formula,#rigName{color:#b6c8d7;font-size:11px}
+#bio{font-variant-numeric:tabular-nums}#gate label,#sample{display:block;margin:7px 1px}#sample{background:#192027;color:#e8f5fc;padding:5px 10px}#gb{word-break:break-all}
+.red{color:#ff9383!important}.green{color:#75dfc3!important}.amber{color:#ffca79!important}#question{background:#182028;color:#eff8fc;border:1px solid #567b8d;padding:35px}#question::backdrop{background:#11161afa}
+#labels{position:absolute;inset:0;pointer-events:none;display:none}[data-mode=xray] #labels{display:block}#labels span{white-space:nowrap;background:#101e28df;border-bottom:1px solid #75dbff;color:#d1f3ff;position:absolute;transform:translate(-50%,-50%);font:1.33cqh/1.6 monospace;padding:0 .6em}
+#labels span:last-child{color:#ffeeae;border-color:#ffe698}#telemetry{z-index:1}#telemetry div{color:#a8e1f9}#motto{color:#e4ebec!important}#motto span{color:#99adb9}
+body.testing .chrome,body.testing #motto,body.testing #warning{display:none!important}body.testing #view{inset:0;pointer-events:none}
+@media print{body *{visibility:hidden}#gate,#gate *{visibility:visible}#inspector{inset:0;width:100%}#gate{position:fixed;inset:5% 7%;font:16px/2 sans-serif}#gate,#gate *{color:black;background:white}#gate:before{content:'格物工坊　·　清水美术馆　 /　课堂准出单';font-size:25px}#gate nav{display:none}}

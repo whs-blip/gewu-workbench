@@ -1,0 +1,395 @@
+{
+  "title": "清水美术馆 · 狭缝光与具身工效舱",
+  "id": "M-04",
+  "version": "R1",
+  "screen": [
+    4.4,
+    2.1,
+    0.95,
+    -4.68
+  ],
+  "acts": [
+    "静场",
+    "尺幅",
+    "共振",
+    "留白"
+  ],
+  "anchors": [
+    0,
+    35,
+    69,
+    100
+  ],
+  "windows": [
+    {
+      "track": "镜头",
+      "from": "静场",
+      "to": "尺幅",
+      "begin": 3,
+      "end": 8
+    },
+    {
+      "track": "幕面",
+      "from": "静场",
+      "to": "尺幅",
+      "begin": 9,
+      "end": 14
+    },
+    {
+      "track": "天光",
+      "from": "静场",
+      "to": "尺幅",
+      "begin": 15,
+      "end": 20
+    },
+    {
+      "track": "声景",
+      "from": "静场",
+      "to": "尺幅",
+      "begin": 21,
+      "end": 26
+    },
+    {
+      "track": "镜头",
+      "from": "尺幅",
+      "to": "共振",
+      "begin": 38,
+      "end": 43
+    },
+    {
+      "track": "幕面",
+      "from": "尺幅",
+      "to": "共振",
+      "begin": 44,
+      "end": 49
+    },
+    {
+      "track": "天光",
+      "from": "尺幅",
+      "to": "共振",
+      "begin": 50,
+      "end": 55
+    },
+    {
+      "track": "声景",
+      "from": "尺幅",
+      "to": "共振",
+      "begin": 56,
+      "end": 61
+    },
+    {
+      "track": "镜头",
+      "from": "共振",
+      "to": "留白",
+      "begin": 72,
+      "end": 77
+    },
+    {
+      "track": "幕面",
+      "from": "共振",
+      "to": "留白",
+      "begin": 78,
+      "end": 83
+    },
+    {
+      "track": "天光",
+      "from": "共振",
+      "to": "留白",
+      "begin": 84,
+      "end": 89
+    },
+    {
+      "track": "声景",
+      "from": "共振",
+      "to": "留白",
+      "begin": 90,
+      "end": 95
+    }
+  ],
+  "keyframes": [
+    [
+      10.81,
+      11.35,
+      25.38,
+      0,
+      0.65,
+      -0.54,
+      0.57,
+      149,
+      0.25
+    ],
+    [
+      9.7,
+      10.5,
+      24.55,
+      0,
+      0.48,
+      -0.55,
+      1.06,
+      183,
+      0.52
+    ],
+    [
+      7.2,
+      9.6,
+      24.3,
+      0,
+      0.59,
+      -0.7,
+      1.28,
+      228,
+      0.75
+    ],
+    [
+      5.2,
+      11.42,
+      25.15,
+      0,
+      0.58,
+      -0.64,
+      0.69,
+      131,
+      0.28
+    ]
+  ],
+  "assetHash": "679a06abeef8c76631a8aa0db1c9b90afd82472ff9c0f5daaa9646a8a2a50d5b",
+  "assets": {
+    "gallery": "7c652704b81f185e265483d8fcc0add37d5f0c473199f123230cd186d06a5398",
+    "visitor": "167ff2a1a9139549e1d475ea41c662572c99e9880add9b2caa695c87d4868927"
+  },
+  "stateHash": "b159bcc0debef2019585ea01bda951d12db4102772d7785c61cb5c8a8c4670e9",
+  "output": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "hz": 120,
+    "ticks": 5760,
+    "ticksPerFrame": 2,
+    "frames": 2880,
+    "periodSeconds": 48
+  },
+  "current": {
+    "mode": "interactive",
+    "tick": 360,
+    "phase": 360,
+    "plane": 0,
+    "progress": 35,
+    "knobs": {
+      "viewDistance": 4.2,
+      "eyeHeight": 1.6,
+      "armElevation": 28,
+      "sessionSeconds": 45,
+      "scrollProgress": 35,
+      "slitDaylight": 1.15,
+      "kioskMode": 0,
+      "volume": 48,
+      "cx": -0.56,
+      "cy": 1.23,
+      "cz": -1.22,
+      "radius": 4.91,
+      "azimuth": 18,
+      "elevation": 0,
+      "noise": 7,
+      "burn": 4
+    }
+  },
+  "cues": [
+    {
+      "track": "镜头",
+      "from": "静场",
+      "to": "尺幅",
+      "begin": 3,
+      "end": 8,
+      "forward": [
+        319,
+        526
+      ],
+      "reverse": [
+        5234,
+        5441
+      ]
+    },
+    {
+      "track": "幕面",
+      "from": "静场",
+      "to": "尺幅",
+      "begin": 9,
+      "end": 14,
+      "forward": [
+        559,
+        703
+      ],
+      "reverse": [
+        5057,
+        5201
+      ]
+    },
+    {
+      "track": "天光",
+      "from": "静场",
+      "to": "尺幅",
+      "begin": 15,
+      "end": 20,
+      "forward": [
+        729,
+        850
+      ],
+      "reverse": [
+        4910,
+        5031
+      ]
+    },
+    {
+      "track": "声景",
+      "from": "静场",
+      "to": "尺幅",
+      "begin": 21,
+      "end": 26,
+      "forward": [
+        873,
+        981
+      ],
+      "reverse": [
+        4779,
+        4887
+      ]
+    },
+    {
+      "track": "镜头",
+      "from": "尺幅",
+      "to": "共振",
+      "begin": 38,
+      "end": 43,
+      "forward": [
+        1218,
+        1311
+      ],
+      "reverse": [
+        4449,
+        4542
+      ]
+    },
+    {
+      "track": "幕面",
+      "from": "尺幅",
+      "to": "共振",
+      "begin": 44,
+      "end": 49,
+      "forward": [
+        1330,
+        1422
+      ],
+      "reverse": [
+        4338,
+        4430
+      ]
+    },
+    {
+      "track": "天光",
+      "from": "尺幅",
+      "to": "共振",
+      "begin": 50,
+      "end": 55,
+      "forward": [
+        1440,
+        1532
+      ],
+      "reverse": [
+        4228,
+        4320
+      ]
+    },
+    {
+      "track": "声景",
+      "from": "尺幅",
+      "to": "共振",
+      "begin": 56,
+      "end": 61,
+      "forward": [
+        1550,
+        1643
+      ],
+      "reverse": [
+        4117,
+        4210
+      ]
+    },
+    {
+      "track": "镜头",
+      "from": "共振",
+      "to": "留白",
+      "begin": 72,
+      "end": 77,
+      "forward": [
+        1858,
+        1963
+      ],
+      "reverse": [
+        3797,
+        3902
+      ]
+    },
+    {
+      "track": "幕面",
+      "from": "共振",
+      "to": "留白",
+      "begin": 78,
+      "end": 83,
+      "forward": [
+        1985,
+        2101
+      ],
+      "reverse": [
+        3659,
+        3775
+      ]
+    },
+    {
+      "track": "天光",
+      "from": "共振",
+      "to": "留白",
+      "begin": 84,
+      "end": 89,
+      "forward": [
+        2125,
+        2260
+      ],
+      "reverse": [
+        3500,
+        3635
+      ]
+    },
+    {
+      "track": "声景",
+      "from": "共振",
+      "to": "留白",
+      "begin": 90,
+      "end": 95,
+      "forward": [
+        2290,
+        2467
+      ],
+      "reverse": [
+        3293,
+        3470
+      ]
+    }
+  ],
+  "cycle": "p = 50 - 50 cos(2π tick / 5760)",
+  "disclosure": {
+    "standard": "GB 45438—2025",
+    "explicit": "AI 生成 · 教学演示",
+    "implicit": {
+      "AIGC": {
+        "Label": "1",
+        "ContentProducer": "OpenAI",
+        "ProduceID": "M04-b159bcc0debef2019585",
+        "ReservedCode1": "",
+        "ContentPropagator": "OpenAI",
+        "PropagateID": "M04-b159bcc0debef2019585",
+        "ReservedCode2": ""
+      }
+    },
+    "review": "教学文件字段自检，发行主体和传播编号需按实际发布复核"
+  }
+}

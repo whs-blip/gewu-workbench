@@ -1,0 +1,20 @@
+{
+  "knobs": {
+    "viewDistance": 4.2,
+    "eyeHeight": 1.6,
+    "armElevation": 28,
+    "sessionSeconds": 45,
+    "scrollProgress": 35,
+    "slitDaylight": 1.15,
+    "kioskMode": 0,
+    "volume": 48,
+    "cx": -0.56,
+    "cy": 1.23,
+    "cz": -1.22,
+    "radius": 4.91,
+    "azimuth": 18,
+    "elevation": 0,
+    "noise": 7,
+    "burn": 4
+  }
+}

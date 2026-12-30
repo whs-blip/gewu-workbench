@@ -1,0 +1,3218 @@
+{
+  "caseId": "X-01",
+  "revision": "R1",
+  "environment": {
+    "browser": "149.0.7827.0",
+    "renderer": "Chromium headless · SwiftShader",
+    "node": "v24.24.0",
+    "platform": "linux x64",
+    "three": "r182",
+    "blender": "5.0.1",
+    "stepHz": 120
+  },
+  "probes": {
+    "P1": {
+      "maxLag": 0,
+      "baseZeta": 0.68,
+      "zeta": [
+        0.62,
+        0.78,
+        0.78
+      ],
+      "calls": 244,
+      "firstFrames": [
+        {
+          "motifId": "M02",
+          "phase": 0.25,
+          "emberLit": true,
+          "idleSec": 0
+        },
+        {
+          "motifId": "M02",
+          "phase": 0,
+          "emberLit": false,
+          "idleSec": 0
+        },
+        {
+          "motifId": "M02",
+          "phase": 0.86,
+          "emberLit": true,
+          "idleSec": 0
+        },
+        {
+          "motifId": "M02",
+          "phase": 1,
+          "emberLit": true,
+          "idleSec": 0
+        }
+      ],
+      "sample": [
+        [
+          0.005428956012289765,
+          0.002070035271798165,
+          0.004228328690869643
+        ],
+        [
+          1.2733185695114562,
+          0.557755653776381,
+          0.7872232878032033
+        ],
+        [
+          1.2581306519931421,
+          0.9420221351515082,
+          1.0179438979444304
+        ],
+        [
+          0.5599307862811836,
+          1.0192605195759044,
+          1.0071949142933934
+        ],
+        [
+          0.8827189010503833,
+          1.011274743231756,
+          0.9998547601662634
+        ],
+        [
+          1.0345137033971303,
+          1.002011261250492,
+          0.999781168496843
+        ],
+        [
+          0.9995235616008235,
+          0.9996826316362853,
+          0.9999926642384104
+        ],
+        [
+          0.9985488881328299,
+          0.9997231396107228,
+          1.0000060327996843
+        ],
+        [
+          1.0002596567639939,
+          0.9999371914499293,
+          1.000000534998296
+        ],
+        [
+          1.0000216200244432,
+          1.0000034217289537,
+          0.9999998513224305
+        ]
+      ],
+      "wing": 48.2650551046739,
+      "gamma": 46.04336292673828,
+      "nod": 13.799999631057068
+    },
+    "P2": {
+      "lux": [
+        {
+          "lux": 0,
+          "day": false,
+          "noisy": false,
+          "cc": false,
+          "bg": "#171a19",
+          "fg": "#f1dbac",
+          "contrast": 12.909469120991583,
+          "scale": 1
+        },
+        {
+          "lux": 360,
+          "day": false,
+          "noisy": false,
+          "cc": false,
+          "bg": "#171a19",
+          "fg": "#f1dbac",
+          "contrast": 12.909469120991583,
+          "scale": 1
+        },
+        {
+          "lux": 1999,
+          "day": false,
+          "noisy": false,
+          "cc": false,
+          "bg": "#171a19",
+          "fg": "#f1dbac",
+          "contrast": 12.909469120991583,
+          "scale": 1
+        },
+        {
+          "lux": 2000,
+          "day": true,
+          "noisy": false,
+          "cc": false,
+          "bg": "#fbefd1",
+          "fg": "#201e17",
+          "contrast": 14.58450332415573,
+          "scale": 1.9
+        },
+        {
+          "lux": 6500,
+          "day": true,
+          "noisy": false,
+          "cc": false,
+          "bg": "#fbefd1",
+          "fg": "#201e17",
+          "contrast": 14.58450332415573,
+          "scale": 1.9
+        }
+      ],
+      "dayContrast": 14.58450332415573,
+      "at75": 1,
+      "ledHz": 4000,
+      "states": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        0
+      ]
+    },
+    "P3": {
+      "idleSec": 60,
+      "resetTick": 7200,
+      "sha": "f5f7f471fcd44f24354747926a93e627c96503ae6e04a7b5215786ed3d505793",
+      "phases": [
+        -1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        -1
+      ]
+    },
+    "P4": {
+      "eye": 1.65,
+      "dist": 4.6,
+      "angle": 53.13010235415598,
+      "up": 18.285351827319506,
+      "ratio": 0.8492753623188406,
+      "woodRatio": 0.8484848484848485,
+      "gamma": 46.04336292673828,
+      "wing": 48.2650551046739,
+      "entryDistance": 8.73,
+      "approach": 0.441955880150949
+    },
+    "P5": {
+      "checks": 44,
+      "Hz": 120,
+      "ticks": 1500,
+      "events": 3
+    },
+    "P5live": {
+      "layouts": 20,
+      "spills": 0,
+      "resumeError": 0,
+      "oldAudio": 0,
+      "sandMs": 30001.100000000093,
+      "entryMs": 304.5,
+      "submittedMs": 2900.3000000002794,
+      "hFOV": 58
+    },
+    "P6": {
+      "cycles": 30,
+      "welcomeMs": 349.10000000009313,
+      "submissionMs": 2852.100000000093,
+      "readbackMs": 8575.900000000373,
+      "offlineResets": 10,
+      "lateRequests": 0,
+      "retained": 0,
+      "external": 0
+    }
+  },
+  "metrics": [
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P1_LAG",
+      "value": 0,
+      "unit": "tick",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/maxLag"
+      },
+      "formulaOrSource": "取发布步与三处接收步之差的最大值",
+      "precision": 0,
+      "samplingWindow": "两次旋钮调整、收火、点火和 240 步推进",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P1_BASE",
+      "value": 0.68,
+      "unit": "1",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/baseZeta"
+      },
+      "formulaOrSource": "统一调和基准",
+      "precision": 2,
+      "samplingWindow": "两次旋钮调整、收火、点火和 240 步推进",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P1_Z1",
+      "value": 0.62,
+      "unit": "1",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/zeta/0"
+      },
+      "formulaOrSource": "基准减 0.06",
+      "precision": 2,
+      "samplingWindow": "两次旋钮调整、收火、点火和 240 步推进",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P1_Z2",
+      "value": 0.78,
+      "unit": "1",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/zeta/1"
+      },
+      "formulaOrSource": "基准加 0.10",
+      "precision": 2,
+      "samplingWindow": "两次旋钮调整、收火、点火和 240 步推进",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P1_Z3",
+      "value": 0.78,
+      "unit": "1",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/zeta/2"
+      },
+      "formulaOrSource": "基准加 0.10",
+      "precision": 2,
+      "samplingWindow": "两次旋钮调整、收火、点火和 240 步推进",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P1_WING",
+      "value": 48.2650551046739,
+      "unit": "°",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/wing"
+      },
+      "formulaOrSource": "两极位对应的摇杆夹角之差，余弦定理求解",
+      "precision": 2,
+      "samplingWindow": "14、42、36、45 mm 连杆",
+      "tolerance": 0.02,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P1_GAMMA",
+      "value": 46.04336292673828,
+      "unit": "°",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/gamma"
+      },
+      "formulaOrSource": "传动角取两杆与最短对边的余弦反函数",
+      "precision": 2,
+      "samplingWindow": "曲柄与机架同向",
+      "tolerance": 0.02,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P2_CONTRAST",
+      "value": 14.58450332415573,
+      "unit": "比",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P2/dayContrast"
+      },
+      "formulaOrSource": "按 sRGB 线性化和相对亮度加 0.05 的比值，校对页面计算色",
+      "precision": 3,
+      "samplingWindow": "2000 与 6500 lx 设定",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P2_CAPTIONS",
+      "value": 1,
+      "unit": "开关",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P2/at75"
+      },
+      "formulaOrSource": "嘈杂或主动字幕开关满足其一",
+      "precision": 0,
+      "samplingWindow": "75 dB(A) 输入",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P3_HOME",
+      "value": 60,
+      "unit": "s",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P3/idleSec"
+      },
+      "formulaOrSource": "从最后输入到所有输出重设的步数 / 120",
+      "precision": 2,
+      "samplingWindow": "7200 步",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P3_WALL",
+      "value": 30001.100000000093,
+      "unit": "ms",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P5live/sandMs"
+      },
+      "formulaOrSource": "performance.now 读取开始与截止回调间隔，独立于回放倍速",
+      "precision": 2,
+      "samplingWindow": "1.0 倍墙钟，观测内容为空",
+      "tolerance": 1000,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P4_HEIGHT",
+      "value": 1.65,
+      "unit": "m",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P4/eye"
+      },
+      "formulaOrSource": "第一人称相机矩阵中的眼高设置，和浏览器位置复核",
+      "precision": 2,
+      "samplingWindow": "长卷前",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P4_DISTANCE",
+      "value": 4.6,
+      "unit": "m",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P4/dist"
+      },
+      "formulaOrSource": "观展点与幕面的 Z 坐标之差",
+      "precision": 2,
+      "samplingWindow": "长卷前",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P4_ANGLE",
+      "value": 53.13010235415598,
+      "unit": "°",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P4/angle"
+      },
+      "formulaOrSource": "两倍反正切，半幕宽除以视距",
+      "precision": 2,
+      "samplingWindow": "长卷前",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P4_UP",
+      "value": 18.285351827319506,
+      "unit": "°",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P4/up"
+      },
+      "formulaOrSource": "幕顶与眼高之差除以视距，再取反正切",
+      "precision": 2,
+      "samplingWindow": "长卷前",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P4_FOV",
+      "value": 58,
+      "unit": "°",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P5live/hFOV"
+      },
+      "formulaOrSource": "由浏览器读回的相机垂直视场和宽高比换算",
+      "precision": 2,
+      "samplingWindow": "长卷前，默认倍率",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P4_SPILL",
+      "value": 0,
+      "unit": "项",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P5live/spills"
+      },
+      "formulaOrSource": "DOM 控件相对窗口或折页边界的溢出项数",
+      "precision": 0,
+      "samplingWindow": "20 个状态，折页允许纵向滚动",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P5_SEEK",
+      "value": 0,
+      "unit": "tick",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P5live/resumeError"
+      },
+      "formulaOrSource": "比较浏览器完整状态，计步差绝对值",
+      "precision": 0,
+      "samplingWindow": "491 → 89 → 491",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P5_AUDIO",
+      "value": 0,
+      "unit": "次",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P5live/oldAudio"
+      },
+      "formulaOrSource": "静默定位前后一次性音源计数增量",
+      "precision": 0,
+      "samplingWindow": "两次定位",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P6_ENTRY",
+      "value": 349.10000000009313,
+      "unit": "ms",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P6/welcomeMs"
+      },
+      "formulaOrSource": "入口首图解码、按钮可用并经过两次浏览器动画帧回调",
+      "precision": 2,
+      "samplingWindow": "独立冷浏览器，960 × 540，软件后端",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P6_SUBMIT",
+      "value": 2852.100000000093,
+      "unit": "ms",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P6/submissionMs"
+      },
+      "formulaOrSource": "首次调用三维渲染返回时间，非完成栅格化",
+      "precision": 2,
+      "samplingWindow": "独立冷浏览器，960 × 540，软件后端",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P6_PIXELS",
+      "value": 8575.900000000373,
+      "unit": "ms",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P6/readbackMs"
+      },
+      "formulaOrSource": "阻塞至 WebGL 完成并回读中心像素",
+      "precision": 2,
+      "samplingWindow": "独立冷浏览器，960 × 540，软件后端",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P6_RETAIN",
+      "value": 0,
+      "unit": "个",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P6/retained"
+      },
+      "formulaOrSource": "逐轮比对跟踪表及渲染器，取几何与纹理残留和的最大值",
+      "precision": 0,
+      "samplingWindow": "三条渲染路径各 10 轮",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P6_NET",
+      "value": 0,
+      "unit": "次",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P6/external"
+      },
+      "formulaOrSource": "统计页面发起的非本机 HTTP(S) 请求",
+      "precision": 0,
+      "samplingWindow": "漫游、折页、拖回与重挂",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "X-01",
+      "revision": "R1",
+      "metricId": "X01_P6_GONE",
+      "value": 0,
+      "unit": "次",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P6/lateRequests"
+      },
+      "formulaOrSource": "Playwright 把浏览器设为离线后计数全部 HTTP(S) 请求",
+      "precision": 0,
+      "samplingWindow": "断网点灯、开声、归位与留影",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/X-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    }
+  ],
+  "shots": [
+    {
+      "mode": "game",
+      "stage": "lab",
+      "tick": 244,
+      "phase": 0.85,
+      "fingerprint": "fd6d12e2c44ea99301123a816423bc4b4be9435f02f464b3ae6f3c205f4134c9",
+      "params": {
+        "caseId": "X-01",
+        "tick": 244,
+        "options": {
+          "stage": "lab",
+          "mode": "game",
+          "cx": 0,
+          "cy": -0.2,
+          "cz": 2.8,
+          "radius": 5.24,
+          "edge": 0.085,
+          "glow": 1.65,
+          "grain": 0.046,
+          "freq": 6.1,
+          "still": false,
+          "flash": 1
+        },
+        "pose": {
+          "eye": [
+            4.515111307713655,
+            12.19548642916961,
+            26.46650900556035
+          ],
+          "fov": 34,
+          "angle": 0,
+          "tilt": -0.018,
+          "phase": 0.85,
+          "wing": 41.02529620312034,
+          "nod": 11.729999818196331
+        },
+        "phase": 0.85,
+        "emberLit": true,
+        "lux": 360,
+        "db": 40,
+        "offline": false
+      },
+      "path": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "pose": {
+        "eye": [
+          4.515111307713655,
+          12.19548642916961,
+          26.46650900556035
+        ],
+        "fov": 34,
+        "angle": 0,
+        "tilt": -0.018,
+        "phase": 0.85,
+        "wing": 41.02529620312034,
+        "nod": 11.729999818196331
+      },
+      "counts": {
+        "calls": 187,
+        "triangles": 325834,
+        "geo": 177,
+        "tex": 37
+      },
+      "matrix": [
+        0.9849001546502806,
+        0,
+        -0.17312332416475057,
+        0,
+        -0.07043473283391916,
+        0.9134962441529757,
+        -0.40070383118834974,
+        0,
+        0.15814750639977776,
+        0.4068471603912298,
+        0.8997025921387163,
+        0,
+        4.515111307713655,
+        12.19548642916961,
+        26.46650900556035,
+        1
+      ],
+      "projection": [
+        1.8398545978973293,
+        0,
+        0,
+        0,
+        0,
+        3.2708526184841404,
+        0,
+        0,
+        0,
+        0,
+        -1.0004082465809347,
+        -1,
+        0,
+        0,
+        -0.0400081649316187,
+        0
+      ],
+      "size": 7010983,
+      "file": "evidence/game.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "4b0946b1b412acfa85f8eeff6d722763a582fa3334979df11355a802b2c45d21"
+    },
+    {
+      "mode": "dissolve",
+      "stage": "lab",
+      "tick": 244,
+      "phase": 0.85,
+      "fingerprint": "e92518044dc0ee77020acf818b94817ce8386bdf53e5f3a47ca235b9f810acc8",
+      "params": {
+        "caseId": "X-01",
+        "tick": 244,
+        "options": {
+          "stage": "lab",
+          "mode": "dissolve",
+          "cx": 0,
+          "cy": -0.2,
+          "cz": 2.8,
+          "radius": 5.24,
+          "edge": 0.085,
+          "glow": 1.65,
+          "grain": 0.046,
+          "freq": 6.1,
+          "still": false,
+          "flash": 1
+        },
+        "pose": {
+          "eye": [
+            4.515111307713655,
+            12.19548642916961,
+            26.46650900556035
+          ],
+          "fov": 34,
+          "angle": 0,
+          "tilt": -0.018,
+          "phase": 0.85,
+          "wing": 41.02529620312034,
+          "nod": 11.729999818196331
+        },
+        "phase": 0.85,
+        "emberLit": true,
+        "lux": 360,
+        "db": 40,
+        "offline": false
+      },
+      "path": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "pose": {
+        "eye": [
+          4.515111307713655,
+          12.19548642916961,
+          26.46650900556035
+        ],
+        "fov": 34,
+        "angle": 0,
+        "tilt": -0.018,
+        "phase": 0.85,
+        "wing": 41.02529620312034,
+        "nod": 11.729999818196331
+      },
+      "counts": {
+        "calls": 165,
+        "triangles": 320998,
+        "geo": 177,
+        "tex": 37
+      },
+      "matrix": [
+        0.9849001546502806,
+        0,
+        -0.17312332416475057,
+        0,
+        -0.07043473283391916,
+        0.9134962441529757,
+        -0.40070383118834974,
+        0,
+        0.15814750639977776,
+        0.4068471603912298,
+        0.8997025921387163,
+        0,
+        4.515111307713655,
+        12.19548642916961,
+        26.46650900556035,
+        1
+      ],
+      "projection": [
+        1.8398545978973293,
+        0,
+        0,
+        0,
+        0,
+        3.2708526184841404,
+        0,
+        0,
+        0,
+        0,
+        -1.0004082465809347,
+        -1,
+        0,
+        0,
+        -0.0400081649316187,
+        0
+      ],
+      "size": 6790938,
+      "file": "evidence/dissolve.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "e125502be1fdec508420e7b4740d4bcb00065c6bc694af0cbb297e967b7d56fe"
+    },
+    {
+      "mode": "xray",
+      "stage": "lab",
+      "tick": 244,
+      "phase": 0.85,
+      "fingerprint": "c82d734acc987c0b76279d69c282f707bd4dff30578d3b1e58acb402d0273a54",
+      "params": {
+        "caseId": "X-01",
+        "tick": 244,
+        "options": {
+          "stage": "lab",
+          "mode": "xray",
+          "cx": 0,
+          "cy": -0.2,
+          "cz": 2.8,
+          "radius": 5.24,
+          "edge": 0.085,
+          "glow": 1.65,
+          "grain": 0.046,
+          "freq": 6.1,
+          "still": false,
+          "flash": 1
+        },
+        "pose": {
+          "eye": [
+            4.515111307713655,
+            12.19548642916961,
+            26.46650900556035
+          ],
+          "fov": 34,
+          "angle": 0,
+          "tilt": -0.018,
+          "phase": 0.85,
+          "wing": 41.02529620312034,
+          "nod": 11.729999818196331
+        },
+        "phase": 0.85,
+        "emberLit": true,
+        "lux": 360,
+        "db": 40,
+        "offline": false
+      },
+      "path": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "pose": {
+        "eye": [
+          4.515111307713655,
+          12.19548642916961,
+          26.46650900556035
+        ],
+        "fov": 34,
+        "angle": 0,
+        "tilt": -0.018,
+        "phase": 0.85,
+        "wing": 41.02529620312034,
+        "nod": 11.729999818196331
+      },
+      "counts": {
+        "calls": 194,
+        "triangles": 325834,
+        "geo": 184,
+        "tex": 37
+      },
+      "matrix": [
+        0.9849001546502806,
+        0,
+        -0.17312332416475057,
+        0,
+        -0.07043473283391916,
+        0.9134962441529757,
+        -0.40070383118834974,
+        0,
+        0.15814750639977776,
+        0.4068471603912298,
+        0.8997025921387163,
+        0,
+        4.515111307713655,
+        12.19548642916961,
+        26.46650900556035,
+        1
+      ],
+      "projection": [
+        1.8398545978973293,
+        0,
+        0,
+        0,
+        0,
+        3.2708526184841404,
+        0,
+        0,
+        0,
+        0,
+        -1.0004082465809347,
+        -1,
+        0,
+        0,
+        -0.0400081649316187,
+        0
+      ],
+      "size": 5925426,
+      "file": "evidence/xray.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "519ab973241efeed5118f8a1920599787ddcd4fa4016e0c7f27877d759ada8cc"
+    },
+    {
+      "mode": "world",
+      "stage": "world",
+      "tick": 244,
+      "phase": 0,
+      "fingerprint": "7b48fa7bd507d6d83de082e54e65215768ef4a05253b2f3f2b1e9f1280fb6067",
+      "params": {
+        "caseId": "X-01",
+        "tick": 244,
+        "options": {
+          "stage": "world",
+          "mode": "game",
+          "cx": 0,
+          "cy": -0.2,
+          "cz": 2.8,
+          "radius": 5.24,
+          "edge": 0.085,
+          "glow": 1.65,
+          "grain": 0.046,
+          "freq": 6.1,
+          "still": false,
+          "flash": 1
+        },
+        "pose": {
+          "eye": [
+            0,
+            1.65,
+            5.68
+          ],
+          "fov": 49.75329271362878,
+          "angle": 0,
+          "tilt": -0.018,
+          "phase": 0,
+          "wing": 0,
+          "nod": 0
+        },
+        "phase": 0,
+        "emberLit": false,
+        "lux": 360,
+        "db": 40,
+        "offline": false
+      },
+      "path": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "pose": {
+        "eye": [
+          0,
+          1.65,
+          5.68
+        ],
+        "fov": 49.75329271362878,
+        "angle": 0,
+        "tilt": -0.018,
+        "phase": 0,
+        "wing": 0,
+        "nod": 0
+      },
+      "counts": {
+        "calls": 146,
+        "triangles": 325494,
+        "geo": 142,
+        "tex": 36
+      },
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0.9998380043739528,
+        -0.01799902801574628,
+        0,
+        0,
+        0.01799902801574628,
+        0.9998380043739528,
+        0,
+        0,
+        1.65,
+        5.68,
+        1
+      ],
+      "projection": [
+        1.2130970040929328,
+        0,
+        0,
+        0,
+        0,
+        2.1566168961652137,
+        0,
+        0,
+        -0.16999999999999998,
+        0,
+        -1.0002857551078725,
+        -1,
+        0,
+        0,
+        -0.028004000571510215,
+        0
+      ],
+      "size": 12124026,
+      "file": "evidence/world.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "f0a8468df6bd06018e5d17eb6e12ab15c245af27d467d861149bd5268a2cabee"
+    }
+  ],
+  "browser": {
+    "browser": "149.0.7827.0",
+    "args": [
+      "--disable-dev-shm-usage",
+      "--autoplay-policy=no-user-gesture-required",
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader",
+      "--enable-unsafe-webgpu",
+      "--enable-features=Vulkan",
+      "--use-vulkan=swiftshader"
+    ],
+    "cold": {
+      "perf": {
+        "entryMs": 304.5,
+        "submittedMs": 2900.3000000002794,
+        "visibleMs": 2907.899999999907
+      },
+      "obs": {
+        "caseId": "X-01",
+        "clock": "performance.now",
+        "rate": 1,
+        "elapsedMs": 0,
+        "endedMs": null,
+        "phases": [
+          {
+            "fromSec": 0,
+            "toSec": 5,
+            "observation": "",
+            "actions": []
+          },
+          {
+            "fromSec": 5,
+            "toSec": 15,
+            "observation": "",
+            "actions": []
+          },
+          {
+            "fromSec": 15,
+            "toSec": 30,
+            "observation": "",
+            "actions": []
+          }
+        ]
+      },
+      "s": {
+        "tick": 0,
+        "p": 0,
+        "drive": 0,
+        "fire": false,
+        "idle": 0,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "receive": [
+          0,
+          0,
+          0
+        ],
+        "a": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "root": [
+          0,
+          0
+        ],
+        "seq": 0,
+        "since": -1,
+        "sound": -1,
+        "notes": 0,
+        "x": 0,
+        "z": 5.68,
+        "yaw": 0,
+        "pitch": -0.018,
+        "site": 0,
+        "door": 0,
+        "open": false,
+        "move": [
+          0,
+          0
+        ],
+        "trip": null,
+        "quiet": false,
+        "camZoom": 1,
+        "local": 0,
+        "near": false,
+        "m": 0,
+        "guard": 0,
+        "bursts": [],
+        "lux": 360,
+        "db": 40,
+        "offline": true
+      },
+      "d": {
+        "leaf": 0,
+        "clean": false,
+        "playing": false,
+        "cc": false,
+        "notes": 0,
+        "soundsMade": 0,
+        "gates": [
+          false,
+          false,
+          false,
+          true,
+          false
+        ]
+      }
+    },
+    "layout": [
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 844,
+        "h": 390,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 1280,
+        "h": 768,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 320,
+        "h": 660,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 1024,
+        "h": 680,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 0,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 1,
+        "w": 390,
+        "h": 844,
+        "scroll": 5,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 2,
+        "w": 390,
+        "h": 844,
+        "scroll": 111,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 0,
+        "w": 844,
+        "h": 390,
+        "scroll": 157,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 1,
+        "w": 844,
+        "h": 390,
+        "scroll": 143,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 2,
+        "w": 844,
+        "h": 390,
+        "scroll": 238,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 0,
+        "w": 1280,
+        "h": 768,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 1,
+        "w": 1280,
+        "h": 768,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 2,
+        "w": 1280,
+        "h": 768,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 844,
+        "h": 390,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 844,
+        "h": 390,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 1280,
+        "h": 768,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 320,
+        "h": 660,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 1024,
+        "h": 680,
+        "scroll": 0,
+        "fail": []
+      }
+    ],
+    "routes": [
+      {
+        "actual": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "bounds": [
+          132.00029754638672,
+          112,
+          58.000205993652344
+        ],
+        "hits": 164733,
+        "stage": "world",
+        "mode": "game",
+        "render": {
+          "calls": 146,
+          "triangles": 325494,
+          "geo": 142,
+          "tex": 36
+        },
+        "levels": 194,
+        "query": "stage=world&offline=1"
+      },
+      {
+        "actual": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "bounds": [
+          132.00029754638672,
+          112,
+          58.000205993652344
+        ],
+        "hits": 164733,
+        "stage": "lab",
+        "mode": "game",
+        "render": {
+          "calls": 183,
+          "triangles": 325640,
+          "geo": 174,
+          "tex": 36
+        },
+        "levels": 191,
+        "query": "stage=lab&phase=.7"
+      },
+      {
+        "actual": "WebGPU · TSL",
+        "asset": "Draco GLB",
+        "bounds": [
+          132.00029754638672,
+          112,
+          58.000205993652344
+        ],
+        "hits": 164733,
+        "stage": "lab",
+        "mode": "dissolve",
+        "render": {
+          "calls": 193,
+          "triangles": 573327,
+          "geo": 161,
+          "tex": 41
+        },
+        "levels": 204,
+        "query": "stage=lab&path=gpu&mode=dissolve"
+      },
+      {
+        "actual": "WebGL2 · TSL",
+        "asset": "Draco GLB",
+        "bounds": [
+          132.00029754638672,
+          112,
+          58.000205993652344
+        ],
+        "hits": 164733,
+        "stage": "world",
+        "mode": "dissolve",
+        "render": {
+          "calls": 184,
+          "triangles": 578599,
+          "geo": 153,
+          "tex": 41
+        },
+        "levels": 213,
+        "query": "stage=world&path=tsl&mode=dissolve"
+      },
+      {
+        "actual": "WebGL2 · GLSL",
+        "asset": "procedural",
+        "bounds": [
+          132,
+          112.00000003576278,
+          58
+        ],
+        "hits": 162215,
+        "stage": "world",
+        "mode": "game",
+        "render": {
+          "calls": 146,
+          "triangles": 325494,
+          "geo": 142,
+          "tex": 36
+        },
+        "levels": 196,
+        "query": "stage=world&asset=procedural"
+      }
+    ],
+    "hash": "f5f7f471fcd44f24354747926a93e627c96503ae6e04a7b5215786ed3d505793",
+    "edited": "b3eae8e7729cd81e3c3ac123175663e5366d957c96c6622899e9d388f47a8711",
+    "clocks": {
+      "samples": [
+        3.7999999998137355,
+        5100.100000000093,
+        15099.200000000186,
+        30000
+      ],
+      "caseId": "X-01",
+      "clock": "performance.now",
+      "rate": 1,
+      "elapsedMs": 30000,
+      "endedMs": 30001.100000000093,
+      "phases": [
+        {
+          "fromSec": 0,
+          "toSec": 5,
+          "observation": "",
+          "actions": []
+        },
+        {
+          "fromSec": 5,
+          "toSec": 15,
+          "observation": "",
+          "actions": []
+        },
+        {
+          "fromSec": 15,
+          "toSec": 30,
+          "observation": "",
+          "actions": []
+        }
+      ]
+    },
+    "atScreen": {
+      "h": 58,
+      "eye": 1.65,
+      "z": 1.55,
+      "site": 2
+    },
+    "lit": {
+      "tick": 0,
+      "p": 1,
+      "drive": 0,
+      "fire": true,
+      "idle": 0,
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "receive": [
+        0,
+        0,
+        0
+      ],
+      "a": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "root": [
+        0,
+        0
+      ],
+      "seq": 1,
+      "since": 0,
+      "sound": 0,
+      "notes": 1,
+      "x": -2.22,
+      "z": 0.66,
+      "yaw": 0,
+      "pitch": -0.339,
+      "site": 1,
+      "door": 1,
+      "open": true,
+      "move": [
+        0,
+        0
+      ],
+      "trip": null,
+      "quiet": false,
+      "camZoom": 1,
+      "local": 0,
+      "near": false,
+      "m": 0,
+      "guard": 0,
+      "bursts": [],
+      "lux": 360,
+      "db": 40,
+      "offline": false
+    },
+    "near": {
+      "tick": 198,
+      "p": 1,
+      "drive": 0.9999952709944049,
+      "fire": true,
+      "idle": 198,
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "receive": [
+        198,
+        198,
+        198
+      ],
+      "a": [
+        [
+          1.000236052454313,
+          -0.0011297320124352937
+        ],
+        [
+          0.9999611577298783,
+          0.0004948240916400389
+        ],
+        [
+          1.0000001608042992,
+          -0.000006692557037129096
+        ]
+      ],
+      "root": [
+        0.9999952709944049,
+        0.00004448834330908527
+      ],
+      "seq": 1,
+      "since": 0,
+      "sound": 1,
+      "notes": 2,
+      "x": 2.106,
+      "z": -0.213,
+      "yaw": 0.26,
+      "pitch": -0.386,
+      "site": 3,
+      "door": 1,
+      "open": true,
+      "move": [
+        0,
+        0
+      ],
+      "trip": null,
+      "quiet": false,
+      "camZoom": 1,
+      "local": 90,
+      "near": true,
+      "m": 1,
+      "guard": 0,
+      "bursts": [],
+      "lux": 360,
+      "db": 40,
+      "offline": false
+    },
+    "quiet": true,
+    "leaf": 2,
+    "clean": [
+      true,
+      true
+    ],
+    "time": {
+      "before": {
+        "tick": 491,
+        "p": 0.48,
+        "drive": 0.4799997648048826,
+        "fire": true,
+        "idle": 124,
+        "target": [
+          0.48,
+          0.48,
+          1
+        ],
+        "receive": [
+          491,
+          491,
+          491
+        ],
+        "a": [
+          [
+            0.5095700779999155,
+            -0.2028141278592154
+          ],
+          [
+            0.4799959819743645,
+            -0.000007693943501666705
+          ],
+          [
+            0.9999095339495787,
+            0.0008853898621864949
+          ]
+        ],
+        "root": [
+          0.4799997648048826,
+          -8.716027171122298e-7
+        ],
+        "seq": 3,
+        "since": 367,
+        "sound": 367,
+        "notes": 3,
+        "x": 0,
+        "z": 5.68,
+        "yaw": 0,
+        "pitch": -0.018,
+        "site": 0,
+        "door": 0,
+        "open": false,
+        "move": [
+          0,
+          0
+        ],
+        "trip": null,
+        "quiet": false,
+        "camZoom": 1,
+        "local": 164,
+        "near": false,
+        "m": 1,
+        "guard": 0,
+        "bursts": [],
+        "lux": 360,
+        "db": 40,
+        "offline": false
+      },
+      "after": {
+        "tick": 491,
+        "p": 0.48,
+        "drive": 0.4799997648048826,
+        "fire": true,
+        "idle": 124,
+        "target": [
+          0.48,
+          0.48,
+          1
+        ],
+        "receive": [
+          491,
+          491,
+          491
+        ],
+        "a": [
+          [
+            0.5095700779999155,
+            -0.2028141278592154
+          ],
+          [
+            0.4799959819743645,
+            -0.000007693943501666705
+          ],
+          [
+            0.9999095339495787,
+            0.0008853898621864949
+          ]
+        ],
+        "root": [
+          0.4799997648048826,
+          -8.716027171122298e-7
+        ],
+        "seq": 3,
+        "since": 367,
+        "sound": 367,
+        "notes": 3,
+        "x": 0,
+        "z": 5.68,
+        "yaw": 0,
+        "pitch": -0.018,
+        "site": 0,
+        "door": 0,
+        "open": false,
+        "move": [
+          0,
+          0
+        ],
+        "trip": null,
+        "quiet": false,
+        "camZoom": 1,
+        "local": 164,
+        "near": false,
+        "m": 1,
+        "guard": 0,
+        "bursts": [],
+        "lux": 360,
+        "db": 40,
+        "offline": false
+      },
+      "events": 3,
+      "delta": 0,
+      "pre": {
+        "tick": 610,
+        "p": 0.48,
+        "drive": 0.48,
+        "fire": true,
+        "idle": 7199,
+        "target": [
+          0.48,
+          0.48,
+          1
+        ],
+        "receive": [
+          610,
+          610,
+          610
+        ],
+        "a": [
+          [
+            0.4799873331202016,
+            0.00013169515761800706
+          ],
+          [
+            0.48000001343376164,
+            -1.3906420282173395e-7
+          ],
+          [
+            0.9999999906615461,
+            1.6084844384074093e-7
+          ]
+        ],
+        "root": [
+          0.48,
+          0
+        ],
+        "seq": 3,
+        "since": 367,
+        "sound": 367,
+        "notes": 3,
+        "x": 0,
+        "z": 5.68,
+        "yaw": 0,
+        "pitch": -0.018,
+        "site": 0,
+        "door": 0,
+        "open": false,
+        "move": [
+          0,
+          0
+        ],
+        "trip": null,
+        "quiet": false,
+        "camZoom": 1,
+        "local": 45,
+        "near": false,
+        "m": 1,
+        "guard": 0,
+        "bursts": [],
+        "lux": 6500,
+        "db": 75,
+        "offline": true
+      },
+      "post": {
+        "tick": 611,
+        "p": 0,
+        "drive": 0,
+        "fire": false,
+        "idle": 0,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "receive": [
+          611,
+          611,
+          611
+        ],
+        "a": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "root": [
+          0,
+          0
+        ],
+        "seq": 0,
+        "since": -1,
+        "sound": -1,
+        "notes": 3,
+        "x": 0,
+        "z": 5.68,
+        "yaw": 0,
+        "pitch": -0.018,
+        "site": 0,
+        "door": 0,
+        "open": false,
+        "move": [
+          0,
+          0
+        ],
+        "trip": null,
+        "quiet": false,
+        "camZoom": 1,
+        "local": 0,
+        "near": false,
+        "m": 0,
+        "guard": 0,
+        "bursts": [],
+        "lux": 360,
+        "db": 40,
+        "offline": false
+      },
+      "stage": "world",
+      "colors": [
+        "rgb(32, 30, 23)",
+        "rgb(251, 239, 209)"
+      ],
+      "caps": true
+    },
+    "external": [],
+    "errors": [],
+    "warnings": []
+  },
+  "lifecycle": {
+    "gl": {
+      "rows": [
+        {
+          "i": 1,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 146,
+            "triangles": 325494,
+            "geo": 142,
+            "tex": 36,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 2,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 184,
+            "triangles": 325058,
+            "geo": 178,
+            "tex": 34,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 3,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 146,
+            "triangles": 325494,
+            "geo": 142,
+            "tex": 36,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 4,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 177,
+            "triangles": 325058,
+            "geo": 171,
+            "tex": 36,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 5,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 161,
+            "triangles": 325494,
+            "geo": 157,
+            "tex": 34,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 6,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 155,
+            "triangles": 320222,
+            "geo": 150,
+            "tex": 36,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 7,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 146,
+            "triangles": 325494,
+            "geo": 142,
+            "tex": 36,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 8,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 184,
+            "triangles": 325058,
+            "geo": 178,
+            "tex": 34,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 9,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 146,
+            "triangles": 325494,
+            "geo": 142,
+            "tex": 36,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 10,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 177,
+            "triangles": 325058,
+            "geo": 171,
+            "tex": 36,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        }
+      ],
+      "external": [],
+      "errors": []
+    },
+    "gpu": {
+      "rows": [
+        {
+          "i": 1,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 205,
+            "triangles": 578851,
+            "geo": 153,
+            "tex": 41,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 2,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 243,
+            "triangles": 578415,
+            "geo": 189,
+            "tex": 39,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 3,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 205,
+            "triangles": 578851,
+            "geo": 153,
+            "tex": 41,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 4,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 236,
+            "triangles": 578415,
+            "geo": 182,
+            "tex": 41,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 5,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 220,
+            "triangles": 578851,
+            "geo": 168,
+            "tex": 39,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 6,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 214,
+            "triangles": 573579,
+            "geo": 161,
+            "tex": 41,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 7,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 205,
+            "triangles": 578851,
+            "geo": 153,
+            "tex": 41,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 8,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 243,
+            "triangles": 578415,
+            "geo": 189,
+            "tex": 39,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 9,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 205,
+            "triangles": 578851,
+            "geo": 153,
+            "tex": 41,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 10,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 236,
+            "triangles": 578415,
+            "geo": 182,
+            "tex": 41,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        }
+      ],
+      "external": [],
+      "errors": []
+    },
+    "tsl": {
+      "rows": [
+        {
+          "i": 1,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 205,
+            "triangles": 578851,
+            "geo": 153,
+            "tex": 41,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 2,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 243,
+            "triangles": 578415,
+            "geo": 189,
+            "tex": 39,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 3,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 205,
+            "triangles": 578851,
+            "geo": 153,
+            "tex": 41,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 4,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 236,
+            "triangles": 578415,
+            "geo": 182,
+            "tex": 41,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 5,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 220,
+            "triangles": 578851,
+            "geo": 168,
+            "tex": 39,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 6,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 214,
+            "triangles": 573579,
+            "geo": 161,
+            "tex": 41,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 7,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 205,
+            "triangles": 578851,
+            "geo": 153,
+            "tex": 41,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 8,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 243,
+            "triangles": 578415,
+            "geo": 189,
+            "tex": 39,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 9,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 205,
+            "triangles": 578851,
+            "geo": 153,
+            "tex": 41,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 10,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 236,
+            "triangles": 578415,
+            "geo": 182,
+            "tex": 41,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        }
+      ],
+      "external": [],
+      "errors": []
+    }
+  },
+  "island": {
+    "timings": {
+      "entryMs": 349.10000000009313,
+      "submittedMs": 2852.100000000093,
+      "visibleMs": 2859.5,
+      "flushMs": 8575.900000000373,
+      "pixel": [
+        76,
+        57,
+        26,
+        255
+      ]
+    },
+    "proof": {
+      "net": false,
+      "modes": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        0
+      ],
+      "counts": [
+        {
+          "calls": 68,
+          "triangles": 70798,
+          "geo": 143,
+          "tex": 37
+        },
+        {
+          "calls": 68,
+          "triangles": 70798,
+          "geo": 143,
+          "tex": 37
+        },
+        {
+          "calls": 68,
+          "triangles": 70798,
+          "geo": 143,
+          "tex": 37
+        },
+        {
+          "calls": 66,
+          "triangles": 70732,
+          "geo": 143,
+          "tex": 37
+        }
+      ],
+      "notes": 4,
+      "reset": [
+        {
+          "tick": 9210,
+          "p": 0,
+          "site": 0,
+          "idle": 0,
+          "fire": false
+        },
+        {
+          "tick": 16410,
+          "p": 0,
+          "site": 0,
+          "idle": 0,
+          "fire": false
+        },
+        {
+          "tick": 23610,
+          "p": 0,
+          "site": 0,
+          "idle": 0,
+          "fire": false
+        },
+        {
+          "tick": 30810,
+          "p": 0,
+          "site": 0,
+          "idle": 0,
+          "fire": false
+        },
+        {
+          "tick": 38010,
+          "p": 0,
+          "site": 0,
+          "idle": 0,
+          "fire": false
+        },
+        {
+          "tick": 45210,
+          "p": 0,
+          "site": 0,
+          "idle": 0,
+          "fire": false
+        },
+        {
+          "tick": 52410,
+          "p": 0,
+          "site": 0,
+          "idle": 0,
+          "fire": false
+        },
+        {
+          "tick": 59610,
+          "p": 0,
+          "site": 0,
+          "idle": 0,
+          "fire": false
+        },
+        {
+          "tick": 66810,
+          "p": 0,
+          "site": 0,
+          "idle": 0,
+          "fire": false
+        },
+        {
+          "tick": 74010,
+          "p": 0,
+          "site": 0,
+          "idle": 0,
+          "fire": false
+        }
+      ]
+    },
+    "meta": {
+      "mode": "game",
+      "stage": "world",
+      "tick": 74553,
+      "phase": 0,
+      "fingerprint": "d7dab5e793aa409c41f6f8bd475a71f28473d4a21820b7ea260d6df5eb2bfcb5",
+      "params": {
+        "caseId": "X-01",
+        "tick": 74553,
+        "options": {
+          "stage": "world",
+          "mode": "game",
+          "cx": 0,
+          "cy": -0.2,
+          "cz": 2.8,
+          "radius": 5.24,
+          "edge": 0.085,
+          "glow": 1.65,
+          "grain": 0.046,
+          "freq": 6.1,
+          "still": false,
+          "flash": 1
+        },
+        "pose": {
+          "eye": [
+            2.106,
+            1.65,
+            -0.213
+          ],
+          "fov": 42.27255895009058,
+          "angle": 0.26,
+          "tilt": -0.386,
+          "phase": 0,
+          "wing": 0,
+          "nod": 0
+        },
+        "phase": 0,
+        "emberLit": false,
+        "lux": 360,
+        "db": 40,
+        "offline": false
+      },
+      "path": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "pose": {
+        "eye": [
+          2.106,
+          1.65,
+          -0.213
+        ],
+        "fov": 42.27255895009058,
+        "angle": 0.26,
+        "tilt": -0.386,
+        "phase": 0,
+        "wing": 0,
+        "nod": 0
+      },
+      "counts": {
+        "calls": 73,
+        "triangles": 306788,
+        "geo": 143,
+        "tex": 37
+      },
+      "matrix": [
+        0.9663899781345132,
+        6.938893903907228e-18,
+        0.2570805518921551,
+        0,
+        0.09678716368157203,
+        0.9264224101998526,
+        -0.36383205304916794,
+        0,
+        -0.23816518449943866,
+        0.3764857472461553,
+        0.8952853327363587,
+        0,
+        2.106,
+        1.65,
+        -0.213,
+        1
+      ],
+      "projection": [
+        1.455009028672445,
+        0,
+        0,
+        0,
+        0,
+        2.5866827176399023,
+        0,
+        0,
+        0,
+        0,
+        -1.0002857551078725,
+        -1,
+        0,
+        0,
+        -0.028004000571510215,
+        0
+      ],
+      "size": 12925630
+    },
+    "errors": [],
+    "external": [],
+    "late": [],
+    "dispose": {
+      "geometry": 0,
+      "texture": 0,
+      "material": 0,
+      "audio": 0,
+      "contexts": 0
+    }
+  },
+  "limits": [
+    "馆藏侧照与登记尺寸是参照，木制结构、背面、游戏水殿和场馆均为演绎。",
+    "4.60 m 是幕前地贴的净视距，门廊迎宾点距幕面 8.73 m。",
+    "照度、声压、灯驱和木偶为仿真。图上同源面积按数据值绘制。无真实观众记录。",
+    "冷启动分别列入口可操作、三维提交和读回像素。完整软件光栅化读回超过三秒。",
+    "资源检查限于可追踪对象和渲染器计数，未测整机堆、独立显卡和长期开馆运行。",
+    "落款为字节完整性校验，未做身份鉴别或合规认证。"
+  ],
+  "files": {
+    "CREDITS.md": "f5f7f471fcd44f24354747926a93e627c96503ae6e04a7b5215786ed3d505793",
+    "CREDITS.sha256": "41d0d0644ac2e75f5d043a99425eb5f0dcc0a607c5da5e22f7080fd36fe2e89f",
+    "KNOBS.json": "a450c7ad3222061e510499ccaa7ad5832b0cd8c80a2dc75791c0a51b45bb760b",
+    "README.md": "fcaca960859247b496b8f138cea12c9a25f8ba5b4d7e854892cbf2642dbbad68",
+    "SKILL.md": "37cdaaf4edf8836816595cb2b71c3d38455180ae75734d1a6efac4acb0cbf64a",
+    "app.mjs": "701cc23574b53f0b30e1ec256fec0e3bb90e4d9ce49b56df1047786f4687fedb",
+    "assets/Brush-License.txt": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08",
+    "assets/REBUILD.md": "b4d28bfa7fb7534df3a2b4ffe1185c9f9b992081dd50c2a386109445c4150e1b",
+    "assets/asset-manifest.json": "14944e302096fa8f273db6eff64115cd431acc1a4dc3b9cd476ae9c792c37879",
+    "assets/brush.woff": "3992bcf47342fda2bab016b5b32dacd78e20b2b3f5cd8d8130832aafd49fede6",
+    "assets/build_assets.py": "47956c1c929edc4b23d3896360b125027103f07f9d1b24f62e93a1d90453879e",
+    "assets/cast.webp": "4e3c44b6cde85e17e0a0a1ed8647869381ab7fa6ee55bc447d926efa62b52142",
+    "assets/char.webp": "4b5879f753c95fe95cc2e1c33e1130eec781a76f6cae59810eb7efc30abb1920",
+    "assets/diff.webp": "daf8c841c6046f985fd6291d982a13db12ef01fbeee1cacbd5ec5a393f0eeb82",
+    "assets/entrance.webp": "f8ec758648a6ee5854d26184601c982f3e23a9b6f7976d07af6431364da8c3c3",
+    "assets/export.mjs": "ecf132a19a6f0a0449adae67c9e5a1b3d0348e453b97074efeb5e21203238f43",
+    "assets/floor.webp": "e124f5cdacef56b6bd4bc41d2846aad711744392780586f1ac88e09ec9ef33f5",
+    "assets/form.mjs": "44c09989052a56ed4ff31b6fdbc54d0ddb49645563de23bb8b6ab314ad51257b",
+    "assets/gewumuseum.blend": "4f50329e82363adc1c5c52caa104bb8bf45f80fbcb7a6da60791a99e2d2a3c98",
+    "assets/gewumuseum.glb": "bb64f279381ff8c626490431e2c8e364352fcd8a6e03027038480885f2b4c808",
+    "assets/hall.mjs": "5fb2ec9c0296754ce424275750a3b8d6067da438eea7ccd96a8e7753883e092d",
+    "assets/lime.webp": "5f0870b0066ad0656c84741a56c7baddcd2f1f3dc2ab454e7de15830fe53d9db",
+    "assets/mask.webp": "036db9e97247e05c87f9d78fa7afeb5c768215cea74917278a80edc91f640772",
+    "assets/nickel.webp": "1d18e0c82a0216075cef08f3f5a4edab7d3b8ade6c61650f53d2cbf0cabec268",
+    "assets/nor_gl.webp": "67cb56cbe8235d6df0ed3605da1c405ddbe7ce28b88408ede676371acc7a3158",
+    "assets/original.png": "46ae5a35e458a03bbfbe7ff8256a5c6310dec309ae7c4c16be9ad54a60915b39",
+    "assets/oxide.webp": "60ad19854fb05d787b93878af1f1982b1828162e7103111572499e703ccffafe",
+    "assets/painting.webp": "effecd4a6a7797c4ee2e49544341d5f07cac26830f2ef9ba01cbf4b08848c227",
+    "assets/paper.webp": "6359f184ca028ae2d79938eb420151c649751377fd04bd4d2f5d8711ab4f979c",
+    "assets/polish.webp": "4c081b602494d6581089436223a34bdbf1e6f55caefb3f9de579421ea61aae9d",
+    "assets/previews/bird.webp": "7616f7fbce7b054eccdd032099948b7ca3d1a31bf428bd29ae058b7c7d17496a",
+    "assets/previews/closeUI.webp": "22a3652d89c6e603d617b0a234123b9711d7ada4b00008840c952e703d5afde0",
+    "assets/previews/dissolve.webp": "8da8d0aebe113ac85d717d1d7ed6c8d7b72837a57670218b78dedcd4e01f8050",
+    "assets/previews/entryUI.webp": "c44916f6569a7c639748ecb959357d14f7132ec61f5ef029e4880a004c4f8728",
+    "assets/previews/folioUI.webp": "0a0dd248c164b3df6004e3a931ad75a1d3f3d346756339ca42425977c2331714",
+    "assets/previews/game.webp": "771a490852865592017de273f4058b6863151da910c0da34fa24e1f7dbf5a4fd",
+    "assets/previews/labUI.webp": "377e7b61ef7cdaa00c477dc52ff4c1c61252c309a00fedc8de2585aec87a54b9",
+    "assets/previews/phoneUI.webp": "412f600049b4ee99b763c2a40d77c2227d46ed4ad5e1a2a26a888d277f917f10",
+    "assets/previews/world.webp": "8db5a6fba1174e937bae087527b7d555b891165f0cbcbbba18c5e175e72bb286",
+    "assets/previews/xray.webp": "a79a2fad7e97e2f72a0e4c5ec39e26a368b68434593b80e1e7bf4da31b5d814a",
+    "assets/resolve.mjs": "7990b1aab85ee42154ecf231dda1a0e94b1122660325ebeadaffa8b955e40b15",
+    "assets/roll.wav": "ae635e11a1526f7fb49d792f695d29b4430706d4b14ea69933e70f7bfcbac08e",
+    "assets/room.hdr": "a258676673c09f07e26f4a62ff6695d2424b9bd33606feaca21cd4135c62f8d3",
+    "assets/rough.webp": "a6f3da6aee5f95142cc6d3567c8a7be5f0c1bfe71c92f07e6cec9f962b9414e5",
+    "assets/scroll.webp": "292f4084e9fc5a4e5e76f29fe03cdc438795069f24fb56e9c5aeeec6fc302552",
+    "assets/sfx.mjs": "ada896255742af9988563c85464013939493d8982aecfd986162c74c69c7d007",
+    "assets/stone.webp": "63132ca13368fbc77421e8f1f9d37b8f6ec6a60f8c79b8dfa06a306d162fcb53",
+    "assets/tap.wav": "a931d431f9b4bc036586caebb3b4484b2a5e4313592ed2a7c75ac67ca383ec51",
+    "assets/textures.py": "b314580000bfa1413733c2c5d5a064310dca73f59f5ed9e4d99088a62d6b60a5",
+    "assets/threshold.webp": "a368b8332136ec226e7de1a5f61d587e2d6d63b97d7108866f2e20993227db57",
+    "assets/vertex-ao.bin": "6c2b0999feecc0355d36dc1c3839e301fbe1dbf7b5e8f8fe08aae6a4f46068ea",
+    "atelier.css": "6bf49a9e196293bdb920395df3d6e8fdca9c670430113bb0bd4b635308047d74",
+    "browser-test.mjs": "06bfccfc4d5c28a663f598191a32bab0c1b1e86e0365e9266573e2ac07e7180a",
+    "checks.mjs": "788eb01f2414751f30772e38a8b77b0d2ce1988e36724850a82d311574a0487d",
+    "collect.mjs": "fb85acca6016dc63c6b9c94a0a93578e3b40fc3840d567f0b89e0c8ab5e38b52",
+    "engine.mjs": "10fd89e2337712bf70676d05a5b7365ace2ca304ed17a507e4b8dc40d2f9742c",
+    "evidence/dissolve.png": "e125502be1fdec508420e7b4740d4bcb00065c6bc694af0cbb297e967b7d56fe",
+    "evidence/game.png": "4b0946b1b412acfa85f8eeff6d722763a582fa3334979df11355a802b2c45d21",
+    "evidence/world.png": "f0a8468df6bd06018e5d17eb6e12ab15c245af27d467d861149bd5268a2cabee",
+    "evidence/xray.png": "519ab973241efeed5118f8a1920599787ddcd4fa4016e0c7f27877d759ada8cc",
+    "examples/preset.json": "6fc87e9acde78d964d335ffb1f215ad048b08e154d00528c61aea496d86adf28",
+    "examples/replay.json": "0d8fc78d59313727f485d8b30578a3659cea57fe5137ff1c518968c4fe4eac3b",
+    "explainer.html": "6bb54bed46e45ce47f6815b45e50ca33818ed56cbddd114083b5d700382de388",
+    "folio.mjs": "a9bd67d27e610b68fb63e4ad0ed485e4c16b4f5c0f094be9f0d598e9713fdcd2",
+    "lifecycle.mjs": "f504c6a2db1b67796ff5ac3540cfa09165dc146520c6cdbacbba24b46a9df91f",
+    "live.html": "4b29b8917a4ec39b7a56c7bea43502d523ff68ad4e26242618db64d58c4487c6",
+    "mark.svg": "895a9ef7f74daa3eca5de9cf4553d2a2efc1a5c1e229f2b904db5c7a83782e0a",
+    "physics.mjs": "f0b90f8360a091823491206254784ffab1984a24cdb7f9a479c8d7f0b2ee2ce1",
+    "register.mjs": "8499397218144cb3ae18a7bc5dc331f2425be12e3afa746e00edf9a707b7a141",
+    "room.mjs": "79c108edcd64583d2a4dcdd7ea3842bfe15ad913c6a6515e41801e5bff9a4cf8",
+    "runtime/LICENSE": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "runtime/addons/geometries/RoundedBoxGeometry.js": "c1b7c9bd2cddff2e3f3a0723f618a3d364a47450e3d25771d21faed88410bec8",
+    "runtime/addons/libs/draco/LICENSE": "d3709b0fb4b8a94bbb1d02b8a2e484f258b0d9c5c5a01f940391f3fe662cd1a4",
+    "runtime/addons/libs/draco/gltf/draco_decoder.wasm": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac",
+    "runtime/addons/libs/draco/gltf/draco_wasm_wrapper.js": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+    "runtime/addons/loaders/DRACOLoader.js": "18ed04342c7bc7d282157b566f22992329623ab3230030c913d0353d0880b216",
+    "runtime/addons/loaders/GLTFLoader.js": "a2d45c28c56774cc789b99154e914c34db3197f9ea2b89fee27600cc2509b14f",
+    "runtime/addons/loaders/HDRLoader.js": "6479a34109d0091e1ae61e4d9b8325b0fa79cac3f5c88a36360916b9fca5abe8",
+    "runtime/addons/utils/BufferGeometryUtils.js": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751",
+    "runtime/three/three.core.js": "283be43b2229e15f46dac84cd19354ede5f06cac7ffb185e765cfcfb2c1eec90",
+    "runtime/three/three.module.js": "d835eab0b3bca3fdfd51e2ce7d06911f4a089b08db73cc3cd70fe5e3005a623f",
+    "runtime/three/three.tsl.js": "6022b7041e43bccec80df0bc7de4c9bd33b013e215bb53b068f75422503034e7",
+    "runtime/three/three.webgpu.js": "7c563f76bb2a95a2d15bda8c8a70181974715973667b24ae53adf166ab143384",
+    "schemas/evidence.schema.json": "0c9333d3dd65784e581d320e5dcfa8c247ee28b6703ba6f450edb017a8d54034",
+    "schemas/knobs.schema.json": "56160cb8e00a6e469b09acd0e264c349f9782414905d3e878b957774cb97ae02",
+    "schemas/metric.schema.json": "7e2755eded980c9a41ebd7d0dc020e8f4ec00e6282fb2565f452660d35e5f9a2",
+    "schemas/preset.schema.json": "c94b215fa33e9e0df496cd2b3d462d7b8fa1d8f4e556d3fd98c3e4b18af2cb8f",
+    "schemas/replay.schema.json": "fe3f6b28c96922f7c637ba052b1e66916a4a62c3e64809fc3e30089e93a97441",
+    "serve.mjs": "59e36a3c7a1d9f7b5f8a87a6ca37a837b47cdd0224077cb986bd7bc71a259f09",
+    "sound.mjs": "a21b49bca274ae6a6c9977294a0f49810575d088eae6651628fc32b0fdb9ee16",
+    "studio.mjs": "b040bba027769aa90b9ab7930b0d09edf11365d70d57b5316c6e9b96e3665593",
+    "tests/island.mjs": "cdcb75048367d5ce574431a7a92aa05eb175843544497b3f415a1bf98c648cc3",
+    "unit.mjs": "8c7c34dab23ec9073aa380a9e2a6bb4cbfc83af305d9f136f6ee22494df4076f",
+    "verify.mjs": "856bacca737ac3445525d7c3c4e128f020b16d74e34c48192a51724a15091945"
+  }
+}

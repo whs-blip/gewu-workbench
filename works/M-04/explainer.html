@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>清水美术馆 · 在展幕前站在哪里？｜格物工坊</title>
+<link rel="icon" href="../../mark.svg">
+<style>
+:root{--ink:#13272c;--paper:#f4f5f1;--dim:#515f60;--line:#c2cac7;--fog:#e3ebe8;--sea:#006873;--red:#b93a18;--mono:ui-monospace,Consolas,monospace;--serif:'Noto Serif CJK SC','Songti SC',SimSun,serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.85 system-ui,'Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(1100px,91%);margin:auto}
+header,footer,nav,.spread,.score-play,.switches,.flags{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{padding:25px 0;border-bottom:1px solid var(--ink);font-size:14px}
+header strong{letter-spacing:.12em}
+nav{gap:23px}a{color:var(--sea);text-underline-offset:5px;text-decoration-thickness:1px}
+a:hover{color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+h1,h2,h3,p,figure,dl,dd,ul,ol{margin:0}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.35}
+h1{font-size:clamp(43px,6vw,77px);letter-spacing:.06em;line-height:1.18;margin:21px 0}
+h2{font-size:clamp(25px,3.2vw,37px);margin:12px 0 24px}
+h3{font-size:19px;line-height:1.55;margin-bottom:9px}
+p+p{margin-top:12px}
+p{max-width:45em}
+small,.minor,figcaption{font-size:14px;color:var(--dim);line-height:1.7}
+code,.number,output,.tag{font:500 .98em/1.5 var(--mono);overflow-wrap:anywhere}
+.tag{font-size:12px;color:var(--sea);letter-spacing:.105em;font-weight:650}
+.hero{display:grid;grid-template-columns:1fr 1.04fr;align-items:center;gap:6%;padding:56px 0 32px}
+.hero p{max-width:28em;font-size:17px}
+.epigraph{font-family:var(--serif);letter-spacing:.09em;font-size:14px;color:var(--dim);margin-top:24px}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:var(--mono);font-size:13px;fill:currentColor}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cards a{background:#fff;border-block-start:2px solid var(--ink);text-decoration:none;padding:22px 23px 24px;color:var(--ink)}
+.cards a:hover{border-color:var(--red);color:var(--red)}
+.cards svg{max-height:130px;margin:6px 0 20px}
+.cards p{font-size:14px;color:var(--dim)}
+section{border-top:1px solid var(--line);margin-top:56px;padding-top:32px;scroll-margin-top:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.plate{background:white;padding:clamp(16px,3vw,34px);margin-top:24px}
+button,.go{font:inherit;font-size:14px;color:var(--ink);background:#fff;border:1px solid #839291;cursor:pointer;padding:8px 14px;line-height:1.5;text-decoration:none}
+button:hover,.go:hover{border-color:var(--sea);color:var(--sea)}
+button[aria-pressed=true],.go{background:var(--ink);border-color:var(--ink);color:white}
+.go:hover{color:white;background:var(--sea)}
+.score-play{gap:8px}.score-play label{font-weight:600}.score-play input{flex:1;min-width:130px}
+input[type=range]{accent-color:var(--sea);cursor:pointer;min-width:0;margin:0;height:30px}
+#scoreboard{padding:20px 0;border-top:1px solid var(--line);margin-top:16px}
+.track{display:grid;grid-template-columns:54px 1fr 104px;align-items:center;gap:15px;font-size:14px;margin:10px 0}
+.track div{height:20px;background:repeating-linear-gradient(to right,#d7e2df 0 1px,transparent 1px 5%),#edf1ef;position:relative}
+.track b{position:absolute;top:2px;bottom:2px;background:var(--sea)}
+.track b.hot{background:var(--red)}
+.track i{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--ink)}
+.track output{text-align:right;font-size:13px}
+#anchors{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+#anchors button{flex:1;white-space:nowrap}
+.read-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:start}
+.controls label{display:grid;grid-template-columns:78px 1fr 77px;gap:8px;align-items:center;font-size:14px;padding:6px 0;border-top:1px solid #dde4e1}
+.controls output{text-align:right}
+.switches{gap:6px;margin-top:14px;justify-content:flex-start}
+#readings{display:grid;grid-template-columns:repeat(3,1fr);margin:20px 0 15px;gap:16px 8px}
+#readings dt{font-size:12px;color:var(--dim)}
+#readings dd{font:500 clamp(16px,2vw,23px)/1.4 var(--mono);color:var(--sea)}
+#readings[data-risk=red] #fatigue,#readings[data-near=true] #neck{color:var(--red)}
+#readings[data-risk=amber] #fatigue{color:#915000}
+.flags{background:var(--fog);padding:8px 14px;margin-bottom:12px;font-size:14px}
+#status{font-weight:650}
+#feedback{font-size:14px;margin:12px 0 24px;min-height:3em}
+.formula{font:15px/1.7 var(--mono);background:var(--fog);border-inline-start:2px solid var(--sea);padding:14px 17px;margin:16px 0;overflow-wrap:anywhere}
+.model{margin-top:36px}
+#profile{margin-top:14px}
+aside{margin-top:24px;color:var(--dim);font-size:14px;border-left:2px solid var(--red);padding-left:16px}
+.ref{font-size:14px;overflow-wrap:anywhere}
+ol,ul{padding-inline-start:1.3em}
+li+li{margin-top:8px}
+footer{padding:25px 0 38px;border-top:1px solid var(--ink);margin-top:48px;font-size:14px}
+@media(max-width:840px){.hero,.grid,.read-grid{grid-template-columns:1fr;gap:24px}.hero{padding:36px 0 24px}.hero>svg{max-width:550px}.cards{gap:10px}.cards a{padding:14px}.cards svg{margin-bottom:10px}section{margin-top:40px}}
+@media(max-width:610px){header{padding:16px 0}nav{gap:15px}.cards{grid-template-columns:1fr}.cards a{display:grid;grid-template-columns:33% 1fr;gap:1px 14px;align-items:center}.cards svg{grid-row:1/span 3;margin:0}.cards h3{font-size:16px;margin:0}.cards p{font-size:13px}.track{grid-template-columns:33px 1fr 83px;gap:9px;font-size:13px}.track output{font-size:12px}#anchors button{flex-basis:40%}.controls label{grid-template-columns:66px 1fr 64px;font-size:13px}.switches button{padding:7px 10px}.score-play label{width:100%}.flags{gap:3px 12px}.formula{font-size:13px}section{padding-top:26px}}
+@media print{html body{background:white}header,footer,.go,.switches{display:none}section{break-inside:avoid}main{width:100%}}
+</style>
+</head>
+<body>
+<header><strong>格物工坊　/　M-04</strong><nav><a href="#measure">纸上实验</a><a href="review.html">查看试片</a><a href="live.html">进入展厅 ↗</a></nav></header>
+<main>
+<div class="hero">
+<div><div class="tag">CHAPTER 12　/　SPATIAL MEDIA</div>
+<h1>清水美术馆</h1>
+<p>展幕没有变，向前几步，眼睛却要抬得更高。再试着隔空操控它，肩膀能坚持多久？同一间展厅，值得从视线、动作与时间三个尺度来读。</p>
+<div class="epigraph">官知止而神欲行　《庄子·养生主》</div></div>
+<svg viewBox="0 0 560 316" role="img" aria-label="美术馆剖面图。由左侧顶缝投下的光带穿过展厅，观众位于展幕中轴">
+<defs>
+<pattern id="formwork" width="103" height="57" patternUnits="userSpaceOnUse"><rect width="103" height="57" fill="#cdd4d2" stroke="#879292" stroke-width=".8"/><g fill="#858f8e"><circle cx="12" cy="11" r="1.4"/><circle cx="91" cy="11" r="1.4"/><circle cx="12" cy="46" r="1.4"/><circle cx="91" cy="46" r="1.4"/></g></pattern>
+<pattern id="ribs" width="6" height="7" patternUnits="userSpaceOnUse"><rect width="6" height="7" fill="#a36943"/><rect width="2" height="7" fill="#4f3a2e"/></pattern>
+</defs>
+<path d="M12 23H548V293H12Z" fill="#e9ece8"/>
+<rect x="99" y="62" width="372" height="151" fill="url(#formwork)"/>
+<path d="M99 62L12 23V293L99 213Z" fill="#485d61"/>
+<path d="M471 62L548 23V293L471 213Z" fill="url(#ribs)"/>
+<path d="M99 213H471L548 293H12Z" fill="#acbdbd"/>
+<path d="M12 23H548L471 62H99Z" fill="#26363c"/>
+<path d="M71 23H100L158 62H136Z" fill="#fff"/>
+<path d="M136 62H158L211 213H187Z" fill="#fffff3"/>
+<path d="M71 23H100L204 293H164Z" fill="#fff" opacity=".55"/>
+<path d="M187 213H211L204 293H164Z" fill="#fffff8"/>
+<rect x="213" y="108" width="144" height="69" fill="#fff6e3" stroke="#233233" stroke-width="3"/>
+<circle cx="304" cy="133" r="21" fill="#d34222"/>
+<path d="M219 157Q270 116 306 146T351 142V169H219Z" fill="#193139"/>
+<path d="M215 96H355M215 89V103M355 89V103" stroke="#33484d"/><text x="285" y="88" text-anchor="middle">4.40 m</text>
+<path d="M343 227L450 225L481 235H365Z" fill="#775338"/><path d="M365 235H481V240H365Z" fill="#30393b"/>
+<path d="M373 240V254M466 240V254" stroke="#222c33" stroke-width="4"/>
+<path d="M285 213V273" stroke="#20515c" stroke-dasharray="3 3"/>
+<g transform="translate(282 214)" fill="#1a3239"><ellipse rx="5" ry="7" cy="-13"/><path d="M-7-4Q-9-6 0-6Q7-6 7-4L5 20L4 44H0L-1 23L-4 44H-8L-5 20Z"/><path d="M-6 0L-10 17M6 1L13 14L22 4" fill="none" stroke="#1a3239" stroke-width="3"/></g>
+<path d="M6 23H554M6 293H554M12 17V299M548 17V299" stroke="#1b3436" fill="none"/>
+<text x="13" y="311">A–A′</text><text x="546" y="311" text-anchor="end">M–04 / SECTION</text>
+</svg>
+</div>
+<div class="cards">
+<a href="#score"><svg viewBox="0 0 280 120" aria-hidden="true"><path d="M20 20H260M20 45H260M20 70H260M20 95H260" stroke="#a1b3b3"/><path d="M46 20H86M96 45H136M146 70H186M196 95H236" stroke="#106973" stroke-width="12"/><path d="M160 8V110" stroke="#c83b1c" stroke-width="2"/><circle cx="160" cy="70" r="5" fill="#ee5826"/></svg>
+<div class="tag">01 / SCORE</div><h3>将四条轨道错开</h3><p>移动游标，找出哪一条轨道在变，哪几条仍在等候。</p></a>
+<a href="#measure"><svg viewBox="0 0 280 120" aria-hidden="true"><path d="M23 100H257M36 100V14" stroke="#192e36" stroke-width="2"/><path d="M36 19V81" stroke="#12697b" stroke-width="9"/><path d="M36 19L219 58L36 81Z" fill="#dcece9" stroke="#146974"/><path d="M36 58H219" stroke="#8d5545" stroke-dasharray="5 5"/><circle cx="219" cy="58" r="6" fill="#c83b1c"/><path d="M219 67V100" stroke="#303d45"/><path d="M158 58A61 61 0 0 1 159.3 45.3" stroke="#c83b1c" fill="none" stroke-width="2"/></svg>
+<div class="tag">02 / BODY</div><h3>量视线，算肩部负荷</h3><p>改变视距和抬臂角，分别检查过仰与耐力预算。</p></a>
+<a href="#ship"><svg viewBox="0 0 280 120" aria-hidden="true"><rect x="23" y="30" width="91" height="60" fill="#e3ebe8"/><path d="M68 30V90M23 60H114" stroke="#98adad"/><circle cx="68" cy="60" r="14" fill="#cf3b1c"/><path d="M110 60H137V29H177M137 60V91H177" fill="none" stroke="#17606d" stroke-width="2"/><path d="M166 21L177 29L166 37M166 83L177 91L166 99" stroke="#17606d" stroke-width="2" fill="none"/><rect x="184" y="10" width="73" height="40" fill="#18323a"/><rect x="184" y="70" width="73" height="40" fill="#18323a"/><circle cx="218" cy="30" r="10" fill="#fb6734"/><circle cx="218" cy="90" r="10" fill="#fb6734"/></svg>
+<div class="tag">03 / RELEASE</div><h3>复查两种展映方式</h3><p>同一份乐谱交给观众拖动，或交给固定时钟播放。</p></a>
+</div>
+<section id="score">
+<div class="tag">12.1　/　SCROLL SCORE</div>
+<h2>先移动视线，再改变画面</h2>
+<div class="grid"><p>从「静场」到「尺幅」，镜头先寻找正面。等空间位置稳定，幕面才换图，再由狭缝光和声音收尾。若四件事同一刻发生，观众很难指出是什么引起了注意。</p>
+<p>本厅把四个驻点定在 0%、35%、69% 与 100%。从每一段起点算起，镜头、幕面、天光和声景依次在第 3、9、15、21 个百分点开始过渡，每次持续 5 个百分点。轨道间留出 1 个百分点的间隙。</p></div>
+<div class="plate">
+<div class="score-play"><label for="progress">步进进度</label><input type="range" min="0" max="100" step=".1" value="35" id="progress"><output for="progress" id="position"></output></div>
+<div id="scoreboard"></div><div id="anchors"></div>
+</div>
+<aside>把进度设为 45%。镜头已经到达第三个机位，第三幕正从第二幕中显现。此时天光和声音还留在第二幕。色块标出过渡区间，竖线指示当前进度，橙色块代表正在变化的轨道。</aside>
+</section>
+<section id="measure">
+<div class="tag">12.2　/　FIELD OF VIEW &amp; ENDURANCE</div>
+<h2>站近一点，幕顶会抬高多少？</h2>
+<p>观众正对幕心所在的竖直中线。输入人眼离地高度和眼到幕墙的水平距离。用下方两枚反例按钮，分别体验看清一整幅画和长时间隔空操作的代价。</p>
+<div class="plate read-grid">
+<div>
+<figure><svg id="section" viewBox="0 0 512 278" role="img" aria-label="人眼看向展幕顶部、中心与下沿的侧面几何示意图"></svg>
+<figcaption>侧视图。实线连接人眼与幕面边界，虚线穿过眼高。弧线标出幕顶仰角。</figcaption></figure>
+<figure><svg id="profile" viewBox="0 0 512 200" role="img" aria-label="不同抬臂幅度下，肩部平均力矩与端点静态力矩的对照"></svg>
+<figcaption>力矩图。青色实线为往复平均值，灰色虚线为动作端点的静态值。移动抬臂滑块，比较两条线的变化方向。</figcaption></figure>
+</div>
+<div>
+<div class="controls" id="controls"></div>
+<div class="switches"><button id="near">贴屏 1.80 m</button><button id="stress">抬臂 85° × 180 s</button><button id="reset">回到初始</button></div>
+<dl id="readings" aria-live="polite">
+<div><dt>水平视角</dt><dd><output id="horizontal"></output>°</dd></div>
+<div><dt>幕心仰角</dt><dd>+<output id="center"></output>°</dd></div>
+<div><dt>幕顶仰角</dt><dd id="neck">+<output id="top"></output>°</dd></div>
+<div><dt>平均力矩 N·m</dt><dd><output id="torque"></output></dd></div>
+<div><dt>相对力矩 S</dt><dd><output id="relative"></output>%</dd></div>
+<div><dt>耐力消耗 CE</dt><dd id="fatigue"><output id="ce"></output>%</dd></div>
+</dl>
+<div class="flags"><span id="status"></span><span id="zone"></span></div>
+<div id="feedback"></div>
+<a id="apply" class="go" href="live.html">带着这些参数进入展厅 ↗</a>
+</div>
+</div>
+<div class="grid model">
+<div><h3>一块展幕，三个角</h3>
+<p>幕宽 W 为 4.40 m，幕高 2.10 m，下沿离地 0.95 m。因此幕心高 2.00 m，幕顶高 3.05 m。设眼高为 h、视距为 d，反正切即可把长度转为角度。</p>
+<div class="formula">水平　2 atan(W / 2d)<br>幕心　atan((2.00 − h) / d)<br>幕顶　atan((3.05 − h) / d)</div>
+<p>眼高 1.60 m，视距 4.20 m，水平视角约为 55.29°。向前走 2.40 m，幕顶仰角从 19.05° 增至 38.85°。要让它不超过本课选定的 25°，至少应站在距离幕面 <strong id="distance"></strong> m 处。这里的下限随眼高更新，按厘米向上取整。</p></div>
+<div><h3>把人际空间当作距离尺</h3>
+<p>霍尔在《隐藏的维度》中描述的是人与人的距离。这里借四个区间来读平面尺度，不据此决定展厅的最佳视距。文化背景、交往方式和任务都会影响实际选择。</p>
+<div class="formula">亲密　0 ≤ d &lt; 0.45 m<br>个人　0.45 ≤ d &lt; 1.20 m<br>社交　1.20 ≤ d ≤ 3.60 m<br>公共　d &gt; 3.60 m</div>
+<p>这里用了教学用的近似米制边界。展厅只允许在 1.20–6.80 m 之间站立。试试下面四个测点，判断离观众不同距离的同伴属于哪个区间。</p>
+<div id="zone-test" class="switches"></div><p id="zone-msg" class="minor" aria-live="polite"></p></div>
+</div>
+<div class="plate">
+<h3>抬臂时，肩膀付出了什么？</h3>
+<div class="grid"><div>
+<p>隔空操作时，手举在前方没有支点。长时间抬臂引起的沉重感，常被称作「大猩猩臂」。Hincapié-Ramos 等人用交互时长占可维持时间的比例来估算耐力消耗。原研究使用传感器重建动作。本课由旋钮给定任务，显示的是可重复推演的模型值。</p>
+<p>参考人台质量 80 kg，上臂长 0.31 m，前臂长 0.26 m，腕至掌指关节长 0.11 m，屈肘固定 15°，不负重。三段质量占体重的 2.8%、1.6%、0.6%，质心从近端量取各段长度的 43.6%、43.0%、50.6%。眼高和人物外形只用于取景，换人偶也保留这组参考参数。</p>
+<div class="formula">T(φ) = A sin φ + B sin(φ + β)<br>A = <span id="coefA"></span> N·m　B = <span id="coefB"></span> N·m<br>Tmax = 101.6 × 0.31 − (A + B)<br>　　 = <span id="maxT"></span> N·m</div>
+<p>逐段计算重力乘以质心到肩轴的水平距离，再相加，得到端点力矩 T。A 收集沿上臂方向的力臂项，B 收集沿前臂方向的力臂项。最大力矩参考论文的男性肘端力示例，扣除伸直臂自重矩。这里使用 g = 9.81 m/s²。</p>
+</div><div>
+<p>人偶显示动作的最高位置。任务假设从垂臂到该位置等角速、缓慢往复，忽略换向加速度，按全程角度平均求 T̄。设幅度 θ、屈肘角 β 均用弧度，θ 为零时直接取 T(0)。</p>
+<div class="formula">T̄ = [A(1 − cos θ) + B(cos β − cos(θ + β))] / θ<br>S = T̄ / Tmax<br>E = 1236.5 / (100S − 15)<sup>0.618</sup> − 72.5<br>CE = 100 × t / E</div>
+<p>t 和 E 均以秒为单位。原式只在 S &gt; 15% 时使用。为便于拖动比较，S 低于 16% 时，课堂模型以 CE(16%, t) × S / 16% 作线性延拓，并同时给出原式能否计算。低负荷外推没有生理验证。</p>
+<p>本课以 40% 和 80% 作为提醒与红区的分界，建议操作段长以 0.4E 为预算。超过 100% 表示预设时长超出模型耐力时间。阈值均为策展练习设定，不能当作个人健康或作业安全建议。</p>
+<p><strong>为何曲线不同？</strong> 接近水平时重力臂接近最大值，继续抬高，端点力矩可以下降。本课 0°–120° 的往复平均力矩仍递增。这个结论取决于任务定义，不能推广到静止持臂。</p>
+</div></div>
+</div>
+</section>
+<section id="ship">
+<div class="tag">12.3　/　ONE SCORE, TWO MODES</div>
+<h2>同一个驻点，换一种播放方式</h2>
+<div class="grid"><div>
+<h3>交互步进</h3><p>拖动的是乐谱进度 p，展幕在当前幕内的细微运动仍由逻辑时钟驱动。按暂停可冻结相位。切到无人展映，驱动进度的输入源换成时钟，几何、幕面和音色继续使用同一份定义。</p>
+<p>比较两态时要匹配资产、旋钮、进度和相位。两种控制方式可在同一时刻给出相同的状态摘要。不同浏览器的光照、像素取样和字体仍可能不同。</p>
+</div><div><h3>无人展映</h3><p>48 秒往返一次。每秒 120 个逻辑步，前 24 秒推进到「留白」，后 24 秒回到「静场」。余弦曲线让首尾自然减速。导出的 <code>showreel-cue-sheet.json</code> 保存轨道时窗、资产指纹与状态参数。</p>
+<div class="formula">p = 50 − 50 cos(2π n / 5760)<br>3840 × 2160　·　60 帧/秒<br>每帧 2 个逻辑步　·　每轮 2880 帧</div>
+<p class="minor">n 为循环内逻辑步。表内帧率是输出目标，现场表现还需在展厅设备和实际分辨率下验证。</p></div></div>
+</section>
+<section>
+<div class="tag">12.4　/　EXIT CHECK</div>
+<h2>观众在五秒里读到了什么？</h2>
+<div class="grid"><div><h3>先盲测，再检查色彩</h3>
+<p>找一位未接触作品的观察者。先写下首屏希望传达的一件事，再将画面展示五秒，隐藏画面后让对方复述。不提前提示答案。按事先确定的判据逐次记录，理解率等于命中次数除以有效样本数。零样本只能写「未测」。</p>
+<p>对照 WCAG 2.2 的 1.4.3 条，普通文字使用至少 4.5∶1 的对比度，大字的对应门槛为 3∶1。先把 sRGB 分量线性化，再计算相对亮度 L = 0.2126R + 0.7152G + 0.0722B。对比度取亮色与暗色各加 0.05 后相除。还要在实际照度、视距和幕布材质下复核眩光与字号。</p></div>
+<div><h3>检查显式提示与文件元数据</h3>
+<p>GB 45438—2025《网络安全技术 人工智能生成合成内容标识方法》自 2025 年 9 月 1 日实施。正式发布前先识别自身角色和适用场景。依《人工智能生成合成内容标识办法》第二、四、五条，对负有相应义务的服务提供者，虚拟场景起始画面应有显著提示，还应核对导出文件中的显式标识，以及文件元数据中的内容属性、服务提供者名称或编码、内容编号等。</p>
+<p>准出单可检查提示和示例字段。交付前应回读目标媒体，并检查转码或平台分发后是否保留必要信息。乐谱 JSON 中的教学字段不能替代最终媒体的核验，也不构成认证。</p></div></div>
+</section>
+<section class="ref">
+<div class="tag">NOTES　/　参考与复算</div>
+<h2>资料与模型出处</h2>
+<ol>
+<li>Edward T. Hall. <i>The Hidden Dimension</i>. Doubleday, 1966. 参见 “Distances in Man”。</li>
+<li>Juan David Hincapié-Ramos, Xiang Guo, Paymahn Moghadasian, Pourang Irani. <i>Consumed Endurance: A Metric to Quantify Arm Fatigue of Mid-Air Interactions</i>. CHI 2014. DOI 10.1145/2556288.2557130。参考式（2）、（7）和附录 B。固定肢段、往复协议、低负荷延拓与颜色预算均为本课设定。</li>
+<li>David A. Winter. <i>Biomechanics and Motor Control of Human Movement</i>, 4th edition, 2009. 表 4.1 的质量分数及质心位置。</li>
+<li>W3C. <i>Web Content Accessibility Guidelines (WCAG) 2.2</i>，1.4.3 与相对亮度定义。</li>
+<li>国家标准全文公开系统，GB 45438—2025。国家互联网信息办公室等四部门，《人工智能生成合成内容标识办法》，国信办通字〔2025〕2 号。</li>
+</ol>
+</section>
+<noscript>请启用浏览器脚本以运行实验。使用随包离线服务加载本页与展厅。</noscript>
+</main>
+<footer><span>格物工坊　/　第 12 章　·　AI 生成教学示例</span><a href="live.html">返回清水美术馆 ↗</a></footer>
+<script type="module">
+const $=id=>document.getElementById(id)
+async function init(){
+ const [{evaluate,screen,reference,hall,fatigue},{acts,anchors,tracks,windows,score},defs]=await Promise.all([
+  import('./src/ergo.js'),import('./src/score.js'),fetch('./KNOBS.json').then(r=>r.json())])
+ for(const [i,p]of anchors.entries()){
+  const b=document.createElement('button')
+  b.textContent=acts[i]+' · '+p+'%'
+  b.onclick=()=>{$('progress').value=p;drawScore()}
+  $('anchors').append(b)
+ }
+ function drawScore(){
+  const p=+$('progress').value,v=score(p)
+  $('position').value=p.toFixed(1)+'%'
+  $('scoreboard').replaceChildren()
+  const labels=['x '+v.eye[0].toFixed(2)+' m',acts[v.act],'×'+v.light.toFixed(2),v.pitch.toFixed(1)+' Hz']
+  tracks.forEach((track,i)=>{
+   const row=document.createElement('div')
+   row.className='track'
+   const bars=windows.filter(w=>w.track===track).map(w=>'<b class="'+(w.begin<=p&&p<w.end?'hot':'')+'" title="'+w.begin+'–'+w.end+'%" style="left:'+w.begin+'%;width:'+(w.end-w.begin)+'%"></b>').join('')
+   row.innerHTML='<span>'+track+'</span><div>'+bars+'<i style="left:'+p+'%"></i></div><output>'+labels[i]+'</output>'
+   $('scoreboard').append(row)
+  })
+  Array.from($('anchors').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(anchors[i]===p)))
+  applyLink()
+ }
+ const fields=['viewDistance','eyeHeight','armElevation','sessionSeconds']
+ const k=Object.fromEntries(fields.map(id=>[id,defs[id].default]))
+ function applyLink(){
+  $('apply').href='live.html#'+new URLSearchParams({...k,scrollProgress:$('progress').value})
+ }
+ for(const id of fields){
+  const spec=defs[id],label=document.createElement('label')
+  label.htmlFor=id
+  label.innerHTML='<span>'+spec.label+'</span><input type="range" id="'+id+'" min="'+spec.min+'" max="'+spec.max+'" step="'+spec.step+'" value="'+spec.default+'"><output for="'+id+'" id="v-'+id+'"></output>'
+  $('controls').append(label)
+  $(id).oninput=()=>{k[id]=+$(id).value;update()}
+ }
+ const x0=48,ground=223,scale=61
+ const Y=y=>ground-y*scale
+ function section(v){
+  const x=x0+k.viewDistance*scale,h=Y(k.eyeHeight)
+  const y1=Y(screen.top),y2=Y(screen.center),y3=Y(screen.bottom)
+  const a=v.top*Math.PI/180,r=49
+  $('section').innerHTML=`
+  <path d="M${x0} ${y1}V${y3}L${x} ${h}Z" fill="#e3eeeb"/>
+  <path d="M${x0} 12V${ground}H491M${x0} ${y1}L${x} ${h}L${x0} ${y3}" fill="none" stroke="#537470" stroke-width="1.8"/>
+  <path d="M${x0} ${h}H${x+22}M${x} ${h}V${ground+27}" stroke="#64716e" stroke-dasharray="4 4"/>
+  <path d="M${x0} ${y1}V${y3}" stroke="#0b6068" stroke-width="8"/>
+  <path d="M${x0} ${y2}L${x} ${h}" stroke="#006873" stroke-width="2"/>
+  <path d="M${x-r} ${h}A${r} ${r} 0 0 1 ${x-r*Math.cos(a)} ${h-r*Math.sin(a)}" stroke="#be3618" stroke-width="3" fill="none"/>
+  <circle cx="${x}" cy="${h}" r="6" fill="#be3618"/>
+  <path d="M${x0} ${ground+10}V${ground+24}M${x0} ${ground+17}H${x}M${x} ${ground+10}V${ground+24}" stroke="#31454a"/>
+  <text x="8" y="${y1+4}">3.05</text>
+  <text x="8" y="${y2+4}">2.00</text>
+  <text x="8" y="${y3+4}">0.95</text>
+  <text x="${x}" y="${h-21}" text-anchor="middle">${k.eyeHeight.toFixed(2)} m</text>
+  <text x="${(x0+x)/2}" y="263" text-anchor="middle">${k.viewDistance.toFixed(2)} m</text>
+  <text x="495" y="21" text-anchor="end">θ = +${v.top.toFixed(2)}°</text>`
+ }
+ const plotX=a=>48+3.6*a,plotY=t=>165-12*t
+ const points=Array.from({length:121},(_,a)=>fatigue(a,45))
+ const poly=key=>points.map((v,i)=>plotX(i)+','+plotY(v[key])).join(' ')
+ const curves=[0,4,8,12].map(t=>'<path d="M48 '+plotY(t)+'H480" stroke="#d0dad7"/><text x="38" y="'+(plotY(t)+5)+'" text-anchor="end">'+t+'</text>').join('')+
+ [0,30,60,90,120].map(a=>'<text x="'+plotX(a)+'" y="186" text-anchor="middle">'+a+'°</text>').join('')+
+ '<polyline points="'+poly('staticTorque')+'" fill="none" stroke="#778482" stroke-dasharray="5 4" stroke-width="2"/><polyline points="'+poly('torque')+'" fill="none" stroke="#006873" stroke-width="3"/>'
+ function update(){
+  const v=evaluate(k)
+  for(const id of fields){
+   $(id).value=k[id]
+   $('v-'+id).value=k[id].toFixed(defs[id].step<1?2:0)+' '+defs[id].unit
+  }
+  for(const id of ['horizontal','center','top','torque','ce','relative'])$(id).value=(v[id]*(id==='relative'?100:1)).toFixed(2)
+  $('readings').dataset.risk=v.risk
+  $('readings').dataset.near=String(v.near)
+  $('status').textContent=(v.near?'过仰':'仰角合格')+'　/　'+({green:'舒适',amber:'预警',red:'过载'})[v.risk]
+  $('zone').textContent=v.zone+'距离'
+  const label=v.extrapolated?'低负荷教学延拓':'原式'
+  const raw=v.rawCE===null?'低于或等于渐近线，无有限原式结果。':'原式 CE 为 '+v.rawCE.toFixed(2)+'%。'
+  $('feedback').textContent=label+'。推算耐力时间 '+v.endurance.toFixed(1)+' 秒，按 40% 预算建议每段不超过 '+Math.floor(v.limit)+' 秒。'+(v.extrapolated?raw:'')
+  $('distance').textContent=(Math.ceil(100*(screen.top-k.eyeHeight)/Math.tan(25*Math.PI/180))/100).toFixed(2)
+  section(v)
+  const x=plotX(k.armElevation)
+  $('profile').innerHTML=curves+'<path d="M'+x+' 16V165" stroke="#27383b"/><circle cx="'+x+'" cy="'+plotY(v.torque)+'" r="6" fill="#c63e20"/><circle cx="'+x+'" cy="'+plotY(v.staticTorque)+'" r="4" fill="#657475"/><text x="48" y="13">N·m</text>'
+  applyLink()
+ }
+ function preset(values){
+  fields.forEach(id=>k[id]=values[id]??defs[id].default)
+  update()
+ }
+ $('reset').onclick=()=>preset({})
+ $('near').onclick=()=>preset({viewDistance:1.8})
+ $('stress').onclick=()=>preset({armElevation:85,sessionSeconds:180})
+ $('progress').oninput=drawScore
+ for(const d of [.35,.85,2.4,4.2]){
+  const b=document.createElement('button')
+  b.textContent=d.toFixed(2)+' m'
+  b.onclick=()=>{
+   for(const item of $('zone-test').children)item.setAttribute('aria-pressed',String(item===b))
+   $('zone-msg').textContent=b.textContent+'　→　'+hall(d)+'距离'
+  }
+  $('zone-test').append(b)
+ }
+ $('coefA').textContent=reference.A.toFixed(3)
+ $('coefB').textContent=reference.B.toFixed(3)
+ $('maxT').textContent=reference.maxTorque.toFixed(3)
+ $('zone-test').firstElementChild.click()
+ update()
+ drawScore()
+}
+if(location.protocol==='file:'){
+ $('controls').textContent='交互计算器需要本机服务。请将本章放入共享底座，启动 start.command 或 start.bat，再从工作台打开原理页。'
+}else init().catch(e=>{$('controls').textContent='实验加载失败。请通过随包本地服务器打开本页。'+e.message})
+</script>
+</body></html>
