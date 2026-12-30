@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>一拉就开席 · A3 家宴贴面</title><style>
+@font-face{font-family:Ma;src:url(../runtime/ma.woff2)}
+@page{size:420mm 297mm;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:#efe7db;color:#493222;font:3.5mm 'Noto Serif CJK SC',serif}
+article{position:relative;background:white;width:420mm;height:297mm;margin:0 auto;break-after:page;overflow:hidden}
+article:last-of-type{break-after:auto}
+h1{margin:0;font:10.4mm Ma;letter-spacing:.3mm;color:#9e3820}
+header,footer{position:absolute;left:14mm;right:14mm;display:flex;justify-content:space-between;align-items:center}
+header{height:21mm;top:8mm;border-bottom:.25mm solid #bc8858}
+footer{bottom:8mm;height:13mm;border-top:.2mm solid #bc8858;color:#745439;font-size:3.1mm}
+strong{color:#22564a;letter-spacing:.2mm}
+.scale{width:50mm;display:inline-block;text-align:center;border:.2mm solid #2e5c8a;border-top:0;line-height:5mm}
+figure{position:absolute;padding:0;margin:0}canvas{width:100%;height:100%}label{position:absolute;text-align:center;width:100%;display:block;white-space:nowrap;font-size:3.2mm}
+.tab{position:absolute;top:100%;height:7mm;width:100%;background:repeating-linear-gradient(-45deg,#ebf2e8 0 1.7mm,#7d9785 1.7mm 1.86mm);border:.14mm solid #8d9d89;border-top:.36mm dashed #2e5c8a}
+.edge{border:.13mm dashed #d7c6ae;position:absolute;inset:0}
+.side{position:absolute;line-height:1.76;font-size:3.4mm}
+button{position:fixed;right:20px;top:20px;padding:10px 15px;font:23px Ma;color:white;background:#b53320;border:0;cursor:pointer}
+@media print{button{display:none}}
+@media screen{article{margin-bottom:10px}}
+</style>
+<article id="one">
+<header><h1>一拉就开席　·　满院春</h1><strong>格物工坊　 /　 彩样 01　　景片与纸偶　　 A3　 100%</strong></header>
+<div class="side" style="left:15mm;top:146mm">窗景　222 × 94 mm　│　中线压折。景片与纸偶可直接用作彩样，替代对应的白纸坯。<br>花木为选配插景。左右盆底试放在距中缝 111 mm、向书头 61 mm 处，先试合再粘。</div>
+<div class="side" style="left:260mm;top:152mm">左　梅花　　　　　　　　　　　右　金橘　　各 74 × 100 mm</div>
+<div class="side" style="left:15mm;top:259mm">底边蓝虚线向后折，绿色斜线保留 7 mm 粘脚。裁去轮廓外的白纸，窄枝留白桥。三跨都做彩样时，本页印三次。</div>
+<footer><span>格物工坊　·　无电纸艺 02　　AI 辅助插画　 /　建议 180 g/m²，先用普通纸试印。勿将整页交给切割设备。</span><span class="scale">实长 50 mm</span></footer></article>
+<article id="two">
+<header><h1>一拉就开席　·　八味团圆</h1><strong>格物工坊　 /　 彩样 02　　桌面与盘碗　　 A3　 100%</strong></header>
+<div class="side" style="left:14mm;top:180mm">叁　整圆桌　Ø144 mm</div><div class="side" style="left:171mm;top:180mm">贰　四分之三圆　R72 mm</div>
+<div class="side" style="left:14mm;top:263mm">壹　半圆桌　R72 mm</div>
+<div class="side" style="left:177mm;top:242mm">拉签按 114 × 17 mm 出图。只装饰握持端，避免叠纸卡槽。<br>圆桌沿中线压折，轴孔按结构稿定位。盘碗沿图形外缘手裁。<br>第二跨只取汤、鱼、青菜，第三跨备齐八道。本页可加印一张。</div>
+<footer><span>格物工坊　·　结构尺寸以配套刀模为准　　AI 辅助插画　 /　贴面厚度会改变闭合余量，贴合后请重新检查。</span><span class="scale">实长 50 mm</span></footer>
+</article>
+<button onclick="print()">打印两张 A3</button>
+<script type=module>
+import {art,tail,wheel} from '../runtime/prints.mjs'
+import {cast,service,size} from '../runtime/model.mjs'
+const [$p,$h,$f,$t,$a]=await Promise.all(['platter','home','family','spring','dishes'].map(async n=>{let i=new Image;i.src='../runtime/'+n+'.png';await i.decode();return i}))
+await document.fonts.load('22px Ma')
+function add(page,x,y,w,h,src,name='',tab=false){
+ const e=document.createElement('figure')
+ e.style.cssText='left:'+x+'mm;top:'+y+'mm;width:'+w+'mm;height:'+h+'mm'
+ e.appendChild(src)
+ if(tab)e.insertAdjacentHTML('beforeend','<div class=edge></div><div class=tab></div>')
+ if(name)e.insertAdjacentHTML('beforeend','<label style="top:calc(100% + '+(tab?9:2)+'mm)">'+name+'</label>')
+ document.querySelector('#'+page).appendChild(e)
+}
+const crop=(img,[x,y,X,Y]=[0,0,img.width,img.height])=>art(X-x,Y-y,({c})=>c.drawImage(img,-x,-y))
+add('one',15,40,222,94,crop($h,[0,0,1774,865]),'',true)
+for(let i=0;i<2;i++)add('one',248+i*82,40,74,100,crop($t,[i*768,0,(i+1)*768,1024]),'',true)
+const cards=[[19,4,486,508],[503,0,1018,508],[1032,2,1501,511],[6,535,432,1024],[452,510,1031,1023],[1051,543,1535,1024]]
+for(let [i,[x,z,w,h]] of cast.entries())add('one',19+i*66.3,236-h,w,h,crop($f,cards[i]),['祖母','祖父','母亲','男孩','父亲','女孩'][i]+'　'+w+' × '+h,true)
+function deck(n){return art(1254,1254,({c})=>{c.beginPath();c.moveTo(627,627);let a=n*Math.PI/4;c.arc(627,627,627,Math.PI*.5-a,Math.PI*.5+a);c.closePath();c.clip();c.fillStyle='#b03921';c.fillRect(0,0,1254,1254);c.drawImage($p,-20,-20,1294,1294)})}
+add('two',14,33,144,144,deck(4));add('two',171,33,144,144,deck(3));add('two',14,117,144,144,deck(2))
+const foods=[[0,53,418,370],[416,0,834,404],[851,2,1243,413],[0,416,400,824],[399,410,843,826],[841,415,1254,824],[0,824,406,1243],[406,827,822,1244]]
+for(let [i,j] of service.entries()){
+ let w=size[j];add('two',343+43*(i%2)-w/2,35+Math.floor(i/2)*52,w,j===0?w*.78:w,crop($a,foods[j]),['鸡汤','蒸鱼','青菜','红烧肉','蒸点','虾','鸭','枣糕'][i])
+}
+add('two',175,194,114,17,tail(0));add('two',175,215,114,17,tail(1));add('two',365,237,36,36,wheel())
+window.ready=true
+</script></html>
