@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="../../mark.svg"><title>临水微倾 · 格物美术馆联展手记</title>
+<style>
+@font-face{font-family:brush;src:url(assets/brush.woff)}
+*{box-sizing:border-box}body{margin:0;background:#0a100f;color:#e1d6ba;font:17px/1.9 "Songti SC","Noto Serif CJK SC",serif}main{margin:auto;max-width:1150px;background:#141f1f}
+header{min-height:clamp(340px,47vw,570px);display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(90deg,#050808cd,transparent 62%),url(assets/previews/world.webp) center/cover;padding:4% 6%;border-bottom:1px solid #8e6a39}
+nav{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;font:15px/1.8 serif}a,button{color:#fbd491;text-decoration:none;border-bottom:1px solid #ce994c;cursor:pointer}a:hover{color:#fff}h1{font:clamp(60px,8vw,104px)/1.03 brush,serif;letter-spacing:.08em;color:#f3ce86;margin:0;writing-mode:vertical-rl}header p{text-shadow:0 2px 8px black;margin:0;font-size:20px}section,footer{padding:4.5% 7%}section+section{border-top:1px solid #695736}
+h2{margin:0 0 .64em;font-size:clamp(24px,3.5vw,36px);color:#ffd999;font-weight:normal;line-height:1.45}h2 i{display:inline-block;vertical-align:middle;font:20px brush,serif;padding:6px 8px;margin-right:12px;background:#7e311c;color:#ffdaa3;border:3px double #d89055}
+p{margin:10px 0 16px}small,figcaption{display:block;color:#c1af88;font-size:14px;line-height:1.65}figure{margin:0}figure img{width:100%;display:block}figcaption{padding-top:7px}
+.row{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:4%}.half{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.meter{display:grid;grid-template-columns:repeat(3,1fr);color:#efc886;gap:6%;text-align:center;padding:2.2% 5%;border-block:1px solid #756240}.meter svg{max-width:157px;display:block;margin:0 auto}.controls{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:13px 0}button{border:1px solid #c79758;background:#162828;padding:.32em .81em;font:inherit}button[aria-pressed=true]{background:#f8d69c;color:#182222}b{color:#e9bb76}#read{text-align:center;color:#9cddd1;display:block}code{display:block;font-size:14px;overflow-wrap:anywhere;color:#ffaf85}dl{display:grid;grid-template-columns:auto 1fr;gap:1em}dt{color:#fcc888}dd{margin:0}blockquote{font:clamp(24px,2.8vw,33px)/1.75 brush,serif;color:#fae2ad;margin:1em 0 0}footer{background:#102323}#view [data-n]{display:block}
+@media(max-width:700px){body{font-size:15px}.row,.half{grid-template-columns:1fr;gap:20px}section{padding:30px 6%}nav{font-size:14px;gap:9px}.controls{gap:5px}.controls button{padding:.21em .56em}.meter{gap:1.2%;padding:12px 0}dd{line-height:1.65}dl{grid-template-columns:1fr;gap:.2em}dt{margin-top:.6em}header{background-position:55% center}}
+</style></head>
+<body><main>
+<header><nav><a href="live.html">← 推门入馆</a><a href="live.html?stage=lab">剖开场馆 ↗</a></nav><h1>格物</h1><p>第十七章　临水微倾</p></header>
+<section><h2><i>壹</i>先让木门当一回画框</h2>
+<div class="row"><div><p>站在廊下，眼前是一段压低的木梁。左边是灯，右边是一只木凫，中间留给水上的一线金光。门推开，抬头才看见高窗。</p><p>沿地上的铜线走到“卷”字。画卷宽 4.60 米，离你也恰好 4.60 米。眼高 1.65 米，左右张开约 53.13°，看幕顶要抬头约 18.29°。第一道门槛只是取景处。</p><a href="live.html?site=2&amp;still=1">直达幕前，站定看画 →</a></div>
+<figure><img src="assets/previews/entryUI.webp" alt="门廊里的迎宾画面"><figcaption>点左上三枚小印可到三处展位。东边的青线给只想安静走过的人。</figcaption></figure></div></section>
+<section><h2><i>贰</i>同一粒火，怎么过三道门？</h2>
+<p>走到左边，按 E 拨灯。戏台、长卷和木凫同时拿到同一张小纸条。上面只记母题、强弱、火种亮没亮、空了多久。谁也不能改别人的那一张。戏台晃得活泼，画卷和木凫慢半拍收住。</p>
+<div class="controls" id="controls"><button>熄火</button><button>四分之一</button><button>一半</button><button>全亮</button></div>
+<div class="meter" id="view"></div><output id="read"></output>
+<p>看中间的圆。信号只剩四分之一，半径要留一半，填色面积才是四分之一。要是半径也只留四分之一，眼里就只剩十六分之一。展厅用三瓣等角扇面，半径按数值的平方根缩放。</p>
+<small>LF 指图形面积相对变化与数据相对变化的比值。同一扇面两个不同的非零输入相比较，理想几何的 LF = 1.00。上图演示稳态，雕饰和亮晕不计进面积。阻尼基准 0.68，灯摆 0.62，画面与木凫 0.78。</small></section>
+<section><h2><i>叁</i>这只凫，哪里有据可查？</h2>
+<div class="half"><figure><img src="assets/original.png" alt="宋代青铜错金银凫尊原器侧照"><figcaption>宋《錯金銀鳧尊》　台北故宫博物院<br>中銅001540N000000000　长 34.5、宽 15.0、高 29.3 厘米</figcaption></figure>
+<figure><img src="assets/previews/bird.webp" alt="三维木凫侧影"><figcaption>当代木制演绎　保留提梁、上仰的流口、圆腹、双足与上翘的羽尾。走到案前，可见颈肩珠圈与小花。</figcaption></figure></div>
+<p>登记的高长比约 0.85。木质样机长 132、高 112 毫米，展桌上放大到与原器等长。走近半臂，它点头 13.8°，双翼一共舒展约 48.27°。原器没有这套机关。左边的水殿是游戏里虚构的地方。</p>
+<nav><a href="live.html?site=3&amp;still=1">案前看木凫</a><a href="live.html?site=1&amp;still=1">去虚构水殿点火</a></nav></section>
+<section><h2><i>肆</i>展厅太亮、太吵，或者断了网</h2>
+<div class="row"><figure><img src="assets/previews/dissolve.webp" alt="剖开的馆体和三路管廊"><figcaption>下方三路光线用来说明消息如何分发。光点行进的时间只供观看。</figcaption></figure>
+<dl><dt>太亮</dt><dd>模拟照度到 2000 勒克斯，面板换成浅纸浓墨，计算色对比度为 <span id="wcag"></span>。灯光按设定增亮。</dd><dt>太吵</dt><dd>到 75 分贝，自动开字幕，信号印旁亮起一圈光。</dd><dt>断网</dt><dd>台词、画卷、木凫与声音都在本地。连续拨灯四次，木凫会停下十二秒。板载动作在浏览器里模拟。</dd><dt>人走了</dt><dd>静置一分钟，清掉火种，木凫收翅，视角回到门口。剖面台可快进到最后一秒。</dd></dl></div>
+<small>展厅的照度、声压及 4000 Hz 驱动均为演示输入。面板对比度由颜色值计算，不含实体屏幕反射。实际展场需另做照度、噪声、屏幕和设备测试。</small></section>
+<section><h2><i>伍</i>落款之前，问自己四件事</h2>
+<dl><dt>立意</dt><dd>希望走进来的人，在什么地方停一下？</dd><dt>取舍</dt><dd>为什么要留一条不会唤醒木凫的小路？哪一处回应值得删掉？</dd><dt>求证</dt><dd>哪一笔来自馆藏图，哪一笔是按结构推想，哪一笔是工具生成的？</dd><dt>担责</dt><dd>谁核过资料、试过手感，谁同意落款和发布？没有完成的审校就照实写。</dd></dl>
+<p>按 Tab，翻到落款页。三栏写人、协作过程和来源。印鉴按导出的全文字节算，哪怕只改一处换行也会变。它能帮助核对版本，不能替人签名。下方是随包原文的 SHA-256。</p><code id="stamp"></code>
+<p>盲测另有一只独立沙漏。先得到同意，再请第一次到馆的人看三十秒。前五秒看他先看哪里，接着十秒看他会不会点灯，最后十五秒看他能否说出三处的关系。没做过就留空。</p>
+<a href="live.html">回展厅翻开折页 →</a></section>
+<footer><nav>格物工坊　·　全书收官<a href="../../portal/index.html">格物工坊</a></nav><blockquote id="end"></blockquote></footer>
+</main><script type="module">
+import {Z,digest,adapt} from './physics.mjs'
+const $=k=>document.getElementById(k)
+function draw(i){
+ const x=[0,.25,.5,1][i]
+ ;[...$('controls').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ $('view').innerHTML=['戏','卷','器'].map((k,j)=>'<div><svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="47" stroke="#a17d4c" fill="none"/><circle cx="55" cy="55" r="'+47*Math.sqrt(x)+'" fill="'+['#c17a49','#ceb269','#589f94'][j]+'"/></svg>'+k+'　'+Z[j]+'</div>').join('')
+ $('read').textContent='同源值 '+x.toFixed(2)+'　半径 '+(100*Math.sqrt(x)).toFixed(1)+'%　面积 '+(x*100).toFixed(0)+'%'
+}
+;[...$('controls').children].forEach((b,i)=>b.onclick=()=>draw(i));draw(1)
+$('wcag').textContent=adapt(6500,75).contrast.toFixed(2)+' ∶ 1'
+let data=await(await fetch('CREDITS.md')).arrayBuffer()
+$('stamp').textContent=await digest(data)
+$('end').textContent=new TextDecoder().decode(data).trim().split('\n').at(-1)
+</script></body></html>

@@ -1,0 +1,613 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "格物联展 · knobs",
+  "type": "object",
+  "properties": {
+    "caseId": {
+      "const": "X-01"
+    },
+    "revision": {
+      "const": "R1"
+    },
+    "五元组": {
+      "const": [
+        "手上动作",
+        "下限",
+        "上限",
+        "初值",
+        "单位与回应"
+      ]
+    },
+    "空间溶解": {
+      "type": "object",
+      "properties": {
+        "cx": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": -8
+            },
+            {
+              "const": 8
+            },
+            {
+              "type": "number",
+              "minimum": -8,
+              "maximum": 8
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "cy": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": -2
+            },
+            {
+              "const": 6
+            },
+            {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 6
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "cz": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": -8
+            },
+            {
+              "const": 8
+            },
+            {
+              "type": "number",
+              "minimum": -8,
+              "maximum": 8
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "radius": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 12
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 12
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "edge": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0.01
+            },
+            {
+              "const": 0.4
+            },
+            {
+              "type": "number",
+              "minimum": 0.01,
+              "maximum": 0.4
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "glow": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 4
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "grain": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 0.3
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "freq": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0.1
+            },
+            {
+              "const": 18
+            },
+            {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 18
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        }
+      },
+      "required": [
+        "cx",
+        "cy",
+        "cz",
+        "radius",
+        "edge",
+        "glow",
+        "grain",
+        "freq"
+      ],
+      "additionalProperties": false
+    },
+    "两台联动": {
+      "type": "object",
+      "properties": {
+        "stage": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 1
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "phase": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 1
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "go": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 5
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "lux": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 6500
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 6500
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "db": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 30
+            },
+            {
+              "const": 95
+            },
+            {
+              "type": "number",
+              "minimum": 30,
+              "maximum": 95
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "offline": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 1
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "zoom": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0.8
+            },
+            {
+              "const": 2.25
+            },
+            {
+              "type": "number",
+              "minimum": 0.8,
+              "maximum": 2.25
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "still": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 1
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "flash": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 2
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "volume": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 10
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "vibration": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 10
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "size": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 10
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        },
+        "captions": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "const": 0
+            },
+            {
+              "const": 1
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ],
+          "minItems": 5,
+          "maxItems": 5
+        }
+      },
+      "required": [
+        "stage",
+        "phase",
+        "go",
+        "lux",
+        "db",
+        "offline",
+        "zoom",
+        "still",
+        "flash",
+        "volume",
+        "vibration",
+        "size",
+        "captions"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "caseId",
+    "revision",
+    "五元组",
+    "空间溶解",
+    "两台联动"
+  ],
+  "additionalProperties": false
+}

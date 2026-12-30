@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><link rel="icon" href="../../mark.svg"><meta name="viewport" content="width=device-width, initial-scale=1"><script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}</script>
+<title>格物美术馆联展</title><link rel="stylesheet" href="atelier.css">
+<body>
+<div id="load"><div>启馆　<span id="pct">0%</span><i><b></b></i><small>格物美术馆　·　戏　卷　器</small></div></div>
+<header class="lab chrome ui"><a href="../../portal/index.html" id="brand">格物工坊</a><span class="wide">第十七章　／　同源信号</span><button id="desk">推门进馆</button><div id="modes"><button data-mode="game">Game</button><button data-mode="dissolve">Dissolve</button><button data-mode="xray">透视 X</button></div><button class="wide" id="guide">折页</button><a class="wide" href="explainer.html" target="_blank">原理 ↗</a><button id="inspect">检视</button></header>
+<main id="stage">
+<canvas id="view" aria-label="拖动看四周，点地上的字或按方向键前行"></canvas><img id="first" alt="" src="assets/entrance.webp"><canvas id="grade"></canvas>
+<div id="states" class="world ui"><button data-go="1">戏</button><button data-go="2">卷</button><button data-go="3">器</button></div>
+<section id="door" class="world ui">
+<div id="title"><div>格物</div><em>美术馆联展</em><a href="../../portal/index.html">格物工坊</a></div>
+<div id="slips"><button id="enter" aria-pressed="true">推门看展</button><button id="open">观展折页</button><button id="lab">总控剖面</button></div>
+</section>
+<div id="touch" class="world ui"><button id="hint">穿廊入厅</button></div>
+<div class="world ui" id="key"><button id="sound">开声</button><button id="noMotion">Still</button><button id="book"><kbd>Tab</kbd> 观展折页</button><button id="bench"><kbd>L</kbd> 总控剖面</button><span><button id="hideWorld">H 隐显</button><button id="sub">C 声音字幕</button></span><button id="post">⇧ P 留影</button></div>
+<div id="motto">致知在格物　《礼记·大学》</div><div id="caption"></div><div id="toast"></div><button id="restoreUI" hidden>显</button>
+<nav class="lab ui" id="poses"><button data-pose="0">全馆</button><button data-pose="1">戏</button><button data-pose="2">卷</button><button data-pose="3">器</button><button data-pose="4">管廊</button></nav>
+<div class="lab ui" id="watch"></div><canvas id="gizmo" class="lab ui" width="192" height="192"></canvas>
+</main>
+<aside class="lab ui" id="inspector">
+<div class="cap">Hierarchy　展厅</div>
+<nav><button data-pose="1">水殿</button><button data-pose="2">长卷</button><button data-pose="3">灵凫</button><button data-pose="4">总线</button></nav>
+<div class="cap">Inspector　动手试</div>
+<div id="dial"></div><nav><button id="fire">点亮火种</button><button id="syncOff">收火</button><button id="reset">归位</button></nav>
+<p id="status"></p>
+<nav id="tabs"><button data-tab="stress">现场</button><button data-tab="section">溶解</button><button data-tab="gate">五道关</button></nav>
+<section id="stress">
+<p>侧窗进光</p><nav><button data-lux="360">常光</button><button data-lux="2000">2000 lx</button><button data-lux="6500">6500 lx</button></nav>
+<p id="contrast"></p>
+<nav><button id="noise">嘈杂 75 dB(A)</button><button id="off">断网自治</button></nav>
+<p id="autonomy"></p>
+<nav><button id="skip">快进到无人 59 秒</button></nav><p id="idle"></p>
+</section>
+<section id="section" hidden><div id="knobs"></div><button id="resetCut">还原剖口</button></section>
+<section id="gate" hidden><p id="verdict"></p><p class="help">依次点火、开强光、加噪声、拔网线、快进归位。记录保留到重新检查。</p><button id="clearGate">重新检查</button></section>
+<div class="cap">配方与留影</div><nav><button id="preset">存配方</button><button id="replay">存回放</button><button id="read">读入</button><input id="file" hidden type="file" accept=".json"></nav>
+<nav><button id="mute">开声</button><button id="cc">字幕</button><button id="still">Still</button><button id="snap">留影</button></nav>
+<nav><button id="atlas">折页</button><a href="explainer.html" target="_blank">原理 ↗</a><button id="full">全屏</button><button id="hide">隐藏 H</button></nav>
+<select id="path" aria-label="渲染路径"><option value="gl">WebGL2 · GLSL</option><option value="gpu">WebGPU · TSL</option><option value="tsl">WebGL2 · TSL</option></select>
+</aside>
+<footer class="lab chrome ui"><nav><button data-foot="Console">Console</button><button data-foot="Timeline">Timeline · 120 Hz</button><button data-foot="Profiler">Profiler</button><button id="demo">演示回放</button></nav>
+<div id="Console" hidden></div><div id="Timeline"><button id="play">Ⅱ</button><button id="step">单步</button><button id="rate">1×</button><div id="scrub"></div></div><div id="Profiler" hidden></div></footer>
+<dialog id="folio"><div id="scroll"><div class="edging"></div>
+<header><b>格物美术馆　观展折页</b><button id="close">合卷 ×</button></header>
+<nav><button id="prev">Q ‹</button><button data-leaf="0">展厅动线</button><button data-leaf="1">盲测沙漏</button><button data-leaf="2">落款与印鉴</button><button id="next">› E</button></nav>
+<section class="leaf" id="route">
+<div id="plan">
+<svg viewBox="0 0 500 301" aria-label="门廊往北依次可达三展位，东边有免打扰通道">
+<defs><pattern id="grid" patternUnits="userSpaceOnUse" width="18" height="18"><path d="M0 18V0H18" fill="none" stroke="#775633" stroke-opacity=".2"/></pattern></defs>
+<rect x="0" y="0" width="500" height="301" fill="url(#grid)"/>
+<g fill="none" stroke="#4e3820" stroke-width="4"><path d="M201 287V230H25V19H475V230H299V287M201 272h98M111 20V69H27M389 20V69h86"/><path d="M145 41h210v11H145zM79 127h76v43H79zM329 127h76v43h-76z"/></g>
+<path d="M424 224V89h31v135" fill="#4c8976" opacity=".5"/><path d="M245 266V107m0 85H115v-30m130 30h120v-31" fill="none" stroke="#ab3e1e" stroke-width="3" stroke-dasharray="5 4"/>
+<g font-family="brush,serif" font-size="17" fill="#55331b"><text x="45" y="51">西 厅</text><text x="408" y="51">东 厅</text><text x="220" y="95">4.60 m</text><text x="37" y="271">北 ↑</text></g></svg>
+<button data-go="0">门廊</button><button data-go="1">戏台</button><button data-go="2">长卷</button><button data-go="3">器案</button><button data-go="4">免打扰通道</button><button data-go="5">留影处</button></div>
+<article><b>M02　博古灵凫 · 临水微倾</b><p>点图上的字，直接移步。戏台的水殿是为游戏虚构的。点亮灯，看看长卷与木鸟怎样应和。</p>
+<img src="assets/original.png" alt="台北故宫博物院藏宋错金银凫尊原器侧照"><p>宋《錯金銀鳧尊》　中銅001540N000000000<br>台北故宫博物院藏　高长比 0.85<br>原器是青铜，木制点首与展翼是当代演绎。</p></article>
+</section>
+<section class="leaf" id="sand" hidden>
+<b>三十秒，先不讲解</b><output id="seconds">30.0 s</output>
+<p>先征得同意。开表后回到门口，由观察者记下第一次看展的人做了什么。只记动作，不写姓名。暂停、变速和拖动时间轴都不会改变这只沙漏。</p>
+<div id="notes"><label>0–5 秒<textarea aria-label="前五秒"></textarea></label><label>5–15 秒<textarea aria-label="接着十秒"></textarea></label><label>15–30 秒<textarea aria-label="最后十五秒"></textarea></label></div>
+<nav><button id="start">从门口开表 · 1.0×</button><button id="record">导出盲测 JSON</button></nav>
+</section>
+<section class="leaf" id="author" hidden>
+<p>每一栏都可以改。写明人的取舍，区分生成和审校，给原作留出处。印鉴只校验下载文本的字节。</p>
+<div id="credits"><label>Ⅰ　主创立意与裁决<textarea id="human"></textarea></label><label>Ⅱ　智能体协作与审校<textarea id="assistant"></textarea></label><label>Ⅲ　馆藏与开源致谢<textarea id="source"></textarea></label></div>
+<code id="hash"></code><nav><button id="sign">签发 CREDITS.md</button><button id="sum">下载 SHA-256</button></nav>
+<blockquote id="last"></blockquote></section>
+<div id="settings"></div><div id="seal"><a href="explainer.html" target="_blank">详读原理 ↗</a><button id="resume">回到展厅</button></div></div></dialog>
+<script type="module" src="app.mjs"></script></body></html>

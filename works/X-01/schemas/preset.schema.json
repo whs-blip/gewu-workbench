@@ -1,0 +1,287 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "格物联展 · preset",
+  "type": "object",
+  "properties": {
+    "caseId": {
+      "const": "X-01"
+    },
+    "revision": {
+      "const": "R1"
+    },
+    "type": {
+      "const": "preset"
+    },
+    "origin": {
+      "enum": [
+        "world",
+        "lab"
+      ]
+    },
+    "options": {
+      "type": "object",
+      "properties": {
+        "cx": {
+          "type": "number",
+          "minimum": -8,
+          "maximum": 8
+        },
+        "cy": {
+          "type": "number",
+          "minimum": -2,
+          "maximum": 6
+        },
+        "cz": {
+          "type": "number",
+          "minimum": -8,
+          "maximum": 8
+        },
+        "radius": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 12
+        },
+        "edge": {
+          "type": "number",
+          "minimum": 0.01,
+          "maximum": 0.4
+        },
+        "glow": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "grain": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.3
+        },
+        "freq": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 18
+        },
+        "stage": {
+          "enum": [
+            "world",
+            "lab"
+          ]
+        },
+        "mode": {
+          "enum": [
+            "game",
+            "xray",
+            "dissolve"
+          ]
+        },
+        "still": {
+          "type": "boolean"
+        },
+        "flash": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        }
+      },
+      "required": [
+        "cx",
+        "cy",
+        "cz",
+        "radius",
+        "edge",
+        "glow",
+        "grain",
+        "freq",
+        "stage",
+        "mode",
+        "still",
+        "flash"
+      ],
+      "additionalProperties": false
+    },
+    "view": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 0
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 0
+              },
+              "key": {
+                "const": "offline"
+              },
+              "value": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 0
+              },
+              "key": {
+                "const": "go"
+              },
+              "value": {
+                "enum": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 0
+              },
+              "key": {
+                "const": "phase"
+              },
+              "value": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 0
+              },
+              "key": {
+                "const": "db"
+              },
+              "value": {
+                "type": "number",
+                "minimum": 30,
+                "maximum": 95
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 0
+              },
+              "key": {
+                "const": "lux"
+              },
+              "value": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 6500
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 0
+              },
+              "key": {
+                "const": "zoom"
+              },
+              "value": {
+                "type": "number",
+                "minimum": 0.8,
+                "maximum": 2.25
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "caseId",
+    "revision",
+    "type",
+    "origin",
+    "options",
+    "view",
+    "tick",
+    "events"
+  ],
+  "additionalProperties": false
+}

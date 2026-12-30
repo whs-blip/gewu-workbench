@@ -1,0 +1,34 @@
+{
+  "caseId": "X-01",
+  "revision": "R1",
+  "type": "preset",
+  "origin": "lab",
+  "options": {
+    "stage": "lab",
+    "mode": "game",
+    "cx": 0,
+    "cy": -0.2,
+    "cz": 2.8,
+    "radius": 5.24,
+    "edge": 0.085,
+    "glow": 1.65,
+    "grain": 0.046,
+    "freq": 6.1,
+    "still": false,
+    "flash": 1
+  },
+  "view": [
+    0,
+    0,
+    1,
+    0
+  ],
+  "tick": 0,
+  "events": [
+    {
+      "tick": 0,
+      "key": "phase",
+      "value": 0.75
+    }
+  ]
+}

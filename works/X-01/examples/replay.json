@@ -1,0 +1,64 @@
+{
+  "caseId": "X-01",
+  "revision": "R1",
+  "type": "replay",
+  "origin": "lab",
+  "options": {
+    "stage": "lab",
+    "mode": "game",
+    "cx": 0,
+    "cy": -0.2,
+    "cz": 2.8,
+    "radius": 5.24,
+    "edge": 0.085,
+    "glow": 1.65,
+    "grain": 0.046,
+    "freq": 6.1,
+    "still": false,
+    "flash": 1
+  },
+  "view": [
+    0,
+    0,
+    1,
+    0
+  ],
+  "tick": 0,
+  "events": [
+    {
+      "tick": 8,
+      "key": "ignite",
+      "value": 1
+    },
+    {
+      "tick": 264,
+      "key": "phase",
+      "value": 0.48
+    },
+    {
+      "tick": 367,
+      "key": "touch",
+      "value": 1
+    },
+    {
+      "tick": 648,
+      "key": "lux",
+      "value": 6500
+    },
+    {
+      "tick": 852,
+      "key": "db",
+      "value": 75
+    },
+    {
+      "tick": 1020,
+      "key": "offline",
+      "value": true
+    },
+    {
+      "tick": 1300,
+      "key": "returnTest",
+      "value": 1
+    }
+  ]
+}
