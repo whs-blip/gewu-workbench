@@ -1,0 +1,333 @@
+{
+  "result": {
+    "config": {
+      "backend": "WebGL2 · GLSL",
+      "asset": "Blender · Draco / WebP",
+      "metrics": {
+        "calls": 123,
+        "tri": 1724845,
+        "renderCalls": null,
+        "dispatches": 0,
+        "snow": 65000
+      },
+      "size": [
+        640,
+        205
+      ],
+      "backendClass": "WebGLRenderer",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+    },
+    "records": [
+      {
+        "key": "inflowSpeed",
+        "target": 1.65,
+        "observed": [
+          1.65,
+          1.65,
+          1.65,
+          1.65,
+          1.65
+        ],
+        "initial": 1.6,
+        "restored": [
+          1.6,
+          1.6,
+          1.6,
+          1.6
+        ],
+        "event": "inflowSpeed"
+      },
+      {
+        "key": "viscosity",
+        "target": 0.0045,
+        "observed": [
+          0.0045,
+          0.0045,
+          0.0045,
+          0.0045,
+          0.0045
+        ],
+        "initial": 0.004,
+        "restored": [
+          0.004,
+          0.004,
+          0.004,
+          0.004
+        ],
+        "event": "viscosity"
+      },
+      {
+        "key": "vorticity",
+        "target": 1.6,
+        "observed": [
+          1.6,
+          1.6,
+          1.6,
+          1.6,
+          1.6
+        ],
+        "initial": 1.5,
+        "restored": [
+          1.5,
+          1.5,
+          1.5,
+          1.5
+        ],
+        "event": "vorticity"
+      },
+      {
+        "key": "snowFallSpeed",
+        "target": 1,
+        "observed": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "initial": 0.9,
+        "restored": [
+          0.9,
+          0.9,
+          0.9,
+          0.9
+        ],
+        "event": "snowFallSpeed"
+      },
+      {
+        "key": "crossWind",
+        "target": 0.85,
+        "observed": [
+          0.85,
+          0.85,
+          0.85,
+          0.85,
+          0.85
+        ],
+        "initial": 0.8,
+        "restored": [
+          0.8,
+          0.8,
+          0.8,
+          0.8
+        ],
+        "event": "crossWind"
+      },
+      {
+        "key": "lanternGlow",
+        "target": 1.18,
+        "observed": [
+          1.18,
+          1.18,
+          1.18,
+          1.18,
+          1.18
+        ],
+        "initial": 1.16,
+        "restored": [
+          1.16,
+          1.16,
+          1.16,
+          1.16
+        ],
+        "event": "lanternGlow"
+      },
+      {
+        "key": "fogDensity",
+        "target": 0.028,
+        "observed": [
+          0.028,
+          0.028,
+          0.028,
+          0.028,
+          0.028
+        ],
+        "initial": 0.027,
+        "restored": [
+          0.027,
+          0.027,
+          0.027,
+          0.027
+        ],
+        "event": "fogDensity"
+      },
+      {
+        "key": "volume",
+        "target": 46,
+        "observed": [
+          46,
+          46,
+          46,
+          46,
+          46
+        ],
+        "initial": 45,
+        "restored": [
+          45,
+          45,
+          45,
+          45
+        ],
+        "event": "volume"
+      },
+      {
+        "key": "radius",
+        "target": 4.43,
+        "observed": [
+          4.43,
+          4.43,
+          4.43,
+          4.43,
+          4.43
+        ],
+        "initial": 4.42,
+        "restored": [
+          4.42,
+          4.42,
+          4.42,
+          4.42
+        ],
+        "event": "radius"
+      },
+      {
+        "key": "cx",
+        "target": 0.551,
+        "observed": [
+          0.551,
+          0.551,
+          0.551,
+          0.551,
+          0.551
+        ],
+        "initial": 0.55,
+        "restored": [
+          0.55,
+          0.55,
+          0.55,
+          0.55
+        ],
+        "event": "cx"
+      },
+      {
+        "key": "cy",
+        "target": 0.451,
+        "observed": [
+          0.451,
+          0.451,
+          0.451,
+          0.451,
+          0.451
+        ],
+        "initial": 0.45,
+        "restored": [
+          0.45,
+          0.45,
+          0.45,
+          0.45
+        ],
+        "event": "cy"
+      },
+      {
+        "key": "cz",
+        "target": -1.849,
+        "observed": [
+          -1.849,
+          -1.849,
+          -1.849,
+          -1.849,
+          -1.849
+        ],
+        "initial": -1.85,
+        "restored": [
+          -1.85,
+          -1.85,
+          -1.85,
+          -1.85
+        ],
+        "event": "cz"
+      },
+      {
+        "key": "azimuth",
+        "target": 1,
+        "observed": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "initial": 0,
+        "restored": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "event": "azimuth"
+      },
+      {
+        "key": "elevation",
+        "target": 1,
+        "observed": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "initial": 0,
+        "restored": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "event": "elevation"
+      },
+      {
+        "key": "noise",
+        "target": 46.1,
+        "observed": [
+          46.1,
+          46.1,
+          46.1,
+          46.1,
+          46.1
+        ],
+        "initial": 46,
+        "restored": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "event": "noise"
+      },
+      {
+        "key": "burn",
+        "target": 4.1,
+        "observed": [
+          4.1,
+          4.1,
+          4.1,
+          4.1,
+          4.1
+        ],
+        "initial": 4,
+        "restored": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "event": "burn"
+      }
+    ]
+  },
+  "report": {
+    "warnings": [],
+    "errors": [],
+    "browser": "158.0.8127.0",
+    "softwareRequested": true
+  }
+}

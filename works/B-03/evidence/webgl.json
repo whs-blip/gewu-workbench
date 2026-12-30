@@ -1,0 +1,94 @@
+{
+  "result": {
+    "label": "WebGL2 · GLSL",
+    "asset": "Blender · Draco / WebP",
+    "solver": "WebGL2 · GLSL FBO ping-pong",
+    "start": {
+      "stats": {
+        "calls": 123,
+        "tri": 1724845,
+        "renderCalls": null,
+        "dispatches": 0,
+        "snow": 65000
+      },
+      "reef": [
+        1.294921875,
+        1.3046875,
+        11.265625,
+        0.712890625
+      ],
+      "boat": [
+        -0.56787109375,
+        0.443115234375,
+        -1.958984375,
+        0.346923828125
+      ],
+      "tick": 1920,
+      "updates": 1
+    },
+    "next": {
+      "stats": {
+        "calls": 144,
+        "tri": 1724865,
+        "renderCalls": null,
+        "dispatches": 0,
+        "snow": 65000
+      },
+      "reef": [
+        1.28125,
+        1.177734375,
+        12.1796875,
+        0.77001953125
+      ],
+      "boat": [
+        -0.62451171875,
+        0.50048828125,
+        -1.8466796875,
+        0.335693359375
+      ],
+      "tick": 1922,
+      "updates": 2
+    },
+    "values": {
+      "low": 8000,
+      "medium": 20000,
+      "high": 65000
+    },
+    "plane": {
+      "calls": 144,
+      "tri": 1724865,
+      "renderCalls": null,
+      "dispatches": 0,
+      "snow": 65000
+    },
+    "P1": {
+      "on": {
+        "amber": 31691,
+        "glow": 1.16,
+        "power": 1.7864
+      },
+      "off": {
+        "amber": 3287,
+        "glow": 0,
+        "power": 0
+      },
+      "frozen": {
+        "amber": 31476,
+        "glow": 1.16,
+        "power": 0
+      },
+      "region": "38 × 47 px below the projected emitter"
+    }
+  },
+  "report": {
+    "warnings": [
+      "[.WebGL-0x3a34003b1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3a34003b1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3a34003b1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3a34003b1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ],
+    "errors": [],
+    "browser": "158.0.8127.0",
+    "softwareRequested": true
+  }
+}

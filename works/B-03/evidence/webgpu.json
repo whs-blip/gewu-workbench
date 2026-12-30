@@ -1,0 +1,71 @@
+{
+  "result": {
+    "label": "WebGPU · TSL",
+    "asset": "Blender · Draco / WebP",
+    "solver": "WebGPU · WGSL compute",
+    "start": {
+      "stats": {
+        "calls": 162,
+        "tri": 2232859,
+        "renderCalls": 57,
+        "dispatches": 0,
+        "snow": 65000
+      },
+      "reef": [
+        1.294921875,
+        1.3046875,
+        11.265625,
+        0.712890625
+      ],
+      "boat": [
+        -0.56787109375,
+        0.443115234375,
+        -1.958984375,
+        0.346923828125
+      ],
+      "tick": 1920,
+      "updates": 1
+    },
+    "next": {
+      "stats": {
+        "calls": 164,
+        "tri": 2232859,
+        "renderCalls": 63,
+        "dispatches": 20,
+        "snow": 65000
+      },
+      "reef": [
+        1.28125,
+        1.177734375,
+        12.1796875,
+        0.77001953125
+      ],
+      "boat": [
+        -0.62451171875,
+        0.50048828125,
+        -1.8466796875,
+        0.335693359375
+      ],
+      "tick": 1922,
+      "updates": 2
+    },
+    "values": {
+      "low": 8000,
+      "medium": 20000,
+      "high": 65000
+    },
+    "plane": {
+      "calls": 164,
+      "tri": 2232859,
+      "renderCalls": 63,
+      "dispatches": 20,
+      "snow": 65000
+    }
+  },
+  "report": {
+    "warnings": [],
+    "errors": [],
+    "browser": "158.0.8127.0",
+    "softwareRequested": true
+  }
+}

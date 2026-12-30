@@ -1,0 +1,1213 @@
+{
+  "result": {
+    "config": {
+      "backend": "WebGL2 · GLSL",
+      "asset": "Blender · Draco / WebP",
+      "metrics": {
+        "calls": 123,
+        "tri": 1703118,
+        "renderCalls": null,
+        "dispatches": 0,
+        "snow": 65000
+      },
+      "size": [
+        524,
+        183
+      ],
+      "backendClass": "WebGLRenderer",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+    },
+    "lesson": {
+      "laminar": {
+        "tick": 0,
+        "Re": 10,
+        "version": 1
+      },
+      "wake": {
+        "tick": 1920,
+        "St": 0.22091654519436774,
+        "version": 2
+      },
+      "caps": [
+        30,
+        60,
+        120
+      ],
+      "lenses": [
+        "river",
+        "lantern",
+        "glass",
+        "wake",
+        "map"
+      ],
+      "schedules": [
+        {
+          "hz": 30,
+          "frames": 60,
+          "steps": 240,
+          "f": 0.7072559783817053,
+          "snow": 1.8000000000000664,
+          "mismatch": 0,
+          "values": 101376,
+          "wrong": 0.9000000000000007
+        },
+        {
+          "hz": 60,
+          "frames": 120,
+          "steps": 240,
+          "f": 0.7072559783817053,
+          "snow": 1.8000000000000664,
+          "mismatch": 0,
+          "values": 101376,
+          "wrong": 1.7999999999999956
+        },
+        {
+          "hz": 120,
+          "frames": 240,
+          "steps": 240,
+          "f": 0.7072559783817053,
+          "snow": 1.8000000000000664,
+          "mismatch": 0,
+          "values": 101376,
+          "wrong": 3.6000000000000076
+        }
+      ],
+      "knob": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ],
+      "preset": 1.2,
+      "sequence": [
+        0,
+        1
+      ],
+      "replay": {
+        "tick": 2,
+        "angle": true,
+        "wind": true,
+        "pressure": true
+      },
+      "audio": {
+        "voices": 5,
+        "running": true,
+        "silent": true
+      },
+      "steps": 2,
+      "mm": 15.000000000000568,
+      "fault": {
+        "type": "RangeError",
+        "reason": "Fo = 0.8000，超过 0.25　·　Δt = 500.00 ms",
+        "stopped": true,
+        "console": true,
+        "source": "checkStep(flow, h) ← Timeline.step(h)　·　src/timeline.js 第 15 行，第 11 列"
+      },
+      "rollback": true
+    },
+    "samples": [
+      {
+        "before": {
+          "geometries": 55,
+          "textures": 54
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "activeLayers": 5,
+        "layers": 0,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "gpuReleased": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "cache": 0,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 55,
+          "textures": 54
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "activeLayers": 5,
+        "layers": 0,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "gpuReleased": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "cache": 0,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 55,
+          "textures": 54
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "activeLayers": 5,
+        "layers": 0,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "gpuReleased": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "cache": 0,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 55,
+          "textures": 54
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "activeLayers": 5,
+        "layers": 0,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "gpuReleased": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "cache": 0,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 55,
+          "textures": 54
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "activeLayers": 5,
+        "layers": 0,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "gpuReleased": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "cache": 0,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 55,
+          "textures": 54
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "activeLayers": 5,
+        "layers": 0,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "gpuReleased": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "cache": 0,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 55,
+          "textures": 54
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "activeLayers": 5,
+        "layers": 0,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "gpuReleased": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "cache": 0,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 55,
+          "textures": 54
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "activeLayers": 5,
+        "layers": 0,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "gpuReleased": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "cache": 0,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 55,
+          "textures": 54
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "activeLayers": 5,
+        "layers": 0,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "gpuReleased": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "cache": 0,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 55,
+          "textures": 54
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "activeLayers": 5,
+        "layers": 0,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "gpuReleased": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "cache": 0,
+        "lost": true
+      }
+    ],
+    "releaseFinal": {
+      "config": {
+        "backend": "WebGL2 · GLSL",
+        "asset": "Blender · Draco / WebP",
+        "metrics": {
+          "calls": 123,
+          "tri": 1724845,
+          "renderCalls": null,
+          "dispatches": 0,
+          "snow": 65000
+        },
+        "size": [
+          524,
+          183
+        ],
+        "backendClass": "WebGLRenderer",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+      },
+      "before": {
+        "geometries": 55,
+        "textures": 57
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "activeLayers": 5,
+      "layers": 0,
+      "filters": 0,
+      "closed": true,
+      "attached": 1,
+      "disconnected": true,
+      "gpuReleased": true,
+      "aborted": true,
+      "oldChildren": 0,
+      "oldReady": false,
+      "ready": true,
+      "cache": 0,
+      "lost": true,
+      "oldBodyDetached": true,
+      "normalUsers": [
+        {
+          "node": "Bank_soil",
+          "tile": "shore-granite"
+        },
+        {
+          "node": "Bank_rubble",
+          "tile": "shore-granite"
+        },
+        {
+          "node": "Bank_moraine",
+          "tile": "shore-granite"
+        },
+        {
+          "node": "Bank_sand",
+          "tile": "shore-granite"
+        },
+        {
+          "node": "Bank_granite",
+          "tile": "shore-granite"
+        },
+        {
+          "node": "Bank_roots",
+          "tile": "cedar"
+        },
+        {
+          "node": "Bank_crag",
+          "tile": "shore-granite"
+        },
+        {
+          "node": "Bank_snow",
+          "tile": "powder"
+        },
+        {
+          "node": "Bank_green",
+          "tile": "reed"
+        },
+        {
+          "node": "Bank_stalk",
+          "tile": "reed"
+        },
+        {
+          "node": "Bank_treads",
+          "tile": "slate"
+        },
+        {
+          "node": "Bank_tree",
+          "tile": "cedar"
+        }
+      ],
+      "normalMaps": 5,
+      "disposedMaps": 5,
+      "cycles": [
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        }
+      ],
+      "report": {
+        "errors": [],
+        "warnings": [],
+        "browser": "158.0.8127.0",
+        "softwareRequested": true
+      }
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": [],
+    "browser": "158.0.8127.0",
+    "softwareRequested": true,
+    "scope": "十轮工作台回归从场景资源定稿前同一浏览器页面连续重挂。releaseFinal 为资源定稿后在独立浏览器进程执行的冷启动和重挂，另核对地质法线贴图释放事件。"
+  },
+  "notes": [
+    "首次连续十轮在工作台定型时运行，随后精修了岸壁贴图、镜头与水下着色。",
+    "releaseFinal.cycles 为定稿资源另起浏览器重新加载及十轮释放记录。"
+  ]
+}

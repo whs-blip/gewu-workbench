@@ -1,0 +1,136 @@
+{
+  "result": {
+    "game": {
+      "tick": 1920,
+      "seconds": 16,
+      "angle": 0.04534907755627689,
+      "fall": 14.400000000000356,
+      "signal": 1.3077645301818848,
+      "f": 0.7069329446219768,
+      "St": 0.22091654519436774,
+      "backend": "WebGL2 · GLSL",
+      "source": "Blender · Draco / WebP",
+      "size": [
+        3840,
+        2160
+      ],
+      "camera": {
+        "ortho": false,
+        "pos": [
+          10.55,
+          6.8599999999999985,
+          24.5
+        ],
+        "target": [
+          -0.47,
+          -0.39000000000000007,
+          0.4000000000000001
+        ],
+        "zoom": 1
+      },
+      "fov": 26,
+      "stats": {
+        "calls": 143,
+        "tri": 1724865,
+        "renderCalls": null,
+        "dispatches": 0,
+        "snow": 65000
+      },
+      "path": "evidence/game.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "1654b7405a41a1762028defb192151e35fd38f466282940b2cf2e281230f9f07",
+      "bytes": 8931569
+    },
+    "dissolve": {
+      "tick": 1920,
+      "seconds": 16,
+      "angle": 0.04534907755627689,
+      "fall": 14.400000000000356,
+      "signal": 1.3077645301818848,
+      "f": 0.7069329446219768,
+      "St": 0.22091654519436774,
+      "backend": "WebGL2 · GLSL",
+      "source": "Blender · Draco / WebP",
+      "size": [
+        3840,
+        2160
+      ],
+      "camera": {
+        "ortho": false,
+        "pos": [
+          10.55,
+          6.8599999999999985,
+          24.5
+        ],
+        "target": [
+          -0.47,
+          -0.39000000000000007,
+          0.4000000000000001
+        ],
+        "zoom": 1
+      },
+      "fov": 26,
+      "stats": {
+        "calls": 124,
+        "tri": 1724845,
+        "renderCalls": null,
+        "dispatches": 0,
+        "snow": 65000
+      },
+      "path": "evidence/dissolve.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "7bec8217100d16519ae71eb7daddea803479918e45a9983e6d268bdff11461c0",
+      "bytes": 9482293
+    },
+    "xray": {
+      "tick": 1920,
+      "seconds": 16,
+      "angle": 0.04534907755627689,
+      "fall": 14.400000000000356,
+      "signal": 1.3077645301818848,
+      "f": 0.7069329446219768,
+      "St": 0.22091654519436774,
+      "backend": "WebGL2 · GLSL",
+      "source": "Blender · Draco / WebP",
+      "size": [
+        3840,
+        2160
+      ],
+      "camera": {
+        "ortho": false,
+        "pos": [
+          10.55,
+          6.8599999999999985,
+          24.5
+        ],
+        "target": [
+          -0.47,
+          -0.39000000000000007,
+          0.4000000000000001
+        ],
+        "zoom": 1
+      },
+      "fov": 26,
+      "stats": {
+        "calls": 84,
+        "tri": 1084978,
+        "renderCalls": null,
+        "dispatches": 0,
+        "snow": 0
+      },
+      "path": "evidence/xray.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "0a05f3702cad4dbb6d54ce4ebae0cbbe59fb1497e83c1874601ba07634811cfc",
+      "bytes": 8584489
+    }
+  },
+  "report": {
+    "warnings": [],
+    "errors": [],
+    "browser": "158.0.8127.0",
+    "softwareRequested": true
+  }
+}
