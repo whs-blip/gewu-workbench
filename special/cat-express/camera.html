@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf-8><link rel=icon href=data:,><style>*{margin:0}canvas{display:block}</style><canvas></canvas><script type=module>
+import {createStage} from './src/stage.js'
+window.stage=await createStage(document.querySelector('canvas'),+(new URL(location).searchParams.get('w')||1280))
+window.paint=(t,o)=>{let st=stage.draw(t,o);return [st,stage.canvas.toDataURL('image/jpeg',.964).split(',')[1]]}
+</script>

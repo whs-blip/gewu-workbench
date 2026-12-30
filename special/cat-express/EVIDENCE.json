@@ -1,0 +1,320 @@
+{
+  "generatedUTC": "2026-12-28T10:17:54.261Z",
+  "node": "v24.24.0",
+  "host": [
+    "Linux",
+    "x86_64",
+    "AMD EPYC 9V74 80-Core Processor"
+  ],
+  "units": [
+    "Four acts, eight shots, 60 seconds",
+    "120 Hz timebase, two 24 fps exposures, independent lens",
+    "Direction and cut",
+    "Layer ordering through the entire 32 degree orbit",
+    "Camera gates and stereo tail",
+    "Portrait framing and deterministic replay over 7201 ticks"
+  ],
+  "engine": "Three.js r187 / WebGL2",
+  "offline": true,
+  "screens": [
+    {
+      "file": "evidence/entrance.png",
+      "w": 3840,
+      "h": 2160,
+      "sha256": "6b2ba622347a792fd28ed1d9f334d52b037e698bf0f432d1bd04741ac57e254b"
+    },
+    {
+      "file": "evidence/style-sheet.png",
+      "w": 3840,
+      "h": 2160,
+      "sha256": "e2dc87f66791ed8995962fc4bbd9e8217dba5d8f83cd10c4caae3e6d79dc3a11"
+    },
+    {
+      "file": "evidence/storyboard-cut.png",
+      "w": 3840,
+      "h": 2160,
+      "sha256": "e902161a20be2d9b7aa24a2a2ed6c77324a19121f923e9ae7d9945475d3c4a09"
+    },
+    {
+      "file": "evidence/diorama-layers.png",
+      "w": 3840,
+      "h": 2160,
+      "sha256": "b6348218c5c4eb5a9db183761bfdffc72ebf2b6366950e2c3117b62e419ad44d"
+    },
+    {
+      "file": "evidence/timeline-crop.png",
+      "w": 3840,
+      "h": 2160,
+      "sha256": "c9f592d976d773d2fa0712ce4cecb44f81e98f97372b8b261cfc9ad3704a01ed"
+    },
+    {
+      "file": "evidence/lab.png",
+      "w": 3840,
+      "h": 2160,
+      "sha256": "d6386e712c3318fbab8f40b8d58c5215638d6156740799e4435f261116271e3e"
+    }
+  ],
+  "remounts": [
+    {
+      "glContextLost": true,
+      "detached": true,
+      "afterDestroy": {
+        "listeners": 0,
+        "loops": 0,
+        "contexts": 0,
+        "tracks": 0,
+        "stageCanvases": 0
+      },
+      "restoredListeners": 25
+    },
+    {
+      "glContextLost": true,
+      "detached": true,
+      "afterDestroy": {
+        "listeners": 0,
+        "loops": 0,
+        "contexts": 0,
+        "tracks": 0,
+        "stageCanvases": 0
+      },
+      "restoredListeners": 25
+    },
+    {
+      "glContextLost": true,
+      "detached": true,
+      "afterDestroy": {
+        "listeners": 0,
+        "loops": 0,
+        "contexts": 0,
+        "tracks": 0,
+        "stageCanvases": 0
+      },
+      "restoredListeners": 25
+    }
+  ],
+  "requests": 405,
+  "networkViolations": [],
+  "runtimeErrors": [],
+  "edit": [
+    [
+      0,
+      2
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      19,
+      22
+    ],
+    [
+      38,
+      42.5
+    ],
+    [
+      50,
+      52
+    ],
+    [
+      57.5,
+      60
+    ]
+  ],
+  "chromium": "149.0.7827.0",
+  "hero": {
+    "canvas": [
+      3840,
+      2160
+    ],
+    "camera": {
+      "t": 21,
+      "p": 21,
+      "a": 1,
+      "travel": 21,
+      "x": 832.15,
+      "y": 685.1723074018156,
+      "w": 727,
+      "night": true,
+      "active": 1,
+      "ang": 0.019520965778228025,
+      "catX": 811.067,
+      "catY": 375.4703074018156,
+      "tap": 0,
+      "cam": 0.9974785388368695,
+      "pan": 0,
+      "cy": 0,
+      "pose": "cat",
+      "focus": 826.8657770217867,
+      "margin": 106.142,
+      "turn": 0,
+      "match": true,
+      "bob": 3.1594486274846942,
+      "wire": -0.0025638981384569094,
+      "spin": 14.7,
+      "roll": 24.130456082235007,
+      "eye": [
+        826.8657770217867,
+        343.9410620730619
+      ],
+      "regions": {
+        "train": [
+          844.9562565557558,
+          460.13230673244874,
+          362.04429195097396,
+          241.36286130064929
+        ],
+        "cat": [
+          823.4048897948585,
+          372.48634600208385,
+          138.36695650361594,
+          128.58236004063926
+        ],
+        "cup": [
+          213.48261916392073,
+          718.0157455259524,
+          262.82970754992294,
+          219.52992047415307
+        ],
+        "key": [
+          1549.0982965463327,
+          461.6347595919721,
+          40.99478991987098,
+          35.565016420550194
+        ]
+      },
+      "calls": 70,
+      "triangles": 10580,
+      "angle": 0
+    }
+  },
+  "initial": {
+    "t": 21,
+    "cut": false,
+    "focus": true,
+    "cc": false,
+    "playing": false,
+    "match": true,
+    "hz": 12,
+    "macro": false,
+    "open": false,
+    "ex": 0,
+    "px": 0,
+    "py": 0,
+    "eye": [
+      826.8657770217867,
+      343.9410620730619
+    ],
+    "angle": 0,
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "calls": 70,
+    "tracks": 0,
+    "contexts": 1,
+    "loops": 1,
+    "listeners": 25
+  },
+  "safe": {
+    "maxDistanceFromCenter": 3.952042369614901,
+    "worst": 47.92,
+    "checked": 24
+  },
+  "labHeight": 720,
+  "lab": {
+    "state": {
+      "dof": false,
+      "ref": false,
+      "hz": 12,
+      "align": 1,
+      "flip": false,
+      "ver": "B",
+      "answers": {
+        "A": -3144,
+        "B": -3221
+      },
+      "auto": true,
+      "x": 1100.793642556369
+    },
+    "completed": [
+      1,
+      2,
+      4,
+      3
+    ]
+  },
+  "links": "both directions OK",
+  "video": {
+    "sha256": "1c38bf29cdd702a39b328c5678e6d8b812c49fd3b4d48e4f1a93311616d4810e",
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "18.000000",
+        "nb_frames": "432",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "18.000000",
+        "nb_frames": "845"
+      }
+    ],
+    "editClock": 24,
+    "puppetRate": 12,
+    "source": "render.mjs + mix.mjs + encode.sh",
+    "measurement": {
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "renderSize": [
+        1920,
+        1080
+      ],
+      "sourcePairsChecked": 216,
+      "onTwos": true,
+      "distinctPoseTimes": 199,
+      "uniqueTimelineTicks": 397,
+      "integratedLUFS": -19,
+      "truePeakDbfs": -2.8,
+      "method": "FFmpeg ebur128=peak=true"
+    }
+  },
+  "scope": "资源计数覆盖舞台画布、调度循环、受管监听器、播放节点与 WebGL 上下文。未以软件渲染速度推断硬件帧率。微台时间戳来自自动点击。",
+  "continuousPlayback": {
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "viewport": [
+      960,
+      540
+    ],
+    "elapsed": 60414.999999999905,
+    "paintCallbacks": 894,
+    "medianMs": 50.099999999998545,
+    "p95Ms": 133.39999999999782,
+    "time": 60,
+    "backward": false,
+    "acts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "captions": [
+      "〔 小铜铃 · 叮 〕",
+      "〔 发条轻响 〕",
+      "〔 车轮碾过接缝 〕",
+      "〔 齿轮咬合 〕",
+      "〔 爪尖轻擦，弹珠滚落 〕",
+      "〔 铜铃渐远，呼噜声留在桌边 〕",
+      ""
+    ],
+    "nodesAtEnd": 0,
+    "observedRafHz": 14.797649590333549,
+    "description": "单独连续放映 60 秒。统计软件渲染的浏览器动画回调，部分时段与验机并发。"
+  }
+}
