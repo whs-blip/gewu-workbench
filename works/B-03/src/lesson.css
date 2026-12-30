@@ -1,0 +1,72 @@
+:root{--sidebar:clamp(310px,23.5vw,370px);--brass:#e8c08b;--mist:#b5cfe0;--numbers:ui-monospace,SFMono-Regular,Consolas,monospace}
+#viewport{background:#182936}
+#lab{padding:12px 13px 10px;background:linear-gradient(155deg,#17252f,#0f181e 72%);border-bottom:1px solid rgba(157,224,206,.15)}
+.line,#lab label,#observe,#labRead{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.line strong{color:#edf4fa;font:600 16px/1.55 "Songti SC","STSong",serif;letter-spacing:.1em}
+#lab label{font-size:11px;color:var(--mist)}
+#lab select{font:12px var(--numbers);color:#d9e4eb;padding:0 4px;height:24px;background:#1b252e;border-color:#3c505f}
+.meters{display:grid;grid-template-columns:1fr 1fr 1.08fr;gap:4px;margin:12px 0 11px;color:#a8c2d4;font-size:11px}
+.meters>div+div{border-left:1px solid #394750;padding-left:11px}
+.meters output{display:block;font:17px/1.4 var(--numbers);color:#edf3f7}
+.meters #st{color:var(--brass)}
+#versions{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+#versions button{display:grid;gap:4px;height:auto;background:#1d262f;border:1px solid #3c4852;font:12px/1 var(--numbers);padding:7px 0;color:#99b7cd}
+#versions span{font:12px/1.35 system-ui,sans-serif;color:#d9e3e9}
+#versions button[data-v="4"]{color:#ed9a84}
+#versions button[aria-pressed=true],#versions button:hover,#lab select:hover{background:#314658;border-color:#607e92;color:#ffd198}
+#versions button[data-v="4"][aria-pressed=true]{background:#583734;border-color:#ad6656}
+#versionNote,#substep{display:block;color:#b7c7d5;font-size:11px;line-height:1.7}
+#versionNote{margin:9px 0 6px;min-height:1.7em}
+#observe{padding:0;width:100%;font-size:12px;color:var(--brass);min-height:27px;border-top:1px solid #3b4852;border-radius:0}
+#beatLabel{font:11px var(--numbers);color:#c1d7e5}
+#substep{font-family:var(--numbers);color:#99aec1}
+.param{grid-template-columns:84px 1fr 90px}
+#knobs .param{min-height:32px}
+#labRead{flex-direction:column;align-items:end;right:16px;bottom:17px;text-shadow:0 2px 4px #091620,0 1px 7px #0a1522;pointer-events:none;font:11px/1.5 var(--numbers);color:#e2eef7;gap:2px}
+#labPhase{color:#ffdaaa;font-size:12px}
+#poem{display:none}
+.clean:not(.study):not(.scan) #poem{display:grid;position:absolute;bottom:2.8%;left:2.9%;color:#e0e8ebd4;font:clamp(10px,.76vw,23px)/1.85 "Songti SC","STSong",serif;text-shadow:0 2px 4px #111c2c;letter-spacing:.08em;pointer-events:none}
+#strike,#warm,#reset{height:34px;padding:0 10px;font-size:12px}
+#warm{background:#1b2933d9;border:1px solid #9cb3c54d;color:#cde4f2;backdrop-filter:blur(7px)}
+#warm:hover{background:#315067}
+#alertStrip{background:#392521;border-left:3px solid #e77561;padding:7px 11px;line-height:1.7}
+#firstError{color:#ffae9f;font:12px/1.6 var(--numbers)}
+#traceSource{margin-top:6px;color:#f3c5b3;font-size:12px}
+#site{color:#ffdb98;overflow-wrap:anywhere}
+.fix{display:flex;gap:8px;margin-top:5px}
+.fix button{height:25px;font-size:12px;border-color:#b1796d;color:#ffe0d3}
+#back{background:#ffcd96;color:#372a21;border-color:transparent}
+.fault #console{height:clamp(155px,27vh,250px)}
+.fault #viewport:after{content:'';position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 2px #d96e59}
+.fault #versionNote{color:#ffb5a6}
+.fault #console .filters{display:none}
+#sounds button[aria-pressed=true]{color:var(--brass);border-color:#887154;background:#34322e}
+@media(max-width:1120px){#labRead{bottom:66px;right:12px}#labTick{display:none}}
+@media(max-width:960px){.actions{bottom:15px;left:auto;right:15px;transform:none}}
+@media(max-width:810px){#versions button{padding:5px 0}#lab{padding:10px 9px}#labRead{right:10px;bottom:57px}#strike,#warm{font-size:11px;padding:0 7px}#reset{width:29px;padding:0}.actions{gap:4px;right:8px}#labPhase{font-size:11px}.param{grid-template-columns:82px 1fr 83px}#lab select{font-size:11px}.meters output{font-size:16px}#measure{font-size:11px}}
+@media(max-width:520px){#labRead{bottom:59px}#labPhase{font-size:10px}#stats{padding:6px;max-width:139px}#stats #hist{width:99px}#strike .icon,#strike kbd{display:none}#labRead{display:none}.fault #console{height:210px}}
+@media(max-width:410px){.actions{display:grid;grid-template-columns:1fr 30px}.actions #strike{grid-column:span 2}#strike,#warm,#reset{height:29px}.param{grid-template-columns:76px 1fr 82px}}
+@media(max-height:540px){#labRead{display:none}.fault #console{height:148px}#lab{padding-top:7px}}
+
+#lenses{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid #405361;border-radius:4px;overflow:hidden;margin-bottom:10px}
+#lenses button{font-size:12px;height:26px;border-radius:0;color:#c6e1f4}
+#lenses button+button{border-left-color:#405361}
+#lenses button:hover{background:#31495a}
+#lenses button{padding:0}
+#survey{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.wavebar{display:flex;align-items:center;gap:8px;padding-right:10px;height:38px}
+#profiler #measure{flex:1 1 0;min-width:0;white-space:nowrap;scrollbar-width:thin}
+#compare,#curves{height:26px;background:#263645;color:#d7edfa;border:1px solid #495f71;font-size:12px}
+#compare:hover,#curves:hover{background:#33506b}
+#profiler:has(#clockLab:not([hidden])){min-height:183px}
+#clockLab{padding:0 10px 10px;overflow:auto}
+#clockLab table{border-collapse:collapse;width:100%;font:12px/1.65 var(--numbers);text-align:right;white-space:nowrap}
+#clockLab :is(td,th){padding:1px 7px;border-bottom:1px solid var(--line)}
+#clockLab tr :first-child{text-align:left}
+#clockLab th,#rateSummary{font:12px/1.8 system-ui,sans-serif;color:var(--mist)}
+#clockLab tr>:nth-child(6){color:#99d7cc}
+#clockLab tr>:last-child{color:var(--brass)}
+#rateSummary{display:block;margin-top:4px}
+@media(max-width:560px){
+ #clockLab :is(td,th){padding:2px;font-size:10px}#clockLab{padding:0 5px}#rateSummary{font-size:11px}
+}

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>寒江涡雪 · 流体与孤舟调音台</title>
+<link rel="icon" href="../../mark.svg">
+<style>
+:root{color-scheme:dark;--bg:#0b161b;--text:#dfebe8;--muted:#a0b2b5;--rule:#294048;--cyan:#88d7d3;--amber:#ffc683;--paper:"Songti SC",STSong,"Noto Serif CJK SC",SimSun,serif;--num:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}body,h1,h2,h3,figure,p{margin:0}
+body{background:radial-gradient(1000px 640px at 63% 220px,#16333c,transparent),var(--bg);color:var(--text);font:16px/1.88 system-ui,"PingFang SC","Microsoft Yahei",sans-serif;letter-spacing:.018em}
+a{text-decoration:none;color:var(--cyan)}a:hover{text-decoration:underline;text-underline-offset:.4em}a:focus-visible{outline:2px solid var(--amber);outline-offset:5px}
+.wrap{width:min(1136px,89%);margin:auto}header,footer,.intro,.brand,.data,figcaption,.line{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{height:76px;border-bottom:1px solid var(--rule);font-size:14px}.brand{font-size:17px;font-weight:620;gap:10px;letter-spacing:.12em;color:var(--text)}.brand img{width:30px}.tag{margin-right:auto;letter-spacing:.08em;color:var(--muted);font-size:.94em}
+.intro{margin:64px 0 30px;align-items:end;flex-wrap:wrap}h1,h2,h3{font:500 1em/1.37 var(--paper);color:#f3f7ee;letter-spacing:.04em}
+h1{font-size:clamp(44px,6.6vw,80px);letter-spacing:.12em;margin:.05em 0}h2{font-size:clamp(25px,3.1vw,38px)}h3{font-size:24px}
+.title{color:#c1dadb;font:21px var(--paper);letter-spacing:.23em}.code,figcaption b,.line,.tag{font-family:var(--num);font-variant-numeric:tabular-nums}
+.code{font-size:13px;color:var(--cyan);letter-spacing:.12em}aside{font:16px/2.4 var(--paper);color:#c8d5cf}aside small{font:12px system-ui;color:var(--muted)}
+figure img{width:100%;display:block;aspect-ratio:16/9;background:#102932;object-fit:contain}figcaption{justify-content:start;color:var(--muted);font-size:14px;align-items:baseline;margin:12px 0 8px;line-height:1.65}figcaption b{color:var(--amber);white-space:nowrap;font-size:12px;letter-spacing:.07em}
+.lead{font:clamp(19px,2.5vw,26px)/1.8 var(--paper);max-width:33em;margin:60px auto 76px;color:#d1e4df}
+section{margin:66px 0;border-top:1px solid var(--rule);padding-top:30px}.split{display:grid;grid-template-columns:minmax(210px,1fr) minmax(340px,2.15fr);gap:5%}.split h2{margin-top:.46em}.prose{max-width:46em}p{margin:0 0 1.1em;color:#bfcdcf}p:last-child{margin-bottom:0}strong{color:#e4eeeb;font-weight:600}
+kbd{display:inline-block;min-width:1.8em;text-align:center;color:var(--cyan);font:14px/1.65 var(--num);padding:0 5px;border:1px solid #46666d;border-radius:3px}
+.formula{color:#c3f1ed;letter-spacing:.04em;font:clamp(18px,2vw,23px)/1.65 Georgia,var(--paper);margin:15px 0}
+.chart{background:#101f26;border-block:1px solid #2c4550;margin:32px 0 0;padding:24px clamp(16px,3vw,40px)}.line{color:var(--muted);font-size:13px;flex-wrap:wrap}.line b{font-weight:500;color:var(--cyan)}.line span{color:var(--amber)}#wave{width:100%;display:block;margin:12px 0}.data{align-items:stretch;flex-wrap:wrap;gap:22px;margin:28px 0 8px}.data div{flex:1;min-width:134px;font-size:13px;color:var(--muted)}.data b{font:500 clamp(23px,2.9vw,32px)/1.5 var(--num);color:#e6f3f2;display:block}.data i{font-size:14px;color:var(--cyan);font-style:normal}
+.note{font-size:14px;color:var(--muted);line-height:1.8}.task{color:#d8e8e7;border-left:2px solid var(--amber);padding-left:18px;margin-top:28px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin:38px 0}.pair h3{margin-bottom:15px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;text-align:right;margin:20px 0;font-size:15px}td,th{padding:9px 4px;border-bottom:1px solid var(--rule)}th{color:var(--muted);font-weight:400}td:first-child,th:first-child{text-align:left}td:last-child{color:var(--amber)}
+footer{border-top:1px solid var(--rule);padding:30px 0 64px;flex-wrap:wrap;font-size:14px}.open{display:inline-block;background:var(--cyan);color:#0d2830;font-weight:650;padding:8px 20px;border-radius:3px}
+@media(max-width:760px){.wrap{width:91%}.tag{display:none}header{height:62px}body{font-size:15px}.intro{margin:37px 0 19px;gap:23px}.title{font-size:17px}aside{font-size:14px;line-height:2.1}.split,.pair{grid-template-columns:1fr;gap:20px}.lead{margin:32px auto 42px}section{margin:40px 0;padding-top:23px}figcaption{font-size:13px;gap:10px}figcaption b{font-size:11px}.pair{margin:24px 0}.chart{padding:16px 14px}.line{gap:4px 12px;font-size:12px}.data{gap:16px 8px}table{font-size:13px}.brand{font-size:15px}.brand img{width:25px}header a{font-size:13px}}
+@media print{body{background:white}body,h1,h2,h3,p,aside,figcaption,.title,.note,.task,.tag,.code,.formula,.data b,.data div,.line,.line b,.line span,.brand{color:#152830}.chart{background:transparent}.wrap{width:100%}header a:last-child,footer{display:none}section{margin:30px 0}figure,.chart,.pair,table{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="../../portal/"><img src="../../mark.svg" alt=""><span id="brand"></span></a>
+  <span class="tag">/　B-03　·　原理手记</span>
+  <a class="back" href="./live.html">回到调音台　↗</a>
+</header>
+<main>
+<div class="intro">
+  <div>
+    <span class="code">第 3 章　 /　 B-03</span>
+    <h1>寒江涡雪</h1>
+    <div class="title">流体与孤舟调音台</div>
+  </div>
+  <aside>逝者如斯夫，不舍昼夜　<small>《论语·子罕》</small><br>逝曰远，远曰反　　　　<small>《道德经》第二十五章</small></aside>
+</div>
+<figure>
+  <img src="./assets/previews/game.webp" alt="寒江雪湾切面，舟首一盏暖灯，礁后有两列交错的尾涡">
+  <figcaption><b>FIG-03-01</b>从礁石看向下游。近处的亮纹随水漂移，灯下的亮纹随视角变化。</figcaption>
+</figure>
+<p class="lead">把目光停在礁石右边一米处。来流始终向右，那里的雪沫却一会儿向你靠近，一会儿又退远。只在这一点测量，能读出整条尾迹的节拍吗？</p>
+
+<section>
+  <div class="split">
+    <div><span class="code">01　 /　 测量</span><h2>听见水的节拍</h2></div>
+    <div class="prose">
+      <p>在工作台选 <kbd>v5</kbd>，切到「涡街」，按 <kbd>X</kbd>，再打开「分析器」。探针 P 固定在礁心下游两个有效直径处。正横速指向切块正面，负横速指向背面。两侧剪切层交替卷起、脱落，在下游排成卡门涡街。</p>
+      <p>沿青线找到连续两次<strong>从负到正</strong>的过零点，中间就是一个周期。若把向上和向下的穿越都算一次，估计的频率就可能翻倍。这里先等横速低于 −0.035 U，再接受下一次上穿，并在相邻两个子步间线性插值。</p>
+    </div>
+  </div>
+  <div class="chart">
+    <div class="line"><b>P　/　横向速度 v　·　m/s</b><span>●　同向过零</span></div>
+    <svg id="wave" role="img" aria-label="定稿工况下，探针横速随模拟时间的记录，金点为从负到正的过零时刻"></svg>
+    <div class="line"><div id="period"></div><div id="moment"></div></div>
+    <div class="data" id="numbers"></div>
+    <p class="note" id="source">请从总工程的本机 HTTP 服务打开本页，以读取随章探针记录。</p>
+  </div>
+  <div class="pair">
+    <div>
+      <h3>从控制量到雷诺数</h3>
+      <div class="formula">Re = UD / ν</div>
+      <p>默认来流 U 为 1.60 m/s。礁域使用直径 D 为 0.50 m 的等效圆障碍，取运动黏度 ν 为 0.004 m²/s。这个黏度便于在稀疏网格上观察涡街，与冬季天然江水的黏度有差别。外观上的雪帽也比数值障碍宽。</p>
+    </div>
+    <div>
+      <h3>从过零时刻到频率</h3>
+      <div class="formula">f = (n − 1) / (tₙ − t₁)　　St = fD / U</div>
+      <p>n 是最近保留的上穿次数，最多六次。图中只画最近六秒，估算可以用到左侧更早的记录。若不足四次、末次已过去 14D / U，或刚改过流体参数，工作台显示「待测」。此时先让水流继续发展。</p>
+    </div>
+  </div>
+</section>
+
+<figure>
+  <img src="./assets/previews/dissolve.webp" alt="球形溶解边界穿过江面，露出计算网格与速度矢量" loading="lazy">
+  <figcaption><b>FIG-03-02</b>暂停后拖动溶解球心，比较同一团雪沫、速度箭头和涡量等值线。</figcaption>
+</figure>
+<section>
+  <div class="split">
+    <div><span class="code">02　 /　 计算</span><h2>看一格水怎样转动</h2></div>
+    <div class="prose">
+      <p>沿水面取 x、z 两轴，分别记速度为 u、v。箭头告诉你水往哪里走。左右两格的横速差、前后两格的流速差，合起来给出局部旋转的方向和强度。</p>
+      <div class="formula">ω = ∂v / ∂x − ∂u / ∂z</div>
+      <p>在本案俯视坐标里，顺时针为正。按 <kbd>X</kbd>，橙、蓝分别表示正、负涡量。把镜头拉近，看看一片颜色最深的地方，是否恰好也是箭头最长的地方。</p>
+      <p>礁域的 MAC 网格有 168 × 64 格，格距 Δx 为 0.05 m。速度分量存于格面，压力存于格心。每个子步先沿速度反向找来处，用 MacCormack 前后两次追踪修正平流误差，把结果限定在供值邻域内。加入黏性扩散和涡量限制力后，再用 <strong>8 轮 SOR 压力投影</strong>减小散度，松弛因子取 1.81。有限轮次仍有残差。</p>
+      <div class="formula">∂<b>u</b>/∂t + (<b>u</b>·∇)<b>u</b> = −∇p / ρ + ν∇²<b>u</b> + <b>F</b></div>
+      <p>限制力 F 沿涡量幅值梯度的法向推动流体，默认强度 ε 为 1.5 s⁻¹，用来补偿离散平流耗掉的小尺度旋转。只把这个旋钮调到零，等旧涡走出画面，再看礁后暗纹能走多远。</p>
+      <p class="note">舟和礁各有一个独立的二维局部域。舟长 4.60 m，绕竖直轴转 0.13 rad，尾流用椭圆水线近似船体。CPU 在 80 × 24 格上推进舟域，和礁域一起负责测量、快照与回放。显卡取末子步起点重算表面输运，舟域加密到 160 × 48 格。WebGPU 用计算着色器，WebGL2 用两组帧缓冲交替读写。两条图形路径均做八轮 Jacobi 迭代，面板读数取自 CPU。</p>
+    </div>
+  </div>
+</section>
+
+<figure>
+  <img src="./assets/previews/xray.webp" alt="透视视图中的探针 P、红蓝涡量、吃水尺和渔灯摆角" loading="lazy">
+  <figcaption><b>FIG-03-03</b>同一步的透视标注。沿玻璃棱向下读水深，再找渔灯悬点正下方的铅垂线。</figcaption>
+</figure>
+<section>
+  <div class="split">
+    <div><span class="code">03　 /　 时间</span><h2>单步能看见什么</h2></div>
+    <div class="prose">
+      <p>选 <kbd>v5</kbd> 后，按一次「单步」。模拟前进两个 h，每个 h 为 1/120 s。默认雪速 0.90 m/s，于是累计雪程增加 0.90 × 2 / 120 = 0.015 m。落到下边界的雪片会回到顶部，单片跨界时，屏幕坐标差不能直接当作沉降距离。</p>
+      <p>打开「分析器 → 三档复算」。独立线程从同一个定稿流场出发，在三列模拟时间戳下分别运行两秒，逐值比较两个水线域的缓冲区。下表是根据步长与雪速算出的预期值。末列模拟把每次绘制误当成 1/60 秒的写法。</p>
+      <table>
+        <thead><tr><th>绘制频率</th><th>每帧子步</th><th>总子步</th><th>雪程</th><th>误写雪程</th></tr></thead>
+        <tbody id="clocks"></tbody>
+      </table>
+      <p class="note">工作台的绘制上限受屏幕和硬件制约。真实帧间隔超过 50 ms 时，时钟只接纳前 50 ms，再乘播放倍速。掉帧时请对照模拟步号，勿把墙上时钟当成物理时间。</p>
+    </div>
+  </div>
+  <div class="pair">
+    <div>
+      <h3>灯为什么慢半拍</h3>
+      <div class="formula">θ̈ + 2ζω₀ θ̇ + ω₀²θ = 3.2 g(t)</div>
+      <p>g(t) 表示两频阵风输入，ω₀ = √(9.81 / 0.36)，阻尼比 ζ 为 0.16。每步先更新角速度再积分摆角。把横风拉到零，竹篾灯还会摆几次。风声、水拍、涡鸣和雪落声分别合成，涡鸣随测得的脱落频率起伏。</p>
+    </div>
+    <div>
+      <h3>隔着玻璃看河床</h3>
+      <div class="formula">T = exp(−σℓ)</div>
+      <p>水深 2.10 m，视线在水中走过的路程 ℓ 随角度变化。切面分别衰减红绿蓝通道，叠加散射近似。水下光束用渐变光片表现，河床投影用扰动的 Voronoi 边界形成焦散。微粒和草叶响应局部水流，水下垂向摆动采用动画近似。二维求解器只描述水平流动。</p>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="split">
+    <div><span class="code">04　 /　 回退</span><h2>从第一行错误找起</h2></div>
+    <div class="prose">
+      <p>切到 <kbd>v1</kbd> 看慢流灰盒，再用 <kbd>v2</kbd> 观察成形的尾迹。保留默认黏度，调一次灯光，按 <kbd>v3</kbd> 封存当前步。随后改动雾浓度，按 <kbd>v4</kbd>。控制台会捕获一次实际的步长检查异常。</p>
+      <div class="formula">Fo = ν h / Δx²　　CFL = max(|u| + |v|) h / Δx</div>
+      <p>点击「定位首行病灶」。对这里的二维显式扩散，中心权重为 1 − 4Fo。正常子步下 Fo 约 0.0133，故障演练把 h 改为 0.5 s，Fo 变成 0.8，中心权重降至 −2.2。程序在写入前拦截。CFL 另行衡量一小步内流体跨过多少格，本次拦截依据是 Fo。</p>
+      <p class="task">按「退回至 v3 安全快照」，核对步号、灯光、雾和分析器波形。最后再走一个单步，试着说清楚，哪些变化来自新的一步，哪些只是镜头换了位置。</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <span class="note">第 3 章　 /　 寒江涡雪 · 流体与孤舟调音台</span>
+  <a class="open back" href="./live.html">回到调音台　↗</a>
+</footer>
+</div>
+<script type="module">
+import {BRAND_NAME} from '../../portal/brand.js';
+import {RiverFlow,warm} from './src/fluid.js';
+import {H} from '../../shared/clock.js';
+import {parseHash,hash,defaults} from '../../shared/preset.js';
+import {preset,validate} from './src/timeline.js';
+const get=id=>document.getElementById(id);
+get('brand').textContent=BRAND_NAME;
+const defs=await (await fetch('./KNOBS.json')).json();
+const snow=defaults(defs).snowFallSpeed;
+if(location.hash){
+  try{
+    const k=validate(parseHash(location.hash),defs);
+    for(const link of document.querySelectorAll('.back')){
+      link.href='./live.html'+hash(preset(defs,k));link.textContent='带着配方回到调音台　↗'
+    }
+  }catch{
+    get('brand').parentElement.title='链接中的配方无效，返回工作台将使用默认参数';
+    document.querySelector('.tag').textContent='配方未通过校验，将按定稿参数返回';
+  }
+}
+const f=new RiverFlow().load(warm);
+const history=warm.history,first=history[0][0],last=history.at(-1)[0];
+const svg=get('wave'),time=n=>(n*H).toFixed(0)+' s';
+function draw(){
+  const w=svg.clientWidth,h=w>640?208:166,top=22,bottom=h-28,zero=(top+bottom)/2;
+  svg.setAttribute('viewBox','0 0 '+w+' '+h);svg.replaceChildren();
+  function mark(type,attr,text){
+    const o=document.createElementNS(svg.namespaceURI,type);
+    for(const k in attr)o.setAttribute(k,attr[k]);
+    if(text!==undefined)o.textContent=text;
+    svg.append(o)
+  }
+  const scale=Math.ceil(Math.max(...history.map(row=>Math.abs(row[1])))*2)/2;
+  const x=n=>32+(n-first)*(w-50)/(last-first);
+  const y=v=>zero-v*(zero-top)/scale;
+  for(const v of [-scale,0,scale]){
+    mark('line',{x1:32,x2:w-18,y1:y(v),y2:y(v),stroke:v?'#29444e':'#59747b'});
+    mark('text',{x:26,y:y(v)+4,'text-anchor':'end','font-size':11,fill:'#9bb6c0'},String(v))
+  }
+  for(let n=first;n<=last;n+=Math.round((w<380?2:1)/H)){
+    mark('line',{x1:x(n),x2:x(n),y1:top,y2:bottom,stroke:'#29444e'});
+    mark('text',{x:x(n),y:h-5,'text-anchor':'middle','font-size':11,fill:'#9bb6c0'},time(n))
+  }
+  mark('polyline',{points:history.map(([n,v])=>x(n)+','+y(v)).join(' '),fill:'none',stroke:'#83dbd6','stroke-width':1.85});
+  for(const n of f.crossings)if(n>=first&&n<=last)mark('circle',{cx:x(n),cy:zero,r:3.8,fill:'#ffbd72'})
+}
+draw();window.addEventListener('resize',draw);
+get('moment').textContent='第 '+last+' 步　/　'+time(last);
+get('period').textContent='估算周期 '+(1/f.frequency).toFixed(3)+' s';
+for(const [label,value,unit] of [
+  ['雷诺数　Re',f.re.toFixed(1),''],['脱落频率　f',f.frequency.toFixed(4),'Hz'],
+  ['斯特劳哈尔数　St',f.st.toFixed(4),''],['库朗数　CFL',f.cfl.toFixed(3),'']
+]){
+  const row=document.createElement('div'),b=document.createElement('b'),i=document.createElement('i');
+  i.textContent=unit;b.append(value+' ',i);row.append(label,b);get('numbers').append(row)
+}
+get('source').textContent='定稿 v5 的 '+history.length+' 个连续采样点。上图由随章快照绘制，频率取最近 '+f.crossings.length+' 次上穿。返回链接可携带个人配方，本页始终以定稿为例。';
+for(const hz of [30,60,120]){
+  const frames=hz*2,steps=Math.round(1/(H*hz)),total=frames*steps;
+  const row=get('clocks').insertRow();
+  for(const cell of [hz+' Hz',steps,total,(snow*total*H).toFixed(2)+' m',(snow*frames/60).toFixed(2)+' m'])row.insertCell().textContent=cell
+}
+</script>
+</body>
+</html>

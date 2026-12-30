@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "寒江涡雪 · 调音台配方",
+  "description": "参数采用米制。src/timeline.js 另行检验步长、单位和场景身份。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "caseId",
+    "seed",
+    "units",
+    "knobs"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "caseId": {
+      "const": "B-03"
+    },
+    "seed": {
+      "const": 31120
+    },
+    "units": {
+      "const": {
+        "inflowSpeed": "m/s",
+        "viscosity": "m²/s",
+        "vorticity": "s⁻¹",
+        "snowFallSpeed": "m/s",
+        "crossWind": "m/s",
+        "lanternGlow": "×",
+        "fogDensity": "m⁻¹",
+        "volume": "%",
+        "radius": "m",
+        "cx": "m",
+        "cy": "m",
+        "cz": "m",
+        "azimuth": "°",
+        "elevation": "°",
+        "noise": "mm",
+        "burn": "mm"
+      }
+    },
+    "knobs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "inflowSpeed",
+        "viscosity",
+        "vorticity",
+        "snowFallSpeed",
+        "crossWind",
+        "lanternGlow",
+        "fogDensity",
+        "volume",
+        "radius",
+        "cx",
+        "cy",
+        "cz",
+        "azimuth",
+        "elevation",
+        "noise",
+        "burn"
+      ],
+      "properties": {
+        "inflowSpeed": {
+          "title": "江流速度",
+          "default": 1.6,
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 2.8,
+          "multipleOf": 0.05
+        },
+        "viscosity": {
+          "title": "运动黏度",
+          "default": 0.004,
+          "type": "number",
+          "minimum": 0.002,
+          "maximum": 0.025,
+          "multipleOf": 0.0005
+        },
+        "vorticity": {
+          "title": "涡量限制",
+          "default": 1.5,
+          "type": "number",
+          "minimum": 0,
+          "maximum": 3.5,
+          "multipleOf": 0.1
+        },
+        "snowFallSpeed": {
+          "title": "降雪沉降速度",
+          "default": 0.9,
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 3,
+          "multipleOf": 0.1
+        },
+        "crossWind": {
+          "title": "江面横风",
+          "default": 0.8,
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2,
+          "multipleOf": 0.05
+        },
+        "lanternGlow": {
+          "title": "渔灯亮度",
+          "default": 1.16,
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 2,
+          "multipleOf": 0.02
+        },
+        "fogDensity": {
+          "title": "寒江雾浓度",
+          "default": 0.027,
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.08,
+          "multipleOf": 0.001
+        },
+        "volume": {
+          "title": "声景音量",
+          "default": 45,
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "multipleOf": 1
+        },
+        "radius": {
+          "title": "溶解半径",
+          "default": 2.87,
+          "type": "number",
+          "minimum": 0,
+          "maximum": 20,
+          "multipleOf": 0.01
+        },
+        "cx": {
+          "title": "球心 X",
+          "default": -1.5,
+          "type": "number",
+          "minimum": -10,
+          "maximum": 10,
+          "multipleOf": 0.001
+        },
+        "cy": {
+          "title": "球心 Y",
+          "default": 0,
+          "type": "number",
+          "minimum": -5,
+          "maximum": 5,
+          "multipleOf": 0.001
+        },
+        "cz": {
+          "title": "球心 Z",
+          "default": 0,
+          "type": "number",
+          "minimum": -10,
+          "maximum": 10,
+          "multipleOf": 0.001
+        },
+        "azimuth": {
+          "title": "法线方位",
+          "default": 0,
+          "type": "integer",
+          "minimum": -180,
+          "maximum": 180,
+          "multipleOf": 1
+        },
+        "elevation": {
+          "title": "法线仰角",
+          "default": 0,
+          "type": "integer",
+          "minimum": -90,
+          "maximum": 90,
+          "multipleOf": 1
+        },
+        "noise": {
+          "title": "边缘噪声",
+          "default": 46,
+          "type": "number",
+          "minimum": 0,
+          "maximum": 180,
+          "multipleOf": 0.1
+        },
+        "burn": {
+          "title": "法向置换",
+          "default": 4,
+          "type": "number",
+          "minimum": 0,
+          "maximum": 20,
+          "multipleOf": 0.1
+        }
+      }
+    }
+  }
+}

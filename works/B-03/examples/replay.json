@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "caseId": "B-03",
+  "camera": {
+    "pos": [
+      10.55,
+      6.86,
+      24.5
+    ],
+    "target": [
+      -0.47,
+      -0.39,
+      0.4
+    ],
+    "ortho": false,
+    "zoom": 1
+  },
+  "rate": 1,
+  "timeline": {
+    "version": 1,
+    "initial": {
+      "version": 1,
+      "caseId": "B-03",
+      "seed": 31120,
+      "units": {
+        "inflowSpeed": "m/s",
+        "viscosity": "m²/s",
+        "vorticity": "s⁻¹",
+        "snowFallSpeed": "m/s",
+        "crossWind": "m/s",
+        "lanternGlow": "×",
+        "fogDensity": "m⁻¹",
+        "volume": "%",
+        "radius": "m",
+        "cx": "m",
+        "cy": "m",
+        "cz": "m",
+        "azimuth": "°",
+        "elevation": "°",
+        "noise": "mm",
+        "burn": "mm"
+      },
+      "knobs": {
+        "inflowSpeed": 1.6,
+        "viscosity": 0.004,
+        "vorticity": 1.5,
+        "snowFallSpeed": 0.9,
+        "crossWind": 0.8,
+        "lanternGlow": 1.16,
+        "fogDensity": 0.027,
+        "volume": 45,
+        "radius": 4.42,
+        "cx": 0.55,
+        "cy": 0.45,
+        "cz": -1.85,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 46,
+        "burn": 4
+      }
+    },
+    "edition": 5,
+    "end": 2160,
+    "events": [
+      {
+        "tick": 240,
+        "key": "crossWind",
+        "value": 1.35,
+        "seq": 0
+      },
+      {
+        "tick": 720,
+        "key": "fogDensity",
+        "value": 0.036,
+        "seq": 1
+      },
+      {
+        "tick": 1200,
+        "key": "lanternGlow",
+        "value": 1.44,
+        "seq": 2
+      },
+      {
+        "tick": 1680,
+        "key": "snowFallSpeed",
+        "value": 1.2,
+        "seq": 3
+      },
+      {
+        "tick": 1920,
+        "key": "crossWind",
+        "value": 0.8,
+        "seq": 4
+      },
+      {
+        "tick": 1920,
+        "key": "fogDensity",
+        "value": 0.027,
+        "seq": 5
+      }
+    ]
+  }
+}

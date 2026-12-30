@@ -1,0 +1,239 @@
+{
+  "scene": "LatticeCorridor",
+  "authoring": "Blender 4.3.2",
+  "unit": "m",
+  "up": "Y",
+  "width": 14.4,
+  "depth": 5.2,
+  "height": 4.8,
+  "layers": [
+    "Foundation",
+    "WindowWall",
+    "Portico",
+    "Tracery"
+  ],
+  "triangles": 172957,
+  "vertices": 197727,
+  "ao": {
+    "format": "u8 linear, one value per original vertex",
+    "samples": 12,
+    "radius": 0.23
+  },
+  "draco": true,
+  "meshes": {
+    "Plinth": {
+      "start": 0,
+      "count": 26005,
+      "triangles": 26640,
+      "layer": "Foundation",
+      "material": "PlinthPBR"
+    },
+    "Bedding": {
+      "start": 26005,
+      "count": 7464,
+      "triangles": 3732,
+      "layer": "Foundation",
+      "material": "BeddingPBR"
+    },
+    "RammedEarth": {
+      "start": 33469,
+      "count": 72,
+      "triangles": 36,
+      "layer": "Foundation",
+      "material": "RammedEarthPBR"
+    },
+    "Herringbone": {
+      "start": 33541,
+      "count": 27261,
+      "triangles": 13651,
+      "layer": "Foundation",
+      "material": "HerringbonePBR"
+    },
+    "BambooBeds": {
+      "start": 60802,
+      "count": 549,
+      "triangles": 852,
+      "layer": "Foundation",
+      "material": "BambooBedsPBR"
+    },
+    "Moss": {
+      "start": 61351,
+      "count": 8320,
+      "triangles": 7680,
+      "layer": "Foundation",
+      "material": "MossPBR"
+    },
+    "Limewash": {
+      "start": 69671,
+      "count": 31710,
+      "triangles": 59436,
+      "layer": "WindowWall",
+      "material": "LimewashPBR"
+    },
+    "ReturnBrick": {
+      "start": 101381,
+      "count": 6240,
+      "triangles": 3216,
+      "layer": "WindowWall",
+      "material": "ReturnBrickPBR"
+    },
+    "Joinery": {
+      "start": 107621,
+      "count": 10050,
+      "triangles": 9968,
+      "layer": "Portico",
+      "material": "JoineryPBR"
+    },
+    "Eaves": {
+      "start": 117671,
+      "count": 3932,
+      "triangles": 2988,
+      "layer": "Portico",
+      "material": "EavesPBR"
+    },
+    "WindChime": {
+      "start": 121603,
+      "count": 1960,
+      "triangles": 2584,
+      "layer": "Portico",
+      "material": "WindChimePBR"
+    },
+    "TraceryPlaster": {
+      "start": 123563,
+      "count": 1196,
+      "triangles": 1196,
+      "layer": "Tracery",
+      "material": "TraceryPlasterPBR"
+    },
+    "TraceryAshlar": {
+      "start": 124759,
+      "count": 22000,
+      "triangles": 11000,
+      "layer": "Tracery",
+      "material": "TraceryAshlarPBR"
+    },
+    "TraceryBead": {
+      "start": 146759,
+      "count": 30800,
+      "triangles": 15400,
+      "layer": "Tracery",
+      "material": "TraceryBeadPBR"
+    },
+    "TraceryGrille": {
+      "start": 177559,
+      "count": 20168,
+      "triangles": 14578,
+      "layer": "Tracery",
+      "material": "TraceryGrillePBR"
+    }
+  },
+  "tiles": [
+    "blue",
+    "earth",
+    "lime",
+    "oak",
+    "stone"
+  ],
+  "defaultInstances": {
+    "barrel": 6072,
+    "pan": 6072,
+    "end": 132,
+    "rafter": 96,
+    "brick": 580,
+    "stem": 455,
+    "twig": 945,
+    "leaf": 24000
+  },
+  "files": [
+    {
+      "path": "lattice_corridor.blend",
+      "bytes": 14843403,
+      "sha256": "6e6591c8645ea9632628b8d6b62112ed2ad5d156adab0bf51a3d06b618159869"
+    },
+    {
+      "path": "lattice_corridor.glb",
+      "bytes": 9472816,
+      "sha256": "e0443af199acef68fe559cdf16d36d9408ff81d306796c0d8e8b5f4394ee656c"
+    },
+    {
+      "path": "vertex-ao.bin",
+      "bytes": 197727,
+      "sha256": "108dc13edb1c26edd5bef51c41d92a907f1997a885b8f1acbc899b0983dda17b"
+    },
+    {
+      "path": "textures/blue-color.webp",
+      "bytes": 244056,
+      "sha256": "7636b2e7ae952dd3868b1669ace487784a8bb32a04cf478768a32a4dd4b960af"
+    },
+    {
+      "path": "textures/blue-normal.webp",
+      "bytes": 1068124,
+      "sha256": "253c063dc4675c4b041d33d8aa06c0d93b840ee66cf7c0d30f3ffc8d87642a05"
+    },
+    {
+      "path": "textures/blue-surface.webp",
+      "bytes": 231972,
+      "sha256": "09b62487bcb494121da503edc6d7659bd16a1f242567f45de6ad10b2e0c08bb9"
+    },
+    {
+      "path": "textures/earth-color.webp",
+      "bytes": 285862,
+      "sha256": "596216a51ef2f19b6dd13577927e8afdc348676675901b0e67334c356ddfbc28"
+    },
+    {
+      "path": "textures/earth-normal.webp",
+      "bytes": 1218630,
+      "sha256": "c9a74a19384c88e0f3352190ce020d3b679f15304c7f445bd8eff96dd1be29c9"
+    },
+    {
+      "path": "textures/earth-surface.webp",
+      "bytes": 233604,
+      "sha256": "56a509c54804513a51ec36469953f507ca1640d6db720b5e0aa4e1185e1f7b12"
+    },
+    {
+      "path": "textures/lime-color.webp",
+      "bytes": 188576,
+      "sha256": "7127b3556e65fb326b90c67a4abc9c609b91cddd97f72e510eb82b961296eacd"
+    },
+    {
+      "path": "textures/lime-normal.webp",
+      "bytes": 1031486,
+      "sha256": "dedbe773fc6acbe65d0ea5b3890cb09593cb488afbd321a557f2248fa319b96c"
+    },
+    {
+      "path": "textures/lime-surface.webp",
+      "bytes": 194114,
+      "sha256": "413c6db120b9d96631756eefe3c254577b4a2e79c06c02671d51c1beda57609d"
+    },
+    {
+      "path": "textures/oak-color.webp",
+      "bytes": 232552,
+      "sha256": "6aa69e12cc4193a69ed3f642beec5f904f8b8242efcf3f745c1fe10a8c6aaf09"
+    },
+    {
+      "path": "textures/oak-normal.webp",
+      "bytes": 919026,
+      "sha256": "ffbb722e8a1e4d5c61c7e4e862cdce44cfd7094caab2fb59db7756e6f5af1663"
+    },
+    {
+      "path": "textures/oak-surface.webp",
+      "bytes": 200648,
+      "sha256": "e493eb987fe231f7d88f3d8ada762d366279da4155160847a24ef28fcfe9a273"
+    },
+    {
+      "path": "textures/stone-color.webp",
+      "bytes": 254154,
+      "sha256": "422d2da33a324b8f798f71b1fdd8412209400d30768f54e79c38265e3c52d352"
+    },
+    {
+      "path": "textures/stone-normal.webp",
+      "bytes": 1205322,
+      "sha256": "d283d10fda4bf668e537a90ca6f94d2c1e2846d8c0b5fa9c29d744269727142f"
+    },
+    {
+      "path": "textures/stone-surface.webp",
+      "bytes": 262100,
+      "sha256": "90518e2618f1d3b92a153ff628b40e8186314f06ebe51fb34415752991bc758a"
+    }
+  ]
+}

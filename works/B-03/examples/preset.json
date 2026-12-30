@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "B-03",
+  "seed": 31120,
+  "units": {
+    "inflowSpeed": "m/s",
+    "viscosity": "m²/s",
+    "vorticity": "s⁻¹",
+    "snowFallSpeed": "m/s",
+    "crossWind": "m/s",
+    "lanternGlow": "×",
+    "fogDensity": "m⁻¹",
+    "volume": "%",
+    "radius": "m",
+    "cx": "m",
+    "cy": "m",
+    "cz": "m",
+    "azimuth": "°",
+    "elevation": "°",
+    "noise": "mm",
+    "burn": "mm"
+  },
+  "knobs": {
+    "inflowSpeed": 1.6,
+    "viscosity": 0.004,
+    "vorticity": 1.5,
+    "snowFallSpeed": 0.9,
+    "crossWind": 0.8,
+    "lanternGlow": 1.16,
+    "fogDensity": 0.027,
+    "volume": 45,
+    "radius": 4.42,
+    "cx": 0.55,
+    "cy": 0.45,
+    "cz": -1.85,
+    "azimuth": 0,
+    "elevation": 0,
+    "noise": 46,
+    "burn": 4
+  }
+}

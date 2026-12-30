@@ -1,0 +1,316 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "寒江涡雪 · 双域 120 Hz 回放",
+  "description": "从零时刻开始。事件在第 t 步积分后、第 t+1 步积分前按序提交。v4 故障不产生新物理步。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "caseId",
+    "rate",
+    "camera",
+    "timeline"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "caseId": {
+      "const": "B-03"
+    },
+    "rate": {
+      "enum": [
+        0.1,
+        0.5,
+        1
+      ]
+    },
+    "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pos",
+        "target",
+        "ortho",
+        "zoom"
+      ],
+      "properties": {
+        "pos": {
+          "$ref": "#/$defs/vector"
+        },
+        "target": {
+          "$ref": "#/$defs/vector"
+        },
+        "ortho": {
+          "type": "boolean"
+        },
+        "zoom": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 12
+        }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "initial",
+        "events",
+        "end",
+        "edition"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "initial": {
+          "$ref": "preset.schema.json"
+        },
+        "end": {
+          "$ref": "#/$defs/tick"
+        },
+        "events": {
+          "description": "src/timeline.js 验证 seq、tick 单调次序和时间上界。",
+          "type": "array",
+          "maxItems": 199999,
+          "items": {
+            "$ref": "#/$defs/event"
+          }
+        },
+        "edition": {
+          "enum": [
+            1,
+            2,
+            3,
+            5
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "vector": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": -200,
+        "exclusiveMaximum": 200
+      }
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4320000
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seq",
+        "tick",
+        "key",
+        "value"
+      ],
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 199998
+        },
+        "tick": {
+          "$ref": "#/$defs/tick"
+        },
+        "key": {
+          "type": "string",
+          "enum": [
+            "inflowSpeed",
+            "viscosity",
+            "vorticity",
+            "snowFallSpeed",
+            "crossWind",
+            "lanternGlow",
+            "fogDensity",
+            "volume",
+            "radius",
+            "cx",
+            "cy",
+            "cz",
+            "azimuth",
+            "elevation",
+            "noise",
+            "burn"
+          ]
+        },
+        "value": {
+          "type": "number"
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "key": {
+              "const": "inflowSpeed"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/inflowSpeed"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "viscosity"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/viscosity"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "vorticity"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/vorticity"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "snowFallSpeed"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/snowFallSpeed"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "crossWind"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/crossWind"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "lanternGlow"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/lanternGlow"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "fogDensity"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/fogDensity"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "volume"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/volume"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "radius"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/radius"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cx"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cx"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cy"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cy"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cz"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cz"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "azimuth"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/azimuth"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "elevation"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/elevation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "noise"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/noise"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "burn"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/burn"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

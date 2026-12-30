@@ -1,0 +1,2331 @@
+{
+  "caseId": "B-04",
+  "revision": "R2",
+  "reviewed": false,
+  "spec": {
+    "stage": [
+      14.4,
+      5.2,
+      4.8
+    ],
+    "fov": 26,
+    "model": "InstancedMesh",
+    "lightK": 3800,
+    "Hz": 120
+  },
+  "shots": {
+    "game": {
+      "tick": 240,
+      "seconds": 2,
+      "comparison": 7271,
+      "wind": 1.5,
+      "knobs": {
+        "sunAzimuth": 32,
+        "sunElevation": 37,
+        "tileDensity": 1,
+        "bambooLeaves": 24000,
+        "breezeStrength": 0.75,
+        "wallWeathering": 0.48,
+        "windowPattern": 4,
+        "volume": 50,
+        "cx": -0.8,
+        "cy": 1.46,
+        "cz": 0.34,
+        "radius": 3.8,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 27,
+        "burn": 2
+      },
+      "backend": "WebGL2 · GLSL",
+      "source": "Blender · Draco / WebP",
+      "size": [
+        3840,
+        2160
+      ],
+      "camera": {
+        "ortho": false,
+        "pos": [
+          7.73,
+          7.379999999999999,
+          21.649999999999995
+        ],
+        "target": [
+          0.22,
+          1.448,
+          0.2
+        ],
+        "zoom": 1
+      },
+      "fov": 26,
+      "stats": {
+        "calls": 71,
+        "tri": 2866433,
+        "renderCalls": null,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 38352,
+        "mode": "B",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 0,
+        "tick": 240,
+        "lod": 3,
+        "sunElevation": 37,
+        "paths": 17
+      },
+      "splitStats": {
+        "calls": 7271,
+        "tri": 2866433,
+        "renderCalls": null,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 35952,
+        "mode": "A",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 2400,
+        "tick": 240,
+        "lod": 3,
+        "sunElevation": 37,
+        "paths": 17
+      },
+      "splitReleased": {
+        "before": 2400,
+        "geometries": 2400,
+        "materials": 2400,
+        "bytes": 1984880,
+        "remaining": 0
+      },
+      "path": "evidence/game.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "173bb18e05a4f6c23835c7594ccc732dcda10d8d295421dd5dba6c63b30a10fc",
+      "bytes": 8915082
+    },
+    "dissolve": {
+      "tick": 240,
+      "seconds": 2,
+      "comparison": 7271,
+      "wind": 1.5,
+      "knobs": {
+        "sunAzimuth": 32,
+        "sunElevation": 37,
+        "tileDensity": 1,
+        "bambooLeaves": 24000,
+        "breezeStrength": 0.75,
+        "wallWeathering": 0.48,
+        "windowPattern": 4,
+        "volume": 50,
+        "cx": -0.8,
+        "cy": 1.46,
+        "cz": 0.34,
+        "radius": 3.8,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 27,
+        "burn": 2
+      },
+      "backend": "WebGL2 · GLSL",
+      "source": "Blender · Draco / WebP",
+      "size": [
+        3840,
+        2160
+      ],
+      "camera": {
+        "ortho": false,
+        "pos": [
+          7.73,
+          7.379999999999999,
+          21.649999999999995
+        ],
+        "target": [
+          0.22,
+          1.448,
+          0.2
+        ],
+        "zoom": 1
+      },
+      "fov": 26,
+      "stats": {
+        "calls": 76,
+        "tri": 2867043,
+        "renderCalls": null,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 38352,
+        "mode": "B",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 0,
+        "tick": 240,
+        "lod": 3,
+        "sunElevation": 37,
+        "paths": 17
+      },
+      "splitStats": {
+        "calls": 7271,
+        "tri": 2866433,
+        "renderCalls": null,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 35952,
+        "mode": "A",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 2400,
+        "tick": 240,
+        "lod": 3,
+        "sunElevation": 37,
+        "paths": 17
+      },
+      "splitReleased": {
+        "before": 2400,
+        "geometries": 2400,
+        "materials": 2400,
+        "bytes": 1984880,
+        "remaining": 0
+      },
+      "path": "evidence/dissolve.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "665e8892f4d763403b8e46e8d53d75fe8947e7c43f8550fb41efe2aa22b5da50",
+      "bytes": 8063072
+    },
+    "xray": {
+      "tick": 240,
+      "seconds": 2,
+      "comparison": 7271,
+      "wind": 1.5,
+      "knobs": {
+        "sunAzimuth": 32,
+        "sunElevation": 37,
+        "tileDensity": 1,
+        "bambooLeaves": 24000,
+        "breezeStrength": 0.75,
+        "wallWeathering": 0.48,
+        "windowPattern": 4,
+        "volume": 50,
+        "cx": -0.8,
+        "cy": 1.46,
+        "cz": 0.34,
+        "radius": 3.8,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 27,
+        "burn": 2
+      },
+      "backend": "WebGL2 · GLSL",
+      "source": "Blender · Draco / WebP",
+      "size": [
+        3840,
+        2160
+      ],
+      "camera": {
+        "ortho": false,
+        "pos": [
+          7.73,
+          7.379999999999999,
+          21.649999999999995
+        ],
+        "target": [
+          0.22,
+          1.448,
+          0.2
+        ],
+        "zoom": 1
+      },
+      "fov": 26,
+      "stats": {
+        "calls": 71,
+        "tri": 2865809,
+        "renderCalls": null,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 38352,
+        "mode": "B",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 0,
+        "tick": 240,
+        "lod": 3,
+        "sunElevation": 37,
+        "paths": 17
+      },
+      "splitStats": {
+        "calls": 7271,
+        "tri": 2866433,
+        "renderCalls": null,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 35952,
+        "mode": "A",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 2400,
+        "tick": 240,
+        "lod": 3,
+        "sunElevation": 37,
+        "paths": 17
+      },
+      "splitReleased": {
+        "before": 2400,
+        "geometries": 2400,
+        "materials": 2400,
+        "bytes": 1984880,
+        "remaining": 0
+      },
+      "path": "evidence/xray.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "2e73f3c849b0a4e52d55fdf1fb48bcc180412a728f1212f37b97616d9a90d1dd",
+      "bytes": 8816347
+    }
+  },
+  "capture": {
+    "software": true,
+    "errors": [],
+    "warnings": [],
+    "external": [],
+    "result": {
+      "config": {
+        "backend": "WebGL2 · GLSL",
+        "asset": "Blender · Draco / WebP",
+        "size": [
+          3840,
+          2160
+        ],
+        "metrics": {
+          "calls": 71,
+          "tri": 2866433,
+          "renderCalls": null,
+          "tiles": 12276,
+          "bricks": 676,
+          "stems": 1400,
+          "leaves": 24000,
+          "instances": 38352,
+          "batched": 38352,
+          "mode": "B",
+          "masters": 8,
+          "drawn": 38352,
+          "leaks": 0,
+          "loose": 0,
+          "tick": 240,
+          "lod": 3,
+          "sunElevation": 37,
+          "paths": 17
+        },
+        "browser": "158.0.8127.0"
+      },
+      "frames": [
+        {
+          "mode": "game",
+          "tick": 240,
+          "seconds": 2,
+          "comparison": 7271,
+          "wind": 1.5,
+          "knobs": {
+            "sunAzimuth": 32,
+            "sunElevation": 37,
+            "tileDensity": 1,
+            "bambooLeaves": 24000,
+            "breezeStrength": 0.75,
+            "wallWeathering": 0.48,
+            "windowPattern": 4,
+            "volume": 50,
+            "cx": -0.8,
+            "cy": 1.46,
+            "cz": 0.34,
+            "radius": 3.8,
+            "azimuth": 0,
+            "elevation": 0,
+            "noise": 27,
+            "burn": 2
+          },
+          "backend": "WebGL2 · GLSL",
+          "source": "Blender · Draco / WebP",
+          "size": [
+            3840,
+            2160
+          ],
+          "camera": {
+            "ortho": false,
+            "pos": [
+              7.73,
+              7.379999999999999,
+              21.649999999999995
+            ],
+            "target": [
+              0.22,
+              1.448,
+              0.2
+            ],
+            "zoom": 1
+          },
+          "fov": 26,
+          "stats": {
+            "calls": 71,
+            "tri": 2866433,
+            "renderCalls": null,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 38352,
+            "mode": "B",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 0,
+            "tick": 240,
+            "lod": 3,
+            "sunElevation": 37,
+            "paths": 17
+          },
+          "splitStats": {
+            "calls": 7271,
+            "tri": 2866433,
+            "renderCalls": null,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 35952,
+            "mode": "A",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 2400,
+            "tick": 240,
+            "lod": 3,
+            "sunElevation": 37,
+            "paths": 17
+          },
+          "splitReleased": {
+            "before": 2400,
+            "geometries": 2400,
+            "materials": 2400,
+            "bytes": 1984880,
+            "remaining": 0
+          },
+          "path": "evidence/game.png",
+          "width": 3840,
+          "height": 2160,
+          "sha256": "173bb18e05a4f6c23835c7594ccc732dcda10d8d295421dd5dba6c63b30a10fc",
+          "bytes": 8915082,
+          "metrics": {
+            "calls": 71,
+            "tri": 2866433,
+            "renderCalls": null,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 38352,
+            "mode": "B",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 0,
+            "tick": 240,
+            "lod": 3,
+            "sunElevation": 37,
+            "paths": 17
+          },
+          "preview": "assets/previews/game.webp"
+        },
+        {
+          "mode": "dissolve",
+          "tick": 240,
+          "seconds": 2,
+          "comparison": 7271,
+          "wind": 1.5,
+          "knobs": {
+            "sunAzimuth": 32,
+            "sunElevation": 37,
+            "tileDensity": 1,
+            "bambooLeaves": 24000,
+            "breezeStrength": 0.75,
+            "wallWeathering": 0.48,
+            "windowPattern": 4,
+            "volume": 50,
+            "cx": -0.8,
+            "cy": 1.46,
+            "cz": 0.34,
+            "radius": 3.8,
+            "azimuth": 0,
+            "elevation": 0,
+            "noise": 27,
+            "burn": 2
+          },
+          "backend": "WebGL2 · GLSL",
+          "source": "Blender · Draco / WebP",
+          "size": [
+            3840,
+            2160
+          ],
+          "camera": {
+            "ortho": false,
+            "pos": [
+              7.73,
+              7.379999999999999,
+              21.649999999999995
+            ],
+            "target": [
+              0.22,
+              1.448,
+              0.2
+            ],
+            "zoom": 1
+          },
+          "fov": 26,
+          "stats": {
+            "calls": 76,
+            "tri": 2867043,
+            "renderCalls": null,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 38352,
+            "mode": "B",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 0,
+            "tick": 240,
+            "lod": 3,
+            "sunElevation": 37,
+            "paths": 17
+          },
+          "splitStats": {
+            "calls": 7271,
+            "tri": 2866433,
+            "renderCalls": null,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 35952,
+            "mode": "A",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 2400,
+            "tick": 240,
+            "lod": 3,
+            "sunElevation": 37,
+            "paths": 17
+          },
+          "splitReleased": {
+            "before": 2400,
+            "geometries": 2400,
+            "materials": 2400,
+            "bytes": 1984880,
+            "remaining": 0
+          },
+          "path": "evidence/dissolve.png",
+          "width": 3840,
+          "height": 2160,
+          "sha256": "665e8892f4d763403b8e46e8d53d75fe8947e7c43f8550fb41efe2aa22b5da50",
+          "bytes": 8063072,
+          "metrics": {
+            "calls": 76,
+            "tri": 2867043,
+            "renderCalls": null,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 38352,
+            "mode": "B",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 0,
+            "tick": 240,
+            "lod": 3,
+            "sunElevation": 37,
+            "paths": 17
+          },
+          "preview": "assets/previews/dissolve.webp"
+        },
+        {
+          "mode": "xray",
+          "tick": 240,
+          "seconds": 2,
+          "comparison": 7271,
+          "wind": 1.5,
+          "knobs": {
+            "sunAzimuth": 32,
+            "sunElevation": 37,
+            "tileDensity": 1,
+            "bambooLeaves": 24000,
+            "breezeStrength": 0.75,
+            "wallWeathering": 0.48,
+            "windowPattern": 4,
+            "volume": 50,
+            "cx": -0.8,
+            "cy": 1.46,
+            "cz": 0.34,
+            "radius": 3.8,
+            "azimuth": 0,
+            "elevation": 0,
+            "noise": 27,
+            "burn": 2
+          },
+          "backend": "WebGL2 · GLSL",
+          "source": "Blender · Draco / WebP",
+          "size": [
+            3840,
+            2160
+          ],
+          "camera": {
+            "ortho": false,
+            "pos": [
+              7.73,
+              7.379999999999999,
+              21.649999999999995
+            ],
+            "target": [
+              0.22,
+              1.448,
+              0.2
+            ],
+            "zoom": 1
+          },
+          "fov": 26,
+          "stats": {
+            "calls": 71,
+            "tri": 2865809,
+            "renderCalls": null,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 38352,
+            "mode": "B",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 0,
+            "tick": 240,
+            "lod": 3,
+            "sunElevation": 37,
+            "paths": 17
+          },
+          "splitStats": {
+            "calls": 7271,
+            "tri": 2866433,
+            "renderCalls": null,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 35952,
+            "mode": "A",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 2400,
+            "tick": 240,
+            "lod": 3,
+            "sunElevation": 37,
+            "paths": 17
+          },
+          "splitReleased": {
+            "before": 2400,
+            "geometries": 2400,
+            "materials": 2400,
+            "bytes": 1984880,
+            "remaining": 0
+          },
+          "path": "evidence/xray.png",
+          "width": 3840,
+          "height": 2160,
+          "sha256": "2e73f3c849b0a4e52d55fdf1fb48bcc180412a728f1212f37b97616d9a90d1dd",
+          "bytes": 8816347,
+          "metrics": {
+            "calls": 71,
+            "tri": 2865809,
+            "renderCalls": null,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 38352,
+            "mode": "B",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 0,
+            "tick": 240,
+            "lod": 3,
+            "sunElevation": 37,
+            "paths": 17
+          },
+          "preview": "assets/previews/xray.webp"
+        }
+      ]
+    }
+  },
+  "probes": {
+    "software": true,
+    "errors": [],
+    "warnings": [],
+    "external": [],
+    "result": {
+      "P1": {
+        "elements": 396704,
+        "maxError": 0,
+        "tick": 240,
+        "replay": true
+      },
+      "P2": {
+        "loose": 2400,
+        "leaked": 600,
+        "independent": true,
+        "expectedBytes": 2456080,
+        "before": 3000,
+        "geometries": 3000,
+        "materials": 3000,
+        "bytes": 2456080,
+        "remaining": 0
+      },
+      "P3": [
+        {
+          "tileDensity": 0.3,
+          "bambooLeaves": 4000,
+          "instances": 9319,
+          "masters": 8
+        },
+        {
+          "tileDensity": 1.2,
+          "bambooLeaves": 24000,
+          "instances": 40909,
+          "masters": 8
+        },
+        {
+          "tileDensity": 1,
+          "bambooLeaves": 24000,
+          "instances": 38352,
+          "masters": 8
+        }
+      ],
+      "P4": [
+        22,
+        14,
+        22,
+        17,
+        45,
+        20,
+        46,
+        18,
+        35,
+        26,
+        17,
+        23
+      ],
+      "P5": {
+        "caught": 7,
+        "total": 7,
+        "falsePositives": 0,
+        "ratio": 1,
+        "tests": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "controls": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "P6": {
+        "name": "bridge-and-package",
+        "sections": 5,
+        "knobs": 16
+      }
+    }
+  },
+  "cycles": {
+    "software": true,
+    "errors": [],
+    "warnings": [],
+    "external": [],
+    "result": {
+      "config": {
+        "backend": "WebGL2 · GLSL",
+        "asset": "Blender · Draco / WebP",
+        "metrics": {
+          "calls": 71,
+          "tri": 2866433,
+          "renderCalls": null,
+          "tiles": 12276,
+          "bricks": 676,
+          "stems": 1400,
+          "leaves": 24000,
+          "instances": 38352,
+          "batched": 38352,
+          "mode": "B",
+          "masters": 8,
+          "drawn": 38352,
+          "leaks": 0,
+          "loose": 0,
+          "tick": 0,
+          "lod": 3,
+          "sunElevation": 30,
+          "paths": 17
+        },
+        "canvas": [
+          268,
+          75
+        ],
+        "quality": "low",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+      },
+      "samples": [
+        {
+          "before": {
+            "geometries": 27,
+            "textures": 33
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 8,
+          "releasedTargets": 8,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "pool": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 27,
+            "textures": 33
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 8,
+          "releasedTargets": 8,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "pool": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 27,
+            "textures": 33
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 8,
+          "releasedTargets": 8,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "pool": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 27,
+            "textures": 33
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 8,
+          "releasedTargets": 8,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "pool": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 27,
+            "textures": 33
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 8,
+          "releasedTargets": 8,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "pool": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 27,
+            "textures": 33
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 8,
+          "releasedTargets": 8,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "pool": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 27,
+            "textures": 33
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 8,
+          "releasedTargets": 8,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "pool": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 27,
+            "textures": 33
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 8,
+          "releasedTargets": 8,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "pool": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 27,
+            "textures": 33
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 8,
+          "releasedTargets": 8,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "pool": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 27,
+            "textures": 33
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "targets": 8,
+          "releasedTargets": 8,
+          "layers": 0,
+          "activeLayers": 4,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "cache": 0,
+          "voices": 0,
+          "pool": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        }
+      ]
+    }
+  },
+  "backends": {
+    "software": true,
+    "errors": [],
+    "warnings": [
+      "[.WebGL-0xf14003d5000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now."
+    ],
+    "external": [],
+    "result": [
+      {
+        "info": {
+          "backend": "WebGPU · TSL",
+          "asset": "Blender · Draco / WebP",
+          "metrics": {
+            "calls": 72,
+            "tri": 2868416,
+            "renderCalls": 60,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 38352,
+            "mode": "B",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 0,
+            "tick": 0,
+            "lod": 3,
+            "sunElevation": 30,
+            "paths": 17
+          }
+        },
+        "status": {
+          "label": "WebGPU · TSL",
+          "source": "Blender · Draco / WebP",
+          "version": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+          "boot": {
+            "calls": 49,
+            "tri": 1913147,
+            "renderCalls": 48,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 38352,
+            "mode": "B",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 0,
+            "tick": 0,
+            "lod": 3,
+            "sunElevation": 30,
+            "paths": 17
+          },
+          "A": {
+            "stats": {
+              "calls": 7272,
+              "tri": 2868416,
+              "renderCalls": 52,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 35952,
+              "mode": "A",
+              "masters": 8,
+              "drawn": 38352,
+              "leaks": 0,
+              "loose": 2400,
+              "tick": 0,
+              "lod": 3,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "msSubmit": 39137.79999999702,
+            "msComplete": 107349.39999999851,
+            "tick": 0,
+            "leaks": 0,
+            "geometry": 2428,
+            "textures": 35
+          },
+          "leak": {
+            "stats": {
+              "calls": 7872,
+              "tri": 2906016,
+              "renderCalls": 56,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 35952,
+              "mode": "A",
+              "masters": 8,
+              "drawn": 38952,
+              "leaks": 600,
+              "loose": 2400,
+              "tick": 0,
+              "lod": 3,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "msSubmit": 2730.39999999851,
+            "msComplete": 59321.39999999851,
+            "tick": 0,
+            "leaks": 600,
+            "geometry": 3028,
+            "textures": 35
+          },
+          "B": {
+            "stats": {
+              "calls": 72,
+              "tri": 2868416,
+              "renderCalls": 60,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 38352,
+              "mode": "B",
+              "masters": 8,
+              "drawn": 38352,
+              "leaks": 0,
+              "loose": 0,
+              "tick": 0,
+              "lod": 3,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "released": {
+              "before": 3000,
+              "geometries": 3000,
+              "materials": 3000,
+              "bytes": 2456080,
+              "remaining": 0
+            },
+            "msSubmit": 1206.1000000014901,
+            "msComplete": 77536.10000000149,
+            "tick": 0,
+            "leaks": 0,
+            "geometry": 28,
+            "textures": 35
+          },
+          "plane": {
+            "stats": {
+              "calls": 77,
+              "tri": 2867938,
+              "renderCalls": 64,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 38352,
+              "mode": "B",
+              "masters": 8,
+              "drawn": 38352,
+              "leaks": 0,
+              "loose": 0,
+              "tick": 2,
+              "lod": 3,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "msSubmit": 4774.70000000298,
+            "msComplete": 76978.30000000447,
+            "tick": 2,
+            "leaks": 0,
+            "geometry": 29,
+            "textures": 37
+          },
+          "grey": {
+            "stats": {
+              "calls": 82,
+              "tri": 2777,
+              "renderCalls": 68,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 38352,
+              "mode": "B",
+              "masters": 8,
+              "drawn": 38352,
+              "leaks": 0,
+              "loose": 0,
+              "tick": 2,
+              "lod": 1,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "msSubmit": 415.70000000298023,
+            "msComplete": 6548.70000000298,
+            "tick": 2,
+            "leaks": 0,
+            "geometry": 31,
+            "textures": 37
+          },
+          "white": {
+            "stats": {
+              "calls": 71,
+              "tri": 2867792,
+              "renderCalls": 72,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 38352,
+              "mode": "B",
+              "masters": 8,
+              "drawn": 38352,
+              "leaks": 0,
+              "loose": 0,
+              "tick": 2,
+              "lod": 2,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "msSubmit": 649.7000000029802,
+            "msComplete": 114989.30000000447,
+            "tick": 2,
+            "leaks": 0,
+            "geometry": 31,
+            "textures": 37
+          }
+        }
+      },
+      {
+        "info": {
+          "backend": "WebGL2 · GLSL",
+          "asset": "Blender · Draco / WebP",
+          "metrics": {
+            "calls": 71,
+            "tri": 2866433,
+            "renderCalls": null,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 38352,
+            "mode": "B",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 0,
+            "tick": 0,
+            "lod": 3,
+            "sunElevation": 30,
+            "paths": 17
+          }
+        },
+        "status": {
+          "label": "WebGL2 · GLSL",
+          "source": "Blender · Draco / WebP",
+          "version": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+          "boot": {
+            "calls": 71,
+            "tri": 2866433,
+            "renderCalls": null,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 38352,
+            "mode": "B",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 0,
+            "tick": 0,
+            "lod": 3,
+            "sunElevation": 30,
+            "paths": 17
+          },
+          "A": {
+            "stats": {
+              "calls": 7271,
+              "tri": 2866433,
+              "renderCalls": null,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 35952,
+              "mode": "A",
+              "masters": 8,
+              "drawn": 38352,
+              "leaks": 0,
+              "loose": 2400,
+              "tick": 0,
+              "lod": 3,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "msSubmit": 5833.5,
+            "msComplete": 5833.5999999940395,
+            "tick": 0,
+            "leaks": 0,
+            "geometry": 2427,
+            "textures": 33
+          },
+          "leak": {
+            "stats": {
+              "calls": 7871,
+              "tri": 2866433,
+              "renderCalls": null,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 35952,
+              "mode": "A",
+              "masters": 8,
+              "drawn": 38952,
+              "leaks": 600,
+              "loose": 2400,
+              "tick": 0,
+              "lod": 3,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "msSubmit": 1252.5,
+            "msComplete": 1252.5,
+            "tick": 0,
+            "leaks": 600,
+            "geometry": 3027,
+            "textures": 33
+          },
+          "B": {
+            "stats": {
+              "calls": 71,
+              "tri": 2866433,
+              "renderCalls": null,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 38352,
+              "mode": "B",
+              "masters": 8,
+              "drawn": 38352,
+              "leaks": 0,
+              "loose": 0,
+              "tick": 0,
+              "lod": 3,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "released": {
+              "before": 3000,
+              "geometries": 3000,
+              "materials": 3000,
+              "bytes": 2456080,
+              "remaining": 0
+            },
+            "msSubmit": 452.19999999552965,
+            "msComplete": 452.29999999701977,
+            "tick": 0,
+            "leaks": 0,
+            "geometry": 27,
+            "textures": 33
+          },
+          "plane": {
+            "stats": {
+              "calls": 76,
+              "tri": 2867043,
+              "renderCalls": null,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 38352,
+              "mode": "B",
+              "masters": 8,
+              "drawn": 38352,
+              "leaks": 0,
+              "loose": 0,
+              "tick": 2,
+              "lod": 3,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "msSubmit": 5771.20000000298,
+            "msComplete": 5771.20000000298,
+            "tick": 2,
+            "leaks": 0,
+            "geometry": 29,
+            "textures": 34
+          },
+          "grey": {
+            "stats": {
+              "calls": 81,
+              "tri": 794,
+              "renderCalls": null,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 38352,
+              "mode": "B",
+              "masters": 8,
+              "drawn": 38352,
+              "leaks": 0,
+              "loose": 0,
+              "tick": 2,
+              "lod": 1,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "msSubmit": 845.5,
+            "msComplete": 845.5,
+            "tick": 2,
+            "leaks": 0,
+            "geometry": 31,
+            "textures": 34
+          },
+          "white": {
+            "stats": {
+              "calls": 70,
+              "tri": 2865809,
+              "renderCalls": null,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 38352,
+              "mode": "B",
+              "masters": 8,
+              "drawn": 38352,
+              "leaks": 0,
+              "loose": 0,
+              "tick": 2,
+              "lod": 2,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "msSubmit": 789.5,
+            "msComplete": 793.1000000014901,
+            "tick": 2,
+            "leaks": 0,
+            "geometry": 31,
+            "textures": 34
+          }
+        }
+      },
+      {
+        "info": {
+          "backend": "WebGL2 · TSL",
+          "asset": "程序网格 / WebP",
+          "metrics": {
+            "calls": 72,
+            "tri": 2868416,
+            "renderCalls": 52,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 38352,
+            "mode": "B",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 0,
+            "tick": 0,
+            "lod": 3,
+            "sunElevation": 30,
+            "paths": 17
+          }
+        },
+        "status": {
+          "label": "WebGL2 · TSL",
+          "source": "程序网格 / WebP",
+          "version": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+          "boot": {
+            "calls": 49,
+            "tri": 1913147,
+            "renderCalls": 48,
+            "tiles": 12276,
+            "bricks": 676,
+            "stems": 1400,
+            "leaves": 24000,
+            "instances": 38352,
+            "batched": 38352,
+            "mode": "B",
+            "masters": 8,
+            "drawn": 38352,
+            "leaks": 0,
+            "loose": 0,
+            "tick": 0,
+            "lod": 3,
+            "sunElevation": 30,
+            "paths": 17
+          },
+          "medium": {
+            "stats": {
+              "calls": 72,
+              "tri": 2868416,
+              "renderCalls": 52,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 38352,
+              "mode": "B",
+              "masters": 8,
+              "drawn": 38352,
+              "leaks": 0,
+              "loose": 0,
+              "tick": 0,
+              "lod": 3,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "msSubmit": 1127.6000000014901,
+            "msComplete": 1128.6000000014901,
+            "tick": 0,
+            "leaks": 0,
+            "geometry": 28,
+            "textures": 35
+          },
+          "plane": {
+            "stats": {
+              "calls": 77,
+              "tri": 2869026,
+              "renderCalls": 56,
+              "tiles": 12276,
+              "bricks": 676,
+              "stems": 1400,
+              "leaves": 24000,
+              "instances": 38352,
+              "batched": 38352,
+              "mode": "B",
+              "masters": 8,
+              "drawn": 38352,
+              "leaks": 0,
+              "loose": 0,
+              "tick": 2,
+              "lod": 3,
+              "sunElevation": 30,
+              "paths": 17
+            },
+            "msSubmit": 17048.39999999851,
+            "msComplete": 17048.5,
+            "tick": 2,
+            "leaks": 0,
+            "geometry": 30,
+            "textures": 37
+          }
+        }
+      }
+    ]
+  },
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "linux",
+    "architecture": "x64",
+    "browser": "158.0.8127.0"
+  },
+  "gltfReport": "evidence/gltf-validator.json",
+  "numeric": {
+    "caseId": "B-04",
+    "revision": "R2",
+    "seed": 240412,
+    "Hz": 120,
+    "rates": [
+      {
+        "rate": 30,
+        "steps": 482,
+        "wind": 4.175
+      },
+      {
+        "rate": 60,
+        "steps": 482,
+        "wind": 4.175
+      },
+      {
+        "rate": 120,
+        "steps": 482,
+        "wind": 4.175
+      }
+    ],
+    "P1": {
+      "elements": 396704,
+      "maxError": 0,
+      "tick": 240,
+      "replay": true
+    },
+    "P2": {
+      "loose": 2400,
+      "leaked": 600,
+      "independent": true,
+      "expectedBytes": 2456080,
+      "before": 3000,
+      "geometries": 3000,
+      "materials": 3000,
+      "bytes": 2456080,
+      "remaining": 0
+    },
+    "P3": [
+      {
+        "tileDensity": 0.3,
+        "bambooLeaves": 4000,
+        "instances": 9319,
+        "masters": 8
+      },
+      {
+        "tileDensity": 1.2,
+        "bambooLeaves": 24000,
+        "instances": 40909,
+        "masters": 8
+      },
+      {
+        "tileDensity": 1,
+        "bambooLeaves": 24000,
+        "instances": 38352,
+        "masters": 8
+      }
+    ],
+    "P4": [
+      22,
+      14,
+      22,
+      17,
+      45,
+      20,
+      46,
+      18,
+      35,
+      26,
+      17,
+      23
+    ],
+    "P5": {
+      "caught": 7,
+      "total": 7,
+      "falsePositives": 0,
+      "ratio": 1,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "controls": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "P6": {
+      "name": "bridge-and-package",
+      "sections": 5,
+      "knobs": 16
+    }
+  },
+  "sources": {
+    "CREDITS.md": "3c4a0bbf6d1c52d38e533c0f2aa3844085af1c2fe43c155166c4015f228d323c",
+    "KNOBS.json": "5110adcf03a2a94e470981bbe18bf44c5ff6a3a2ef78a653553621ff5d04344c",
+    "README.md": "6c138b0700c4d74d5b5121af46f0e61a41b0ac2ec94184fda79637e13365933b",
+    "SKILL.md": "9253d3d0c55c4cca91046f68d64f890959d938ce698016755fe9ada6bcab48a6",
+    "explainer.html": "b2233c0e5a34bff46d5d0d1103b3ccb3c1d4750e1d42ad312e81f8247a5e8e5d",
+    "lesson-check.mjs": "00501819866dd91ea1728f00ffd1f5100cdf6ee2a65ac376bbae2767ba9b16aa",
+    "live.html": "39fdbfcec8dd8d6f6cd9409838811a6f441f102c209914809bfec99e580abb5c",
+    "register.mjs": "78e13ffb2881d6b61faba02d09aca06d88869d7e4b9e7e64fca9f09bea7add5c",
+    "start.bat": "9cc87fb2b96da8f8732de2c507bc01e65c2bd9e027138f86e14dbc2592cc4dd8",
+    "start.command": "9fab3b40799718be50bcfb35df536ba3e607d06ebaf23c4de5fb6428f6861d71",
+    "start.mjs": "3539cac0c03fed24840d49570058bce0fd852b20d6b08c4ab0f06ed4662a6753",
+    "unit.mjs": "9346d73358fd928f3ce8807291c683e6f7307e5eb9fc3efedcb967cd8100cd4f",
+    "verify.mjs": "5a0f37404ff222c4f750eb16f73828fe4b37b71c533f57cab05af52d664e9fc7",
+    "workbench-check.mjs": "a475d549e72f90c96a81836c40bb444161c041d4329089230a72a8d366281c85",
+    "src/audio.js": "f05f7d97c8e9a997fe1c6adf2221fc19b68c448571e63045750d9de5c6e3f2d0",
+    "src/checks.js": "862c438dc6ebbe4f740fc36e96067dd5c57add77cf8693befc6cbba4417803bc",
+    "src/compliance.js": "5b5a3d0c7570ca7f85635df2c6c72ae545d1fa95b55c8312d59192b228912486",
+    "src/guides.js": "f669cdd78e83499b9417d990e02d3b464caf5a395d6106510fca9f7c506337be",
+    "src/hall-form.js": "fac26761cc3abe7ae36012e03f8515f69133f6cab0732dc807b6f821687e9d6f",
+    "src/hall.js": "2fe8445ca127f4d965c4d1639a88c8c4ab020d3125f7b82036bb31122ecf87bf",
+    "src/instances.js": "0db43fbc5423b9efe3419468e4831803d312dac8e180965f6c2b7877bd58f91b",
+    "src/lesson-reader.css": "20753b3e7a12da62e54999a07713bb5ed5c46cb0fcce478ca8a18a7c46f54cb3",
+    "src/lesson-reader.js": "9dc27c235f062a9d4ccde71fc50750fcd0ef5bff1a651140a1d0a263464ac21b",
+    "src/lesson-survey.js": "871c70212ed12f602719b8a2396fa4c7e056835daa4b59573fa547beacdf6b47",
+    "src/lesson.css": "aa2599bcc6a655aa67a095580bb506a6fb128d48c75e7641c4d7c66cd3342b37",
+    "src/lesson.js": "7d5d8c4abe18d796e2af620779eaf56d2ba5aa5645f9ea8efbf33f9ff9d1c737",
+    "src/main.js": "624d510ad359acd7386f2f0eeb987ca3e2ed5b5e6e65125e91022abd5aa5d33e",
+    "src/orbit.js": "d695a4b856895f9f5b1d41fa73a185d9dfedeaa8a433794d22337b04b8719183",
+    "src/parts.js": "d699cf9e1666d02dd4d0d2e777165958f45ed668cf8be78379f51a29cf5e2cad",
+    "src/pattern-data.js": "01b520482db6bcefffabde9e78bcc3c7634d7b757bba34598e864bd1dcf25ec6",
+    "src/pattern-test.js": "1afa4474df619a9283661d379f3d6bb706954ccf83d81baa017e4e33c8789861",
+    "src/patterns.js": "48e7fe9245c475ddd9a681180027d077a15ca2d4b93a64ff0b3a6230e465fa20",
+    "src/scene.js": "bc259905ed38436c7dd66467de89d1cd3438f420e235610990877e8e25f6730f",
+    "src/section.js": "c763189436995719ab11ad0663fcf54eb1be5daa507d6440327425714bea5281",
+    "src/shafts.js": "b3dfc83585ff4f7f09f759fd162106e21319ac39ec40703ce33a43c2a130ff47",
+    "src/timeline.js": "520cd7aa85fe68717fb079d4bb4adee8f593a275e1015fd6a693b66ac6121d5b",
+    "src/tracery.js": "10298e99ba10f0a09a41acd0481bc3c387229cef666f6c84a5a7cf6d81c8a5dc",
+    "schemas/preset.schema.json": "8ef6f95dbe050c31d3d3ba3f93136314f300e6f438a9a604c4f7400827fb9244",
+    "schemas/replay.schema.json": "ea4b40377f8dec212da96b707ce6c50b52663d86bb27ac9b229e02fa9d7d4cb2",
+    "examples/plate-240.json": "e15bc3d74417d8c6c23b8e6c6ba87e1345ceb7646010a0cb308f8dfbb57dd6e5",
+    "examples/preset.json": "4fe9b735c44b406ab366e756e1264553ba01a45686370e4e93da26208f05b796",
+    "examples/replay.json": "a763fc7a9ab1212a8470907848bc3f4689efa2658d3cf21ff1f1f97217d1f805",
+    "examples/windows/01.svg": "0f031d788dc69b88c41f6bd91b79d6f03c7ef90b773e56ced68174ea54e6229a",
+    "examples/windows/02.svg": "0a6783d0d6f5e85b24940ff04f6a43716a01163c7edf8a7c5b6e90a49a1beef6",
+    "examples/windows/03.svg": "de813aca72a7035d19d94662b44e69b83ba7b4a87f796619b54324efc892d550",
+    "examples/windows/04.svg": "778bfdf3e84be083eb68ffdc138e9847554e3b497cade7b040904d316737f2a2",
+    "examples/windows/05.svg": "3a357c0e8c2fc53d976c46eae05cea6402fa98f0bae7276f2a7129ee94f22e69",
+    "examples/windows/06.svg": "6e92367e2540201672fb72bc6865cbe1a69e7a2cf8e955377c842c1bb49bfa49",
+    "examples/windows/07.svg": "55ec3adc8cdf0f167da578a9083fe448fd55fc69b725b4a132f903338e8f4daf",
+    "examples/windows/08.svg": "be70ddb85541907e1acd618a194a94640d434e0f28e778a83b07a83d48de7be7",
+    "examples/windows/09.svg": "be537f15e39044a4345989a742b8a7ad4b525e3f01bf83c204c82be3f65f6804",
+    "examples/windows/10.svg": "5036dc507ab1c3399adb02c0119aeb2d12a0abe04c99bc7208c2c460b815c02a",
+    "examples/windows/11.svg": "fcc2618cfbc37dab854c9480ab60ace220a739dc68f2d5fa47b690375527d073",
+    "examples/windows/12.svg": "aa8ae7729d92e7e6693f3f38fde37f18affa3e76bdc822f998aae5d97958dbc9",
+    "assets/REBUILD.md": "edd6693eae6465e5ca5b4a828dc388f19ea87adf68681fc1b33f2ff20b5cb6ce",
+    "assets/asset-manifest.json": "933c4e7e61ca429270586d0a3feac4b736005652299fe8d0d4a3fbba058769d4",
+    "assets/build_assets.py": "4fd4fc75b44a8f84b06458a9ec4518aff97cddbdc9a3b1238edfc9d6335aceea",
+    "assets/compress.mjs": "f8c23e33191d3a4bc3647172da2d81ce073b77c3b285a8ad45f965af0fe33c84",
+    "assets/geometry.mjs": "3703bc7e13e1fdcedef0052cb7e34063cba371a9675a4f643c5af8f3ff1d6a89",
+    "assets/lattice_corridor.blend": "6e6591c8645ea9632628b8d6b62112ed2ad5d156adab0bf51a3d06b618159869",
+    "assets/lattice_corridor.glb": "e0443af199acef68fe559cdf16d36d9408ff81d306796c0d8e8b5f4394ee656c",
+    "assets/patterns.py": "7e1985ffddc9f945bc1b55c58c48d30fd0c78fab7d54abb373f2e0d0fadd35ee",
+    "assets/resolver.mjs": "a6ffef4940341f87bdf6cf1fb84200f54b90a810361617ddad4391d2cedd6708",
+    "assets/textures.py": "feb5f45a34932e10f5140dca856e7b27137ae2fab2552722a2f1605982901129",
+    "assets/vertex-ao.bin": "108dc13edb1c26edd5bef51c41d92a907f1997a885b8f1acbc899b0983dda17b",
+    "assets/textures/blue-color.webp": "7636b2e7ae952dd3868b1669ace487784a8bb32a04cf478768a32a4dd4b960af",
+    "assets/textures/blue-normal.webp": "253c063dc4675c4b041d33d8aa06c0d93b840ee66cf7c0d30f3ffc8d87642a05",
+    "assets/textures/blue-surface.webp": "09b62487bcb494121da503edc6d7659bd16a1f242567f45de6ad10b2e0c08bb9",
+    "assets/textures/earth-color.webp": "596216a51ef2f19b6dd13577927e8afdc348676675901b0e67334c356ddfbc28",
+    "assets/textures/earth-normal.webp": "c9a74a19384c88e0f3352190ce020d3b679f15304c7f445bd8eff96dd1be29c9",
+    "assets/textures/earth-surface.webp": "56a509c54804513a51ec36469953f507ca1640d6db720b5e0aa4e1185e1f7b12",
+    "assets/textures/lime-color.webp": "7127b3556e65fb326b90c67a4abc9c609b91cddd97f72e510eb82b961296eacd",
+    "assets/textures/lime-normal.webp": "dedbe773fc6acbe65d0ea5b3890cb09593cb488afbd321a557f2248fa319b96c",
+    "assets/textures/lime-surface.webp": "413c6db120b9d96631756eefe3c254577b4a2e79c06c02671d51c1beda57609d",
+    "assets/textures/oak-color.webp": "6aa69e12cc4193a69ed3f642beec5f904f8b8242efcf3f745c1fe10a8c6aaf09",
+    "assets/textures/oak-normal.webp": "ffbb722e8a1e4d5c61c7e4e862cdce44cfd7094caab2fb59db7756e6f5af1663",
+    "assets/textures/oak-surface.webp": "e493eb987fe231f7d88f3d8ada762d366279da4155160847a24ef28fcfe9a273",
+    "assets/textures/stone-color.webp": "422d2da33a324b8f798f71b1fdd8412209400d30768f54e79c38265e3c52d352",
+    "assets/textures/stone-normal.webp": "d283d10fda4bf668e537a90ca6f94d2c1e2846d8c0b5fa9c29d744269727142f",
+    "assets/textures/stone-surface.webp": "90518e2618f1d3b92a153ff628b40e8186314f06ebe51fb34415752991bc758a",
+    "assets/previews/dissolve.webp": "813a64408980328796c39820e00c70336dcd29d1b9e729907c42cb4a94992b07",
+    "assets/previews/game.webp": "851a15468660a48f03b77a32d5af2e42b8fc21cfd087c64e7e44c88d1c15682a",
+    "assets/previews/xray.webp": "1f8a474deea043a7ae96f1c7969b5bce8bfbd1e3c5a9730f134a378d7aed0eac"
+  },
+  "manifest": {
+    "CREDITS.md": {
+      "sha256": "3c4a0bbf6d1c52d38e533c0f2aa3844085af1c2fe43c155166c4015f228d323c",
+      "bytes": 2658
+    },
+    "KNOBS.json": {
+      "sha256": "5110adcf03a2a94e470981bbe18bf44c5ff6a3a2ef78a653553621ff5d04344c",
+      "bytes": 2158
+    },
+    "README.md": {
+      "sha256": "6c138b0700c4d74d5b5121af46f0e61a41b0ac2ec94184fda79637e13365933b",
+      "bytes": 8180
+    },
+    "SKILL.md": {
+      "sha256": "9253d3d0c55c4cca91046f68d64f890959d938ce698016755fe9ada6bcab48a6",
+      "bytes": 3359
+    },
+    "explainer.html": {
+      "sha256": "b2233c0e5a34bff46d5d0d1103b3ccb3c1d4750e1d42ad312e81f8247a5e8e5d",
+      "bytes": 9146
+    },
+    "lesson-check.mjs": {
+      "sha256": "00501819866dd91ea1728f00ffd1f5100cdf6ee2a65ac376bbae2767ba9b16aa",
+      "bytes": 3208
+    },
+    "live.html": {
+      "sha256": "39fdbfcec8dd8d6f6cd9409838811a6f441f102c209914809bfec99e580abb5c",
+      "bytes": 13032
+    },
+    "register.mjs": {
+      "sha256": "78e13ffb2881d6b61faba02d09aca06d88869d7e4b9e7e64fca9f09bea7add5c",
+      "bytes": 6754
+    },
+    "start.bat": {
+      "sha256": "9cc87fb2b96da8f8732de2c507bc01e65c2bd9e027138f86e14dbc2592cc4dd8",
+      "bytes": 213
+    },
+    "start.command": {
+      "sha256": "9fab3b40799718be50bcfb35df536ba3e607d06ebaf23c4de5fb6428f6861d71",
+      "bytes": 273
+    },
+    "start.mjs": {
+      "sha256": "3539cac0c03fed24840d49570058bce0fd852b20d6b08c4ab0f06ed4662a6753",
+      "bytes": 529
+    },
+    "unit.mjs": {
+      "sha256": "9346d73358fd928f3ce8807291c683e6f7307e5eb9fc3efedcb967cd8100cd4f",
+      "bytes": 2307
+    },
+    "verify.mjs": {
+      "sha256": "5a0f37404ff222c4f750eb16f73828fe4b37b71c533f57cab05af52d664e9fc7",
+      "bytes": 12558
+    },
+    "workbench-check.mjs": {
+      "sha256": "a475d549e72f90c96a81836c40bb444161c041d4329089230a72a8d366281c85",
+      "bytes": 4781
+    },
+    "src/audio.js": {
+      "sha256": "f05f7d97c8e9a997fe1c6adf2221fc19b68c448571e63045750d9de5c6e3f2d0",
+      "bytes": 4995
+    },
+    "src/checks.js": {
+      "sha256": "862c438dc6ebbe4f740fc36e96067dd5c57add77cf8693befc6cbba4417803bc",
+      "bytes": 3681
+    },
+    "src/compliance.js": {
+      "sha256": "5b5a3d0c7570ca7f85635df2c6c72ae545d1fa95b55c8312d59192b228912486",
+      "bytes": 3355
+    },
+    "src/guides.js": {
+      "sha256": "f669cdd78e83499b9417d990e02d3b464caf5a395d6106510fca9f7c506337be",
+      "bytes": 6188
+    },
+    "src/hall-form.js": {
+      "sha256": "fac26761cc3abe7ae36012e03f8515f69133f6cab0732dc807b6f821687e9d6f",
+      "bytes": 17135
+    },
+    "src/hall.js": {
+      "sha256": "2fe8445ca127f4d965c4d1639a88c8c4ab020d3125f7b82036bb31122ecf87bf",
+      "bytes": 4660
+    },
+    "src/instances.js": {
+      "sha256": "0db43fbc5423b9efe3419468e4831803d312dac8e180965f6c2b7877bd58f91b",
+      "bytes": 6754
+    },
+    "src/lesson-reader.css": {
+      "sha256": "20753b3e7a12da62e54999a07713bb5ed5c46cb0fcce478ca8a18a7c46f54cb3",
+      "bytes": 6204
+    },
+    "src/lesson-reader.js": {
+      "sha256": "9dc27c235f062a9d4ccde71fc50750fcd0ef5bff1a651140a1d0a263464ac21b",
+      "bytes": 4536
+    },
+    "src/lesson-survey.js": {
+      "sha256": "871c70212ed12f602719b8a2396fa4c7e056835daa4b59573fa547beacdf6b47",
+      "bytes": 4201
+    },
+    "src/lesson.css": {
+      "sha256": "aa2599bcc6a655aa67a095580bb506a6fb128d48c75e7641c4d7c66cd3342b37",
+      "bytes": 9066
+    },
+    "src/lesson.js": {
+      "sha256": "7d5d8c4abe18d796e2af620779eaf56d2ba5aa5645f9ea8efbf33f9ff9d1c737",
+      "bytes": 12133
+    },
+    "src/main.js": {
+      "sha256": "624d510ad359acd7386f2f0eeb987ca3e2ed5b5e6e65125e91022abd5aa5d33e",
+      "bytes": 1875
+    },
+    "src/orbit.js": {
+      "sha256": "d695a4b856895f9f5b1d41fa73a185d9dfedeaa8a433794d22337b04b8719183",
+      "bytes": 388
+    },
+    "src/parts.js": {
+      "sha256": "d699cf9e1666d02dd4d0d2e777165958f45ed668cf8be78379f51a29cf5e2cad",
+      "bytes": 7240
+    },
+    "src/pattern-data.js": {
+      "sha256": "01b520482db6bcefffabde9e78bcc3c7634d7b757bba34598e864bd1dcf25ec6",
+      "bytes": 57910
+    },
+    "src/pattern-test.js": {
+      "sha256": "1afa4474df619a9283661d379f3d6bb706954ccf83d81baa017e4e33c8789861",
+      "bytes": 2974
+    },
+    "src/patterns.js": {
+      "sha256": "48e7fe9245c475ddd9a681180027d077a15ca2d4b93a64ff0b3a6230e465fa20",
+      "bytes": 1384
+    },
+    "src/scene.js": {
+      "sha256": "bc259905ed38436c7dd66467de89d1cd3438f420e235610990877e8e25f6730f",
+      "bytes": 7459
+    },
+    "src/section.js": {
+      "sha256": "c763189436995719ab11ad0663fcf54eb1be5daa507d6440327425714bea5281",
+      "bytes": 3748
+    },
+    "src/shafts.js": {
+      "sha256": "b3dfc83585ff4f7f09f759fd162106e21319ac39ec40703ce33a43c2a130ff47",
+      "bytes": 2142
+    },
+    "src/timeline.js": {
+      "sha256": "520cd7aa85fe68717fb079d4bb4adee8f593a275e1015fd6a693b66ac6121d5b",
+      "bytes": 3421
+    },
+    "src/tracery.js": {
+      "sha256": "10298e99ba10f0a09a41acd0481bc3c387229cef666f6c84a5a7cf6d81c8a5dc",
+      "bytes": 3581
+    },
+    "schemas/preset.schema.json": {
+      "sha256": "8ef6f95dbe050c31d3d3ba3f93136314f300e6f438a9a604c4f7400827fb9244",
+      "bytes": 3658
+    },
+    "schemas/replay.schema.json": {
+      "sha256": "ea4b40377f8dec212da96b707ce6c50b52663d86bb27ac9b229e02fa9d7d4cb2",
+      "bytes": 6882
+    },
+    "examples/plate-240.json": {
+      "sha256": "e15bc3d74417d8c6c23b8e6c6ba87e1345ceb7646010a0cb308f8dfbb57dd6e5",
+      "bytes": 1347
+    },
+    "examples/preset.json": {
+      "sha256": "4fe9b735c44b406ab366e756e1264553ba01a45686370e4e93da26208f05b796",
+      "bytes": 771
+    },
+    "examples/replay.json": {
+      "sha256": "a763fc7a9ab1212a8470907848bc3f4689efa2658d3cf21ff1f1f97217d1f805",
+      "bytes": 2429
+    },
+    "examples/windows/01.svg": {
+      "sha256": "0f031d788dc69b88c41f6bd91b79d6f03c7ef90b773e56ced68174ea54e6229a",
+      "bytes": 4768
+    },
+    "examples/windows/02.svg": {
+      "sha256": "0a6783d0d6f5e85b24940ff04f6a43716a01163c7edf8a7c5b6e90a49a1beef6",
+      "bytes": 5560
+    },
+    "examples/windows/03.svg": {
+      "sha256": "de813aca72a7035d19d94662b44e69b83ba7b4a87f796619b54324efc892d550",
+      "bytes": 2611
+    },
+    "examples/windows/04.svg": {
+      "sha256": "778bfdf3e84be083eb68ffdc138e9847554e3b497cade7b040904d316737f2a2",
+      "bytes": 4550
+    },
+    "examples/windows/05.svg": {
+      "sha256": "3a357c0e8c2fc53d976c46eae05cea6402fa98f0bae7276f2a7129ee94f22e69",
+      "bytes": 8428
+    },
+    "examples/windows/06.svg": {
+      "sha256": "6e92367e2540201672fb72bc6865cbe1a69e7a2cf8e955377c842c1bb49bfa49",
+      "bytes": 2558
+    },
+    "examples/windows/07.svg": {
+      "sha256": "55ec3adc8cdf0f167da578a9083fe448fd55fc69b725b4a132f903338e8f4daf",
+      "bytes": 4710
+    },
+    "examples/windows/08.svg": {
+      "sha256": "be70ddb85541907e1acd618a194a94640d434e0f28e778a83b07a83d48de7be7",
+      "bytes": 7461
+    },
+    "examples/windows/09.svg": {
+      "sha256": "be537f15e39044a4345989a742b8a7ad4b525e3f01bf83c204c82be3f65f6804",
+      "bytes": 15035
+    },
+    "examples/windows/10.svg": {
+      "sha256": "5036dc507ab1c3399adb02c0119aeb2d12a0abe04c99bc7208c2c460b815c02a",
+      "bytes": 3946
+    },
+    "examples/windows/11.svg": {
+      "sha256": "fcc2618cfbc37dab854c9480ab60ace220a739dc68f2d5fa47b690375527d073",
+      "bytes": 6707
+    },
+    "examples/windows/12.svg": {
+      "sha256": "aa8ae7729d92e7e6693f3f38fde37f18affa3e76bdc822f998aae5d97958dbc9",
+      "bytes": 2713
+    },
+    "evidence/capture.json": {
+      "sha256": "f4cae5f455e8ab5062ef7f3d24a81693e6143b84de199f81cf7cbd18393637ed",
+      "bytes": 6636
+    },
+    "evidence/dissolve.png": {
+      "sha256": "665e8892f4d763403b8e46e8d53d75fe8947e7c43f8550fb41efe2aa22b5da50",
+      "bytes": 8063072
+    },
+    "evidence/game.png": {
+      "sha256": "173bb18e05a4f6c23835c7594ccc732dcda10d8d295421dd5dba6c63b30a10fc",
+      "bytes": 8915082
+    },
+    "evidence/gltf-validator.json": {
+      "sha256": "9659a999f9a4f2777e64dea6a4429c78d7689e84ddd78648d056413bb9ac469b",
+      "bytes": 11812
+    },
+    "evidence/nodes.json": {
+      "sha256": "56276e269df6caedfccfd1d60df88c736e123f316ba1c75fb9edc5ca27878856",
+      "bytes": 2136
+    },
+    "evidence/webgl.json": {
+      "sha256": "1a8372d26229b363f4ebefa3899b21bc128ccb65a5f00650eee4ab21e212d53b",
+      "bytes": 4537
+    },
+    "evidence/webgpu.json": {
+      "sha256": "f9f6c5b00faedba472bad6d278b6d205e0465b0c1608c4b59fff573313633115",
+      "bytes": 4592
+    },
+    "evidence/workbench.json": {
+      "sha256": "1d4d721f5bcae83a96b94a99a420209bf7af374d3885674ab84b32f8533d29e2",
+      "bytes": 8142
+    },
+    "evidence/xray.png": {
+      "sha256": "2e73f3c849b0a4e52d55fdf1fb48bcc180412a728f1212f37b97616d9a90d1dd",
+      "bytes": 8816347
+    },
+    "assets/REBUILD.md": {
+      "sha256": "edd6693eae6465e5ca5b4a828dc388f19ea87adf68681fc1b33f2ff20b5cb6ce",
+      "bytes": 6216
+    },
+    "assets/asset-manifest.json": {
+      "sha256": "933c4e7e61ca429270586d0a3feac4b736005652299fe8d0d4a3fbba058769d4",
+      "bytes": 5929
+    },
+    "assets/build_assets.py": {
+      "sha256": "4fd4fc75b44a8f84b06458a9ec4518aff97cddbdc9a3b1238edfc9d6335aceea",
+      "bytes": 19383
+    },
+    "assets/compress.mjs": {
+      "sha256": "f8c23e33191d3a4bc3647172da2d81ce073b77c3b285a8ad45f965af0fe33c84",
+      "bytes": 1908
+    },
+    "assets/geometry.mjs": {
+      "sha256": "3703bc7e13e1fdcedef0052cb7e34063cba371a9675a4f643c5af8f3ff1d6a89",
+      "bytes": 2835
+    },
+    "assets/lattice_corridor.blend": {
+      "sha256": "6e6591c8645ea9632628b8d6b62112ed2ad5d156adab0bf51a3d06b618159869",
+      "bytes": 14843403
+    },
+    "assets/lattice_corridor.glb": {
+      "sha256": "e0443af199acef68fe559cdf16d36d9408ff81d306796c0d8e8b5f4394ee656c",
+      "bytes": 9472816
+    },
+    "assets/patterns.py": {
+      "sha256": "7e1985ffddc9f945bc1b55c58c48d30fd0c78fab7d54abb373f2e0d0fadd35ee",
+      "bytes": 7995
+    },
+    "assets/resolver.mjs": {
+      "sha256": "a6ffef4940341f87bdf6cf1fb84200f54b90a810361617ddad4391d2cedd6708",
+      "bytes": 416
+    },
+    "assets/textures.py": {
+      "sha256": "feb5f45a34932e10f5140dca856e7b27137ae2fab2552722a2f1605982901129",
+      "bytes": 3118
+    },
+    "assets/vertex-ao.bin": {
+      "sha256": "108dc13edb1c26edd5bef51c41d92a907f1997a885b8f1acbc899b0983dda17b",
+      "bytes": 197727
+    },
+    "assets/textures/blue-color.webp": {
+      "sha256": "7636b2e7ae952dd3868b1669ace487784a8bb32a04cf478768a32a4dd4b960af",
+      "bytes": 244056
+    },
+    "assets/textures/blue-normal.webp": {
+      "sha256": "253c063dc4675c4b041d33d8aa06c0d93b840ee66cf7c0d30f3ffc8d87642a05",
+      "bytes": 1068124
+    },
+    "assets/textures/blue-surface.webp": {
+      "sha256": "09b62487bcb494121da503edc6d7659bd16a1f242567f45de6ad10b2e0c08bb9",
+      "bytes": 231972
+    },
+    "assets/textures/earth-color.webp": {
+      "sha256": "596216a51ef2f19b6dd13577927e8afdc348676675901b0e67334c356ddfbc28",
+      "bytes": 285862
+    },
+    "assets/textures/earth-normal.webp": {
+      "sha256": "c9a74a19384c88e0f3352190ce020d3b679f15304c7f445bd8eff96dd1be29c9",
+      "bytes": 1218630
+    },
+    "assets/textures/earth-surface.webp": {
+      "sha256": "56a509c54804513a51ec36469953f507ca1640d6db720b5e0aa4e1185e1f7b12",
+      "bytes": 233604
+    },
+    "assets/textures/lime-color.webp": {
+      "sha256": "7127b3556e65fb326b90c67a4abc9c609b91cddd97f72e510eb82b961296eacd",
+      "bytes": 188576
+    },
+    "assets/textures/lime-normal.webp": {
+      "sha256": "dedbe773fc6acbe65d0ea5b3890cb09593cb488afbd321a557f2248fa319b96c",
+      "bytes": 1031486
+    },
+    "assets/textures/lime-surface.webp": {
+      "sha256": "413c6db120b9d96631756eefe3c254577b4a2e79c06c02671d51c1beda57609d",
+      "bytes": 194114
+    },
+    "assets/textures/oak-color.webp": {
+      "sha256": "6aa69e12cc4193a69ed3f642beec5f904f8b8242efcf3f745c1fe10a8c6aaf09",
+      "bytes": 232552
+    },
+    "assets/textures/oak-normal.webp": {
+      "sha256": "ffbb722e8a1e4d5c61c7e4e862cdce44cfd7094caab2fb59db7756e6f5af1663",
+      "bytes": 919026
+    },
+    "assets/textures/oak-surface.webp": {
+      "sha256": "e493eb987fe231f7d88f3d8ada762d366279da4155160847a24ef28fcfe9a273",
+      "bytes": 200648
+    },
+    "assets/textures/stone-color.webp": {
+      "sha256": "422d2da33a324b8f798f71b1fdd8412209400d30768f54e79c38265e3c52d352",
+      "bytes": 254154
+    },
+    "assets/textures/stone-normal.webp": {
+      "sha256": "d283d10fda4bf668e537a90ca6f94d2c1e2846d8c0b5fa9c29d744269727142f",
+      "bytes": 1205322
+    },
+    "assets/textures/stone-surface.webp": {
+      "sha256": "90518e2618f1d3b92a153ff628b40e8186314f06ebe51fb34415752991bc758a",
+      "bytes": 262100
+    },
+    "assets/previews/dissolve.webp": {
+      "sha256": "813a64408980328796c39820e00c70336dcd29d1b9e729907c42cb4a94992b07",
+      "bytes": 272082
+    },
+    "assets/previews/game.webp": {
+      "sha256": "851a15468660a48f03b77a32d5af2e42b8fc21cfd087c64e7e44c88d1c15682a",
+      "bytes": 259690
+    },
+    "assets/previews/xray.webp": {
+      "sha256": "1f8a474deea043a7ae96f1c7969b5bce8bfbd1e3c5a9730f134a378d7aed0eac",
+      "bytes": 281058
+    }
+  },
+  "bindings": {
+    "seen": {
+      "sunAzimuth": [
+        32,
+        32.5,
+        32
+      ],
+      "sunElevation": [
+        30,
+        30.5,
+        30
+      ],
+      "tileDensity": [
+        1,
+        1.01,
+        1
+      ],
+      "bambooLeaves": [
+        24000,
+        23900,
+        24000
+      ],
+      "breezeStrength": [
+        0.75,
+        0.76,
+        0.75
+      ],
+      "wallWeathering": [
+        0.48,
+        0.49,
+        0.48
+      ],
+      "windowPattern": [
+        4,
+        5,
+        4
+      ],
+      "volume": [
+        50,
+        51,
+        50
+      ],
+      "cx": [
+        -0.8,
+        -0.799,
+        -0.8
+      ],
+      "cy": [
+        1.46,
+        1.461,
+        1.46
+      ],
+      "cz": [
+        0.34,
+        0.341,
+        0.34
+      ],
+      "radius": [
+        3.8,
+        3.81,
+        3.8
+      ],
+      "azimuth": [
+        0,
+        1,
+        0
+      ],
+      "elevation": [
+        0,
+        1,
+        0
+      ],
+      "noise": [
+        27,
+        27.1,
+        27
+      ],
+      "burn": [
+        2,
+        2.1,
+        2
+      ]
+    },
+    "same": true,
+    "tick": 2
+  },
+  "lesson": {
+    "docs": true,
+    "defaults": 16,
+    "redacted": true,
+    "lod": [
+      1,
+      2,
+      3
+    ],
+    "cameras": 5,
+    "patterns": 12,
+    "xray": true,
+    "layers": 4,
+    "places": 4,
+    "started": true,
+    "quiet": true
+  },
+  "deviceNote": "三态使用同一机位与第 240 步，启动仰角 30°，试片仰角 37°。计数含各后端实际计入的阴影通道。字节为独立顶点属性和索引数组之和，未推算独显帧率。"
+}
