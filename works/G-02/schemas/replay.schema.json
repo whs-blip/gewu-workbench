@@ -1,0 +1,345 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "沉眠圣所 · R1 探索记录",
+  "description": "步号 t 的输入按 seq 排序，在 t 和 t+1 子步之间生效。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "caseId",
+    "rate",
+    "camera",
+    "timeline"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "caseId": {
+      "const": "G-02"
+    },
+    "rate": {
+      "enum": [
+        0.1,
+        0.5,
+        1
+      ]
+    },
+    "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pos",
+        "target",
+        "ortho",
+        "zoom"
+      ],
+      "properties": {
+        "pos": {
+          "$ref": "#/$defs/vector"
+        },
+        "target": {
+          "$ref": "#/$defs/vector"
+        },
+        "ortho": {
+          "type": "boolean"
+        },
+        "zoom": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 12
+        }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "initial",
+        "events",
+        "end"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "initial": {
+          "$ref": "preset.schema.json"
+        },
+        "end": {
+          "$ref": "#/$defs/tick"
+        },
+        "events": {
+          "description": "src/timeline.js 复核 seq、tick、时间上界以及当前种子中目标格点的可达性。",
+          "type": "array",
+          "maxItems": 199999,
+          "items": {
+            "$ref": "#/$defs/event"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "vector": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": -200,
+        "exclusiveMaximum": 200
+      }
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4320000
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seq",
+        "tick",
+        "key",
+        "value"
+      ],
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 199998
+        },
+        "tick": {
+          "$ref": "#/$defs/tick"
+        },
+        "key": {
+          "type": "string",
+          "enum": [
+            "seedIndex",
+            "elevationScale",
+            "maxJumpHeight",
+            "skylightAngle",
+            "beamDensity",
+            "beaconGlow",
+            "shortcutOpen",
+            "volume",
+            "cx",
+            "cy",
+            "cz",
+            "radius",
+            "azimuth",
+            "elevation",
+            "noise",
+            "burn",
+            "home",
+            "walk",
+            "repair"
+          ]
+        },
+        "value": {
+          "type": "number"
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "key": {
+              "const": "seedIndex"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/seedIndex"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "elevationScale"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/elevationScale"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "maxJumpHeight"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/maxJumpHeight"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "skylightAngle"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/skylightAngle"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "beamDensity"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/beamDensity"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "beaconGlow"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/beaconGlow"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "shortcutOpen"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/shortcutOpen"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "volume"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/volume"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cx"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cx"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cy"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cy"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cz"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cz"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "radius"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/radius"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "azimuth"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/azimuth"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "elevation"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/elevation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "noise"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/noise"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "burn"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/burn"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "home"
+            },
+            "value": {
+              "const": 1
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "walk"
+            },
+            "value": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 127
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "repair"
+            },
+            "value": {
+              "enum": [
+                0,
+                1
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

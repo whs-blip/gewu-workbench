@@ -1,0 +1,164 @@
+{
+  "output": {
+    "label": "WebGL2 · TSL",
+    "source": "程序网格 / WebP",
+    "version": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "boot": {
+      "calls": 68,
+      "tri": 528213,
+      "renderCalls": 48,
+      "tick": 0,
+      "seed": 1024,
+      "pass": true,
+      "steps": 21,
+      "stepsBase": 21,
+      "stepsShortcut": 15,
+      "saving": 28.571428571428573,
+      "nodes": 25,
+      "edges": 25,
+      "maxDelta": 1,
+      "visible": false,
+      "ratio": 0.5454545454545454,
+      "seen": 12,
+      "total": 22,
+      "bridge": 0,
+      "patched": false,
+      "patchVertices": 0,
+      "eye": [
+        -1.525,
+        1.6,
+        3.05
+      ],
+      "skin": "stone"
+    },
+    "plaster": {
+      "stats": {
+        "calls": 99,
+        "tri": 791051,
+        "renderCalls": 52,
+        "tick": 0,
+        "seed": 1024,
+        "pass": true,
+        "steps": 21,
+        "stepsBase": 21,
+        "stepsShortcut": 15,
+        "saving": 28.571428571428573,
+        "nodes": 25,
+        "edges": 25,
+        "maxDelta": 1,
+        "visible": false,
+        "ratio": 0.5454545454545454,
+        "seen": 12,
+        "total": 22,
+        "bridge": 0,
+        "patched": false,
+        "patchVertices": 0,
+        "eye": [
+          -1.525,
+          1.6,
+          3.05
+        ],
+        "skin": "plaster"
+      },
+      "first": null,
+      "msSubmit": 9010.20000000298,
+      "msComplete": 9018.30000000447,
+      "geometry": 39,
+      "textures": 40,
+      "landing": "63a3a635-77ff-4a53-a244-dbd3434c7a3c",
+      "beam": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0.46425769455160537,
+        -0.8857001710791459,
+        0,
+        0,
+        0.8857001710791459,
+        0.46425769455160537,
+        0,
+        3.05,
+        4,
+        -0.9099999999999999,
+        1
+      ],
+      "player": [
+        -1.525,
+        0.009,
+        3.05
+      ]
+    },
+    "plane": {
+      "stats": {
+        "calls": 99,
+        "tri": 791051,
+        "renderCalls": 56,
+        "tick": 0,
+        "seed": 1024,
+        "pass": true,
+        "steps": 21,
+        "stepsBase": 21,
+        "stepsShortcut": 15,
+        "saving": 28.571428571428573,
+        "nodes": 25,
+        "edges": 25,
+        "maxDelta": 1,
+        "visible": false,
+        "ratio": 0.5454545454545454,
+        "seen": 12,
+        "total": 22,
+        "bridge": 0,
+        "patched": false,
+        "patchVertices": 0,
+        "eye": [
+          -1.525,
+          1.6,
+          3.05
+        ],
+        "skin": "dissolve"
+      },
+      "first": null,
+      "msSubmit": 328.8999999985099,
+      "msComplete": 328.8999999985099,
+      "geometry": 39,
+      "textures": 40,
+      "landing": "63a3a635-77ff-4a53-a244-dbd3434c7a3c",
+      "beam": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0.46425769455160537,
+        -0.8857001710791459,
+        0,
+        0,
+        0.8857001710791459,
+        0.46425769455160537,
+        0,
+        3.05,
+        4,
+        -0.9099999999999999,
+        1
+      ],
+      "player": [
+        -1.525,
+        0.009,
+        3.05
+      ]
+    }
+  },
+  "report": {
+    "warnings": [
+      "[.WebGL-0x298400ae4a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+      "[.WebGL-0x298400ae4a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+      "[.WebGL-0x298400ae4a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+      "[.WebGL-0x298400ae4a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now. (this message will no longer repeat)"
+    ],
+    "errors": [],
+    "browser": "158.0.8127.0",
+    "softwareRequested": true
+  }
+}

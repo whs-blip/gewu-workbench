@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沉眠圣所 · 共享调试工作台</title>
+<link rel="icon" href="../../mark.svg"><link rel="stylesheet" href="../../shared/engine-shell.css">
+<script type="importmap">
+{"imports":{"three/addons/controls/OrbitControls.js":"./src/orbit.js","three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}
+</script>
+<link rel="stylesheet" href="./src/lesson.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../../portal/index.html" title="返回课程门户"><img src="../../mark.svg" alt="">沉眠圣所</a>
+  <nav id="modes" aria-label="视口模式">
+    <button data-mode="scene" data-icon="cube">Scene<span> 自由调试</span></button>
+    <button data-mode="game" data-icon="camera">Game<span> 导演机位</span></button>
+    <button data-mode="dissolve" data-icon="split">Dissolve<span> 空间溶解</span></button>
+    <a id="explain" href="./explainer.html" target="_blank" rel="noopener" data-icon="book">原理<span>长文</span></a>
+  </nav>
+  <div class="transport">
+    <button id="play" title="播放" data-icon="play"></button>
+    <button id="pause" title="暂停" data-icon="pause"></button>
+    <button id="step" title="单步 +16.67 ms" data-icon="step"></button>
+    <select id="rate" aria-label="播放速度"><option value=".1">0.1×</option><option value=".5">0.5×</option><option value="1" selected>1×</option></select>
+  </div>
+  <div class="headEnd">
+    <button id="audio" title="声音开关" data-icon="muted"></button>
+    <select id="quality" aria-label="画质"><option value="high">高画质</option><option value="medium">中画质</option><option value="low">低画质</option></select>
+    <button id="hide" title="隐藏界面 · H" data-icon="full"></button>
+    <a href="../../portal/" data-icon="grid" title="课程门户" id="home"></a>
+    <button id="dockToggle" data-icon="dock" title="展开或收起面板"></button>
+  </div>
+</header>
+<main>
+  <section class="workspace">
+    <div class="viewbar">
+      <select id="channel" aria-label="材质通道"><option value="pbr">Shaded PBR</option><option value="wire">Wireframe 线框</option><option value="albedo">Albedo 基础色</option><option value="normal">Normal 世界法线</option><option value="roughness">Roughness 粗糙度</option><option value="ao">AO 遮蔽</option></select>
+      <button id="light" data-icon="sun">光照</button>
+      <button id="fog" data-icon="fog">雾效</button>
+      <button id="xray" title="X-Ray · X" data-icon="layers">透视</button>
+      <span class="grow"></span>
+      <button id="resetCamera" data-icon="focus" title="重置机位">归位</button>
+      <select id="backend" aria-label="渲染路径"><option value="auto">自动选择</option><option value="webgpu">WebGPU · TSL</option><option value="webgl">WebGL2 · GLSL</option><option value="nodes">WebGL2 · TSL</option></select>
+    </div>
+    <div id="viewport" tabindex="0" role="region" aria-label="沉眠圣所三维视口，空格回到入口，WASD 沿格点行走，H 隐藏或恢复界面">
+      <div id="stage"></div>
+      <canvas id="survey" aria-label="空间锚点与工程标牌连线" hidden></canvas>
+      <div id="pins" hidden>
+        <button data-audit="0" title="回到全景"><small>01　拓扑　/　连通性</small><b id="seedStats"></b><span id="reachStats"></span></button>
+        <button data-audit="1" title="聚焦单向配重吊桥"><small>02　捷径　/　BFS 步数</small><b id="stepsStats"></b><span id="shortcutStats"></span></button>
+        <button data-audit="2" title="聚焦高差最大处"><small>03　垂直剖面　/　跳高</small><b id="deltaStats"></b><span id="jumpStats"></span></button>
+        <button data-audit="3" title="聚焦信标"><small>04　视线　/　瞭望与庇护</small><b id="sightStats"></b><span id="ratioStats"></span></button>
+      </div>
+      <div id="poem">凿户牖以为室，当其无，有室之用　<span>《道德经》第十一章</span></div>
+      <div id="labRead" class="hud"><span id="labPhase"></span><span id="labTick"></span></div>
+      <div id="tools" class="hud">
+        <button data-key="q" title="Q 漫游" data-icon="hand"></button><button data-key="w" title="移动变换轴" data-icon="move"></button><button data-key="e" title="E 旋转" data-icon="rotate"></button><button data-key="r" title="R 缩放" data-icon="scale"></button><button data-key="f" title="聚焦选中节点" data-icon="focus"></button>
+      </div>
+      <div id="orientation" class="hud"><svg viewBox="-44 -44 88 88" aria-label="点击坐标轴切换机位"></svg><button id="projection" title="透视或正交投影">Persp</button></div>
+      <div id="stats" class="hud"><div class="perf"><b id="fps">—</b> FPS <span id="ms">—</span></div><canvas id="hist" width="284" height="48"></canvas><div>绘制 <b id="calls">—</b>　面数 <b id="tri">—</b></div></div>
+      <div class="actions hud"><button id="strike" data-icon="undo">回到入口 <kbd>Space</kbd></button><button id="inspect" title="查看拓扑与视线">巡检 <kbd>X</kbd></button><button id="reset" title="回到第 0 步，暂停" data-icon="undo"></button></div>
+      <div id="event" aria-live="polite" class="hud"></div>
+      <div id="loading" role="status">正在装配沉眠圣所…</div>
+      <div id="toast" role="status" hidden></div>
+    </div>
+    <section id="drawer">
+      <div class="tabs"><button data-pane="console" data-icon="terminal">控制台 <span>Console</span></button><button data-pane="timeline" data-icon="time">时间轴 <span>Timeline</span></button><button data-pane="profiler" data-icon="chart">分析器 <span>Profiler</span></button><span class="grow"></span><button id="fold" data-icon="up" title="切换抽屉"></button></div>
+      <div class="pane" id="console" hidden><div class="filters"><button data-level="all">全部</button><button data-level="info">信息</button><button data-level="warn">警告</button><button data-level="error">错误</button><button id="clear">清空</button></div><div id="messages"></div></div>
+      <div class="pane" id="timeline" hidden>
+        <div class="filters"><button id="saveSnap">＋ 快照</button><button id="rewind">从头重放</button><button id="saveReplay">导出回放</button><button id="loadReplay">导入回放</button><output id="tick"></output></div>
+        <input type="range" min="0" max="0" value="0" step="1" id="seek" aria-label="回到模拟步">
+        <div id="snaps"></div>
+      </div>
+      <div class="pane" id="profiler" hidden>
+        <output id="measure"></output>
+        <canvas id="wave" aria-label="路径高程、吊桥步数收益和沿途视线"></canvas>
+      </div>
+    </section>
+  </section>
+  <aside>
+    <section id="lab">
+      <div class="line"><strong>圣所 · 关卡校验</strong><span id="stageMode"></span></div>
+      <div class="meters">
+        <div title="从入口到信标的图连通性">可达状态<output id="reachable"></output></div>
+        <div title="从入口到信标的最少边数">最短步数<output id="steps"></output></div>
+        <div title="眼高 1.60 m 至信标">信标视线<output id="visible"></output></div>
+      </div>
+      <div id="surfaces" class="cluster">
+        <button data-skin="1" title="1 · 灰盒素模">灰盒素模</button>
+        <button data-skin="2" title="2 · 球形剖切">半溶对照</button>
+        <button data-skin="3" title="3 · 遗迹终稿">遗迹终稿</button>
+      </div>
+      <div id="seeds" class="cluster">
+        <button data-seed="0" title="环廊叠井">#1024　环廊叠井</button>
+        <button data-seed="1" title="错层双梯">#2048　错层双梯</button>
+        <button data-seed="2" title="拱门回折">#4096　拱门回折</button>
+        <button data-seed="3" title="断崖故障态">#9999　断崖故障</button>
+      </div>
+      <div class="line summary"><output id="delta"></output><output id="sight"></output></div>
+      <div id="control" class="cluster">
+        <button id="toggleBridge"></button>
+        <button id="repair">自动架设石阶修复</button>
+      </div>
+      <div class="line shuttle"><button id="walk" data-icon="play">沿 BFS 漫步</button><output id="benefit"></output></div>
+      <div id="lenses" aria-label="观察机位">
+        <button data-cam="tower" title="高塔全景">全景</button>
+        <button data-cam="sky" title="天窗光柱">天窗</button>
+        <button data-cam="arch" title="拱门框景">拱门</button>
+        <button data-cam="bridge" title="配重吊桥">吊桥</button>
+        <button data-cam="beacon" title="顶层信标">信标</button>
+      </div>
+    </section>
+    <details id="treePanel">
+      <summary><i data-icon="tree"></i>层级 <span>Hierarchy</span><small id="nodeCount"></small></summary>
+      <label class="search" data-icon="search"><input id="search" placeholder="搜索场景节点" aria-label="搜索场景节点"></label>
+      <div id="tree"></div>
+    </details>
+    <details id="inspector" open>
+      <summary><i data-icon="sliders"></i>检视器 <span>Inspector</span></summary>
+      <div id="selection" hidden></div>
+      <div id="knobs">
+        <div class="presets"><select id="recipe" aria-label="预置配方"><option value="baseline">环廊 · 天井</option><option value="twin">错层双梯</option><option value="turns">拱门回折</option><option value="fault">断崖反例</option><option value="bridge">启用捷径</option><option value="cut">半溶对照</option><option value="custom" disabled>自定义配方</option></select><button id="copy" data-icon="link" title="复制配方链接"></button><button id="import" data-icon="import" title="导入配方"></button><button id="export" data-icon="export" title="导出配方"></button></div>
+        <h3>高差、视线与天井光</h3><div id="primary"></div>
+        <details id="cutPanel"><summary>空间溶解</summary>
+          <div class="choice"><button id="sphere">球形</button><button id="plane">平面</button><button id="dragCenter" data-icon="move">拖动中心</button></div>
+          <div id="cutKnobs"></div>
+        </details>
+        <details id="soundPanel"><summary>塔内声场</summary><div id="sounds"></div></details>
+        <p class="help">拖入 preset.json 或 replay.json 可恢复记录。WASD 沿边行走，点击格点寻路。X 看拓扑，H 隐藏界面，1 至 3 切换表皮。</p>
+      </div>
+    </details>
+  </aside>
+</main>
+<footer><span id="engine">初始化</span><span id="source"></span><span class="grow"></span><span id="hitCount"></span><span id="sim"></span><span id="pixels"></span></footer>
+<input hidden id="file" type="file" accept=".json">
+<script>
+if(location.protocol==='file:')document.getElementById('loading').textContent='请先运行 start.command 或 start.bat，再从本机网址打开沉眠圣所。';
+else import('./src/main.js').catch(e=>{console.error(e);const el=document.getElementById('loading');el.hidden=false;el.textContent='启动未完成 · '+e.message+'。请检查控制台，或切换 WebGL2。'});
+</script></body></html>

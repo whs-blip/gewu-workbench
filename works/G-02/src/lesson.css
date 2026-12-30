@@ -1,0 +1,63 @@
+:root{--sidebar:clamp(310px,23.5vw,370px);--stone:#c7ccd4;--amber:#f4c67f;--jade:#81dec2;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+#viewport{background:#111316}
+#lab{padding:12px;background:linear-gradient(155deg,#1a242c,#0f171c 68%);border-bottom:1px solid rgba(157,224,206,.15)}
+.line,#labRead{display:flex;align-items:center;justify-content:space-between;gap:5px}
+.line strong{color:#eee9df;font:600 16px/1.55 'Songti SC',STSong,serif;letter-spacing:.1em}
+#stageMode{font:11px var(--mono);color:#c1c6cc}
+.meters{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;margin:10px 0;color:#b7bbc5;font-size:11px}
+.meters>div+div{border-left:1px solid #4c505a;padding-left:13px}
+.meters output{display:block;font:17px/1.48 var(--mono);color:#eeeae1}
+.meters #reachable,#walk{color:var(--jade)}.meters #visible{font-size:15px;line-height:1.7}
+.meters #reachable[data-fail=true],#labPhase[data-fail=true]{color:#ff847b}
+.cluster,#lenses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+#lenses{grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid #474b54;border-radius:4px;overflow:hidden}
+#lenses button{padding:0;font-size:12px;height:25px;border-radius:0;color:#d0d3db}
+#lenses button+button{border-left-color:#474b54}
+#lenses button:hover{background:#3a404d}
+#lenses button[aria-pressed=true]{color:#e4eaf7;background:#393f4a;border-color:#646e7d}
+.cluster button,#walk{padding:0 3px;height:29px;background:#0b1216;border:1px solid rgba(157,224,206,.18);font-size:12px;color:#d4e2e0}
+.cluster button:hover:not(:disabled),#walk:hover{background:#464b55;color:white}
+.cluster button[aria-pressed=true]{background:#3a465a;border-color:#6683a7;color:#cbe0ff}
+#seeds,#control{grid-template-columns:1fr 1fr}
+#seeds{margin:8px 0 6px}
+#seeds [data-seed="3"]{color:#f1b0a7}
+#seeds [data-seed="3"][aria-pressed=true]{background:#533838;border-color:#ab675f}
+.summary,.shuttle{font:11px/1.5 var(--mono);margin:8px 0;color:#ccd0d9;flex-wrap:wrap}
+#walk{color:var(--jade);padding:0 8px;background:#233b39;border-color:#426c63}
+#toggleBridge{color:var(--amber)}
+#repair:not(:disabled){color:#b5e1ce;border-color:#54786b}
+#repair:disabled{color:#b3b5bb}
+.param{grid-template-columns:91px 1fr 90px}
+#knobs .param{min-height:32px}
+#labRead{flex-direction:column;align-items:end;right:16px;bottom:17px;text-shadow:0 2px 4px #091620,0 1px 7px #0a1522;pointer-events:none;font:11px/1.5 var(--mono);color:#e2eef7;gap:2px}
+#labPhase{color:#c6eee8;font-size:12px}
+#poem{display:none}
+.clean:not(.study):not(.scan) #poem{display:block;position:absolute;bottom:3.8%;left:3%;color:#e6e2d9d9;font:clamp(10px,.76vw,23px)/1.85 'Songti SC',STSong,serif;text-shadow:0 2px 4px #111c2c;letter-spacing:.11em;pointer-events:none}
+#poem span{display:block;font-size:.87em;letter-spacing:.16em;color:#ccc8bfaf}
+#strike,#inspect,#reset{height:34px;padding:0 10px;font-size:12px}
+#inspect{background:#262729dc;border:1px solid #9cb3c54d;color:#ede6da;backdrop-filter:blur(7px)}
+#inspect:hover,#inspect[aria-pressed=true]{background:#444e60}
+#sounds button[aria-pressed=true]{color:#c2d4f7;border-color:#667186;background:#353f52}
+#survey,#pins{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#pins{font-size:clamp(11px,min(1vw,1.74vh),31px);display:grid;grid-template-columns:max-content max-content;justify-content:space-between;align-content:space-between;gap:8px;padding:16px 113px 112px 68px}
+#pins button{--mark:var(--jade);pointer-events:auto;display:grid;text-align:left;justify-items:start;align-content:center;justify-content:stretch;font-size:1em;gap:.32em;line-height:1.36;width:max-content;height:max-content;background:linear-gradient(145deg,#212934d9,#171b22e8);border:1px solid #9eafc455;border-left:2px solid var(--mark);border-radius:.3em;color:#ccd2db;padding:.94em 1.25em;box-shadow:0 .6em 1.8em #05131b22;backdrop-filter:blur(5px)}
+#pins button:hover{background:#323d4b;border-color:var(--mark)}
+#pins button:nth-child(even){justify-self:end}
+#pins button:nth-child(-n+2){align-self:start}
+#pins button:nth-child(n+3){align-self:end}
+#pins small{color:var(--mark);font-size:.94em;letter-spacing:.08em}
+#pins b{font:1.19em/1.4 var(--mono);color:white}
+#pins [data-audit="1"],#pins [data-audit="2"]{--mark:var(--amber)}
+#pins [data-fail=true]{--mark:#ff847b}
+.clean #pins{padding:10vh 6.2vw}
+.clean #pins button{box-shadow:none}
+body.study:not(.clean) #labRead{display:none}
+@media(max-width:1279px){#pins{font-size:11px}body.clean #pins{font-size:clamp(10px,1.15vw,14px)}}
+@media(max-width:1120px){#labRead{bottom:64px;right:12px}#labTick{display:none}}
+@media(max-width:960px){.actions{bottom:15px;left:auto;right:15px;transform:none}}
+@media(max-width:810px){#lab{padding:10px 9px}#labRead{right:10px;bottom:57px}#strike,#inspect{font-size:11px;padding:0 7px}#reset{width:29px;padding:0}.actions{gap:4px;right:8px}#labPhase{font-size:11px}.param{grid-template-columns:86px 1fr 83px}.meters output{font-size:16px}#measure{font-size:11px}}
+@media(max-width:680px),(max-height:520px){body.study:not(.clean) #pins{padding:10px 88px 100px 53px}body.study #pins button{font-size:10px;padding:6px}#pins button span{display:none}}
+@media(max-width:570px){#labRead{display:none}#stats{padding:6px;max-width:139px}#stats #hist{width:99px}#strike .icon,#strike kbd{display:none}body.study:not(.clean) #pins{padding:8px 5px 103px 49px}body.study #pins button b{font-size:9px}body.study #orientation{display:none}body.study #pins{font-size:10px;gap:2px}body.study #pins button small{letter-spacing:0}.clean #pins{padding:12px 6px}}
+@media(max-width:410px){.actions{display:grid;grid-template-columns:1fr 30px}.actions #strike{grid-column:span 2}#strike,#inspect,#reset{height:29px}.param{grid-template-columns:76px 1fr 82px}body.study #pins button{padding:4px;font-size:9px}body.study #pins button b{font-size:8px}}
+@media(max-height:600px){#labRead{display:none}#lab{padding-top:7px}body.study:not(.clean) #pins{padding:51px 8px 67px}}
+@media(max-height:430px){body.study #pins button b{display:none}body.study .actions{display:none}body.study:not(.clean) #pins{padding:48px 8px 57px}}

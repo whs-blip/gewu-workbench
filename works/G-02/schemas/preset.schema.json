@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "沉眠圣所 · R1 高塔参数配方",
+  "description": "参数采用米制。src/timeline.js 另行检验步长、单位和场景身份。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "caseId",
+    "seed",
+    "units",
+    "knobs"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "caseId": {
+      "const": "G-02"
+    },
+    "seed": {
+      "enum": [
+        1024,
+        2048,
+        4096,
+        9999
+      ]
+    },
+    "units": {
+      "const": {
+        "seedIndex": "号",
+        "elevationScale": "×",
+        "maxJumpHeight": "m",
+        "skylightAngle": "°",
+        "beamDensity": "1",
+        "beaconGlow": "×",
+        "shortcutOpen": "档",
+        "volume": "%",
+        "cx": "m",
+        "cy": "m",
+        "cz": "m",
+        "radius": "m",
+        "azimuth": "°",
+        "elevation": "°",
+        "noise": "mm",
+        "burn": "mm"
+      }
+    },
+    "knobs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seedIndex",
+        "elevationScale",
+        "maxJumpHeight",
+        "skylightAngle",
+        "beamDensity",
+        "beaconGlow",
+        "shortcutOpen",
+        "volume",
+        "cx",
+        "cy",
+        "cz",
+        "radius",
+        "azimuth",
+        "elevation",
+        "noise",
+        "burn"
+      ],
+      "properties": {
+        "seedIndex": {
+          "minimum": 0,
+          "maximum": 3,
+          "type": "number",
+          "multipleOf": 1
+        },
+        "elevationScale": {
+          "minimum": 0.6,
+          "maximum": 1.6,
+          "type": "number",
+          "multipleOf": 0.01
+        },
+        "maxJumpHeight": {
+          "minimum": 0.6,
+          "maximum": 1.8,
+          "type": "number",
+          "multipleOf": 0.01
+        },
+        "skylightAngle": {
+          "minimum": 15,
+          "maximum": 55,
+          "type": "number",
+          "multipleOf": 0.5
+        },
+        "beamDensity": {
+          "minimum": 0,
+          "maximum": 1.5,
+          "type": "number",
+          "multipleOf": 0.01
+        },
+        "beaconGlow": {
+          "minimum": 0.2,
+          "maximum": 2,
+          "type": "number",
+          "multipleOf": 0.01
+        },
+        "shortcutOpen": {
+          "minimum": 0,
+          "maximum": 1,
+          "type": "number",
+          "multipleOf": 1
+        },
+        "volume": {
+          "minimum": 0,
+          "maximum": 100,
+          "type": "number",
+          "multipleOf": 1
+        },
+        "cx": {
+          "minimum": -10,
+          "maximum": 10,
+          "type": "number",
+          "multipleOf": 0.001
+        },
+        "cy": {
+          "minimum": -5,
+          "maximum": 16,
+          "type": "number",
+          "multipleOf": 0.001
+        },
+        "cz": {
+          "minimum": -10,
+          "maximum": 10,
+          "type": "number",
+          "multipleOf": 0.001
+        },
+        "radius": {
+          "minimum": 0,
+          "maximum": 20,
+          "type": "number",
+          "multipleOf": 0.01
+        },
+        "azimuth": {
+          "minimum": -180,
+          "maximum": 180,
+          "type": "number",
+          "multipleOf": 1
+        },
+        "elevation": {
+          "minimum": -90,
+          "maximum": 90,
+          "type": "number",
+          "multipleOf": 1
+        },
+        "noise": {
+          "minimum": 0,
+          "maximum": 180,
+          "type": "number",
+          "multipleOf": 0.1
+        },
+        "burn": {
+          "minimum": 0,
+          "maximum": 20,
+          "type": "number",
+          "multipleOf": 0.1
+        }
+      }
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "seed": {
+          "const": 1024
+        },
+        "knobs": {
+          "properties": {
+            "seedIndex": {
+              "const": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "properties": {
+        "seed": {
+          "const": 2048
+        },
+        "knobs": {
+          "properties": {
+            "seedIndex": {
+              "const": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "properties": {
+        "seed": {
+          "const": 4096
+        },
+        "knobs": {
+          "properties": {
+            "seedIndex": {
+              "const": 2
+            }
+          }
+        }
+      }
+    },
+    {
+      "properties": {
+        "seed": {
+          "const": 9999
+        },
+        "knobs": {
+          "properties": {
+            "seedIndex": {
+              "const": 3
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "caseId": "G-02",
+  "rate": 1,
+  "camera": {
+    "pos": [
+      13.8,
+      17.3,
+      35.3
+    ],
+    "target": [
+      0,
+      5.24,
+      0
+    ],
+    "ortho": false,
+    "zoom": 1
+  },
+  "timeline": {
+    "version": 1,
+    "initial": {
+      "version": 1,
+      "caseId": "G-02",
+      "seed": 1024,
+      "units": {
+        "seedIndex": "号",
+        "elevationScale": "×",
+        "maxJumpHeight": "m",
+        "skylightAngle": "°",
+        "beamDensity": "1",
+        "beaconGlow": "×",
+        "shortcutOpen": "档",
+        "volume": "%",
+        "cx": "m",
+        "cy": "m",
+        "cz": "m",
+        "radius": "m",
+        "azimuth": "°",
+        "elevation": "°",
+        "noise": "mm",
+        "burn": "mm"
+      },
+      "knobs": {
+        "seedIndex": 0,
+        "elevationScale": 1,
+        "maxJumpHeight": 1.15,
+        "skylightAngle": 30,
+        "beamDensity": 0.9,
+        "beaconGlow": 1.15,
+        "shortcutOpen": 0,
+        "volume": 48,
+        "cx": -1.95,
+        "cy": 6.2,
+        "cz": 0.65,
+        "radius": 5.3,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 27,
+        "burn": 2
+      }
+    },
+    "events": [],
+    "end": 240
+  }
+}

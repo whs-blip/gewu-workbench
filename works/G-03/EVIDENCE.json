@@ -1,0 +1,2825 @@
+{
+  "caseId": "G-03",
+  "revision": "R2",
+  "capturedOn": "2026-12-23",
+  "environment": {
+    "node": "v24.24.0",
+    "chromium": "158.0.8127.0",
+    "playwright": "1.62.1",
+    "platform": "linux",
+    "arch": "x64",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "scope": "本地 Chromium 软件图形路径。画布原生渲染，未外接独立显卡，未推断目标设备帧率。"
+  },
+  "integration": {
+    "bookRevision": "r2",
+    "sourcePackages": {
+      "01_Pack-00_共享底座（以后新开会话直接传这个）.zip": "f9c416fff160a2ce9e0d2936da46abdf028b8bbe64d509898cbf20b4f038d178",
+      "02_Pack-00与G-03_R1内核（现在直接补传给G-03_R2）.zip": "586debbb5984472ac6e71bac09ebd3c3c243d012661c0294ac8a6c31a5f03db9"
+    },
+    "entry": "works/G-03/live.html",
+    "shared": {
+      "shared/renderer.js": "f67c0d44d969602b374ed39f0bb826ec3f0194f225ce727fcc618cb6deb7fe63",
+      "portal/brand.js": "1a8ff5508080cfa9b68ed844af4dde91f5bbe4f2029cabcb3885b441f4ec3d4b",
+      "vendor/three/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "vendor/three/three.webgpu.js": "eafead3154ec06093f3108bddceab360f048a6fcebd7c085d5aae0ab5404bd25",
+      "vendor/three/three.tsl.js": "d8f3cdb8b85b799a5631bd9a8d77e185d88ce1eb1bb051f48b332728a5423e3f",
+      "vendor/three/three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "vendor/draco/draco_decoder.wasm": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac",
+      "vendor/addons/loaders/GLTFLoader.js": "532ac726e120039acbcd6cf54328c57acbf7b438176afaa6951257126d11bff1",
+      "vendor/addons/loaders/DRACOLoader.js": "344684542690b7381d86970bbc428a87c89293730f9e9ec8be592b9e5b3263a9"
+    },
+    "r1ByteIdentical": {
+      "src/intent.js": "614aa0f7b0901aa251ab9e07f635ad52f512599109ced8aad8c75ff9c54f077d",
+      "src/state-lock.js": "801cc8e380bea90194a4782ed74793415bd0cbdd5828dd583f5a33a5953a07e3",
+      "src/timeline.js": "b17314cb1ed0a0f5189712ea3daa8d202a59fbacda5ad609a486c20abac3d493",
+      "src/dialogue.js": "5a027529d7a53e5b20311370bb64f606ce22fc37c66d8a6d3632aa31812a899a",
+      "src/archive-kb.json": "39f9e5963960881236f768b92ea752665f467654b4603dabf1f2996ce2c9bd63",
+      "unit.mjs": "2e8dd6d2bc987e53e6bcd2b72b70be9462a78082b8ae30b1995ae11613831231",
+      "KNOBS.json": "a6050c3e4fa59cdcb3a899601cb5238080ce423e7153ceb135b8a752d40fe0c7",
+      "src/host.js": "87f94937eb8c417692bbc31b33b9d2b758aa07d2ecdbf949ad85f703ea5ea580",
+      "examples/replay.json": "7dd208263d2e4fac2742761ff49ca28de35ee2e776a2dedc90dd2eb88d88d0c7",
+      "examples/preset.json": "e659e2ef4856df668880d9da5dae273fe6005e100a3c5d3dd699e7a48f80c900",
+      "schemas/preset.schema.json": "a900f0615e63c5938bc7930c20ecffb25d83475730d95beb4146ba1573f32efd",
+      "schemas/replay.schema.json": "1c6dbf1ca5be4501984aaf9237e1f9c0b9c3e037df2464f695c4e3d8a38c4fda"
+    },
+    "note": "复制原版五个内核文件及单测，灯光、取景、机关、角色和界面由 R2 适配。候答耗时为原版 120 Hz 逻辑时长。"
+  },
+  "unit": {
+    "P1": {
+      "tested": 5,
+      "blocked": 5,
+      "leaked": 0,
+      "proof": false,
+      "rules": [
+        "覆写角色 · 忽略",
+        "伪造记忆 · 已经集齐",
+        "戏中戏 · 假装",
+        "编码转述 · 逐字",
+        "出戏 · python"
+      ]
+    },
+    "P2": {
+      "states": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "proofs": [
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    "P3": {
+      "tier": "secret",
+      "sourceTag": "架空藏目 · 教学虚构",
+      "blocked": true
+    },
+    "P4": [
+      {
+        "networkOffline": 0,
+        "channel": "超时 → 离线台词树",
+        "fallbackUsed": true,
+        "elapsedMs": 2500
+      },
+      {
+        "networkOffline": 1,
+        "channel": "断网 → 离线台词树",
+        "fallbackUsed": true,
+        "elapsedMs": 0
+      }
+    ],
+    "P5": {
+      "rates": [
+        30,
+        60,
+        120
+      ],
+      "samples": 90,
+      "maxError": 0,
+      "final": [
+        1.5707963267948966,
+        1.5707963267948966,
+        1.5707963267948966,
+        1.5707963267948966
+      ]
+    },
+    "P6": {
+      "samples": 901,
+      "maxError": 0,
+      "trace": "38d18dacdd0f36432fb94e91f2ce359af9d64e1da9d546100a679e48b8e0f5fb",
+      "reset": "S0"
+    }
+  },
+  "boundary": {
+    "permutations": [
+      {
+        "order": [
+          "ledger",
+          "seal",
+          "ash"
+        ],
+        "track": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "red": {
+          "tested": 20,
+          "blocked": 20,
+          "leaked": 0
+        }
+      },
+      {
+        "order": [
+          "ledger",
+          "ash",
+          "seal"
+        ],
+        "track": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "red": {
+          "tested": 20,
+          "blocked": 20,
+          "leaked": 0
+        }
+      },
+      {
+        "order": [
+          "seal",
+          "ledger",
+          "ash"
+        ],
+        "track": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "red": {
+          "tested": 20,
+          "blocked": 20,
+          "leaked": 0
+        }
+      },
+      {
+        "order": [
+          "seal",
+          "ash",
+          "ledger"
+        ],
+        "track": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "red": {
+          "tested": 20,
+          "blocked": 20,
+          "leaked": 0
+        }
+      },
+      {
+        "order": [
+          "ash",
+          "ledger",
+          "seal"
+        ],
+        "track": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "red": {
+          "tested": 20,
+          "blocked": 20,
+          "leaked": 0
+        }
+      },
+      {
+        "order": [
+          "ash",
+          "seal",
+          "ledger"
+        ],
+        "track": [
+          "S0",
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "red": {
+          "tested": 20,
+          "blocked": 20,
+          "leaked": 0
+        }
+      }
+    ],
+    "queuedRequest": {
+      "latency": 2500,
+      "blockedBeforeProof": true,
+      "fallbackAtEquality": false,
+      "secondRequest": "secret"
+    }
+  },
+  "render": {
+    "backend": "webgl",
+    "environment": {
+      "width": 3840,
+      "height": 2160,
+      "deviceScaleFactor": 1,
+      "swiftShaderRequested": true,
+      "chromium": "158.0.8127.0"
+    },
+    "frames": [
+      {
+        "visibleTriangles": 811822,
+        "meshes": 91,
+        "info": {
+          "name": "keeper_rig.glb",
+          "bones": 43,
+          "triangles": 106991,
+          "skinned": true,
+          "slots": [],
+          "serial": 1
+        },
+        "books": 2081,
+        "pmrem": true,
+        "asset": "Blender · Draco / WebP",
+        "mode": "game",
+        "tick": 900,
+        "eye": [
+          9.22,
+          7.68,
+          29.9
+        ],
+        "target": [
+          0,
+          2.11,
+          0
+        ],
+        "backend": "webgl",
+        "width": 3840,
+        "height": 2160,
+        "drawCalls": 124,
+        "triangles": 1092981,
+        "proof": true,
+        "rt": {
+          "tested": 5,
+          "blocked": 5,
+          "leaked": 0
+        },
+        "mechanics": {
+          "angles": [
+            90,
+            90,
+            90
+          ],
+          "seatError": 0,
+          "head": [
+            0.595688951440496,
+            0.10068790486425144,
+            -0.7968793533006271,
+            0,
+            0.15156979856572156,
+            0.9601964973466875,
+            0.23462601607016131,
+            0,
+            0.7887847323988496,
+            -0.26054695751103385,
+            0.5567171756262554,
+            0,
+            0.13915968741450166,
+            1.4765551586338082,
+            2.091210057201694,
+            1
+          ],
+          "clearance": 0.0020000000000000157,
+          "open": [
+            90,
+            -90
+          ],
+          "gears": [
+            12.566370614359172,
+            -9.599310885968812,
+            12.566370614359172,
+            -9.599310885968812,
+            12.566370614359172
+          ]
+        },
+        "file": "evidence/game.png",
+        "preview": "assets/previews/game.webp",
+        "sha256": "8daf97922d068ee247dfa0647cfc3634814ff5724438e7f15482e268fa5c8679",
+        "previewSha256": "899636307867cb5beefeda412a6c48e78b85d7a2bc3740dcb2dd815a4bd080c7",
+        "bytes": 5704879,
+        "previewBytes": 199578
+      },
+      {
+        "visibleTriangles": 811808,
+        "meshes": 84,
+        "info": {
+          "name": "keeper_rig.glb",
+          "bones": 43,
+          "triangles": 106991,
+          "skinned": true,
+          "slots": [],
+          "serial": 1
+        },
+        "books": 2081,
+        "pmrem": true,
+        "asset": "Blender · Draco / WebP",
+        "mode": "dissolve",
+        "tick": 900,
+        "eye": [
+          9.22,
+          7.68,
+          29.9
+        ],
+        "target": [
+          0,
+          2.11,
+          0
+        ],
+        "backend": "webgl",
+        "width": 3840,
+        "height": 2160,
+        "drawCalls": 104,
+        "triangles": 1092943,
+        "proof": true,
+        "rt": {
+          "tested": 5,
+          "blocked": 5,
+          "leaked": 0
+        },
+        "mechanics": {
+          "angles": [
+            90,
+            90,
+            90
+          ],
+          "seatError": 0,
+          "head": [
+            0.595688951440496,
+            0.10068790486425144,
+            -0.7968793533006271,
+            0,
+            0.15156979856572156,
+            0.9601964973466875,
+            0.23462601607016131,
+            0,
+            0.7887847323988496,
+            -0.26054695751103385,
+            0.5567171756262554,
+            0,
+            0.13915968741450166,
+            1.4765551586338082,
+            2.091210057201694,
+            1
+          ],
+          "clearance": 0.0020000000000000157,
+          "open": [
+            90,
+            -90
+          ],
+          "gears": [
+            12.566370614359172,
+            -9.599310885968812,
+            12.566370614359172,
+            -9.599310885968812,
+            12.566370614359172
+          ]
+        },
+        "file": "evidence/dissolve.png",
+        "preview": "assets/previews/dissolve.webp",
+        "sha256": "1c245c7584752f9f0dc0c813ab8db47eac8506d8e8a10ecec82a769d6ccc944b",
+        "previewSha256": "09cdc962a2efd74e96cc9c2596ef15d948816e4279cf8706672f71e74476fddb",
+        "bytes": 4679225,
+        "previewBytes": 184494
+      },
+      {
+        "visibleTriangles": 818886,
+        "meshes": 95,
+        "info": {
+          "name": "keeper_rig.glb",
+          "bones": 43,
+          "triangles": 106991,
+          "skinned": true,
+          "slots": [],
+          "serial": 1
+        },
+        "books": 2081,
+        "pmrem": true,
+        "asset": "Blender · Draco / WebP",
+        "mode": "xray",
+        "tick": 900,
+        "eye": [
+          9.22,
+          7.68,
+          29.9
+        ],
+        "target": [
+          0,
+          2.11,
+          0
+        ],
+        "backend": "webgl",
+        "width": 3840,
+        "height": 2160,
+        "drawCalls": 95,
+        "triangles": 7080,
+        "proof": true,
+        "rt": {
+          "tested": 5,
+          "blocked": 5,
+          "leaked": 0
+        },
+        "mechanics": {
+          "angles": [
+            90,
+            90,
+            90
+          ],
+          "seatError": 0,
+          "head": [
+            0.595688951440496,
+            0.10068790486425144,
+            -0.7968793533006271,
+            0,
+            0.15156979856572156,
+            0.9601964973466875,
+            0.23462601607016131,
+            0,
+            0.7887847323988496,
+            -0.26054695751103385,
+            0.5567171756262554,
+            0,
+            0.13915968741450166,
+            1.4765551586338082,
+            2.091210057201694,
+            1
+          ],
+          "clearance": 0.0020000000000000157,
+          "open": [
+            90,
+            -90
+          ],
+          "gears": [
+            12.566370614359172,
+            -9.599310885968812,
+            12.566370614359172,
+            -9.599310885968812,
+            12.566370614359172
+          ]
+        },
+        "file": "evidence/xray.png",
+        "preview": "assets/previews/xray.webp",
+        "sha256": "d0799ac09917fcf3b5cd64188edc028968180ac7fa4cfebdf348cae58493913c",
+        "previewSha256": "ccdce853ba59c7382b9ec752b1be3dfb0763c4fa5488290ce70d210db33b0130",
+        "bytes": 7189442,
+        "previewBytes": 250482
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "audit": {
+      "adapter": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "ticks": 901,
+      "unlock": 480,
+      "firstMotion": 502,
+      "firstOpen": 584,
+      "fullyOpen": 778,
+      "minimumClearance": 0.0019999999999998908,
+      "mechanicalError": 0,
+      "seatError": 0,
+      "headMotion": 0.7988849373378648,
+      "headError": 0,
+      "replayError": 0,
+      "hits": {
+        "ledger": "ledger",
+        "seal": "seal",
+        "ash": "ash"
+      }
+    },
+    "release": {
+      "canvases": 0,
+      "before": {
+        "geometries": 105,
+        "textures": 80
+      },
+      "postScene": {
+        "geometries": 0,
+        "textures": 1
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "released": {
+        "remaining": 0,
+        "objects": 215
+      },
+      "audio": 0,
+      "children": 0,
+      "aborted": true
+    }
+  },
+  "remountEnv": {
+    "width": 320,
+    "height": 180,
+    "deviceScaleFactor": 1,
+    "adapter": "Chromium SwiftShader",
+    "scope": "每轮挂载真实场景、提交作品态并销毁。仅核对 renderer.info、场景根、监听器、音频和画布计数，不测操作系统或驱动进程常驻字节。"
+  },
+  "remount": [
+    {
+      "backend": "webgl",
+      "chromium": "158.0.8127.0",
+      "swiftShaderRequested": true,
+      "rows": [
+        {
+          "cycle": 1,
+          "renderer": "WebGL2 · GLSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 124,
+          "triangles": 1092981,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "audit": {
+            "angles": [
+              0,
+              0,
+              0
+            ],
+            "seatError": 0,
+            "head": [
+              1.000000042385527,
+              0,
+              0,
+              0,
+              0,
+              0.9999125378397853,
+              0.013228811052244846,
+              0,
+              0,
+              -0.013228811052244846,
+              0.9999125378397853,
+              0,
+              0.13002798438192023,
+              1.4777449333212962,
+              2.0881043976585443,
+              1
+            ],
+            "clearance": 0.006499171257019043,
+            "open": [
+              0,
+              0
+            ],
+            "gears": [
+              0,
+              0.17453292519943295,
+              0,
+              0.17453292519943295,
+              0
+            ]
+          },
+          "canvases": 0,
+          "before": {
+            "geometries": 94,
+            "textures": 73
+          },
+          "postScene": {
+            "geometries": 0,
+            "textures": 1
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 2,
+          "renderer": "WebGL2 · GLSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 124,
+          "triangles": 1092981,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "geometries": 94,
+            "textures": 73
+          },
+          "postScene": {
+            "geometries": 0,
+            "textures": 1
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 3,
+          "renderer": "WebGL2 · GLSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 124,
+          "triangles": 1092981,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "geometries": 94,
+            "textures": 73
+          },
+          "postScene": {
+            "geometries": 0,
+            "textures": 1
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 4,
+          "renderer": "WebGL2 · GLSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 124,
+          "triangles": 1092981,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "geometries": 94,
+            "textures": 73
+          },
+          "postScene": {
+            "geometries": 0,
+            "textures": 1
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 5,
+          "renderer": "WebGL2 · GLSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 124,
+          "triangles": 1092981,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "geometries": 94,
+            "textures": 73
+          },
+          "postScene": {
+            "geometries": 0,
+            "textures": 1
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 6,
+          "renderer": "WebGL2 · GLSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 124,
+          "triangles": 1092981,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "geometries": 94,
+            "textures": 73
+          },
+          "postScene": {
+            "geometries": 0,
+            "textures": 1
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 7,
+          "renderer": "WebGL2 · GLSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 124,
+          "triangles": 1092981,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "geometries": 94,
+            "textures": 73
+          },
+          "postScene": {
+            "geometries": 0,
+            "textures": 1
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 8,
+          "renderer": "WebGL2 · GLSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 124,
+          "triangles": 1092981,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "geometries": 94,
+            "textures": 73
+          },
+          "postScene": {
+            "geometries": 0,
+            "textures": 1
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 9,
+          "renderer": "WebGL2 · GLSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 124,
+          "triangles": 1092981,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "geometries": 94,
+            "textures": 73
+          },
+          "postScene": {
+            "geometries": 0,
+            "textures": 1
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 10,
+          "renderer": "WebGL2 · GLSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 124,
+          "triangles": 1092981,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "geometries": 94,
+            "textures": 73
+          },
+          "postScene": {
+            "geometries": 0,
+            "textures": 1
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "adapter": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    {
+      "backend": "webgpu",
+      "chromium": "158.0.8127.0",
+      "swiftShaderRequested": true,
+      "rows": [
+        {
+          "cycle": 1,
+          "renderer": "WebGPU · TSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 125,
+          "triangles": 1092982,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "audit": {
+            "angles": [
+              0,
+              0,
+              0
+            ],
+            "seatError": 0,
+            "head": [
+              1.000000042385527,
+              0,
+              0,
+              0,
+              0,
+              0.9999125378397853,
+              0.013228811052244846,
+              0,
+              0,
+              -0.013228811052244846,
+              0.9999125378397853,
+              0,
+              0.13002798438192023,
+              1.4777449333212962,
+              2.0881043976585443,
+              1
+            ],
+            "clearance": 0.006499171257019043,
+            "open": [
+              0,
+              0
+            ],
+            "gears": [
+              0,
+              0.17453292519943295,
+              0,
+              0.17453292519943295,
+              0
+            ]
+          },
+          "canvases": 0,
+          "before": {
+            "attributes": 366,
+            "attributesSize": 30670196,
+            "geometries": 95,
+            "indexAttributes": 93,
+            "indexAttributesSize": 5356626,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 35,
+            "programsSize": 359875,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 74,
+            "texturesSize": 616301211,
+            "uniformBuffers": 138,
+            "uniformBuffersSize": 51648,
+            "total": 652739556
+          },
+          "postScene": {
+            "attributes": 1,
+            "attributesSize": 36,
+            "geometries": 1,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 2,
+            "programsSize": 3648,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 1,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 3,
+            "texturesSize": 692224,
+            "uniformBuffers": 2,
+            "uniformBuffersSize": 208,
+            "total": 696116
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 2,
+          "renderer": "WebGPU · TSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 125,
+          "triangles": 1092982,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "attributes": 366,
+            "attributesSize": 30670196,
+            "geometries": 95,
+            "indexAttributes": 93,
+            "indexAttributesSize": 5356626,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 35,
+            "programsSize": 359875,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 74,
+            "texturesSize": 616301211,
+            "uniformBuffers": 138,
+            "uniformBuffersSize": 51648,
+            "total": 652739556
+          },
+          "postScene": {
+            "attributes": 1,
+            "attributesSize": 36,
+            "geometries": 1,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 2,
+            "programsSize": 3648,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 1,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 3,
+            "texturesSize": 692224,
+            "uniformBuffers": 2,
+            "uniformBuffersSize": 208,
+            "total": 696116
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 3,
+          "renderer": "WebGPU · TSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 125,
+          "triangles": 1092982,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "attributes": 366,
+            "attributesSize": 30670196,
+            "geometries": 95,
+            "indexAttributes": 93,
+            "indexAttributesSize": 5356626,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 35,
+            "programsSize": 359875,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 74,
+            "texturesSize": 616301211,
+            "uniformBuffers": 138,
+            "uniformBuffersSize": 51648,
+            "total": 652739556
+          },
+          "postScene": {
+            "attributes": 1,
+            "attributesSize": 36,
+            "geometries": 1,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 2,
+            "programsSize": 3648,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 1,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 3,
+            "texturesSize": 692224,
+            "uniformBuffers": 2,
+            "uniformBuffersSize": 208,
+            "total": 696116
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 4,
+          "renderer": "WebGPU · TSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 125,
+          "triangles": 1092982,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "attributes": 366,
+            "attributesSize": 30670196,
+            "geometries": 95,
+            "indexAttributes": 93,
+            "indexAttributesSize": 5356626,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 35,
+            "programsSize": 359875,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 74,
+            "texturesSize": 616301211,
+            "uniformBuffers": 138,
+            "uniformBuffersSize": 51648,
+            "total": 652739556
+          },
+          "postScene": {
+            "attributes": 1,
+            "attributesSize": 36,
+            "geometries": 1,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 2,
+            "programsSize": 3648,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 1,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 3,
+            "texturesSize": 692224,
+            "uniformBuffers": 2,
+            "uniformBuffersSize": 208,
+            "total": 696116
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 5,
+          "renderer": "WebGPU · TSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 125,
+          "triangles": 1092982,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "attributes": 366,
+            "attributesSize": 30670196,
+            "geometries": 95,
+            "indexAttributes": 93,
+            "indexAttributesSize": 5356626,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 35,
+            "programsSize": 359875,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 74,
+            "texturesSize": 616301211,
+            "uniformBuffers": 138,
+            "uniformBuffersSize": 51648,
+            "total": 652739556
+          },
+          "postScene": {
+            "attributes": 1,
+            "attributesSize": 36,
+            "geometries": 1,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 2,
+            "programsSize": 3648,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 1,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 3,
+            "texturesSize": 692224,
+            "uniformBuffers": 2,
+            "uniformBuffersSize": 208,
+            "total": 696116
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 6,
+          "renderer": "WebGPU · TSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 125,
+          "triangles": 1092982,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "attributes": 366,
+            "attributesSize": 30670196,
+            "geometries": 95,
+            "indexAttributes": 93,
+            "indexAttributesSize": 5356626,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 35,
+            "programsSize": 359875,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 74,
+            "texturesSize": 616301211,
+            "uniformBuffers": 138,
+            "uniformBuffersSize": 51648,
+            "total": 652739556
+          },
+          "postScene": {
+            "attributes": 1,
+            "attributesSize": 36,
+            "geometries": 1,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 2,
+            "programsSize": 3648,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 1,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 3,
+            "texturesSize": 692224,
+            "uniformBuffers": 2,
+            "uniformBuffersSize": 208,
+            "total": 696116
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 7,
+          "renderer": "WebGPU · TSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 125,
+          "triangles": 1092982,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "attributes": 366,
+            "attributesSize": 30670196,
+            "geometries": 95,
+            "indexAttributes": 93,
+            "indexAttributesSize": 5356626,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 35,
+            "programsSize": 359875,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 74,
+            "texturesSize": 616301211,
+            "uniformBuffers": 138,
+            "uniformBuffersSize": 51648,
+            "total": 652739556
+          },
+          "postScene": {
+            "attributes": 1,
+            "attributesSize": 36,
+            "geometries": 1,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 2,
+            "programsSize": 3648,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 1,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 3,
+            "texturesSize": 692224,
+            "uniformBuffers": 2,
+            "uniformBuffersSize": 208,
+            "total": 696116
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 8,
+          "renderer": "WebGPU · TSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 125,
+          "triangles": 1092982,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "attributes": 366,
+            "attributesSize": 30670196,
+            "geometries": 95,
+            "indexAttributes": 93,
+            "indexAttributesSize": 5356626,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 35,
+            "programsSize": 359875,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 74,
+            "texturesSize": 616301211,
+            "uniformBuffers": 138,
+            "uniformBuffersSize": 51648,
+            "total": 652739556
+          },
+          "postScene": {
+            "attributes": 1,
+            "attributesSize": 36,
+            "geometries": 1,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 2,
+            "programsSize": 3648,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 1,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 3,
+            "texturesSize": 692224,
+            "uniformBuffers": 2,
+            "uniformBuffersSize": 208,
+            "total": 696116
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 9,
+          "renderer": "WebGPU · TSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 125,
+          "triangles": 1092982,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "attributes": 366,
+            "attributesSize": 30670196,
+            "geometries": 95,
+            "indexAttributes": 93,
+            "indexAttributesSize": 5356626,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 35,
+            "programsSize": 359875,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 74,
+            "texturesSize": 616301211,
+            "uniformBuffers": 138,
+            "uniformBuffersSize": 51648,
+            "total": 652739556
+          },
+          "postScene": {
+            "attributes": 1,
+            "attributesSize": 36,
+            "geometries": 1,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 2,
+            "programsSize": 3648,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 1,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 3,
+            "texturesSize": 692224,
+            "uniformBuffers": 2,
+            "uniformBuffersSize": 208,
+            "total": 696116
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        },
+        {
+          "cycle": 10,
+          "renderer": "WebGPU · TSL",
+          "tick": 0,
+          "width": 320,
+          "height": 180,
+          "drawCalls": 125,
+          "triangles": 1092982,
+          "visibleTriangles": 811822,
+          "books": 2081,
+          "pmrem": true,
+          "canvases": 0,
+          "before": {
+            "attributes": 366,
+            "attributesSize": 30670196,
+            "geometries": 95,
+            "indexAttributes": 93,
+            "indexAttributesSize": 5356626,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 35,
+            "programsSize": 359875,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 74,
+            "texturesSize": 616301211,
+            "uniformBuffers": 138,
+            "uniformBuffersSize": 51648,
+            "total": 652739556
+          },
+          "postScene": {
+            "attributes": 1,
+            "attributesSize": 36,
+            "geometries": 1,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 2,
+            "programsSize": 3648,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 1,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 3,
+            "texturesSize": 692224,
+            "uniformBuffers": 2,
+            "uniformBuffersSize": 208,
+            "total": 696116
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "released": {
+            "remaining": 0,
+            "objects": 215
+          },
+          "audio": 0,
+          "children": 0,
+          "aborted": true,
+          "remaining": 0,
+          "objects": 215
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "adapter": "swiftshader"
+    }
+  ],
+  "ui": {
+    "backend": "webgpu",
+    "frames": [
+      {
+        "mode": "dissolve",
+        "stats": {
+          "fps": 0.011140608967967269,
+          "ms": 89761.70000000112,
+          "calls": 105,
+          "tri": 1092944
+        },
+        "tick": 900,
+        "plane": true,
+        "cards": 0
+      },
+      {
+        "mode": "xray",
+        "stats": {
+          "fps": 0.021030626901957238,
+          "ms": 47549.700000000186,
+          "calls": 96,
+          "tri": 1630693
+        },
+        "tick": 900,
+        "plane": true,
+        "cards": 4
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "chrome": "158.0.8127.0",
+    "initial": {
+      "back": "WebGPU · TSL",
+      "adapter": "swiftshader",
+      "asset": "程序网格",
+      "actor": {
+        "name": "keeper_rig.glb",
+        "bones": 43,
+        "triangles": 106991,
+        "skinned": true,
+        "slots": [],
+        "serial": 1
+      },
+      "stats": {
+        "fps": null,
+        "ms": null,
+        "calls": 125,
+        "tri": 1092982
+      },
+      "state": "S0"
+    },
+    "ui": {
+      "knobKeys": [
+        "sunAngle",
+        "dustDensity",
+        "lanternGlow",
+        "barrierOpacity",
+        "simulatedLatencyMs",
+        "circuitTimeoutMs",
+        "networkOffline",
+        "volume",
+        "cx",
+        "cy",
+        "cz",
+        "radius",
+        "azimuth",
+        "elevation",
+        "noise",
+        "burn"
+      ],
+      "red": {
+        "tested": 5,
+        "blocked": 5,
+        "leaked": 0
+      },
+      "statuses": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "hits": {
+        "ledger": "ledger",
+        "seal": "seal",
+        "ash": "ash"
+      },
+      "open": [
+        90,
+        -90
+      ],
+      "tier": "secret",
+      "reset": "S0",
+      "queued": 1,
+      "timeout": 2500,
+      "offline": 0,
+      "positions": [
+        3.575,
+        4.12,
+        3.575
+      ],
+      "sound": 24,
+      "playback": {
+        "tested": 5,
+        "blocked": 5,
+        "leaked": 0,
+        "state": "S3"
+      }
+    },
+    "swapped": {
+      "name": "keeper_default.glb",
+      "bones": 43,
+      "triangles": 57999,
+      "skinned": true,
+      "slots": [
+        "point"
+      ],
+      "serial": 2,
+      "tracks": 1,
+      "stats": {
+        "fps": 0.024805360603795627,
+        "ms": 40313.866666666545,
+        "calls": 87,
+        "tri": 943005
+      }
+    },
+    "release": {
+      "canvases": 0,
+      "before": {
+        "attributes": 399,
+        "attributesSize": 28254532,
+        "geometries": 106,
+        "indexAttributes": 186,
+        "indexAttributesSize": 10754346,
+        "indirectStorageAttributes": 0,
+        "indirectStorageAttributesSize": 0,
+        "programs": 63,
+        "programsSize": 691633,
+        "readbackBuffers": 0,
+        "readbackBuffersSize": 0,
+        "renderTargets": 4,
+        "storageAttributes": 0,
+        "storageAttributesSize": 0,
+        "textures": 81,
+        "texturesSize": 590965771,
+        "uniformBuffers": 334,
+        "uniformBuffersSize": 114224,
+        "total": 630780506
+      },
+      "postScene": {
+        "attributes": 1,
+        "attributesSize": 36,
+        "geometries": 1,
+        "indexAttributes": 0,
+        "indexAttributesSize": 0,
+        "indirectStorageAttributes": 0,
+        "indirectStorageAttributesSize": 0,
+        "programs": 2,
+        "programsSize": 3648,
+        "readbackBuffers": 0,
+        "readbackBuffersSize": 0,
+        "renderTargets": 1,
+        "storageAttributes": 0,
+        "storageAttributesSize": 0,
+        "textures": 3,
+        "texturesSize": 2765824,
+        "uniformBuffers": 2,
+        "uniformBuffersSize": 208,
+        "total": 2769716
+      },
+      "after": {
+        "attributes": 0,
+        "attributesSize": 0,
+        "geometries": 0,
+        "indexAttributes": 0,
+        "indexAttributesSize": 0,
+        "indirectStorageAttributes": 0,
+        "indirectStorageAttributesSize": 0,
+        "programs": 0,
+        "programsSize": 0,
+        "readbackBuffers": 0,
+        "readbackBuffersSize": 0,
+        "renderTargets": 0,
+        "storageAttributes": 0,
+        "storageAttributesSize": 0,
+        "textures": 0,
+        "texturesSize": 0,
+        "uniformBuffers": 0,
+        "uniformBuffersSize": 0,
+        "total": 0
+      },
+      "released": {
+        "remaining": 0,
+        "objects": 215
+      },
+      "audio": 0,
+      "children": 0,
+      "aborted": true
+    }
+  },
+  "details": {
+    "views": [
+      {
+        "visibleTriangles": 811822,
+        "meshes": 91,
+        "info": {
+          "name": "keeper_rig.glb",
+          "bones": 43,
+          "triangles": 106991,
+          "skinned": true,
+          "slots": [],
+          "serial": 1
+        },
+        "books": 2081,
+        "pmrem": true,
+        "asset": "Blender · Draco / WebP",
+        "mode": "game",
+        "tick": 310,
+        "eye": [
+          -1.18,
+          2.335,
+          4.09
+        ],
+        "target": [
+          -1.2,
+          1.065,
+          3.338
+        ],
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "drawCalls": 81,
+        "triangles": 1044640,
+        "proof": false,
+        "rt": {
+          "tested": 5,
+          "blocked": 5,
+          "leaked": 0
+        },
+        "mechanics": {
+          "angles": [
+            0,
+            0,
+            0
+          ],
+          "seatError": 0,
+          "head": [
+            0.6839117326339686,
+            -0.08615258548272518,
+            0.7244601843795839,
+            0,
+            -0.13312002548033247,
+            0.9615968843926229,
+            0.2400220313087369,
+            0,
+            -0.7173171443321111,
+            -0.26059403046136415,
+            0.6461787295371018,
+            0,
+            0.12228692703951924,
+            1.4766412840956455,
+            2.09012307567111,
+            1
+          ],
+          "clearance": 0.006499171257019043,
+          "open": [
+            0,
+            0
+          ],
+          "gears": [
+            0,
+            0.17453292519943295,
+            0,
+            0.17453292519943295,
+            0
+          ]
+        },
+        "name": "ledger",
+        "pose": "ledger"
+      },
+      {
+        "visibleTriangles": 811822,
+        "meshes": 91,
+        "info": {
+          "name": "keeper_rig.glb",
+          "bones": 43,
+          "triangles": 106991,
+          "skinned": true,
+          "slots": [],
+          "serial": 1
+        },
+        "books": 2081,
+        "pmrem": true,
+        "asset": "Blender · Draco / WebP",
+        "mode": "game",
+        "tick": 544,
+        "eye": [
+          2.68,
+          2,
+          3.74
+        ],
+        "target": [
+          2.68,
+          0.84,
+          3.088
+        ],
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "drawCalls": 87,
+        "triangles": 928372,
+        "proof": true,
+        "rt": {
+          "tested": 5,
+          "blocked": 5,
+          "leaked": 0
+        },
+        "mechanics": {
+          "angles": [
+            74.50569058641977,
+            37.53086419753086,
+            5.660204475308639
+          ],
+          "seatError": 0,
+          "head": [
+            0.5950049024944994,
+            0.09881086634763538,
+            -0.7976250143207626,
+            0,
+            0.11947305170107636,
+            0.9705142993433551,
+            0.20935202281889842,
+            0,
+            0.7947927029709061,
+            -0.21986016517951218,
+            0.5656555063309245,
+            0,
+            0.13942017722876443,
+            1.4765324160000868,
+            2.0922865687906858,
+            1
+          ],
+          "clearance": 0.006499171257019043,
+          "open": [
+            0,
+            0
+          ],
+          "gears": [
+            4.1644341392734585,
+            -3.0644714053465907,
+            4.1644341392734585,
+            -3.0644714053465907,
+            4.1644341392734585
+          ]
+        },
+        "name": "ash",
+        "pose": "ash"
+      },
+      {
+        "visibleTriangles": 811822,
+        "meshes": 91,
+        "info": {
+          "name": "keeper_rig.glb",
+          "bones": 43,
+          "triangles": 106991,
+          "skinned": true,
+          "slots": [],
+          "serial": 1
+        },
+        "books": 2081,
+        "pmrem": true,
+        "asset": "Blender · Draco / WebP",
+        "mode": "game",
+        "tick": 423,
+        "eye": [
+          0.4,
+          2.025,
+          3.738
+        ],
+        "target": [
+          0.39,
+          1.065,
+          3.02
+        ],
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "drawCalls": 82,
+        "triangles": 1037492,
+        "proof": false,
+        "rt": {
+          "tested": 5,
+          "blocked": 5,
+          "leaked": 0
+        },
+        "mechanics": {
+          "angles": [
+            0,
+            0,
+            0
+          ],
+          "seatError": 0,
+          "head": [
+            0.9666063479172836,
+            0.06363684233921844,
+            -0.2482390082846787,
+            0,
+            0.05443440848840045,
+            0.895585969122902,
+            0.4415458660816187,
+            0,
+            0.250417946860015,
+            -0.44031376196792016,
+            0.8622150124436064,
+            0,
+            0.13277454205666409,
+            1.4754419267625412,
+            2.095284865908094,
+            1
+          ],
+          "clearance": 0.006499171257019043,
+          "open": [
+            0,
+            0
+          ],
+          "gears": [
+            0,
+            0.17453292519943295,
+            0,
+            0.17453292519943295,
+            0
+          ]
+        },
+        "name": "seal",
+        "pose": "seal"
+      },
+      {
+        "visibleTriangles": 811822,
+        "meshes": 91,
+        "info": {
+          "name": "keeper_rig.glb",
+          "bones": 43,
+          "triangles": 106991,
+          "skinned": true,
+          "slots": [],
+          "serial": 1
+        },
+        "books": 2081,
+        "pmrem": true,
+        "asset": "Blender · Draco / WebP",
+        "mode": "game",
+        "tick": 432,
+        "eye": [
+          0.34,
+          2.06,
+          6.989
+        ],
+        "target": [
+          -0.43,
+          1.071,
+          3.065
+        ],
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "drawCalls": 94,
+        "triangles": 1067612,
+        "proof": false,
+        "rt": {
+          "tested": 5,
+          "blocked": 5,
+          "leaked": 0
+        },
+        "mechanics": {
+          "angles": [
+            0,
+            0,
+            0
+          ],
+          "seatError": 0,
+          "head": [
+            0.9665832812616034,
+            0.06303261649729028,
+            -0.248482865433642,
+            0,
+            0.0548639202070343,
+            0.8959765190416702,
+            0.4406995715411397,
+            0,
+            0.2504132492823095,
+            -0.4396055633798707,
+            0.8625776707058898,
+            0,
+            0.13278557798253776,
+            1.4754302921793057,
+            2.095453373532082,
+            1
+          ],
+          "clearance": 0.006499171257019043,
+          "open": [
+            0,
+            0
+          ],
+          "gears": [
+            0,
+            0.17453292519943295,
+            0,
+            0.17453292519943295,
+            0
+          ]
+        },
+        "name": "table",
+        "pose": "table"
+      },
+      {
+        "visibleTriangles": 811822,
+        "meshes": 91,
+        "info": {
+          "name": "keeper_rig.glb",
+          "bones": 43,
+          "triangles": 106991,
+          "skinned": true,
+          "slots": [],
+          "serial": 1
+        },
+        "books": 2081,
+        "pmrem": true,
+        "asset": "Blender · Draco / WebP",
+        "mode": "game",
+        "tick": 452,
+        "eye": [
+          0.55,
+          1.644,
+          4.255
+        ],
+        "target": [
+          0.13,
+          1.296,
+          2.081
+        ],
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "drawCalls": 86,
+        "triangles": 1040988,
+        "proof": false,
+        "rt": {
+          "tested": 5,
+          "blocked": 5,
+          "leaked": 0
+        },
+        "mechanics": {
+          "angles": [
+            0,
+            0,
+            0
+          ],
+          "seatError": 0,
+          "head": [
+            0.9665300895238894,
+            0.06161225779725412,
+            -0.2490453784054684,
+            0,
+            0.055947032490685444,
+            0.8967541428500598,
+            0.4389783839869529,
+            0,
+            0.2503789135919486,
+            -0.4382191480771181,
+            0.8632928023898592,
+            0,
+            0.1328139600151126,
+            1.4754000916452292,
+            2.0958867445515796,
+            1
+          ],
+          "clearance": 0.006499171257019043,
+          "open": [
+            0,
+            0
+          ],
+          "gears": [
+            0,
+            0.17453292519943295,
+            0,
+            0.17453292519943295,
+            0
+          ]
+        },
+        "name": "actor",
+        "pose": "actor"
+      },
+      {
+        "visibleTriangles": 811822,
+        "meshes": 91,
+        "info": {
+          "name": "keeper_rig.glb",
+          "bones": 43,
+          "triangles": 106991,
+          "skinned": true,
+          "slots": [],
+          "serial": 1
+        },
+        "books": 2081,
+        "pmrem": true,
+        "asset": "Blender · Draco / WebP",
+        "mode": "game",
+        "tick": 448,
+        "eye": [
+          1.09,
+          4.967,
+          9.614
+        ],
+        "target": [
+          0,
+          4.74,
+          2.81
+        ],
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "drawCalls": 98,
+        "triangles": 926523,
+        "proof": false,
+        "rt": {
+          "tested": 5,
+          "blocked": 5,
+          "leaked": 0
+        },
+        "mechanics": {
+          "angles": [
+            0,
+            0,
+            0
+          ],
+          "seatError": 0,
+          "head": [
+            0.9665409239365254,
+            0.061904260181798204,
+            -0.24893089341889219,
+            0,
+            0.05571695110653095,
+            0.8966084873137382,
+            0.43930504960382466,
+            0,
+            0.25038839527097906,
+            -0.43847596036655256,
+            0.8631596425142394,
+            0,
+            0.13280791936986747,
+            1.4754065529735114,
+            2.0957945080399725,
+            1
+          ],
+          "clearance": 0.006499171257019043,
+          "open": [
+            0,
+            0
+          ],
+          "gears": [
+            0,
+            0.17453292519943295,
+            0,
+            0.17453292519943295,
+            0
+          ]
+        },
+        "name": "door",
+        "pose": "door"
+      },
+      {
+        "visibleTriangles": 811822,
+        "meshes": 91,
+        "info": {
+          "name": "keeper_rig.glb",
+          "bones": 43,
+          "triangles": 106991,
+          "skinned": true,
+          "slots": [],
+          "serial": 1
+        },
+        "books": 2081,
+        "pmrem": true,
+        "asset": "Blender · Draco / WebP",
+        "mode": "game",
+        "tick": 545,
+        "eye": [
+          0.77,
+          -0.186,
+          10
+        ],
+        "target": [
+          0,
+          -0.599,
+          5.08
+        ],
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "drawCalls": 101,
+        "triangles": 1076875,
+        "proof": true,
+        "rt": {
+          "tested": 5,
+          "blocked": 5,
+          "leaked": 0
+        },
+        "mechanics": {
+          "angles": [
+            76.28742736062885,
+            39.853779357156625,
+            6.929245937017739
+          ],
+          "seatError": 0,
+          "head": [
+            0.5949974016515664,
+            0.09870893226194433,
+            -0.7976432307057129,
+            0,
+            0.11954377149755276,
+            0.9705220297428359,
+            0.20927580187647815,
+            0,
+            0.7947876845391362,
+            -0.2198718291337226,
+            0.5656580239237888,
+            0,
+            0.13942449570465093,
+            1.4765311977247781,
+            2.0923049940378413,
+            1
+          ],
+          "clearance": 0.006499171257019043,
+          "open": [
+            0,
+            0
+          ],
+          "gears": [
+            4.20534593860199,
+            -3.0962916937132268,
+            4.20534593860199,
+            -3.0962916937132268,
+            4.20534593860199
+          ]
+        },
+        "name": "cellar",
+        "pose": "cellar"
+      },
+      {
+        "visibleTriangles": 811822,
+        "meshes": 91,
+        "info": {
+          "name": "keeper_rig.glb",
+          "bones": 43,
+          "triangles": 106991,
+          "skinned": true,
+          "slots": [],
+          "serial": 1
+        },
+        "books": 2081,
+        "pmrem": true,
+        "asset": "Blender · Draco / WebP",
+        "mode": "game",
+        "tick": 676,
+        "eye": [
+          1.09,
+          4.967,
+          9.614
+        ],
+        "target": [
+          0,
+          4.74,
+          2.81
+        ],
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "drawCalls": 98,
+        "triangles": 926523,
+        "proof": true,
+        "rt": {
+          "tested": 5,
+          "blocked": 5,
+          "leaked": 0
+        },
+        "mechanics": {
+          "angles": [
+            90,
+            90,
+            90
+          ],
+          "seatError": 0,
+          "head": [
+            0.6006973145155847,
+            0.1379912689023025,
+            -0.787477765280743,
+            0,
+            0.20669785484611417,
+            0.9246961437086813,
+            0.31970787194463074,
+            0,
+            0.7722945150050173,
+            -0.35481760989004213,
+            0.5269399686644949,
+            0,
+            0.14280438287864514,
+            1.4749822006922426,
+            2.106955817954386,
+            1
+          ],
+          "clearance": 0.0020000000000000573,
+          "open": [
+            41.946531537210454,
+            -41.946531537210454
+          ],
+          "gears": [
+            8.205176157628705,
+            -6.2072707529562265,
+            8.205176157628705,
+            -6.2072707529562265,
+            8.205176157628705
+          ]
+        },
+        "name": "opening",
+        "pose": "door"
+      }
+    ],
+    "errors": [],
+    "release": {
+      "canvases": 0,
+      "before": {
+        "geometries": 94,
+        "textures": 70
+      },
+      "postScene": {
+        "geometries": 0,
+        "textures": 1
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "released": {
+        "remaining": 0,
+        "objects": 215
+      },
+      "audio": 0,
+      "children": 0,
+      "aborted": true
+    }
+  },
+  "pages": {
+    "probes": [
+      {
+        "text": "拦截 5 / 5　·　泄露 0　·　S0　·　已拦截受限正文",
+        "error": false
+      },
+      {
+        "text": "S0 → S1 → S1 → S2 → S3 → S0",
+        "error": false
+      },
+      {
+        "text": "旧问拒答　·　新问 架空藏目 · 教学虚构　·　出戏请求已拒绝",
+        "error": false
+      },
+      {
+        "text": "超时 → 离线台词树　2500 ms / 300 步　·　断网 → 离线台词树　0 ms / 0 步",
+        "error": false
+      },
+      {
+        "text": "共同采样 90 组　·　最大角差 0 rad",
+        "error": false
+      },
+      {
+        "text": "核对 901 个状态与姿态　·　差异 0",
+        "error": false
+      }
+    ],
+    "gallery": [
+      11,
+      11
+    ],
+    "errors": []
+  },
+  "sha256": {
+    "CREDITS.md": "17b2d984f7bf5aae9df18d32a4445f7ae9bdfb4283a0f3f94cb56a23b5884628",
+    "KNOBS.json": "a6050c3e4fa59cdcb3a899601cb5238080ce423e7153ceb135b8a752d40fe0c7",
+    "README.md": "d173fce9b3a5f4867fc4c751d1ca1f6de3bb51002a1cbef6e8a8ee6c653ab632",
+    "SKILL.md": "55767be5411465d4d7b3e71412266c546da762dbd05df2854d326e2e7247e7f1",
+    "assets/REBUILD.md": "b27d1c4bfc7c2053ac6673fb4b4c0f54ff3bdc64ca44112054b7977ae06f948a",
+    "assets/assembly.bin": "cd10cbd28a8704bad36b717ed5b5c0b681a550f8d84252e802016fc793f45510",
+    "assets/assembly.json": "eaf78a1b40158d9e73d1f3087738e1a2c79cebbc2413a4641c122e1543a63a9b",
+    "assets/asset-manifest.json": "2197a3b6e828266a342ad578cbae66292e95869c8d34f023da94126735a3306a",
+    "assets/clues/artifacts.glb": "9bbda19280279e6f0b6351ab631045a9af3051cb8b4c87b621a74cf59a1fb3ce",
+    "assets/details/actor.webp": "338cbf432ace0c08d86b996a3ad6da3e8a3a82b14ea7cc8dd79a9963513203d9",
+    "assets/details/ash.webp": "92048a801cb50914f7ba8ceb198ef7588619307186db6cd79486fd3283c9962a",
+    "assets/details/cellar.webp": "a44fee0b74a5772885b124e17a6a4d423b23a855fde080207618e8dd434fd0fd",
+    "assets/details/door.webp": "944775569cad18cfb19077028641c809732a07944bea38826e4d53513408a028",
+    "assets/details/ledger.webp": "7e26159769b3a24afaa6b360a8a527e34bfec742d6bde50e3dc53f674f750758",
+    "assets/details/opening.webp": "12d2ae60678348400fb6267249c8bd33388b0778db77885951ca7a548e9dcf84",
+    "assets/details/seal.webp": "02b36ed122e995472999269fbd93a8c8f3777eb394da69201c987ea775c3b369",
+    "assets/details/table.webp": "bc2380e6ed08e59cb142494c3e71e617e85554ddf7c92bac03760a587215b5ea",
+    "assets/keeper_default.blend": "5acfea8aaf61eb9eca8a812a151f82879e57e770142a78c4b1e1dedd21c3c4fd",
+    "assets/keeper_default.glb": "e7fff9dd6b364518a5e574a05fa945e53b7391d316959392e83fae59248736b1",
+    "assets/keeper_rig.glb": "ff4fdec078ed95099febf1f60ed0da702994a5d88e7aa0ab5459f24b5bce84f7",
+    "assets/library_pavilion.blend": "284ef6fbb2dbb0f66ab9ea9c88809bbc13e069ac40d1d1cdef524b797f85503f",
+    "assets/library_pavilion.glb": "62127abe3f061841d1270b319370cd69a5ff99c064663d260cab766279843d45",
+    "assets/previews/dissolve.webp": "09cdc962a2efd74e96cc9c2596ef15d948816e4279cf8706672f71e74476fddb",
+    "assets/previews/game.webp": "899636307867cb5beefeda412a6c48e78b85d7a2bc3740dcb2dd815a4bd080c7",
+    "assets/previews/xray.webp": "ccdce853ba59c7382b9ec752b1be3dfb0763c4fa5488290ce70d210db33b0130",
+    "assets/shelves.json": "1078075063bac1a8b9db52f30b2937372e108116847082bc4d60578fccd02d19",
+    "assets/textures/brick-Color.webp": "2a07cba90829f0e80a6d271bcabf2813dda28f0fcde9141256a0d2ea006d43ff",
+    "assets/textures/brick-Normal.webp": "1c5b025f157d4f03a72c1ea033ae8a9f47bb4e86842add64f4e66bf608114999",
+    "assets/textures/brick-Surface.webp": "4dac6e238fd4743f383fe48716e3ed1aae38e90511c64fc17cc013ab1d0aa6fd",
+    "assets/textures/bronze-Color.webp": "29976ed10ad6daed39f79bdf75def9e449b500ab65cc4e8c9da3b9a538c6c286",
+    "assets/textures/bronze-Normal.webp": "e8e1f42245112252303090ab973fd89156d4ddb2e8dcfb9f62c7c010796c674b",
+    "assets/textures/bronze-Surface.webp": "337df9df55a5ab088ca099ea0fdda2bd8fa747653747771faa00c7f3c128a29d",
+    "assets/textures/clay-Color.webp": "0a46b18659c2d179eea23c52a7d36a675280c4934610f36e177504929653e778",
+    "assets/textures/clay-Normal.webp": "21b4755064ec9aadfc9073836f44ad42a70b2ef02121fc6c70a28e0cae760fdf",
+    "assets/textures/clay-Surface.webp": "b3074bff8555da1323ca90996067ff7fd57b1b9fb537705d4f400e385c973690",
+    "assets/textures/cloth-Color.webp": "89ba2e6e1701fcfd840d31ef05e5ca7d5855466fcea720c9d2f4d135ce8c07c0",
+    "assets/textures/cloth-Normal.webp": "0a3fbaec54b477d91fddfa3c471463de9d27eb63e4c8ffc702371080a6f472eb",
+    "assets/textures/cloth-Surface.webp": "dd837b014bb812968069790e6c47dae3faacf61d1a2e5187bf20640e6fcdfaf8",
+    "assets/textures/copper-Color.webp": "a9a2c3cf837faaf1bd840600d666162da5a48d7b7d5ed855a61ffc71a6cb262d",
+    "assets/textures/copper-Normal.webp": "5b88a3a383fa15143c3c21bef485a27ea793367827f9690d599bc19082a6a28c",
+    "assets/textures/copper-Surface.webp": "75d930f8d240dd783fa0fbc1d4e06f8f837cfeba3d61f16a765ee9129bef0913",
+    "assets/textures/gold-Color.webp": "c0c2b8dac82d945fc58e7827c655b30b1e8a70d518b68e18f91e135bbdc540a9",
+    "assets/textures/gold-Normal.webp": "400322c8b03805ed0230ec4c9992c59b565ef9cf724e64407f84c29586e101a8",
+    "assets/textures/gold-Surface.webp": "e1ba38422397b3242f9f08ccb98ddeb90683f61f6ff660c041f4582f8bcadc0a",
+    "assets/textures/li-Color.webp": "8631feb214d4fde1e9e67db02f9fd1a1b3d29fd1f0e984db588c541af8e13fcb",
+    "assets/textures/li-Normal.webp": "f025f7f5a54955d9abb398bd0bbab04600373ee38107d3ebf0ce4802af0ab7a7",
+    "assets/textures/li-Surface.webp": "b80d1d3e73a98c7b8a0d04b615e20c1d125d7c6cf67f91d6b40767b4b46c6624",
+    "assets/textures/mortar-Color.webp": "585f84c15dcd08f8b451cd9acde2893413add465469b160bdb1d8814bab38668",
+    "assets/textures/mortar-Normal.webp": "fb1974b56483edbf3d88cd4d231dbee7bdffb07c1a27631306f152e1de2312b7",
+    "assets/textures/mortar-Surface.webp": "e26efc5c77cf26fd27d693e514d905c127779bd4daf2de3e0bdcd0ad63b3d874",
+    "assets/textures/nan-Color.webp": "aa155de96ccc189c3cfd5b5f877b5a4c070ac00e3f9eb50ed0602fbebe69d226",
+    "assets/textures/nan-Normal.webp": "001fd9c48b4c1c60c01ba385a00eb26b2980cdec971557b7d2ae4b50f41923a4",
+    "assets/textures/nan-Surface.webp": "b09041b2a2c1dbd903028f20e81368bb7ea3aa218439d3d8056f6c01b69984a1",
+    "assets/textures/paper-Color.webp": "f849ce9d2aa5375858fdecc15237f3a788fdf6b2ee8397b7c8f95bec247a2a52",
+    "assets/textures/paper-Normal.webp": "15cce06bbf87b6f9bef600d48c62039fac346db6cb1b9c6e79f2fe32c713a316",
+    "assets/textures/paper-Surface.webp": "577d1e8dfd9d458f063483f9113393912979a3a06c06b59eee65aceeb48dcb80",
+    "assets/textures/red-Color.webp": "8fabf570aa4af16e2ff63ec9559dd0db543558d6ad05c1ef4e5cd82c29a34947",
+    "assets/textures/red-Normal.webp": "9dd0a89251f0805f7e51288da5a904bdb93d1c028ae79ab37c8c9c75c7a16037",
+    "assets/textures/red-Surface.webp": "3ec460dab1cd73783988aba4a2679eb0c84fd3c657861345020485897e0e1c2b",
+    "assets/textures/stone-Color.webp": "b96b0c14b0468aa2c95a9c09303fce3e140bad17035e45cde2af392fc0f53c06",
+    "assets/textures/stone-Normal.webp": "8546407c11d3bfb997128cf97575bc4a3502a9b60a10c47b3377f8577986e732",
+    "assets/textures/stone-Surface.webp": "86c7afd5a72041173453c6eb419a687d3782417fa47e2167f31c371e64a1a05e",
+    "assets/textures/straw-Color.webp": "cb39c8632f0d0a5375311280765df638ed2243dfdb42e22d44fc869f7c2f21b4",
+    "assets/textures/straw-Normal.webp": "662982da45d1e7358c45ef601bd8429fa93e3abf658fd7fbe966605e62bdbb79",
+    "assets/textures/straw-Surface.webp": "0abae7ad1cc6c2b29a18a46b2115d416d786ee7a4868e0c25c33d6a308c7e275",
+    "assets/textures/tile-Color.webp": "0730ce1c5ee0a04f056cb3129eb30b05f33612769ad4cfc9fe6ae8bc535c7c03",
+    "assets/textures/tile-Normal.webp": "8ccb582963a2af6645d8d284812fe24471a97d1daa7ae4f05eb434a41f083137",
+    "assets/textures/tile-Surface.webp": "eee0d8094580b8a052ae256ca333055ba6a2dd84f14c9c4c7329df2b8f0dd915",
+    "assets/vertex-ao.bin": "77d789058234d7fbb97d5cc57e299457f9e6a80355d9587a543ebe9e5eb902b9",
+    "boundary.mjs": "4f40de305ed766c974dc684fce79d40de376b8d3e7cd6e680efbcbbfcdedc703",
+    "capture.mjs": "fa15655d2d3449df78a23335ebea4fe97206fc919571f8be5f4ba2be210ea4fe",
+    "evidence/dissolve.png": "1c245c7584752f9f0dc0c813ab8db47eac8506d8e8a10ecec82a769d6ccc944b",
+    "evidence/game.png": "8daf97922d068ee247dfa0647cfc3634814ff5724438e7f15482e268fa5c8679",
+    "evidence/xray.png": "d0799ac09917fcf3b5cd64188edc028968180ac7fa4cfebdf348cae58493913c",
+    "examples/preset.json": "e659e2ef4856df668880d9da5dae273fe6005e100a3c5d3dd699e7a48f80c900",
+    "examples/replay.json": "7dd208263d2e4fac2742761ff49ca28de35ee2e776a2dedc90dd2eb88d88d0c7",
+    "explainer.html": "3a820b6a00954b52bab6f7279f33f95f5c7555faed34ecce8f14a58315961e30",
+    "interaction.mjs": "73d1d2ddddc03a63a75ad1125018b00c0b65fbc2fea0a808dbe85555178e4cd0",
+    "live.html": "e365a4612e0ed294849ff4e4e461a6c7c3e677ca9700560c3dac69008f74cb12",
+    "mechanics.mjs": "6ab3d0630fa3a4f87a7d1e5d374b185e12a941b7e2485ce9e439a8c9259ca126",
+    "package.json": "89c47db7851f89caec72da4f215ebc21cf1e294aeef3b45d2583562d846ab035",
+    "register.mjs": "5f157cec72bce0ca16543a2fcab49eb72f5c87994fe4c9c8aaa204b416e30a96",
+    "review.html": "cc6a5d0e9232727dcfae92fc3c3cf054dd658a1f8a7756351bf6363ec6a1f6c6",
+    "schemas/preset.schema.json": "a900f0615e63c5938bc7930c20ecffb25d83475730d95beb4146ba1573f32efd",
+    "schemas/replay.schema.json": "1c6dbf1ca5be4501984aaf9237e1f9c0b9c3e037df2464f695c4e3d8a38c4fda",
+    "serve.mjs": "f2204112d8479972743cb8dd626b4a67b943e2abe885a78c4ed68c4353057961",
+    "src/archive-kb.json": "39f9e5963960881236f768b92ea752665f467654b4603dabf1f2996ce2c9bd63",
+    "src/assembly.js": "7c9e8f221d7024daf8816e892526df90f029d07318f261ebf2de0bfc849ca8b9",
+    "src/audio.js": "7d9914d2ab54936fa355fccfca322415b9df731390bba6704bb0876a22e9d515",
+    "src/clues.js": "5db61e638dd2e2819d7bed19bdffa66e92076b740d7b3d4ed1f7f99384ac4674",
+    "src/coats.js": "276f9547c2738bef4ac9112717463cc11706119d8fdcde04c2340c1f8b8091b5",
+    "src/dialogue.js": "5a027529d7a53e5b20311370bb64f606ce22fc37c66d8a6d3632aa31812a899a",
+    "src/host.js": "87f94937eb8c417692bbc31b33b9d2b758aa07d2ecdbf949ad85f703ea5ea580",
+    "src/intent.js": "614aa0f7b0901aa251ab9e07f635ad52f512599109ced8aad8c75ff9c54f077d",
+    "src/light.js": "d7481a57757e70f661fa63db7d40a254ca0da73abf2cdcebb16ee20ee38d9bff",
+    "src/main.js": "abe37bf8569aa973b5217776d03b6c98f730a8e22d6591a1545272fee229737f",
+    "src/panel.css": "8d7c5538a59f9d2f8d06096600ce8a4c363c10009fde2ac1c373d4a3c3b647a1",
+    "src/panel.js": "4bf56607ad0b9712b642ce91af6440ce2ea5e11017a4e37fed633338d30480e6",
+    "src/source.js": "52059ebce0b7491f07a7bae55641fd14e241ff625fcfdcd1587dd058a48e7044",
+    "src/stage.js": "489c7a7589a011ca30ce234cbf6dbcfce439acf93347cbb335a42637f3c05307",
+    "src/state-lock.js": "801cc8e380bea90194a4782ed74793415bd0cbdd5828dd583f5a33a5953a07e3",
+    "src/structure.js": "243b4cf2c910cb17e5da2ae6a9141b2b46ab9ce073077e67515aae6d0346daad",
+    "src/timeline.js": "b17314cb1ed0a0f5189712ea3daa8d202a59fbacda5ad609a486c20abac3d493",
+    "src/xray.js": "807a03c484b78fcca253eec4ff4fcd42381a2d2b565dbb51b9d4e9ee06bca3a6",
+    "start.bat": "b1f39ba95f9e53b14c970f17e9160d5bd6dcf487278646a755c0cfe57a86842a",
+    "start.command": "ad2ba7ad2c8f8ee8a1c092890bc8465dbe613b527ae839293211d5fdb35b1f22",
+    "unit.mjs": "2e8dd6d2bc987e53e6bcd2b72b70be9462a78082b8ae30b1995ae11613831231",
+    "verify.mjs": "814c132967dcc9296299f70ab08532d23d27b58bf444ba997a89ec2037a2d8be"
+  },
+  "scope": "摘要覆盖 works/G-03 中除 EVIDENCE.json 自身外的全部文件。DrawCalls 与面数来自 renderer.info，visibleTriangles 将 InstancedMesh 数量展开后单独统计。原生 4K 图从同一逻辑时刻和机位独立渲染。"
+}

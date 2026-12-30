@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沉眠圣所 · 能看见的地方，就走得到吗？</title>
+<link rel="icon" href="../../mark.svg">
+<script type="importmap">
+{"imports":{"three/addons/controls/OrbitControls.js":"./src/orbit.js","three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}
+</script>
+<link rel="stylesheet" href="./src/lesson-reader.css">
+</head>
+<body id="top">
+<header><div class="wrap">
+ <a id="brand" href="../../portal/index.html"><img src="../../mark.svg" alt=""><span></span></a>
+ <nav><a href="#sight">视线</a><a href="#graph">寻路</a><a href="#test">验算</a></nav>
+ <a id="back" class="enter" href="./live.html">返回关卡工作台 ↗</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+ <div class="folio">CHAPTER　06　　 G-02　 /　 空间引导与灰盒验证</div>
+ <h1>沉眠圣所</h1>
+ <p>能看见的地方，就走得到吗？</p>
+ <div class="quote">凿户牖以为室，当其无，有室之用<br><cite>《道德经》第十一章</cite></div>
+</div>
+<figure class="wrap">
+ <img src="./assets/previews/game.webp" width="1600" height="900" alt="白垩遗迹高塔的三层剖面与顶层金色信标">
+ <figcaption><span>图 01　天井、回廊与神龛</span><span>9.6 × 9.6 × 13.8 m</span></figcaption>
+</figure></section>
+<div class="wrap">
+<section id="sight">
+ <div class="heading"><span>01 /　拱门框景</span><h2>向右挪半步，灯光会在哪里消失？</h2></div>
+ <div class="two">
+  <div>
+   <p>在塔底，先找那一点金光。沿着回廊上行，试着记住它被挡住的时刻。刚才还指向目的地的拱门，换一个站位，便成了藏身的柱后。</p>
+   <p>杰伊·阿普尔顿在 1975 年的《景观体验》中提出“瞭望—庇护”理论。人既有观察环境的需要，也会寻找能提供掩蔽的位置。在这里，我们借信标检验视线如何开合。能否看见一盏灯只描述一条射线，无法单独证明一个位置能给人安全感。</p>
+   <p>图中斜切面经过两点，一端是距露台 1.60 m 的眼点，另一端是高 2.35 m 的信标。拖动观察点，查看光线与真实门柱三角面第一次相交的位置。低饱和金色区域表示在门外能回望这盏灯的范围。</p>
+   <div class="formula">视线露头占比 = 路径上可见信标的格点数 ÷ 路径总格点数</div>
+   <p>工作台每帧从探索者眼高发出射线，分别指向信标和各层门洞。全程比例按格点计，包含起点与终点。没有完整路径时显示横线。</p>
+  </div>
+  <div class="lab">
+   <div class="sum"><strong>顶层神龛</strong><span>斜切俯视　眼高 +1.60 m</span></div>
+   <canvas id="gate" width="840" height="560" aria-label="神龛两柱之间的可视扇区与三维射线"></canvas>
+   <label>观察点横移<output id="offsetLabel"></output><input id="offset" type="range" min="-1.1" max="1.1" value="0" step=".005"></label>
+   <div class="buttons"><button id="center">拱门正中</button><button id="side">移至柱后</button></div>
+   <div class="sum"><span>由眼点发出的射线</span><output id="rayState"></output></div>
+   <div class="sum"><span>到达首个交点或目标</span><output id="rayLength"></output></div>
+  </div>
+ </div>
+</section>
+<section id="graph">
+ <div class="heading"><span>02 /　逐层扩张</span><h2>把可站立的位置连起来</h2></div>
+ <p class="intro">每个圆点是三维场景里的一处落脚点。两点之间有廊阶，且高度差不超过最大跳高，才有可走的边。普通廊阶双向通行。吊桥放下后，只允许沿一条有向边从下层登上中层。这里所有边的代价都记作一步。</p>
+ <div class="lab flood">
+  <div class="buttons" id="seedList"><button>#1024　环廊叠井</button><button>#2048　错层双梯</button><button>#4096　拱门回折</button><button>#9999　断崖故障</button></div>
+  <div class="controls">
+   <label>地形高差倍率<output id="scaleLabel"></output><input type="range" id="scale" step=".01" min=".6" max="1.6"></label>
+   <label>最大跳高<output id="jumpLabel"></output><input type="range" id="jump" step=".01" min=".6" max="1.8"></label>
+   <div class="buttons"><button id="lower">放下吊桥</button><button id="fix">架阶修复</button></div>
+  </div>
+  <canvas id="grid" width="1800" height="672" aria-label="按高程分区显示的三层寻路图"></canvas>
+  <div class="legend"><span>● 已入队</span><span>● 本拍前沿</span><span>━ 最短路径</span><span>┄ 断崖</span><span>↗ 单向桥</span></div>
+  <div class="transport">
+   <div class="buttons"><button id="rewind">归零</button><button id="play">播放</button><button id="one">下一拍</button></div>
+   <input type="range" id="frame" min="0" value="0" step="1" aria-label="扩张深度">
+   <output id="count"></output>
+  </div>
+  <div class="sum"><span id="connect"></span><output id="comparison"></output></div>
+  <div id="diagnosis"></div>
+ </div>
+ <aside class="note"><strong>读图练习</strong><p>点“归零”，入口先入队。每按“下一拍”，广度优先搜索 BFS 就沿可走的边多试一步。一个点第一次被发现时记下前驱。到达终点后，从终点逐个找回前驱，绿色折线便是这次搜索得到的一条最短路。图按高程分栏，同一平面位置上的点会轻微错开，距离不按屏幕像素计算。</p></aside>
+ <aside class="note"><strong>试一个反例</strong><p>选择 #9999。把跳高调到上限，缺口仍然存在。先看红线两端的高差，再点“架阶修复”，找出插入的格点。切到 #1024，把跳高调回 1.15 m，分别比较桥开与桥闭。节省比例按（闭桥步数 − 开桥步数）÷ 闭桥步数计算。真实行走耗时还受边长和放桥等待影响。</p></aside>
+ <p class="foot">将当前种子、倍率、跳高和桥状态移交工作台。修复是时间轴事件，需在工作台单独触发。</p>
+ <a id="toEngine" class="action" href="./live.html">带配方进入高塔 ↗</a>
+</section>
+<section>
+ <div class="heading"><span>03 /　空间叙事</span><h2>先把终点放进画面</h2></div>
+ <div class="two">
+  <article><h3>从 1981 年的街机看高差</h3>
+  <p>宫本茂在任天堂访谈中回忆《大金刚》的设计时，谈到爬梯、跳跃、预判障碍与寻找捷径。观察它的垂直多层画面，终点很高，一眼便能认出。要走向哪里，和怎样安全到达，分成了两个问题。</p>
+  <p>把这一观察带回圣所。按 1 看素模，在没有金属光泽和石材纹理时找到第一段上行石阶。按 2 剖开表皮，观察相同拱洞两侧的材料。按 3 回到遗迹，检查枯藤有没有盖住关键的明暗分界。</p></article>
+  <article><h3>用一次回放检验自己的设计</h3>
+  <p>让同伴在纯净观画态中指出目标。记录第一次选错的岔路，再按 X 检查那一格的视线。若路径连通却频繁走错，可以移动遮挡或调整天光，保留原路线。若 BFS 先报错，应先查相邻平台的高度差。</p>
+  <p>工作台用 120 Hz 固定子步推进，单步按钮走两个子步。WASD 按世界平面四向移动，W、S 缺少同向邻接点时尝试沿路径去往目标或入口。点击格点可选择下一站。打开分析器，对照海拔、信标可见性与捷径收益。</p></article>
+ </div>
+ <div class="two plates">
+  <figure><img src="./assets/previews/dissolve.webp" width="1600" height="900" alt="石膏灰盒与遗迹表皮共用的拱门骨架"><figcaption>图 02　同一几何上的两种表皮</figcaption></figure>
+  <figure><img src="./assets/previews/xray.webp" width="1600" height="900" alt="高塔拓扑与视线检测标牌"><figcaption>图 03　沿三维路径检查视线</figcaption></figure>
+ </div>
+</section>
+<section id="test">
+ <div class="heading"><span>04 /　边界复验</span><h2>六个可在本机复跑的实验</h2></div>
+ <p>下方调用工作台使用的关卡、射线和时间轴模块，分别验证种子差异、单向桥、断崖修复、跳跃阈值、门柱遮挡和定步回放。展开每一项查看本轮原始数据。</p>
+ <button id="run" class="action">运行 P1–P6</button><output id="status" aria-live="polite"></output>
+ <div id="probes"></div>
+</section>
+<footer>
+ <p>阅读线索　Jay Appleton, <i>The Experience of Landscape</i>, Wiley, 1975。Andrew Williams, <i>History of Digital Games: Developments in Art, Design and Interaction</i>, CRC Press, 2017，第 4 章 The Golden Age Arcade。教材指定延伸阅读为第 79–81 页。游戏机制据任天堂 Iwata Asks, <i>New Super Mario Bros. Wii</i> 第 1 卷第 1 节访谈。无字引导是本章对画面的分析。</p>
+ <p>算法与题签　MIT OpenCourseWare 15.082J, <i>Network Optimization</i>, 2010, Lecture 3, p. 8。题签依美国国会图书馆所藏《道德经》“无用第十一”影印页，WDL 13543，第 23 页，简体转写并加标点。</p>
+ <a href="#top">回到开头 ↑</a>
+</footer></div></main>
+<script type="module" src="./src/lesson-reader.js"></script>
+</body></html>

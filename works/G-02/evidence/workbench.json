@@ -1,0 +1,457 @@
+{
+  "output": {
+    "config": {
+      "backend": "WebGL2 · GLSL",
+      "asset": "Blender · Draco / WebP",
+      "metrics": {
+        "calls": 98,
+        "tri": 789068,
+        "renderCalls": null,
+        "tick": 0,
+        "seed": 1024,
+        "pass": true,
+        "steps": 21,
+        "stepsBase": 21,
+        "stepsShortcut": 15,
+        "saving": 28.571428571428573,
+        "nodes": 25,
+        "edges": 25,
+        "maxDelta": 1,
+        "visible": false,
+        "ratio": 0.5454545454545454,
+        "seen": 12,
+        "total": 22,
+        "bridge": 0,
+        "patched": false,
+        "patchVertices": 0,
+        "eye": [
+          -1.525,
+          1.6,
+          3.05
+        ],
+        "skin": "stone"
+      },
+      "canvas": [
+        268,
+        75
+      ],
+      "quality": "low",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+    },
+    "lesson": {
+      "surfaces": [
+        "plaster",
+        "scan",
+        "stone"
+      ],
+      "cameras": 5,
+      "seeds": [
+        {
+          "seed": 1024,
+          "pass": true,
+          "steps": 21
+        },
+        {
+          "seed": 2048,
+          "pass": true,
+          "steps": 19
+        },
+        {
+          "seed": 4096,
+          "pass": true,
+          "steps": 27
+        },
+        {
+          "seed": 9999,
+          "pass": false,
+          "steps": null
+        }
+      ],
+      "fail": {
+        "seed": 9999,
+        "at": [
+          1.525,
+          4,
+          -1.525
+        ],
+        "tri": 780492,
+        "nodes": 23
+      },
+      "repaired": {
+        "steps": 21,
+        "nodes": 25,
+        "tri": 790748
+      },
+      "bridge": [
+        21,
+        15
+      ],
+      "key": [
+        -1.9160256410256409,
+        0.011433023156680811,
+        3.05
+      ],
+      "march": [
+        -3.05,
+        0.9546572959268054,
+        1.3170454545454544
+      ],
+      "pins": [
+        "01　拓扑　/　连通性#1024   PASS环廊叠井　可达 25 / 25",
+        "02　捷径　/　BFS 步数闭 21  /  开 15单向通行　节省 28.57%",
+        "03　垂直剖面　/　跳高Δy 1.00 m最大跳高 1.15 m",
+        "04　视线　/　瞭望与庇护信标遮挡露头 54.55%　12 / 22"
+      ],
+      "pick": {
+        "target": 11,
+        "hit": 11
+      },
+      "profile": "高程与视线　翠绿直视 · 琥珀遮挡　12 / 22 可见　捷径节省 28.57%",
+      "voices": 4
+    },
+    "knobs": {
+      "seen": {
+        "seedIndex": [
+          0,
+          1,
+          0
+        ],
+        "elevationScale": [
+          1,
+          1.01,
+          1
+        ],
+        "maxJumpHeight": [
+          1.15,
+          1.16,
+          1.15
+        ],
+        "skylightAngle": [
+          30,
+          30.5,
+          30
+        ],
+        "beamDensity": [
+          0.9,
+          0.91,
+          0.9
+        ],
+        "beaconGlow": [
+          1.15,
+          1.16,
+          1.15
+        ],
+        "shortcutOpen": [
+          0,
+          1,
+          0
+        ],
+        "volume": [
+          48,
+          49,
+          48
+        ],
+        "cx": [
+          -1.95,
+          -1.949,
+          -1.95
+        ],
+        "cy": [
+          6.2,
+          6.201,
+          6.2
+        ],
+        "cz": [
+          0.65,
+          0.651,
+          0.65
+        ],
+        "radius": [
+          5.3,
+          5.31,
+          5.3
+        ],
+        "azimuth": [
+          0,
+          1,
+          0
+        ],
+        "elevation": [
+          0,
+          1,
+          0
+        ],
+        "noise": [
+          27,
+          27.1,
+          27
+        ],
+        "burn": [
+          2,
+          2.1,
+          2
+        ]
+      },
+      "same": true,
+      "tick": 2
+    },
+    "samples": [
+      {
+        "before": {
+          "geometries": 40,
+          "textures": 36
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 107,
+        "releasedTargets": 107,
+        "layers": 0,
+        "activeLayers": 4,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "voices": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 39,
+          "textures": 36
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 107,
+        "releasedTargets": 107,
+        "layers": 0,
+        "activeLayers": 4,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "voices": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 39,
+          "textures": 36
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 107,
+        "releasedTargets": 107,
+        "layers": 0,
+        "activeLayers": 4,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "voices": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 39,
+          "textures": 36
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 107,
+        "releasedTargets": 107,
+        "layers": 0,
+        "activeLayers": 4,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "voices": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 39,
+          "textures": 36
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 107,
+        "releasedTargets": 107,
+        "layers": 0,
+        "activeLayers": 4,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "voices": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 39,
+          "textures": 36
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 107,
+        "releasedTargets": 107,
+        "layers": 0,
+        "activeLayers": 4,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "voices": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 39,
+          "textures": 36
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 107,
+        "releasedTargets": 107,
+        "layers": 0,
+        "activeLayers": 4,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "voices": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 39,
+          "textures": 36
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 107,
+        "releasedTargets": 107,
+        "layers": 0,
+        "activeLayers": 4,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "voices": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 39,
+          "textures": 36
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 107,
+        "releasedTargets": 107,
+        "layers": 0,
+        "activeLayers": 4,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "voices": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 39,
+          "textures": 36
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 107,
+        "releasedTargets": 107,
+        "layers": 0,
+        "activeLayers": 4,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "voices": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      }
+    ]
+  },
+  "report": {
+    "warnings": [],
+    "errors": [],
+    "softwareRequested": true,
+    "browser": "158.0.8127.0"
+  }
+}
