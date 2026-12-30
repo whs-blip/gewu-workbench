@@ -1,0 +1,118 @@
+[
+  {
+    "file": "edge-0-2.85.svg",
+    "stockMM": [
+      300.0,
+      210.0
+    ],
+    "cutLoops": 85,
+    "outerParts": 23,
+    "holes": 62,
+    "intersections": 0,
+    "engravingCrossings": 0,
+    "checkedSegments": 6174,
+    "flexSlots": 27,
+    "combWidths": [
+      2.75,
+      2.8,
+      2.85,
+      2.9,
+      2.95,
+      3.0
+    ],
+    "mortises": [
+      2.85,
+      2.85,
+      2.85,
+      2.85,
+      2.85
+    ]
+  },
+  {
+    "file": "edge-0-3.15.svg",
+    "stockMM": [
+      300.0,
+      210.0
+    ],
+    "cutLoops": 85,
+    "outerParts": 23,
+    "holes": 62,
+    "intersections": 0,
+    "engravingCrossings": 0,
+    "checkedSegments": 6174,
+    "flexSlots": 27,
+    "combWidths": [
+      2.75,
+      2.8,
+      2.85,
+      2.9,
+      2.95,
+      3.0
+    ],
+    "mortises": [
+      3.15,
+      3.15,
+      3.15,
+      3.15,
+      3.15
+    ]
+  },
+  {
+    "file": "edge-0.24-2.85.svg",
+    "stockMM": [
+      300.0,
+      210.0
+    ],
+    "cutLoops": 85,
+    "outerParts": 23,
+    "holes": 62,
+    "intersections": 0,
+    "engravingCrossings": 0,
+    "checkedSegments": 6158,
+    "flexSlots": 27,
+    "combWidths": [
+      2.75,
+      2.8,
+      2.85,
+      2.9,
+      2.95,
+      3.0
+    ],
+    "mortises": [
+      2.61,
+      2.61,
+      2.61,
+      2.61,
+      2.61
+    ]
+  },
+  {
+    "file": "edge-0.24-3.15.svg",
+    "stockMM": [
+      300.0,
+      210.0
+    ],
+    "cutLoops": 85,
+    "outerParts": 23,
+    "holes": 62,
+    "intersections": 0,
+    "engravingCrossings": 0,
+    "checkedSegments": 6158,
+    "flexSlots": 27,
+    "combWidths": [
+      2.75,
+      2.8,
+      2.85,
+      2.9,
+      2.95,
+      3.0
+    ],
+    "mortises": [
+      2.91,
+      2.91,
+      2.91,
+      2.91,
+      2.91
+    ]
+  }
+]

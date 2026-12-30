@@ -1,0 +1,56 @@
+[
+  {
+    "file": "C-04_1to1.svg",
+    "stockMM": [
+      300.0,
+      210.0
+    ],
+    "cutLoops": 85,
+    "outerParts": 23,
+    "holes": 62,
+    "intersections": 0,
+    "engravingCrossings": 0,
+    "checkedSegments": 6190,
+    "flexSlots": 27,
+    "combWidths": [
+      2.75,
+      2.8,
+      2.85,
+      2.9,
+      2.95,
+      3.0
+    ],
+    "mortises": [
+      2.85,
+      2.85,
+      2.85,
+      2.85,
+      2.85
+    ]
+  },
+  {
+    "file": "C-04_comb.svg",
+    "stockMM": [
+      160.0,
+      50.0
+    ],
+    "cutLoops": 3,
+    "outerParts": 2,
+    "holes": 1,
+    "intersections": 0,
+    "engravingCrossings": 0,
+    "checkedSegments": 546,
+    "flexSlots": 0,
+    "combWidths": [
+      2.75,
+      2.8,
+      2.85,
+      2.9,
+      2.95,
+      3.0
+    ],
+    "mortises": [
+      2.85
+    ]
+  }
+]
