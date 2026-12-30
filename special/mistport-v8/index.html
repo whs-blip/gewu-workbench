@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>雾港夜航 · MISTPORT</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="world" aria-label="雾港夜航，三维飞行探索。按 W 前进，按 F 交谈，按 P 返回飞车，按 J 到夜市，按 Esc 查看操作。"></canvas>
+<div id="hud">
+  <div class="brand">
+    <svg viewBox="0 0 54 44" aria-hidden="true"><path d="M0 6h15l12 21L39 6h15L27 42z" fill="currentColor"/><path d="M20 2h14l-7 14z" fill="#80f4ed"/></svg>
+    <div>雾港夜航<small>MISTPORT</small></div>
+  </div>
+  <canvas id="heading" width="680" height="90"></canvas>
+  <div class="task"><i></i><span id="goal">穿越航标</span><em id="count">00 / 08</em><em id="climb"></em></div>
+  <div class="pedestrian">
+    <div id="place">七号停机坪</div><div id="track"></div>
+    <div id="carInfo"><svg viewBox="0 0 20 20" id="carDir"><path d="M10 1 18 18l-8-4-8 4z" fill="currentColor"/></svg><span id="walkDistance"></span><button id="follow" title="自动步行或停止 (L)" aria-pressed="false">自动步行</button></div>
+  </div>
+  <div id="streetMap" aria-label="夜市地图，点击地点导航，北为灯塔，南为停车处"><i id="you"></i><b>飞车</b></div>
+  <div class="context"><button id="marketAction"><kbd>J</kbd>夜市下车</button><button id="action"><kbd>F</kbd><span id="actionLabel">空港下车</span></button>
+    <button id="roofAction"><kbd>G</kbd>楼顶下车</button></div>
+  <button id="splash" aria-label="踩水" title="踩水 (空格)" hidden><svg viewBox="0 0 24 24"><path d="M12 2C9 6 7.5 8.1 7.5 10.4a4.5 4.5 0 0 0 9 0C16.5 8.1 15 6 12 2ZM5 14.2Q-2 18 12 19q14-1 7-4.8M3 20q9 4.5 18 0"/></svg><span>踩水</span><kbd>空格</kbd></button>
+  <div id="walkHelp"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动</span><span>拖动环顾</span><span><kbd>Shift</kbd> 奔跑</span><span><kbd>C</kbd> 转身</span></div>
+  <div id="aim"><span id="distance"></span><svg viewBox="0 0 18 12"><path d="M1 1l8 8 8-8" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></div>
+  <div id="notice" role="status"></div>
+  <div class="instruments">
+    <div class="readout"><strong id="speed">000</strong><b>KM/H</b></div>
+    <div id="ticks"><span></span></div>
+    <div class="alt"><svg viewBox="0 0 20 15"><path d="M2 13l6-10 5 8 2-4 4 6z" stroke="currentColor" fill="none" stroke-width="1.5"/></svg> ALT <span id="altitude">076</span> M</div>
+  </div>
+  <canvas id="radar" width="360" height="360" aria-label="附近建筑和目标方向"></canvas>
+  <div id="help"><div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 驾驶</div><div><kbd>E</kbd><kbd>Q</kbd> 升降</div><div><kbd>Shift</kbd> 加速</div><div><kbd>C</kbd> 视角</div><div><kbd>H</kbd> 隐藏界面</div></div>
+  <div id="touch"><div id="stick"><div id="nub"></div></div><div id="fly"><button data-bind="KeyE" aria-label="上升">＋</button><button data-bind="KeyQ" aria-label="下降">−</button></div><button id="turbo" data-bind="ShiftLeft" aria-label="加速"><svg viewBox="0 0 24 24"><path d="m4 13 8-8 8 8M4 20l8-8 8 8"/></svg></button></div>
+</div>
+<div id="tools">
+  <button id="auto" title="自动巡航 (P)" aria-label="自动巡航" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m3 10 18-7-7 18-3-8z"/></svg><span>自动巡航</span></button>
+  <button id="xrayToggle" title="教学剖面与性能/记忆监视 (X)" aria-label="教学剖面" aria-pressed="false"><span>X 剖面</span></button>
+  <a id="explainerLink" href="./explainer.html" title="阅读《雾港夜航 V8》教学解剖长文">原理</a>
+  <button id="view" aria-label="切换视角" title="切换视角 (C)"><svg viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2z"/><circle cx="12" cy="13" r="4"/></svg></button>
+  <button id="returnCar" title="返回飞车 (P)">返回飞车</button>
+  <button id="turnBack" aria-label="转身" title="转身 (C)"><svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 3 9M3 3v7h7"/></svg></button>
+  <button id="sound" title="声音 (M)" aria-label="开启声音" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z"/><path class="unmuted" d="M16 8q4 4 0 8m3-11q7 7 0 14"/><path class="muted" d="m16 9 6 6m0-6-6 6"/></svg></button>
+  <button id="pause" title="暂停与操作 (Esc)" aria-label="暂停与操作"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" style="stroke-width:3.5"/></svg></button>
+</div>
+<aside id="xrayPanel" aria-label="教学剖面监视器" hidden>
+  <div class="xray-head">
+    <strong>X 教学剖面 · 雾港夜航 V8</strong>
+    <button id="xrayClose" type="button" aria-label="关闭剖面">×</button>
+  </div>
+  <div class="xray-tiers" role="group" aria-label="设备性能档位">
+    <button type="button" data-tier="high" aria-pressed="false">高画质</button>
+    <button type="button" data-tier="med" aria-pressed="false">均衡档</button>
+    <button type="button" data-tier="low" aria-pressed="false">核显省载</button>
+  </div>
+  <dl class="xray-grid">
+    <dt>档位与缩放</dt><dd id="xTier">--</dd>
+    <dt>分辨率与帧时</dt><dd id="xRes">--</dd>
+    <dt>渲染负载</dt><dd id="xDraw">--</dd>
+    <dt>特效分档</dt><dd id="xFx">--</dd>
+    <dt>接管与防重</dt><dd id="xTakeover">--</dd>
+    <dt>剧情状态锁</dt><dd id="xStory">--</dd>
+    <dt>语音状态</dt><dd id="xVoice">--</dd>
+    <dt>角色信任/记忆</dt><dd id="xMemory">--</dd>
+  </dl>
+  <div class="xray-links">
+    <a href="./explainer.html">阅读解剖长文 →</a>
+    <a href="../../portal/index.html">返回格物工坊门户</a>
+  </div>
+</aside>
+<div id="fade"></div>
+<div id="cover"><div><span>雾港夜航</span><p id="loading">正在点亮雾港夜市</p><i></i></div></div>
+<dialog id="chat" aria-labelledby="speaker">
+  <button id="portrait" title="查看人物档案" aria-label="查看人物档案"><svg viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/></svg></button><section>
+  <div class="bio"><strong id="speaker"></strong><span id="job"></span><button id="closeView" title="拖动查看实时模型">3D 特写</button></div>
+  <div id="voiceBar">
+    <button id="speak" aria-label="重听台词"><svg viewBox="0 0 24 24"><path d="M3 10h4l5-5v14l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>
+    <span id="voiceState" role="status"></span><button id="muteVoice" aria-pressed="false">静音</button>
+  </div>
+  <div id="echo"></div><p id="line" aria-live="polite"></p><div id="replies"></div>
+  <form id="freeTalk">
+    <button id="mode" type="button" title="对话方式">本地对话</button>
+    <input id="ask" autocomplete="off" spellcheck="false" enterkeyhint="send" aria-label="和人物自由交谈" maxlength="128" placeholder="想聊点什么？">
+    <button id="send" type="submit">发送</button>
+  </form>
+  <small id="cloudNote" hidden>离线教学包默认使用本地状态锁对话，不发送外网请求。</small>
+  </section><button id="goodbye" aria-label="结束交谈">×</button>
+</dialog>
+<dialog id="study" aria-label="实时人物特写" tabindex="-1">
+  <div><strong id="studyName"></strong><span>拖动环顾 · 方向键微调</span></div>
+  <button id="studyBack">回到交谈</button><button id="studySpeak">重听台词</button>
+</dialog>
+<dialog id="modelPanel" aria-labelledby="modelTitle">
+  <h2 id="modelTitle">自由交谈</h2>
+  <p>云端 AI 无需下载。发送时将本条消息、与该角色最近三轮云端对话及任务阶段发往 Kilo 和模型提供商，对方可能保留内容用于训练。请勿输入私人信息。</p>
+  <div><button id="useCloud">使用云端 AI</button><button id="useLocal">仅本地台词</button></div>
+  <p>本地台词按话题匹配。可选本机千问模型首次需要从 Hugging Face 和 jsDelivr 下载约 550 MB。模型回答可能有误，剧情进度以选项为准。</p>
+  <p>剧情有人物配音，自由对话优先用系统中文朗读，部分系统需联网。缺少中文声音时会切换到备用拼读，可能有多音字误读。备用音源来自 HanziGuru，仅限非商业用途。</p>
+  <p id="modelStatus" role="status">当前使用离线本地对话（零外网请求）。</p>
+  <div><button id="loadModel">启用本机大模型</button><button id="modelBack">返回</button></div>
+</dialog>
+<dialog id="profile" aria-labelledby="who">
+  <div id="still"></div>
+  <section><small>雾港人物志</small><h2 id="who"></h2><p id="memo"></p></section>
+  <button id="back" aria-label="返回对话">×</button>
+</dialog>
+<dialog id="menu">
+  <p class="overline">MISTPORT &nbsp; / &nbsp; NIGHT FLIGHT</p>
+  <h1>已暂停</h1><p>找穿黄雨衣的乔雨接单，或穿过牌楼，去北港候船厅听一段电报。点地图地名切换目标，再点「自动步行」前往。对话时可直接打字，点「云端 AI」切换对话方式，点喇叭重听台词。点「3D 特写」后拖动看人物。飞车可停靠夜市、七号空港和有提示的楼顶。</p>
+  <dl>
+    <dt>夜市下车</dt><dd>J</dd>
+    <dt>对话 / 空港停靠 / 互动</dt><dd>F</dd>
+    <dt>楼顶下车</dt><dd>G</dd>
+    <dt>前进 / 后退</dt><dd>W / S</dd>
+    <dt>转向 / 步行横移</dt><dd>A / D</dd>
+    <dt>升降 / 步行转向</dt><dd>E / Q</dd>
+    <dt>自动步行 / 停止</dt><dd>L</dd>
+    <dt>夜市户外踩水</dt><dd>空格</dd>
+    <dt>加速</dt><dd>Shift</dd>
+    <dt>巡航 / 回到飞车</dt><dd>P</dd>
+    <dt>切换视角 / 转身</dt><dd>C</dd>
+    <dt>教学剖面（性能与记忆）</dt><dd>X</dd>
+    <dt>声音 / 显示界面</dt><dd>M / H</dd>
+    <dt>回到起点</dt><dd>R</dd>
+  </dl>
+  <p class="mobileText">左侧摇杆移动，拖动画面环顾。飞行时用加减键升降，按住双箭头加速。步行时点右上角转身，用左侧按钮交谈，点水滴踩水。</p>
+  <div class="options"><button id="resume">继续探索</button><button id="reset">重新出发</button><button id="clean">纯净画面</button></div>
+</dialog>
+<script type="module" src="main.js"></script>
+</body></html>

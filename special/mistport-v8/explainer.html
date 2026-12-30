@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雾港夜航 V8 · 教学解剖长文 · 格物工坊</title>
+<style>
+  :root{
+    color-scheme:dark;
+    --bg:#08131a;--card:#0d1d26;--line:#80d6d42e;--ink:#e7f3f5;--muted:#9fb9c2;
+    --cyan:#7fe8e1;--gold:#f0c48b;--warn:#f08870;
+    font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(circle at 20% 0%,#122b38 0%,#08131a 52%);color:var(--ink);line-height:1.78}
+  header{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:#08131ad9;border-bottom:1px solid var(--line)}
+  .bar{max-width:960px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .bar strong{letter-spacing:.08em;font-size:15px}
+  .bar nav{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border-radius:999px;font-size:13px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:#102530}
+  .btn.primary{background:var(--cyan);color:#041c24;border-color:var(--cyan);font-weight:600}
+  .btn:hover{filter:brightness(1.08)}
+  main{max-width:960px;margin:0 auto;padding:28px 20px 72px}
+  .eyebrow{font-size:12px;letter-spacing:.18em;color:var(--cyan);text-transform:uppercase}
+  h1{font-size:clamp(26px,4vw,36px);margin:8px 0 10px;line-height:1.25}
+  .lead{font-size:16px;color:var(--muted);max-width:74ch;margin:0 0 24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0 28px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .card h3{margin:0 0 8px;font-size:16px;color:var(--gold)}
+  .card p{margin:0;font-size:14px;color:var(--muted)}
+  h2{font-size:21px;margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  table{width:100%;border-collapse:collapse;margin:14px 0 22px;font-size:13.5px;background:var(--card);border-radius:10px;overflow:hidden}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--cyan);font-weight:600;background:#0a1820}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;padding:1px 6px;border-radius:5px;background:#132a35;color:#b8f4f0}
+  .note{border-left:3px solid var(--gold);background:#11232c;padding:12px 16px;border-radius:0 10px 10px 0;font-size:14px;color:#d6e7ec;margin:16px 0}
+  ul{padding-left:20px;color:#d3e5ea}
+  li{margin:6px 0}
+  footer{margin-top:42px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <strong>格物工坊 · 第一篇开放世界教学标本</strong>
+    <nav>
+      <a class="btn primary" href="./index.html?xray=1">带 X 剖面进入雾港 ↗</a>
+      <a class="btn" href="./index.html?tier=low&xray=1">核显省载档测试 ↗</a>
+      <a class="btn" href="../../portal/index.html">返回总门户</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="eyebrow">SPECIAL · G-III 开放城市街区 · P0 既有升级</div>
+  <h1>《雾港夜航 V8》教学解剖手册</h1>
+  <p class="lead">如果第 5～7 章是在暗棚里把跳跃手感、灰盒动线和角色状态锁逐个拆开练手，那么《雾港夜航 V8》演示的就是把这些零散零件真正放进一座雨夜海港之后，它们怎样互相咬合、又怎样守住核显帧率与离线状态底线。</p>
+
+  <div class="grid">
+    <article class="card">
+      <h3>1. 无缝切换的双尺度移动</h3>
+      <p>同一座海港同时承载“高空飞车航线（<code>main.js</code> / <code>navigation.js</code>）”与“夜市和七号空港 1.64 m 眼高步行（<code>walk.js</code> / <code>district.js</code>）”。下车过渡用平滑插值规避高空架空线穿模，上车即时重置姿态与速度。</p>
+    </article>
+    <article class="card">
+      <h3>2. 确定性状态锁 + 本地对话记忆</h3>
+      <p>核心剧情全部受 <code>story.js</code> 不可逆事件日志（<code>events[]</code>）与单向 <code>revision</code> 锁护卫：未取到《天台微风》绝不开放送达选项；自由聊天默认走 <code>talk.js</code> 纯离线字符 n-gram 意图匹配，记住玩家姓名、喜好与上一句，零外网也能自然应答。</p>
+    </article>
+    <article class="card">
+      <h3>3. 接管防重播与三档核显降级</h3>
+      <p>P0 升级接入公共扩展层 <code>shared/ext/</code> 的<strong>设备分档（<code>device-tier.js</code>）</strong>与<strong>观摩接管护栏（<code>watch-takeover.js</code>）</strong>：中途接管自动巡航或自动步行时，暂停菜单强制静默人声、同一台词 650 ms 防重播、同一剧情选择幂等防重复写入。</p>
+    </article>
+  </div>
+
+  <h2>一、对照教材第 5～8 章：单点机制如何长成整座街区</h2>
+  <table>
+    <thead>
+      <tr><th>教材章节</th><th>课内原理台</th><th>在《雾港夜航 V8》里的真实落点</th><th>源码入口</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>第 5 章</td><td><code>G-01</code> 阻尼与手感</td><td>飞车加速/侧倾、镜头防穿墙回退、步行步伐起伏与户外踩水泼溅</td><td><code>main.js</code> · <code>walk.js</code> · <code>splash.js</code></td></tr>
+      <tr><td>第 6 章</td><td><code>G-02</code> 灰盒与连通</td><td>主街六店、牌楼、北港候船厅与水族馆的门洞碰撞盒与自动寻路网格</td><td><code>market.js</code> · <code>route.js</code> · <code>quay.js</code></td></tr>
+      <tr><td>第 7 章</td><td><code>G-03</code> 受控智能角色</td><td>七位夜班居民的信任度累加、物品持有锁（唱片/花/船票/电报）与本地自由交谈</td><td><code>story.js</code> · <code>district.js</code> · <code>talk.js</code></td></tr>
+      <tr><td>第 8 章</td><td><code>G-04</code> 试玩与离线准出</td><td>自动分辨率缩放、雨丝/镜像/光柱三档降级、全离线音频与触控/无锁回退</td><td><code>weather.js</code> · <code>water.js</code> · <code>lens.js</code></td></tr>
+    </tbody>
+  </table>
+
+  <h2>二、设备三档策略（验收目标 30 fps，实测数据另存于基线报告）</h2>
+  <p>在游戏内按 <code>X</code> 打开右上角<strong>教学剖面浮层</strong>，或直接在地址栏附加 <code>?tier=high</code> / <code>?tier=med</code> / <code>?tier=low</code>，即可实时对照三档实际开关的渲染开销：</p>
+  <table>
+    <thead>
+      <tr><th>档位</th><th>DPR 上限与缩放区间</th><th>雨丝线段数</th><th>水面实时镜像 Pass</th><th>街灯体积光柱与镜头雨滴</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>high</code> 高画质</td><td>最大 1.5×（动态 85%～100%）</td><td>4,000 条</td><td>开启（768/512 实时反射渲染目标）</td><td>开启（16 步体积光柱 + 镜面雨滴折射）</td></tr>
+      <tr><td><code>med</code> 均衡档</td><td>最大 1.25×（动态 72%～92%）</td><td>2,200 条（55%）</td><td>开启</td><td>开启</td></tr>
+      <tr><td><code>low</code> 核显省载</td><td>最大 1.0×（动态 65%～82%）</td><td>1,120 条（28%）</td><td>关闭（跳过整趟镜像场景渲染，改程序化倒影）</td><td>关闭（跳过体积光柱与雨滴折射 Pass）</td></tr>
+    </tbody>
+  </table>
+
+  <h2>三、课堂三分钟白盒实测步骤</h2>
+  <ul>
+    <li><strong>步骤 1（核查接管不重复触发语音与记忆）</strong>：点开右上角 <code>X 剖面</code>，点「自动步行（<code>L</code>）」向黄雨衣乔雨移动，半途按 <code>W</code> 或拖动画面中途接管；观察剖面里 <code>接管与防重</code> 计数加 1，再按 <code>F</code> 交谈并按 <code>Esc</code> 暂停，确认人声立即停止、不会在后台叠播或重复写入事件。</li>
+    <li><strong>步骤 2（核查三档核显压力差）</strong>：分别点击剖面里的「高画质 / 均衡档 / 核显省载」，对比真实渲染分辨率、<code>DrawCalls</code>、雨丝数与 <code>P50 / P95 ms</code> 帧时间。</li>
+    <li><strong>步骤 3（核查断网状态锁对话）</strong>：找乔雨或阿澈自由输入“我叫林风”“我喜欢蓝调”再问“你还记得我吗”，验证零外网环境下仍可保持当次会话记忆，且绝不越权跳过主线任务锁。</li>
+  </ul>
+
+  <div class="note">
+    <strong>关于离线授权与边界说明：</strong>本包作为《格物工坊》纯离线教学参照，默认锁定本地规则对话与随包语音资源（<code>local-model.js</code> 已主动禁用任何外网模型权重下载）。人物备用拼读音源及开源组件许可详见同目录 <code>speech.LICENSE.txt</code> 与 <code>three.LICENSE.txt</code>。性能、帧率与适用性请以目标教学设备的实测记录为准。
+  </div>
+
+  <footer>
+    《智能艺术与创新设计》· 格物工坊 v3.2（P0 既有特展升级）· 纯离线本地教学解剖页
+  </footer>
+</main>
+</body>
+</html>
