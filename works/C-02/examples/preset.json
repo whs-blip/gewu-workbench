@@ -1,0 +1,5 @@
+{
+ "type":"preset","version":1,"tick":32,"safe":2.6,"wing":[],
+ "options":{"stage":"world","mode":"game","explode":0,"radius":33,"edge":1.1,"cx":1,"cy":43,"cz":17,"glow":1.9,"grain":0.39,"freq":1,"trace":false,"bronze":false},
+ "input":{"l1":14,"l2":42,"near":0,"clock":15.5},"view":[0,0,1]
+}

@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../../mark.svg"><title>一只木凫，怎样点头展翼 · 格物工坊</title>
+<style>
+@font-face{font-family:brush;src:url('assets/brush.woff')}
+*{box-sizing:border-box}body{margin:0;background:#161510;color:#e9d9b9;font:17px/1.9 'Noto Serif CJK SC',serif}main{max-width:1060px;margin:auto;padding:0 3.5%}header,footer{display:flex;align-items:center;justify-content:space-between;font-size:14px;padding:1.35em 0;letter-spacing:.13em}a{color:#ecc38b;text-decoration:none;border-bottom:1px solid #b88a4a}h1,h2{font:clamp(36px,5vw,68px)/1.2 brush,serif;letter-spacing:.08em;font-weight:400}h1{margin:.52em 0 .5em}h2{font-size:clamp(28px,3.7vw,42px);margin:0 0 .55em}small,figcaption{font-size:.8em;color:#b3a78d}img,canvas{display:block;width:100%;height:auto}figure{margin:0}section{padding:52px 0;border-top:1px solid #ae804a61}article,.pair{display:grid;gap:36px;grid-template-columns:1fr 1.16fr;align-items:center}article{padding:35px 0 50px}p{margin:.6em 0}em{color:#98ccbc;font-style:normal}b{font-weight:500;color:#ffd593}.tag{color:#d4a468;font-size:13px;letter-spacing:.28em}canvas{background:#eee0c6 url('assets/paper.webp') center/640px}#board{background:#211e18;cursor:crosshair;touch-action:none}label{display:block;font-size:.9em;margin-top:12px}input{accent-color:#c68846;width:100%}button{font:inherit;color:#edd3a8;font-size:14px;border:1px solid #aa8b5d;padding:4px 12px;margin:6px 0;background:none;cursor:pointer}#graph{margin:16px auto}#values{font-size:.89em;color:#92cdbb}summary{cursor:pointer;color:#eabe87}details{font-size:15px;margin:18px 0}section img{margin-bottom:8px}section .pair+.pair{margin-top:42px}.list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}footer{border-top:1px solid #99713f}u{text-decoration-color:#a2583e;text-underline-offset:.35em}
+@media(max-width:680px){body{font-size:15px}article,.pair{grid-template-columns:1fr;gap:14px}section{padding:28px 0}article{padding:18px 0 28px}.list{grid-template-columns:1fr}header,footer{font-size:12px}main{padding:0 6%}}
+</style>
+<main>
+<header><a href="live.html">灵凫　/　回到书桌</a><span>格物工坊　·　第十四章</span></header>
+<p class="tag">器物笔记　　十四　／　宋代凫尊</p>
+<h1>一只木凫，怎样点头展翼</h1>
+<figure><img src="assets/previews/entry.webp" alt="午后窗前的曲木灵凫"><figcaption>午后三点半。移动手掌，或在书桌上方拨动时辰。画面取自交互工程。</figcaption></figure>
+<article><figure><img src="assets/original.png" alt="台北故宫的宋错金银凫尊"><figcaption>台北故宫博物院　宋《错金银凫尊》<br>中銅001540N000000000　典藏号 1935</figcaption></figure>
+<div><div class="tag">壹　·　原器描骨</div><h2>先认出它昂头的样子</h2>
+<p>从喙尖往回看，颈子先向下收，再弯回来接到胸口。圆腹托住上面的器口和提梁。做成木头，先留住这几处转折。</p>
+<p>馆藏长、宽、高分别为 34.5、15.0、29.3 厘米。木作取 132、58、112 毫米。高除以长，两者都约为 <em>0.85</em>，相对误差约 0.093%。</p>
+<p>馆藏有错金银凤鸟纹和联珠装饰。书桌上的双翼贴着腹部。切到拆机台或单看翼影，换上可透光的卷云翼板。翼尖上收 22°、内部连杆和圆弧底壳都是本案设计。</p>
+<a href="compare.html">拖动对照馆藏照和两种模型 ↗</a>　<a href="live.html?material=bronze">转动铜色模型 ↗</a></div></article>
+<section><div class="tag">贰　·　六层木构</div><h2>转一根短杆，带动两翼和脖颈</h2>
+<div class="pair"><div>
+<p>机架钉住三个轴心。左右各有一片翼、一片颊板、一片芯板。两翼同轴，只算一根摇杆。摇杆上再取一个小孔，接一根细杆带动颈子。</p>
+<p>把曲柄从 14 毫米加到 18 毫米。两杆挤在一起时，推力大半沿着杆走，推着就发涩。再拉到 34 毫米，最长的一跨已经够不着，整圈就走不通了。</p>
+<label>曲柄长度　<output id="len"></output><input id="crank" type="range" min="10" max="36" step="0.1" value="14"></label>
+<label>转一圈看铰点　<output id="turn"></output><input id="phase" type="range" min="0" max="360" step="1" value="132"></label>
+<p id="values"></p><button id="reset">换回十四毫米</button>
+</div><figure><canvas id="graph" width="800" height="584"></canvas><figcaption>深青线连着固定轴，棕线是主传动。朱红细杆从摇杆小孔 E 推动颈杆 HK。下图能看见它们装在木壳里的位置。</figcaption></figure></div>
+<details open><summary>展开算一遍</summary>
+<p>共六个构件，含机架。七处转动副，平面自由度为 3 × (6 − 1) − 2 × 7 = 1。固定轴 O(31,33)、D(−14,33)、H(−29,45)，单位为毫米。主环依次为 OA、AB、BD、DO，长度 14、42、36、45。格拉霍夫裕度为 (36 + 42) − (14 + 45) = 19 毫米。</p>
+<p>用余弦定理记 <em>A(u,v,w) = arccos[(u² + v² − w²) / (2uv)]</em>。传动角取两杆夹角中较小的一个。AD 最短 31、最长 59，比较两个极位，最小角为 A(42,36,31) ≈ 46.04°。摇杆摆幅为 A(45,36,56) − A(45,36,28) ≈ 48.27°。</p>
+<p>E 取在 DB 上，DE 为 7.83 毫米。以 E 和 H 为圆心，各画半径 20 毫米的圆，取上方连续交点 K。比较 HK 两极位的方向，头颈点首约 13.8°。这三段尺寸是为本次行程选定的。</p>
+<p>基准连杆 42 毫米时，曲柄 17.5 毫米对应 40.37°，18 毫米对应 39.57°。33 毫米处余量为零，可能共线。工作台按任务阈值在超过 33 毫米或连杆短于 23 毫米时停机。两杆同时改动还会检查闭环条件。阻尼比 0.78 作用于入掌响应，驱动相位以每秒 120 步推进。</p>
+</details>
+<figure><img src="assets/previews/dissolve.webp" alt="球状切口露出四杆和头颈副杆"><figcaption>球形剖口外沿用琥珀色描出。移开开口，就能看另一段杆。</figcaption></figure>
+</section>
+<section><div class="tag">叁　·　镂空云桥</div><h2>留一条木筋，别让卷云掉下来</h2>
+<div class="pair"><div><p>试着擦掉左半边卷云和外框之间的一小截。沿木面往外走，走不到外框的地方会变红。窄处就算还连着，也可能太薄。</p><p>每格宽 0.25 毫米。横竖四邻格找连通块，再算每格到最近空白的直线距离。从彼此相对的两侧找出最窄的筋。示例按 2.6 毫米检查，拆机台还可切换 2.0 毫米。</p>
+<small>这里的门槛用于设计筛查。外轮廓用半径至少 2 毫米的圆头笔路生成。木纹、厚度、锯缝和毛刺都需要实物打样验证。</small></div>
+<div><canvas id="board" width="312" height="184"></canvas><button id="cut">擦断示例</button> <button id="fix">补一条顺纹云桥</button><p id="ver"></p></div></div></section>
+<section><div class="tag">肆　·　看影子</div><h2>一束光，两种看法</h2><p>整只鸟迎着太阳，翅膀的影子会和圆腹叠在一起。点「单看翼影」，暂时只让近侧翼板投影。把时辰从 15:30 推到 17:00，看云纹从书页爬上墙。按 V 可以随时恢复整只鸟的影子。</p>
+<p><a href="live.html?stage=world&shadow=1">单看翼影 ↗</a>　　 <a href="live.html?stage=lab&mode=xray">透视连杆 ↗</a></p>
+<figure><img src="assets/previews/wing.webp" alt="近侧翼板单独投在墙面的卷云影子"><figcaption>单看翼影。其余木件暂不参与投影，墙上的轮廓由近侧翼板实时投出。</figcaption></figure><figure><img src="assets/previews/xray.webp" alt="青绿参考线及琥珀色机件"><figcaption>青绿为描骨参考，琥珀为当代机巧。铜色切换沿用木作几何，原器图像见首节。</figcaption></figure>
+</section>
+<footer><a href="live.html">回案前</a><small>格物工坊　C-02　｜　AI 生成 · 教学演示</small></footer></main>
+<script type="module">
+import {solve,linkage,DEG,clamp} from './physics.mjs'
+import {brush,breakBridge,inspect,fresh,X,Y,W,V} from './wing.mjs'
+import {drag} from './studio.mjs'
+const q=id=>document.querySelector('#'+id)
+function draw(){
+ let a=+q('crank').value,b=+q('phase').value,k=solve(a)
+ q('len').textContent=a.toFixed(1)+' 毫米';q('turn').textContent=b+'°'
+ let p=linkage(k.stop?Math.acos(clamp((78**2-45**2-a**2)/(90*a),-1,1)):b/DEG,a)
+ let g=q('graph').getContext('2d');g.clearRect(0,0,800,584)
+ const pos=([x,y])=>[295+x*6.6,518-y*6.6]
+ for(let [u,v,c,w] of [['O','D','#316454',8],['D','H','#316454',8],['O','A','#955117',17],['A','B','#a4773a',13],['B','D','#5d371c',13],['E','K','#af2816',8],['H','K','#8c2f1d',11]]){
+ g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(...pos(p[u]));g.lineTo(...pos(p[v]));g.stroke()}
+ g.font='24px Georgia'
+ for(let id of ['O','A','B','D','H','K','E']){let [x,y]=pos(p[id]);g.beginPath();g.arc(x,y,10,0,Math.PI*2);g.fillStyle='#f3d185';g.fill();g.strokeStyle='#3f270f';g.lineWidth=4;g.stroke();g.fillStyle='#31210f';g.fillText(id,x+11,y-11)}
+ q('values').textContent=k.stop?'死点拦截。请缩短曲柄。':'余量 '+k.margin.toFixed(1)+' mm　最小传动角 '+k.gamma.toFixed(2)+'°　翼摆 '+k.sweep.toFixed(2)+'°　点首 '+k.nod.toFixed(1)+'°'
+}
+q('crank').oninput=q('phase').oninput=draw;q('reset').onclick=()=>{q('crank').value=14;draw()};draw()
+let m=fresh()
+function panel(){let f=inspect(m),g=q('board').getContext('2d');g.clearRect(0,0,W,V)
+for(let i=0;i<m.length;i++)if(m[i]){g.fillStyle=f.danger[i]?'#fb462f':'#c9944f';g.fillRect(i%W,V-1-(i/W|0),1,1)}
+q('ver').textContent=f.count+' 块　最窄 '+f.min.toFixed(2)+' 毫米　'+(f.alarm?'请补桥':'连通')}
+drag(q('board'),(x,y)=>{brush(m,X+x*W/4,Y+(1-y)*V/4,2.6);panel()})
+q('cut').onclick=()=>{breakBridge(m);panel()};q('fix').onclick=()=>{m=fresh();panel()};panel()
+</script></html>

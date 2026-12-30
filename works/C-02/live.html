@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><link rel="icon" href="../../mark.svg"><meta name="viewport" content="width=device-width, initial-scale=1"><script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}</script>
+<title>灵凫 · 午后三点半 ｜ 格物工坊</title>
+<link rel="stylesheet" href="atelier.css">
+<body>
+<div id="load"><div>描骨　<span id="pct">0%</span><i><b></b></i><small>原型锚定台北故宫博物院藏<br>宋《错金银凫尊》中銅001540N000000000</small></div></div>
+<main id="stage">
+<canvas id="view" aria-label="灵凫三维模型。拖动换角度，滚轮靠近"></canvas>
+<canvas id="grade"></canvas><div id="silhouette"></div>
+<div class="world ui" id="badges"><button id="bone">骨法 0.85</button><button id="angle">传动 46°</button><button id="cloud">云筋稳固</button></div>
+<section class="world ui" id="door">
+ <h1 aria-label="灵凫"><em>宋 · 錯金銀鳧尊</em><i></i><a href="../../portal/index.html" id="brand">格物工坊</a></h1>
+ <div id="slips"><button id="enter" class="sunlit">入桌</button><button id="open">考据卷</button><button id="unfold">拆机台</button></div>
+</section>
+<div id="sun" class="world ui"><output>申初　十五时三十分</output><div id="rail" role="slider" aria-label="窗外时辰" tabindex="0" aria-valuemin="14.5" aria-valuemax="17"><i></i></div><span>14:30</span><span>17:00</span><button id="shadow">单看翼影</button><button id="finish" title="按 B 切换木作与铜色">看铜色</button></div>
+<div id="hint" class="world ui">移掌靠近，看翅影随息起伏</div>
+<div class="world ui" id="key"><button id="sound">开声</button><kbd>Tab</kbd>考据卷 <kbd>L</kbd>拆机台 <kbd>H</kbd>隐显 <kbd>C</kbd>声音字幕 <kbd>⇧ P</kbd>4K 留影</div>
+<div id="motto">天下之至柔，驰骋天下之至坚　<small>《道德经·四十三章》</small></div>
+<div id="caption" aria-live="polite"></div><button id="return" hidden>显 · H</button>
+<div id="toast" role="status"></div>
+<div id="poses" class="lab ui"><button data-pose="0">正看</button><button data-pose="1">侧看</button><button data-pose="2">俯看</button></div>
+<canvas id="axes" class="lab ui" width="192" height="192"></canvas><div class="lab ui" id="watch"></div>
+</main>
+<header class="lab ui chrome"><a href="../../portal/index.html">格物工坊</a><button id="desk">午后书桌</button><button id="scroll">考据卷</button><span id="modes"><button data-mode="game">Game</button><button data-mode="dissolve">Dissolve</button><button data-mode="xray">透视 X</button></span><a href="explainer.html" target="_blank">原理 ↗</a><button id="play">Ⅱ</button><button id="one">单步</button><button id="speed">1×</button><button id="listen">开声</button><button id="panel">检视</button></header>
+<aside id="inspector" class="lab ui">
+ <section><div id="heading"><b>捕捉与连杆原理台</b><small>LAB　14</small></div>
+ <nav><button data-tab="rig">传动</button><button data-tab="board">翼板</button><button data-tab="cut">剖开</button></nav>
+ <div id="rig">
+ <h3>Hierarchy　·　六层木构</h3>
+ <div id="tree"></div>
+ <div id="move"></div><p id="verdict"></p>
+ <button id="base">换回原配杆长</button>
+ </div>
+ <div id="board" hidden>
+ <h3>卷云羽翼　·　按住擦木筋</h3><canvas id="scan" width="312" height="184" aria-label="擦除云桥的二维翼板"></canvas>
+ <div class="pair"><button id="tear">擦断示例</button><button id="mend">补一条顺纹云桥</button></div>
+ <p id="judge"></p><button id="safe">儿童线　2.6 mm</button>
+ <small>朱红处会落下。修复将按原板补回木筋。</small>
+ </div>
+ <div id="cut" hidden><h3>球形溶解　·　切开外壳</h3><div id="sphere"></div></div>
+ <h3>Inspector　·　描骨不描皮</h3>
+ <div class="pair"><button id="trace">叠脊线</button><button id="ancient">看错金银</button></div>
+ <div class="pair"><button id="preset">存配方</button><button id="replay">存回放</button><button id="read">读入</button><input id="file" type="file" accept=".json" hidden></div>
+ <div class="pair"><button id="still">Still</button><button id="snap">4K 留影</button><button id="hide">隐藏 H</button></div>
+ <select id="path" aria-label="渲染路径"><option value="gl">WebGL2 · GLSL</option><option value="gpu">WebGPU · TSL</option><option value="tsl">WebGL2 · TSL</option></select>
+ </section>
+</aside>
+<footer class="lab chrome ui">
+ <nav><button data-foot="Console">Console</button><button data-foot="Timeline">Timeline · 120 Hz</button><button data-foot="Profiler">Profiler</button><button id="demo">演示回放</button></nav>
+ <div id="Console" hidden></div><div id="Timeline"><div id="time"></div></div><div id="Profiler" hidden></div>
+</footer>
+<dialog id="folio" aria-labelledby="booktitle">
+<div id="paper"><div id="wrapper">
+ <div class="top"><button id="back">‹ Q</button><h2 id="booktitle">宋尊考据与机巧图鉴</h2><button id="next">E ›</button><button id="close" aria-label="合卷">×</button></div>
+ <div id="stamp"><button data-leaf="0">原器描骨</button><button data-leaf="1">六层木构</button><button data-leaf="2">镂空云桥</button></div>
+ <div id="plates"><div id="art"><img src="assets/original.png" alt="宋错金银凫尊藏品侧照" id="original"><a id="pair" aria-label="打开同角度叠图" href="./compare.html" target="_blank" rel="noopener"><img alt="胡桃木复原侧照" src="assets/previews/walnut.webp"></a><canvas id="draft" width="720" height="440"></canvas></div><p id="note"></p></div>
+ <div id="source"></div><div id="settings"></div>
+ <div id="endpaper"><a href="explainer.html" target="_blank">翻开做法 ↗</a><button id="apply">回到案前</button></div>
+</div></div>
+</dialog>
+<script type="module" src="./app.mjs"></script></body></html>

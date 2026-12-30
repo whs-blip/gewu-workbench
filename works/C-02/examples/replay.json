@@ -1,0 +1,5 @@
+{
+ "type":"replay","version":1,"tick":0,"safe":2.6,"wing":[],
+ "options":{"stage":"lab","mode":"dissolve","explode":20,"radius":33,"edge":1.1,"cx":1,"cy":43,"cz":17,"glow":1.9,"grain":0.39,"freq":1,"trace":true,"bronze":false},
+ "events":[{"tick":0,"key":"l1","value":14},{"tick":110,"key":"near","value":1},{"tick":342,"key":"l1","value":20},{"tick":600,"key":"l1","value":34},{"tick":840,"key":"l1","value":14},{"tick":985,"key":"near","value":0},{"tick":1200,"key":"clock","value":16.5}]
+}

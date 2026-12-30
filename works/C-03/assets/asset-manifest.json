@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "caseId": "C-03",
+  "units": "mm",
+  "dimensions": [
+    132,
+    58,
+    112
+  ],
+  "axes": "X 长 Y 高 Z 宽",
+  "mesh": "houxi.glb",
+  "extentScope": "灵凫本体，长宽高。另附原理台分组，分离存放。",
+  "reference": {
+    "source": "中銅001540N000000000 · C-02 曲木拟形",
+    "chestWindowMM": 6
+  },
+  "bake": "24 方向 BVH 顶点遮蔽与一次漫反射，按参考窗的可见性和受光表面的反照率烘焙。直射光与环境反射在浏览器内求解。",
+  "compression": "KHR_draco_mesh_compression",
+  "ao": "FU01 + uint32le count + N × (int16le xyz in 0.01 mm, uint8 ambient + diffuse bounce)",
+  "files": [
+    {
+      "path": "Brush-License.txt",
+      "bytes": 4397,
+      "sha256": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08"
+    },
+    {
+      "path": "REBUILD.md",
+      "bytes": 4456,
+      "sha256": "115a5cec13acb52808417dfa8a2bdc7004bdf6f5705030b904e7c2abb538c181"
+    },
+    {
+      "path": "bamboo.webp",
+      "bytes": 259786,
+      "sha256": "1e5a9c830b5c58f86d0d253d4675a86032c7cef3b4f723267e251b68037b0db1"
+    },
+    {
+      "path": "braid.webp",
+      "bytes": 355168,
+      "sha256": "1ce7babaf0d279524185a1a9a6621646190daf3f5ecf69102c510f6b531a9c84"
+    },
+    {
+      "path": "brush.woff",
+      "bytes": 330304,
+      "sha256": "203f6c00b1f32e53165efd694de5435265067118f8fb5c89a28a574e0cd04eb2"
+    },
+    {
+      "path": "build_assets.py",
+      "bytes": 5787,
+      "sha256": "1915d64ac01ed656a909f5750f081800076b45d24f103aef53ed656f4f8eb174"
+    },
+    {
+      "path": "char.webp",
+      "bytes": 441738,
+      "sha256": "4b5879f753c95fe95cc2e1c33e1130eec781a76f6cae59810eb7efc30abb1920"
+    },
+    {
+      "path": "diff.webp",
+      "bytes": 684992,
+      "sha256": "daf8c841c6046f985fd6291d982a13db12ef01fbeee1cacbd5ec5a393f0eeb82"
+    },
+    {
+      "path": "electronics.mjs",
+      "bytes": 7472,
+      "sha256": "98fc34508aa1e8446123d2d1abee80d02c79835734fad0fbaac464d22b7db4ad"
+    },
+    {
+      "path": "export.mjs",
+      "bytes": 281,
+      "sha256": "ecf132a19a6f0a0449adae67c9e5a1b3d0348e453b97074efeb5e21203238f43"
+    },
+    {
+      "path": "form.mjs",
+      "bytes": 15684,
+      "sha256": "14dc613b36614218ccdeb25f22161602e07232efd19b8a7a17cd8f64d4e1f888"
+    },
+    {
+      "path": "houxi.blend",
+      "bytes": 12658601,
+      "sha256": "cc304d94475570cb4be2c8776fdfe2bb8f7c5f5d048f8058dc7d259b0841d93c"
+    },
+    {
+      "path": "houxi.glb",
+      "bytes": 2380772,
+      "sha256": "ea6162cd0353c7320d66bd1fc1f7c954110c2b798460efc9881566bb5ea81673"
+    },
+    {
+      "path": "joint.wav",
+      "bytes": 134478,
+      "sha256": "528aa93ca71aa194ded748cf0b46487456d4ab74130440bc488935d1aa779363"
+    },
+    {
+      "path": "mask.webp",
+      "bytes": 252124,
+      "sha256": "036db9e97247e05c87f9d78fa7afeb5c768215cea74917278a80edc91f640772"
+    },
+    {
+      "path": "nor_gl.webp",
+      "bytes": 276204,
+      "sha256": "67cb56cbe8235d6df0ed3605da1c405ddbe7ce28b88408ede676371acc7a3158"
+    },
+    {
+      "path": "oxide.webp",
+      "bytes": 452870,
+      "sha256": "60ad19854fb05d787b93878af1f1982b1828162e7103111572499e703ccffafe"
+    },
+    {
+      "path": "paper.webp",
+      "bytes": 324570,
+      "sha256": "6359f184ca028ae2d79938eb420151c649751377fd04bd4d2f5d8711ab4f979c"
+    },
+    {
+      "path": "previews/dissolve.webp",
+      "bytes": 116510,
+      "sha256": "cd89b3707efd3fa38e1a50de9093cd6a4c60257821ab8a5d21d0991eef13225a"
+    },
+    {
+      "path": "previews/front.webp",
+      "bytes": 163482,
+      "sha256": "6806cdda5868ffdfdeae706091c1b6fb4081b866e122214130b8fd91fcb87428"
+    },
+    {
+      "path": "previews/game.webp",
+      "bytes": 114202,
+      "sha256": "0d5bcfc1b35d171a2f78134efabd8b88d93957a24d23039815ab8789104377e9"
+    },
+    {
+      "path": "previews/lab.webp",
+      "bytes": 137828,
+      "sha256": "494a5b10ce430ac73272bf6a7889aac9440d960fb551c9815848c352387b3710"
+    },
+    {
+      "path": "previews/phone.webp",
+      "bytes": 54718,
+      "sha256": "0c52a8c2ddf1666c9905b1ab0d2e023a0ceed4486585a1eb733309499e88f905"
+    },
+    {
+      "path": "previews/scroll.webp",
+      "bytes": 54148,
+      "sha256": "12866acb24518957bbc0bd2d5d0eb8246eec3fed61306254975be254e6c66a94"
+    },
+    {
+      "path": "previews/world.webp",
+      "bytes": 105296,
+      "sha256": "28bcd25adf37e99d21425246558358bc8ebe68e938fa55965ed097019e2879b3"
+    },
+    {
+      "path": "previews/xray.webp",
+      "bytes": 101736,
+      "sha256": "d7af278559ce626cca96c198b48a3b75a1363beef065b7658b282e94953ebcd3"
+    },
+    {
+      "path": "resolve.mjs",
+      "bytes": 259,
+      "sha256": "7990b1aab85ee42154ecf231dda1a0e94b1122660325ebeadaffa8b955e40b15"
+    },
+    {
+      "path": "room.hdr",
+      "bytes": 1624482,
+      "sha256": "a258676673c09f07e26f4a62ff6695d2424b9bd33606feaca21cd4135c62f8d3"
+    },
+    {
+      "path": "rough.webp",
+      "bytes": 1155548,
+      "sha256": "a6f3da6aee5f95142cc6d3567c8a7be5f0c1bfe71c92f07e6cec9f962b9414e5"
+    },
+    {
+      "path": "textures.py",
+      "bytes": 1094,
+      "sha256": "43c6b46b3b61e97d29d6cf7495c6f81abdbd77e6c01198f221111baa14feb05e"
+    },
+    {
+      "path": "vertex-ao.bin",
+      "bytes": 1323736,
+      "sha256": "3d24d7eda9568e4b19e917bdb80c5ebccd25e47de939bfec28f937c7fc8014c0"
+    },
+    {
+      "path": "wind.wav",
+      "bytes": 1248078,
+      "sha256": "3e2d2ee5cf910b26679d649588c8a0078fa022e7a528d03b1c66c8c26b04e1ef"
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "灵凫 · replay",
+  "type": "object",
+  "properties": {
+    "version": {
+      "enum": [
+        1
+      ]
+    },
+    "type": {
+      "enum": [
+        "replay"
+      ]
+    },
+    "options": {
+      "type": "object",
+      "properties": {
+        "stage": {
+          "enum": [
+            "world",
+            "lab"
+          ]
+        },
+        "mode": {
+          "enum": [
+            "game",
+            "dissolve",
+            "xray"
+          ]
+        },
+        "mix": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "explode": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "trace": {
+          "type": "boolean"
+        },
+        "bronze": {
+          "type": "boolean"
+        },
+        "shadow": {
+          "type": "boolean"
+        },
+        "cutAt": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "still": {
+          "type": "boolean"
+        },
+        "cx": {
+          "type": "number",
+          "minimum": -66,
+          "maximum": 66
+        },
+        "cy": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 112
+        },
+        "cz": {
+          "type": "number",
+          "minimum": -52,
+          "maximum": 52
+        },
+        "radius": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 112
+        },
+        "edge": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 4
+        },
+        "glow": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "grain": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "freq": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 4
+        }
+      },
+      "required": [
+        "stage",
+        "mode"
+      ],
+      "additionalProperties": false
+    },
+    "input": {
+      "type": "object",
+      "properties": {
+        "clock": {
+          "type": "number",
+          "minimum": 14.5,
+          "maximum": 17
+        },
+        "near": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "l1": {
+          "type": "number",
+          "minimum": 10,
+          "maximum": 36
+        },
+        "l2": {
+          "type": "number",
+          "minimum": 18,
+          "maximum": 50
+        }
+      },
+      "required": [
+        "clock",
+        "near",
+        "l1",
+        "l2"
+      ],
+      "additionalProperties": false
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 432000
+    },
+    "wing": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 57407
+      },
+      "minItems": 0
+    },
+    "view": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "safe": {
+      "enum": [
+        2,
+        2.6
+      ]
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 432000
+              },
+              "key": {
+                "enum": [
+                  "clock"
+                ]
+              },
+              "value": {
+                "type": "number",
+                "minimum": 14.5,
+                "maximum": 17
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 432000
+              },
+              "key": {
+                "enum": [
+                  "near"
+                ]
+              },
+              "value": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 432000
+              },
+              "key": {
+                "enum": [
+                  "l1"
+                ]
+              },
+              "value": {
+                "type": "number",
+                "minimum": 10,
+                "maximum": 36
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 432000
+              },
+              "key": {
+                "enum": [
+                  "l2"
+                ]
+              },
+              "value": {
+                "type": "number",
+                "minimum": 18,
+                "maximum": 50
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "minItems": 0,
+      "maxItems": 100000
+    }
+  },
+  "required": [
+    "type",
+    "version",
+    "tick",
+    "options",
+    "events"
+  ],
+  "additionalProperties": false
+}
