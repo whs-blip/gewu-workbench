@@ -1,0 +1,187 @@
+{
+  "env": {
+    "chromium": "156.0.8078.4",
+    "preview": false,
+    "sw": false,
+    "three": 187
+  },
+  "reports": {
+    "results": [
+      [
+        1.3497073153865091,
+        4.510097896155455,
+        7.270873538800515e-7
+      ],
+      [
+        1.4189454638848122,
+        4.510921688210846,
+        0.000012864754239672038
+      ],
+      [
+        1.27226848955084,
+        4.518198476506261,
+        2.520487214496825e-7
+      ]
+    ],
+    "layout": [
+      {
+        "id": "poster",
+        "format": "16:9",
+        "tokenHash": "f3defc4a",
+        "rects": 6,
+        "pairs": 15
+      },
+      {
+        "id": "magazine",
+        "format": "16:9",
+        "tokenHash": "f3defc4a",
+        "rects": 9,
+        "pairs": 36
+      },
+      {
+        "id": "model",
+        "format": "16:9",
+        "tokenHash": "f3defc4a",
+        "rects": 1,
+        "pairs": 0
+      },
+      {
+        "id": "hall",
+        "format": "16:9",
+        "tokenHash": "f3defc4a",
+        "rects": 5,
+        "pairs": 10
+      },
+      {
+        "id": "mobile",
+        "format": "16:9",
+        "tokenHash": "f3defc4a",
+        "rects": 7,
+        "pairs": 21
+      },
+      {
+        "id": "poster",
+        "format": "4:5",
+        "tokenHash": "f3defc4a",
+        "rects": 6,
+        "pairs": 15
+      },
+      {
+        "id": "magazine",
+        "format": "4:5",
+        "tokenHash": "f3defc4a",
+        "rects": 9,
+        "pairs": 36
+      },
+      {
+        "id": "model",
+        "format": "4:5",
+        "tokenHash": "f3defc4a",
+        "rects": 1,
+        "pairs": 0
+      },
+      {
+        "id": "hall",
+        "format": "4:5",
+        "tokenHash": "f3defc4a",
+        "rects": 5,
+        "pairs": 10
+      },
+      {
+        "id": "mobile",
+        "format": "4:5",
+        "tokenHash": "f3defc4a",
+        "rects": 7,
+        "pairs": 21
+      },
+      {
+        "id": "poster",
+        "format": "9:16",
+        "tokenHash": "f3defc4a",
+        "rects": 6,
+        "pairs": 15
+      },
+      {
+        "id": "magazine",
+        "format": "9:16",
+        "tokenHash": "f3defc4a",
+        "rects": 9,
+        "pairs": 36
+      },
+      {
+        "id": "model",
+        "format": "9:16",
+        "tokenHash": "f3defc4a",
+        "rects": 1,
+        "pairs": 0
+      },
+      {
+        "id": "hall",
+        "format": "9:16",
+        "tokenHash": "f3defc4a",
+        "rects": 5,
+        "pairs": 10
+      },
+      {
+        "id": "mobile",
+        "format": "9:16",
+        "tokenHash": "f3defc4a",
+        "rects": 7,
+        "pairs": 21
+      }
+    ],
+    "rewind": [
+      [
+        0,
+        0.23036512,
+        0.46073024,
+        0.69109536,
+        0.92146048,
+        1.1518256,
+        1.38219072,
+        1.61255584,
+        1.84292096
+      ],
+      [
+        0,
+        0.23036512,
+        0.46073024,
+        0.69109536,
+        0.92146048,
+        1.1518256,
+        1.38219072,
+        1.61255584,
+        1.84292096
+      ]
+    ],
+    "advance": 2,
+    "captionText": "[声] 夏至 · 正午 78.64°（深挑遮阳）",
+    "deepLink": "http://127.0.0.1:56309/works/M-01/live.html?manual=1&backend=webgl&stage=summer&mode=dissolve&clean=1&captions=1#%7B%22themePreset%22%3A2%2C%22explodeFactor%22%3A18%2C%22solarDeclination%22%3A23.44%2C%22curveTension%22%3A0.65%2C%22strokeRatio%22%3A0.75%2C%22poissonRadius%22%3A48%2C%22accentLightness%22%3A0.603%2C%22volume%22%3A36%2C%22cx%22%3A-1.22%2C%22cy%22%3A2.52%2C%22cz%22%3A0.38%2C%22radius%22%3A1.92%2C%22azimuth%22%3A0%2C%22elevation%22%3A0%2C%22noise%22%3A9%2C%22burn%22%3A7%7D",
+    "stillOk": true,
+    "resizes": [
+      {
+        "w": 420,
+        "h": 452.390625,
+        "cw": 420,
+        "ch": 452,
+        "diff": 0.0008023378750241505
+      },
+      {
+        "w": 934,
+        "h": 597,
+        "cw": 934,
+        "ch": 597,
+        "diff": 0
+      }
+    ],
+    "deepProcedural": {
+      "mode": "dissolve",
+      "captions": true,
+      "dec": 23.44,
+      "source": "procedural · r187",
+      "draw": 94,
+      "tri": 17908
+    }
+  },
+  "failures": []
+}

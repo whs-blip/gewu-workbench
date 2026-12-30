@@ -1,0 +1,2176 @@
+{
+  "caseId": "M-02",
+  "revision": "R1",
+  "environment": {
+    "node": "v24.24.0",
+    "chromium": "158.0.8127.0",
+    "software": "SwiftShader",
+    "offline": true,
+    "sharedBundleSHA256": "b546dfd5df23b451a6818847f1e38abf83b33d9a216eb4c0aa25727649ca8c69",
+    "sharedModules": {
+      "shared/renderer.js": "f67c0d44d969602b374ed39f0bb826ec3f0194f225ce727fcc618cb6deb7fe63",
+      "shared/clock.js": "ce549c4fac03939dd16ce8112a49390ac347af7e2c7a1123472b43dc8c6cae4a",
+      "portal/brand.js": "1a8ff5508080cfa9b68ed844af4dde91f5bbe4f2029cabcb3885b441f4ec3d4b",
+      "vendor/three/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "vendor/three/three.webgpu.js": "eafead3154ec06093f3108bddceab360f048a6fcebd7c085d5aae0ab5404bd25",
+      "vendor/three/three.tsl.js": "d8f3cdb8b85b799a5631bd9a8d77e185d88ce1eb1bb051f48b332728a5423e3f"
+    }
+  },
+  "remountEnv": {
+    "node": "v24.24.0",
+    "chromium": "158.0.8127.0",
+    "software": "SwiftShader",
+    "offline": true,
+    "sharedBundleSHA256": "b546dfd5df23b451a6818847f1e38abf83b33d9a216eb4c0aa25727649ca8c69",
+    "sharedModules": {
+      "shared/renderer.js": "f67c0d44d969602b374ed39f0bb826ec3f0194f225ce727fcc618cb6deb7fe63",
+      "shared/clock.js": "ce549c4fac03939dd16ce8112a49390ac347af7e2c7a1123472b43dc8c6cae4a",
+      "portal/brand.js": "1a8ff5508080cfa9b68ed844af4dde91f5bbe4f2029cabcb3885b441f4ec3d4b",
+      "vendor/three/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "vendor/three/three.webgpu.js": "eafead3154ec06093f3108bddceab360f048a6fcebd7c085d5aae0ab5404bd25",
+      "vendor/three/three.tsl.js": "d8f3cdb8b85b799a5631bd9a8d77e185d88ce1eb1bb051f48b332728a5423e3f"
+    },
+    "width": 320,
+    "height": 180
+  },
+  "checks": {
+    "skill": "agent-ui-fourstates",
+    "knobs": 16,
+    "credits": true,
+    "metrics": {
+      "primitives": 49,
+      "triangles": 517986,
+      "draco": 49,
+      "webp": 15,
+      "external": 0
+    },
+    "scannedText": 40,
+    "issues": []
+  },
+  "unit": {
+    "P1": {
+      "verified": 4,
+      "bound": 4,
+      "unsupported": 2,
+      "flagged": 2,
+      "customId": "U1",
+      "customLimit": 3
+    },
+    "P2": {
+      "hashes": [
+        "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+        "bdf9fc8c91ebe0c5a67f091a105385f76e45a91e80fc52b5c8a56b73ea07627f",
+        "676282388f3c0be0aa71e3ed2efce4d9f244ee49b425ffa1a16b3cd4c287b1c7",
+        "217a0d47a69a5776434f4ee320596bfc52d4c87f520c134997e26f611f067469",
+        "014638c5bf3b2ab71c47e6570b950c428c3b364270704e954520e38deb4c64c4",
+        "bdf9fc8c91ebe0c5a67f091a105385f76e45a91e80fc52b5c8a56b73ea07627f"
+      ],
+      "undo": [
+        "014638c5bf3b2ab71c47e6570b950c428c3b364270704e954520e38deb4c64c4",
+        "217a0d47a69a5776434f4ee320596bfc52d4c87f520c134997e26f611f067469",
+        "676282388f3c0be0aa71e3ed2efce4d9f244ee49b425ffa1a16b3cd4c287b1c7",
+        "bdf9fc8c91ebe0c5a67f091a105385f76e45a91e80fc52b5c8a56b73ea07627f",
+        "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe"
+      ],
+      "redo": [
+        "bdf9fc8c91ebe0c5a67f091a105385f76e45a91e80fc52b5c8a56b73ea07627f",
+        "676282388f3c0be0aa71e3ed2efce4d9f244ee49b425ffa1a16b3cd4c287b1c7",
+        "217a0d47a69a5776434f4ee320596bfc52d4c87f520c134997e26f611f067469",
+        "014638c5bf3b2ab71c47e6570b950c428c3b364270704e954520e38deb4c64c4",
+        "bdf9fc8c91ebe0c5a67f091a105385f76e45a91e80fc52b5c8a56b73ea07627f"
+      ],
+      "hashErrors": 0,
+      "approvals": 5
+    },
+    "P3": {
+      "modes": [
+        "empty",
+        "loading",
+        "ready",
+        "overflow",
+        "error"
+      ],
+      "overflowCharacters": 2400,
+      "cancelHash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+      "errorHash": "bdf9fc8c91ebe0c5a67f091a105385f76e45a91e80fc52b5c8a56b73ea07627f"
+    },
+    "P4": [
+      {
+        "safe": 0,
+        "minContrast": 6.886356911353076,
+        "pairs": 19,
+        "signs": [
+          "[＋增]",
+          "[－删]"
+        ]
+      },
+      {
+        "safe": 1,
+        "minContrast": 7.363894923846184,
+        "pairs": 19,
+        "signs": [
+          "[＋增]",
+          "[－删]"
+        ]
+      }
+    ],
+    "P5": {
+      "rates": [
+        30,
+        60,
+        120
+      ],
+      "ticks": 600,
+      "samples": 150,
+      "changes": 7,
+      "motionRange": 7.222855462771428,
+      "threadRange": 4.0311444888351025,
+      "diffs": [
+        {
+          "rate": 30,
+          "motionError": 0,
+          "filamentError": 0
+        },
+        {
+          "rate": 60,
+          "motionError": 0,
+          "filamentError": 0
+        }
+      ],
+      "maxError": 0
+    },
+    "P6": {
+      "ticks": 1001,
+      "events": 20,
+      "trace": "121ac1c0205c817e4efa2d9626df47b7535dcd0f1d89fd4eea98d22d46320631",
+      "maxError": 0,
+      "exampleTick": 2500,
+      "exampleHash": "bdf9fc8c91ebe0c5a67f091a105385f76e45a91e80fc52b5c8a56b73ea07627f"
+    }
+  },
+  "render": {
+    "backend": "webgl",
+    "details": false,
+    "environment": {
+      "width": 3840,
+      "height": 2160,
+      "deviceScaleFactor": 1,
+      "swiftShaderRequested": true,
+      "chromium": "158.0.8127.0"
+    },
+    "frames": [
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 3840,
+        "height": 2160,
+        "eye": [
+          5.59,
+          14.89,
+          20.23
+        ],
+        "target": [
+          -0.28,
+          -0.06000000000000001,
+          0.07
+        ],
+        "pmrem": true,
+        "drawCalls": 129,
+        "triangles": 796604,
+        "visibleTriangles": 631802,
+        "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+        "phase": "Dry-Run",
+        "source": "F4",
+        "rate": 1,
+        "blocked": 0,
+        "contrast": 6.886356911353076,
+        "chaos": "ready",
+        "lens": [
+          -4.350887,
+          0.6736881011294469,
+          -0.3644399613559006,
+          0
+        ],
+        "pose": "wide",
+        "file": "evidence/game.png",
+        "preview": "assets/previews/game.webp",
+        "sha256": "63aeac35a87cafccedb1ba5210abcf26dca087c5d1383c2092414a3852768f3a",
+        "previewSha256": "d57fcaea3f66a6def982ed6d37eb126a04b5b5487cc0dd3bab7e22c7995f083d",
+        "bytes": 4862620,
+        "previewBytes": 189452
+      },
+      {
+        "mode": "dissolve",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 3840,
+        "height": 2160,
+        "eye": [
+          5.59,
+          14.89,
+          20.23
+        ],
+        "target": [
+          -0.28,
+          -0.06000000000000001,
+          0.07
+        ],
+        "pmrem": true,
+        "drawCalls": 127,
+        "triangles": 796600,
+        "visibleTriangles": 631800,
+        "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+        "phase": "Dry-Run",
+        "source": "F4",
+        "rate": 1,
+        "blocked": 0,
+        "contrast": 6.886356911353076,
+        "chaos": "ready",
+        "lens": [
+          -4.350887,
+          0.6736881011294469,
+          -0.3644399613559006,
+          0
+        ],
+        "pose": "wide",
+        "file": "evidence/dissolve.png",
+        "preview": "assets/previews/dissolve.webp",
+        "sha256": "bb601d4e15ed554a1fb4bacb5efd8c9e053e784a63e8018f1325e6719a2b8cac",
+        "previewSha256": "8f0a295648b0adf90deb69e8f078daa41449972ff10aa4fe4234793e3df53890",
+        "bytes": 3991977,
+        "previewBytes": 142708
+      },
+      {
+        "mode": "xray",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 3840,
+        "height": 2160,
+        "eye": [
+          5.59,
+          14.89,
+          20.23
+        ],
+        "target": [
+          -0.28,
+          -0.06000000000000001,
+          0.07
+        ],
+        "pmrem": true,
+        "drawCalls": 102,
+        "triangles": 2352,
+        "visibleTriangles": 633766,
+        "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+        "phase": "Dry-Run",
+        "source": "F4",
+        "rate": 1,
+        "blocked": 0,
+        "contrast": 6.886356911353076,
+        "chaos": "ready",
+        "lens": [
+          -4.350887,
+          0.6736881011294469,
+          -0.3644399613559006,
+          0
+        ],
+        "pose": "wide",
+        "file": "evidence/xray.png",
+        "preview": "assets/previews/xray.webp",
+        "sha256": "0a002c784524caf4b3037b1d009a1c68bd749826dbc307919e558a78a0844938",
+        "previewSha256": "b5ba081be534156b72aadae03669ff68aac491471160ebc056cd92f6129eee07",
+        "bytes": 6176425,
+        "previewBytes": 230870
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "release": {
+      "before": {
+        "geometries": 100,
+        "textures": 33
+      },
+      "remaining": 0,
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "canvases": 0,
+      "aborted": true,
+      "audio": 0
+    }
+  },
+  "details": {
+    "backend": "webgl",
+    "details": true,
+    "environment": {
+      "width": 1600,
+      "height": 900,
+      "deviceScaleFactor": 1,
+      "swiftShaderRequested": true,
+      "chromium": "158.0.8127.0"
+    },
+    "frames": [
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "eye": [
+          -2.76,
+          7.16,
+          3.5500000000000003
+        ],
+        "target": [
+          -2.6,
+          0.22000000000000006,
+          -0.13
+        ],
+        "pmrem": true,
+        "drawCalls": 86,
+        "triangles": 575846,
+        "visibleTriangles": 631802,
+        "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+        "phase": "Dry-Run",
+        "source": "F1",
+        "rate": 1,
+        "blocked": 0,
+        "contrast": 6.886356911353076,
+        "chaos": "ready",
+        "lens": [
+          -0.6866060000000003,
+          0.6590383312064139,
+          -0.6530444888351019,
+          0
+        ],
+        "pose": "paper",
+        "file": "assets/details/paper.webp",
+        "sha256": "a5829d64c700a2a655d4692a64555a515a446719f2c0f16c746b243817b12f2a",
+        "bytes": 425332
+      },
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "eye": [
+          3.32,
+          4.28,
+          4.84
+        ],
+        "target": [
+          3.23,
+          1.1199999999999999,
+          -1.4
+        ],
+        "pmrem": true,
+        "drawCalls": 72,
+        "triangles": 424744,
+        "visibleTriangles": 631802,
+        "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+        "phase": "Dry-Run",
+        "source": "F4",
+        "rate": 1,
+        "blocked": 0,
+        "contrast": 6.886356911353076,
+        "chaos": "ready",
+        "lens": [
+          -4.350887,
+          0.6736881011294469,
+          -0.3644399613559006,
+          0
+        ],
+        "pose": "ledger",
+        "file": "assets/details/ledger.webp",
+        "sha256": "fec4c6cb77adc0a9f25fbc15313fd2119166457fd34eb4c33a85cada2a16076e",
+        "bytes": 160292
+      },
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "eye": [
+          3,
+          4.22,
+          5.03
+        ],
+        "target": [
+          2.54,
+          0.07999999999999997,
+          3.18
+        ],
+        "pmrem": true,
+        "drawCalls": 86,
+        "triangles": 508428,
+        "visibleTriangles": 631802,
+        "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+        "phase": "Dry-Run",
+        "source": "F4",
+        "rate": 1,
+        "blocked": 0,
+        "contrast": 6.886356911353076,
+        "chaos": "ready",
+        "lens": [
+          -4.350887,
+          0.6736881011294469,
+          -0.3644399613559006,
+          0
+        ],
+        "pose": "coin",
+        "file": "assets/details/coin.webp",
+        "sha256": "a49b4df8b0b4db69a369c1ea070f25f22e150bee6924dc92cded7a7342fad8bb",
+        "bytes": 302076
+      },
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "eye": [
+          3.7199999999999998,
+          0.5300000000000001,
+          10.46
+        ],
+        "target": [
+          2.04,
+          -0.64,
+          4.37
+        ],
+        "pmrem": true,
+        "drawCalls": 120,
+        "triangles": 784420,
+        "visibleTriangles": 631802,
+        "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+        "phase": "Dry-Run",
+        "source": "F4",
+        "rate": 1,
+        "blocked": 0,
+        "contrast": 6.886356911353076,
+        "chaos": "ready",
+        "lens": [
+          -4.350887,
+          0.6736881011294469,
+          -0.3644399613559006,
+          0
+        ],
+        "pose": "mechanism",
+        "file": "assets/details/mechanism.webp",
+        "sha256": "9a04a1dc0923145b40e77a98009a324d884bfa19950ae7c49e4015f5efb8ae7b",
+        "bytes": 259770
+      },
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "eye": [
+          -9.349999999999998,
+          5.339999999999998,
+          2.799999999999999
+        ],
+        "target": [
+          -4.26,
+          2,
+          -3.21
+        ],
+        "pmrem": true,
+        "drawCalls": 100,
+        "triangles": 574316,
+        "visibleTriangles": 631802,
+        "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+        "phase": "Dry-Run",
+        "source": "F4",
+        "rate": 1,
+        "blocked": 0,
+        "contrast": 6.886356911353076,
+        "chaos": "ready",
+        "lens": [
+          -4.350887,
+          0.6736881011294469,
+          -0.3644399613559006,
+          0
+        ],
+        "pose": "lamp",
+        "file": "assets/details/lamp.webp",
+        "sha256": "1b99da79aad9fca06bf6fb63b9818e499bfd072e4c7eea58d3286426162422a1",
+        "bytes": 237728
+      },
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "eye": [
+          4.92,
+          5.39,
+          6.179999999999999
+        ],
+        "target": [
+          3.1900000000000004,
+          0.9100000000000003,
+          -0.8270000000000001
+        ],
+        "pmrem": true,
+        "drawCalls": 92,
+        "triangles": 561564,
+        "visibleTriangles": 631802,
+        "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+        "phase": "Dry-Run",
+        "source": null,
+        "rate": 0.6666666666666666,
+        "blocked": 2,
+        "contrast": 6.886356911353076,
+        "chaos": "ready",
+        "lens": [
+          -0.6921000000000002,
+          0.6672413831442148,
+          -0.35744539104485507,
+          0
+        ],
+        "pose": "alert",
+        "file": "assets/details/alert.webp",
+        "sha256": "307e54d8f8aaf287f552e2f0e75aabbd1e79c3cb4ee559f12261e70f3af74542",
+        "bytes": 297726
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "release": {
+      "before": {
+        "geometries": 98,
+        "textures": 33
+      },
+      "remaining": 0,
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "canvases": 0,
+      "aborted": true,
+      "audio": 0
+    }
+  },
+  "review": {
+    "errors": [],
+    "warnings": [],
+    "offsite": [],
+    "chromium": "158.0.8127.0",
+    "frame": {
+      "mode": "game",
+      "tick": 0,
+      "backend": "webgl",
+      "width": 1075,
+      "height": 800,
+      "eye": [
+        6.228874418604652,
+        16.517116279069768,
+        22.42415813953489
+      ],
+      "target": [
+        -0.28,
+        -0.06000000000000001,
+        0.07
+      ],
+      "pmrem": true,
+      "drawCalls": 129,
+      "triangles": 796604,
+      "visibleTriangles": 631802,
+      "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+      "phase": "Draft",
+      "source": "F4",
+      "rate": 1,
+      "blocked": 0,
+      "contrast": 6.886356911353076,
+      "chaos": "ready",
+      "lens": [
+        -4.350887,
+        0.6736881011294469,
+        -0.3644399613559006,
+        0
+      ]
+    },
+    "tests": {
+      "blocked": 2,
+      "guarded": true,
+      "locked": true,
+      "changed": true,
+      "rollback": true,
+      "streaming": 15,
+      "canceled": true,
+      "overflow": 2400,
+      "contains": true,
+      "preserved": true,
+      "custom": "U1",
+      "approved": "0a8bc05a5d897cc3683e13c71be3be6597203097628e1f941185e6c146d7a34a",
+      "stamp": "014638c5bf3b2ab71c47e6570b950c428c3b364270704e954520e38deb4c64c4",
+      "step": 2,
+      "count": 16,
+      "toggled": true,
+      "lever": {
+        "lever": true
+      },
+      "xy": [
+        814.9387016360896,
+        600.0961343457927
+      ]
+    },
+    "undoLever": "014638c5bf3b2ab71c47e6570b950c428c3b364270704e954520e38deb4c64c4",
+    "redoLever": "0a8bc05a5d897cc3683e13c71be3be6597203097628e1f941185e6c146d7a34a",
+    "release": {
+      "before": {
+        "geometries": 98,
+        "textures": 33
+      },
+      "remaining": 0,
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "canvases": 0,
+      "aborted": true,
+      "audio": 0
+    },
+    "paper": {
+      "buttons": 2,
+      "signed": true,
+      "redo": true
+    }
+  },
+  "remount": [
+    {
+      "backend": "webgl",
+      "chromium": "158.0.8127.0",
+      "swiftShaderRequested": true,
+      "rows": [
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 129,
+          "triangles": 796604,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "geometries": 98,
+            "textures": 33
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 1
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 129,
+          "triangles": 796604,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "geometries": 98,
+            "textures": 33
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 2
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 129,
+          "triangles": 796604,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "geometries": 98,
+            "textures": 33
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 3
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 129,
+          "triangles": 796604,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "geometries": 98,
+            "textures": 33
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 4
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 129,
+          "triangles": 796604,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "geometries": 98,
+            "textures": 33
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 5
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 129,
+          "triangles": 796604,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "geometries": 98,
+            "textures": 33
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 6
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 129,
+          "triangles": 796604,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "geometries": 98,
+            "textures": 33
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 7
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 129,
+          "triangles": 796604,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "geometries": 98,
+            "textures": 33
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 8
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 129,
+          "triangles": 796604,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "geometries": 98,
+            "textures": 33
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 9
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 129,
+          "triangles": 796604,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "geometries": 98,
+            "textures": 33
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 10
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "backend": "webgpu",
+      "chromium": "158.0.8127.0",
+      "swiftShaderRequested": true,
+      "rows": [
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 130,
+          "triangles": 796605,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "attributes": 282,
+            "attributesSize": 41008748,
+            "geometries": 99,
+            "indexAttributes": 64,
+            "indexAttributesSize": 6570252,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 34,
+            "programsSize": 231273,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 35,
+            "texturesSize": 254323617,
+            "uniformBuffers": 141,
+            "uniformBuffersSize": 35408,
+            "total": 302169298
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 1
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 130,
+          "triangles": 796605,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "attributes": 282,
+            "attributesSize": 41008748,
+            "geometries": 99,
+            "indexAttributes": 64,
+            "indexAttributesSize": 6570252,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 34,
+            "programsSize": 231273,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 35,
+            "texturesSize": 254323617,
+            "uniformBuffers": 141,
+            "uniformBuffersSize": 35408,
+            "total": 302169298
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 2
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 130,
+          "triangles": 796605,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "attributes": 282,
+            "attributesSize": 41008748,
+            "geometries": 99,
+            "indexAttributes": 64,
+            "indexAttributesSize": 6570252,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 34,
+            "programsSize": 231273,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 35,
+            "texturesSize": 254323617,
+            "uniformBuffers": 141,
+            "uniformBuffersSize": 35408,
+            "total": 302169298
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 3
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 130,
+          "triangles": 796605,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "attributes": 282,
+            "attributesSize": 41008748,
+            "geometries": 99,
+            "indexAttributes": 64,
+            "indexAttributesSize": 6570252,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 34,
+            "programsSize": 231273,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 35,
+            "texturesSize": 254323617,
+            "uniformBuffers": 141,
+            "uniformBuffersSize": 35408,
+            "total": 302169298
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 4
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 130,
+          "triangles": 796605,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "attributes": 282,
+            "attributesSize": 41008748,
+            "geometries": 99,
+            "indexAttributes": 64,
+            "indexAttributesSize": 6570252,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 34,
+            "programsSize": 231273,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 35,
+            "texturesSize": 254323617,
+            "uniformBuffers": 141,
+            "uniformBuffersSize": 35408,
+            "total": 302169298
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 5
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 130,
+          "triangles": 796605,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "attributes": 282,
+            "attributesSize": 41008748,
+            "geometries": 99,
+            "indexAttributes": 64,
+            "indexAttributesSize": 6570252,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 34,
+            "programsSize": 231273,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 35,
+            "texturesSize": 254323617,
+            "uniformBuffers": 141,
+            "uniformBuffersSize": 35408,
+            "total": 302169298
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 6
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 130,
+          "triangles": 796605,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "attributes": 282,
+            "attributesSize": 41008748,
+            "geometries": 99,
+            "indexAttributes": 64,
+            "indexAttributesSize": 6570252,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 34,
+            "programsSize": 231273,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 35,
+            "texturesSize": 254323617,
+            "uniformBuffers": 141,
+            "uniformBuffersSize": 35408,
+            "total": 302169298
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 7
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 130,
+          "triangles": 796605,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "attributes": 282,
+            "attributesSize": 41008748,
+            "geometries": 99,
+            "indexAttributes": 64,
+            "indexAttributesSize": 6570252,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 34,
+            "programsSize": 231273,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 35,
+            "texturesSize": 254323617,
+            "uniformBuffers": 141,
+            "uniformBuffersSize": 35408,
+            "total": 302169298
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 8
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 130,
+          "triangles": 796605,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "attributes": 282,
+            "attributesSize": 41008748,
+            "geometries": 99,
+            "indexAttributes": 64,
+            "indexAttributesSize": 6570252,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 34,
+            "programsSize": 231273,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 35,
+            "texturesSize": 254323617,
+            "uniformBuffers": 141,
+            "uniformBuffersSize": 35408,
+            "total": 302169298
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 9
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            5.59,
+            14.89,
+            20.23
+          ],
+          "target": [
+            -0.28,
+            -0.06000000000000001,
+            0.07
+          ],
+          "pmrem": true,
+          "drawCalls": 130,
+          "triangles": 796605,
+          "visibleTriangles": 631802,
+          "hash": "6f967d13ab53cff92bf48c52f846bbd5b376f55202f01c1313f28b0b7f3f95fe",
+          "phase": "Draft",
+          "source": "F4",
+          "rate": 1,
+          "blocked": 0,
+          "contrast": 6.886356911353076,
+          "chaos": "ready",
+          "lens": [
+            -4.350887,
+            0.6736881011294469,
+            -0.3644399613559006,
+            0
+          ],
+          "before": {
+            "attributes": 282,
+            "attributesSize": 41008748,
+            "geometries": 99,
+            "indexAttributes": 64,
+            "indexAttributesSize": 6570252,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 34,
+            "programsSize": 231273,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 35,
+            "texturesSize": 254323617,
+            "uniformBuffers": 141,
+            "uniformBuffersSize": 35408,
+            "total": 302169298
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "cycle": 10
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        "THREE.AttributeNode: Vertex attribute \"uv\" not found on geometry."
+      ]
+    }
+  ],
+  "offlineGallery": {
+    "offline": true,
+    "errors": [],
+    "desktop": [
+      [
+        "game.webp",
+        1600,
+        900,
+        3840,
+        2160
+      ],
+      [
+        "dissolve.webp",
+        1600,
+        900,
+        3840,
+        2160
+      ],
+      [
+        "xray.webp",
+        1600,
+        900,
+        3840,
+        2160
+      ],
+      [
+        "paper.webp",
+        1600,
+        900
+      ],
+      [
+        "ledger.webp",
+        1600,
+        900
+      ],
+      [
+        "coin.webp",
+        1600,
+        900
+      ],
+      [
+        "mechanism.webp",
+        1600,
+        900
+      ],
+      [
+        "lamp.webp",
+        1600,
+        900
+      ],
+      [
+        "alert.webp",
+        1600,
+        900
+      ]
+    ],
+    "mobile": [
+      [
+        "game.webp",
+        1600,
+        900,
+        3840,
+        2160
+      ],
+      [
+        "dissolve.webp",
+        1600,
+        900,
+        3840,
+        2160
+      ],
+      [
+        "xray.webp",
+        1600,
+        900,
+        3840,
+        2160
+      ],
+      [
+        "paper.webp",
+        1600,
+        900
+      ],
+      [
+        "ledger.webp",
+        1600,
+        900
+      ],
+      [
+        "coin.webp",
+        1600,
+        900
+      ],
+      [
+        "mechanism.webp",
+        1600,
+        900
+      ],
+      [
+        "lamp.webp",
+        1600,
+        900
+      ],
+      [
+        "alert.webp",
+        1600,
+        900
+      ]
+    ]
+  },
+  "webgpuFollowup": {
+    "note": "十轮记录中 WebGPU 曾提示光点缺少纹理坐标。补齐该属性后以同一机位和同一逻辑步在 WebGPU 单独复查三态。此处仅记复查图像摘要，4K 出版清样采用 WebGL2。",
+    "backend": "webgpu",
+    "frames": [
+      {
+        "mode": "game",
+        "width": 832,
+        "height": 468,
+        "drawCalls": 130,
+        "triangles": 796605,
+        "visibleTriangles": 631802,
+        "tick": 360,
+        "sha256": "e8788734ce22de7ff58048e713c57eefa2af3cdc1ee68d5a0b928040a325a39a"
+      },
+      {
+        "mode": "dissolve",
+        "width": 832,
+        "height": 468,
+        "drawCalls": 128,
+        "triangles": 796601,
+        "visibleTriangles": 631800,
+        "tick": 360,
+        "sha256": "afc3e215d14e2e85a3bf8d3aeb5b0ee8440536420cae6bd6e5e436431ea314fe"
+      },
+      {
+        "mode": "xray",
+        "width": 832,
+        "height": 468,
+        "drawCalls": 103,
+        "triangles": 1265181,
+        "visibleTriangles": 633766,
+        "tick": 360,
+        "sha256": "828a07c0128f43c42083a08456f0dcecf54c046ece1a0b155177273dbc99e468"
+      }
+    ],
+    "warnings": []
+  },
+  "notes": [
+    "本章书页为据卷四正文校读的两张教学重排图，不作陶本扫描底片。",
+    "可见三角面为可见节点的索引或顶点展开数，提交值取底座渲染器。",
+    "重挂记录反映所测浏览器的资源计数、画布和监听器释放，不测独立显卡帧率或驱动内部缓存。",
+    "溯源率只检验出处关联。自备引文须由用户审核。",
+    "SHA-256 按文件内容逐项计算，排除 EVIDENCE.json 自身。"
+  ],
+  "sha256": {
+    "CREDITS.md": "d53cd64e5333f025f41cece98e4396f9d406396399341c2b394b88545e16c2ab",
+    "KNOBS.json": "84dc9cc222a44d6b8491546412713b2b253189fc51b34b7124a2c7fe76322072",
+    "README.md": "d35e33e384f93905062e7d0bab55b8c967265f65d006d2b14522b70f6cc0c361",
+    "SKILL.md": "485f848da9a730e16b2f5697baffa05abe2a3923fcb1a284cbac6cde4c9c488e",
+    "assets/README.md": "9e3b01efefcac1eec914d64e12a2cf18b8aeabd20ce19ff10f94913a888ff161",
+    "assets/asset-manifest.json": "00088ce3acf7d5abc8664a86cad2eb5331f5c915f95cd813a4a5512b445b2ea6",
+    "assets/bench-ao.bin": "fdd1c41f0f408430cd68e38f0b11663ae1eed78cb95f9467ec32757ec848ae61",
+    "assets/bench-maps/brass-Color.webp": "fdd48b8279085a3f34e2139788af8ca38b6096366a1b7585d3b4462a25d63283",
+    "assets/bench-maps/brass-Normal.webp": "c2916fd87d3d9f2c3ce4f5abddbaa33d4fa3956ac931d19d32849158c0fdde55",
+    "assets/bench-maps/brass-Surface.webp": "8377e5dde7e9d1294c991c35de725fb06cd22ba78b012ebdc472d3521198e8ac",
+    "assets/bench-maps/burl-Color.webp": "3468f790597b07db310818fd8bd158d98ab7ffb0cea23caf7c6a5a9a48f8b9f6",
+    "assets/bench-maps/burl-Normal.webp": "cafb4cf6162f110d519a3a26b858b3f3b49e6c08ef4a7254e97ba5bc4d291533",
+    "assets/bench-maps/burl-Surface.webp": "135686dbbcecbc4d63c52d3f5062aaf3c90ed53c99d54bfd226b2718ec0af97a",
+    "assets/bench-maps/copper-Color.webp": "a1b2d242c03cc28df54fb406e8514d0fa18090073b577821e123d44d717b2bc3",
+    "assets/bench-maps/copper-Normal.webp": "33fbbe6c293793536042b24c18f97af258314ec0c5b246d363a3a6ad4d01a60a",
+    "assets/bench-maps/copper-Surface.webp": "c2ece60c8d7e68cb9fa5c9730cc6d315186128e25167bd8e1ddbce84375cdee3",
+    "assets/bench-maps/steel-Color.webp": "766a44b2458153818f9bd0e1bfbb633cd43ebdcf56cc692b31865f30214de8fd",
+    "assets/bench-maps/steel-Normal.webp": "b9de4e5326581c45f44ac47a6aadadda49f228f76dafc0c26a9bac8feec6bc1e",
+    "assets/bench-maps/steel-Surface.webp": "88f4465f78933e117ce1654b928b1ee6440ec12acb186f889be8e8e01555957a",
+    "assets/bench-maps/walnut-Color.webp": "a166c8b17d03e9c86d5a91b379149de2da2574c4e8a4f73d9f75700a33f5fd4d",
+    "assets/bench-maps/walnut-Normal.webp": "e14d1f67a1664191d428a7ecdccc5d1d3235b0ee708941bbbb28a845d96c3fb8",
+    "assets/bench-maps/walnut-Surface.webp": "624c914b52b5f4b278756cdfe9080a6635233d34ef865caa9e3070a0a5402455",
+    "assets/bench.blend": "aa0140825eaa0299db5aa4926768f61b45e5a8771e523f2e2350e93c66409316",
+    "assets/bench.glb": "dbc352fe64726196f2c160aceb55bbda76397ee8e717271baa8564b56f2555a2",
+    "assets/details/alert.webp": "307e54d8f8aaf287f552e2f0e75aabbd1e79c3cb4ee559f12261e70f3af74542",
+    "assets/details/coin.webp": "a49b4df8b0b4db69a369c1ea070f25f22e150bee6924dc92cded7a7342fad8bb",
+    "assets/details/lamp.webp": "1b99da79aad9fca06bf6fb63b9818e499bfd072e4c7eea58d3286426162422a1",
+    "assets/details/ledger.webp": "fec4c6cb77adc0a9f25fbc15313fd2119166457fd34eb4c33a85cada2a16076e",
+    "assets/details/mechanism.webp": "9a04a1dc0923145b40e77a98009a324d884bfa19950ae7c49e4015f5efb8ae7b",
+    "assets/details/paper.webp": "a5829d64c700a2a655d4692a64555a515a446719f2c0f16c746b243817b12f2a",
+    "assets/folio-left.webp": "f83c7ee42a89578ff288854a9bd23754cf5608b857d946f18c09961c50198503",
+    "assets/folio-right.webp": "547cec12388ae94da74e949c6489f42a65efae3166165fb6e5cf5444f6b94275",
+    "assets/previews/dissolve.webp": "8f0a295648b0adf90deb69e8f078daa41449972ff10aa4fe4234793e3df53890",
+    "assets/previews/game.webp": "d57fcaea3f66a6def982ed6d37eb126a04b5b5487cc0dd3bab7e22c7995f083d",
+    "assets/previews/xray.webp": "b5ba081be534156b72aadae03669ff68aac491471160ebc056cd92f6129eee07",
+    "capture.mjs": "8ebb743dfd7dd18401f62687c3c6531469f8414b4b5fa897aba88ac5252c4a39",
+    "curator-test.mjs": "a421ecc7f5a7824466969e67518cce68b6e5cc9a57ce8c7442a7cff2718d9944",
+    "evidence/dissolve.png": "bb601d4e15ed554a1fb4bacb5efd8c9e053e784a63e8018f1325e6719a2b8cac",
+    "evidence/game.png": "63aeac35a87cafccedb1ba5210abcf26dca087c5d1383c2092414a3852768f3a",
+    "evidence/xray.png": "0a002c784524caf4b3037b1d009a1c68bd749826dbc307919e558a78a0844938",
+    "examples/preset.json": "8e5b3c7c4df15e3b45793f87604372622bd6abafb3ac9f27f6c16770102d33df",
+    "examples/replay.json": "d27b8b9dce73ac45119a6b19bcaec4b199c8e8818b34892802c235d6cbe559d4",
+    "explainer.html": "99b40e033b5706b069aac46a8ceb459915593edbc77228cfb4605fd5240e773e",
+    "interact.mjs": "ed84b209b42309282a916064954f6cac23e3aef232f3e0687972843a4c28b2a0",
+    "live.html": "b576e516d0b55eb402bb73865b4fd8cdc9da43386aaed822a2c4f94cd97b0595",
+    "package.json": "89c47db7851f89caec72da4f215ebc21cf1e294aeef3b45d2583562d846ab035",
+    "register.mjs": "f548bffe4209df66c27c5125a2167da02dd13be0ff56057be308bf1f9f51d432",
+    "review.html": "e06b98d2f8b4531f55f13daa620f315619150da9f40793d2d171e80355b3fa18",
+    "schemas/preset.schema.json": "75da4ff4cdde2074f603ac1ceb3f0c3ac8dde4e77d6e4c89c6f156bfa52ae909",
+    "schemas/replay.schema.json": "317c5b47cbe0c9fa66b9df9dc57f6a64e72d56892c37e6be40c22e176b61f599",
+    "serve.mjs": "9b76de08f127c85ad066bf1bfd245a553cd051dda2e50e519bc6684553546e0a",
+    "src/curator.js": "4f0acf87ca783e2a160674e348f816dd7e2937b3ecfd22ca3c49645bd5f96637",
+    "src/editor.css": "7a08e6e4e093e2746fc535eec8b291444c8f8d2437abe6ce2ab1719618a5583e",
+    "src/editor.js": "2a9510b0ca7823871cd57e653546a37bfe95adeef3f531bb8a8cfa19f6208623",
+    "src/folio.js": "45f19361aba2a9681c4dd4138db53c33ea04c57fb44ea00673971e1a21360c75",
+    "src/kit.js": "8a84148dd37ad4cb3781b1ba111b8720d80e16339c4e159ffbdf7a55e7f0cc20",
+    "src/labels.js": "3041cd3894a6bb5306f98aee12d14015834f8f2d0d21d7b22e100acd30e0b073",
+    "src/main.js": "73339c839040eb3976869239e481deb278f54acf78a1c402309ca6507e3c1240",
+    "src/meter.js": "334ff67d26257b4edfa5891b641706ab9296bd8e9a66f2654307bfa08299c2b2",
+    "src/motion.js": "08a1422b772601c16fd46e3e5e3a4114bd079d1b034f0cf003ac7ffa6325ef5f",
+    "src/optic.js": "dc36ce94769385b1d9ad2776664155496931fec52c878950445351c9268f2db0",
+    "src/panels.js": "72c9755591a3c74774c968a6ae15f3441d5ced63e1a004a6944f6a1adada8f9b",
+    "src/section.js": "5d2c2798b61816fcbd211d6ddc0b1ac90373f4272da84ca309a2ff9bbfa0d7ac",
+    "src/sound.js": "3d8888b669d5417ebbe5754773b8ba024fdf2ccdcb61dfd54a79cecfd8089bb6",
+    "src/sources.json": "dae04153ea4f0bfd362e19d8f3e318fef091855aa5f0669e9964a4294b876fd3",
+    "src/stage.js": "c795853c8c0e7af37450a98f844657042ef7ca5bfa86930345b0acd0cbd8240b",
+    "src/studio.js": "abf1ae1bbd04c54c202c77d23d8b1681057eebf378e9fa5157568e2fbbab0f5d",
+    "src/workbench.css": "7953a15b3de202eba0505a4e2c1fb003cb2179d8b993a5d15dd0644bb7a13266",
+    "start.bat": "cf3dd7a34b64277e574596518ea5fe81881d1c03517e852b5d50cb9f6237a341",
+    "start.command": "90278ebed7861012f44cefac5be37f1b389adbc135b7526058cdff8bacd3cda2",
+    "unit.mjs": "95e8a14aca2663794ff5e66968e4a7255cef2e252070f67bf769078ca1eaaeda",
+    "verify.mjs": "a7dd7e04efd7589ab37e7b71651de3c8c64eebe4dd223e5aa759ed5b50218d07"
+  }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark">
+<title>飞檐与字骨 · M-01</title><link rel="icon" href="../../mark.svg">
+<link rel="stylesheet" href="src/work.css"><link rel="stylesheet" href="src/media.css">
+<script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js"}}</script><script src="assets/codec/draco_decoder_gltf_nodejs.js"></script></head>
+<body>
+<header><a href="../../portal/index.html" title="返回格物工坊展馆" style="text-decoration:none;color:inherit"><b><i></i> 飞檐与字骨</b></a><nav id="modes">
+<button data-mode="scene">Scene</button><button data-mode="game">Game</button><button data-mode="dissolve">Dissolve</button><a href="./explainer.html" target="_blank">原理 ↗</a></nav>
+<nav><button id="play" title="空格 播放">▶</button><button id="pause" title="空格 暂停">Ⅱ</button><button id="step" title="单步 16.67 ms">▷Ⅰ</button>
+<select id="speed" aria-label="倍速"><option>.1×</option><option>.5×</option><option selected>1×</option><option>2×</option></select></nav>
+<nav><select id="backend" aria-label="后端"><option value="webgl">WebGL2 · GLSL</option><option value="webgpu">WebGPU · TSL</option><option value="nodes">WebGL2 · TSL</option></select>
+<button id="xray">透视 X</button><button id="pure">纯净 H</button><button id="sound" title="启用合成声景">音效</button><button id="captions" title="声音字幕（静音可见）· C">字幕 C</button></nav></header>
+<main><section id="stage">
+<div class="tools"><button id="resetCamera" title="全景 F">⌂</button><button id="join" title="榫头特写">榫</button><button id="wing" title="翼角">檐</button><button id="board" title="字骨测绘板">字</button></div>
+<div id="axis"><button id="up">Y</button><button id="front">Z</button><button id="side">X</button></div>
+<div id="stats"><canvas width="300" height="46"></canvas><div></div></div>
+<div id="caption">天得一以清，地得一以宁<span>《道德经》第三十九章</span><br>天下同归而殊涂，一致而百虑<span>《周易·系辞下》</span></div>
+<div id="labels"><article></article><article></article><article></article><article></article></div>
+<div id="soundCaption" role="status" aria-live="polite" hidden></div>
+<div id="cleanBar" aria-label="纯净观展快捷操作"><button id="cleanSnap" title="导出 4K 观展留影 · Shift+P">4K 留影</button><button id="cleanCap" title="切换声音字幕 · C">声音字幕</button><button id="cleanLink" title="复制教学深链接">复制深链</button><button id="cleanExit" title="退出纯净观展 · H">退出观展</button></div>
+<div id="toast" role="status" hidden></div>
+<output id="load">M-01　解码木构与釉瓦…</output>
+</section>
+<aside>
+<div id="meters"></div>
+<section id="media"></section>
+<details open><summary>Inspector　参数检视</summary>
+<div class="row"><button id="t0">玄黑朱砂</button><button id="t1">宋瓷米白</button><button id="t2">瑞士蓝图</button></div>
+<div class="row"><button id="summer">夏至</button><button id="equal">春秋分</button><button id="winter">冬至</button></div>
+<div id="primary"></div></details>
+<details><summary>空间溶解　/　剖切标尺</summary>
+<div class="row"><button id="sphere">球形</button><button id="plane">平面</button></div>
+<div id="space"></div></details>
+<details><summary>Hierarchy　构件可见性</summary><div id="parts"></div></details>
+<div class="row"><button id="reset">初始</button><button id="preset">配方 ↓</button><button id="replay">回放 ↓</button><button id="open">导入</button><input id="file" hidden type="file" accept=".json"></div>
+<div class="row"><button id="copyDeepLink" title="复制含教学节点、视口与字幕状态的直达链接">复制深链接</button><button id="snap4k" title="导出 3840×2160 观展静帧 · Shift+P">导出 4K 留影</button></div>
+</aside>
+<footer>
+<div class="tabs"><button data-tab="log">Console</button><button data-tab="timeline">Timeline</button><button data-tab="profiler">Profiler</button>
+<small id="status"></small></div>
+<div class="pane" id="timeline"><button id="zero">↤</button><input aria-label="回看" type="range" id="seek" min="0" max="1200" value="0"><output id="tick"></output></div>
+<div class="pane" id="log" hidden></div><div class="pane" id="profiler" hidden><canvas width="900" height="92"></canvas></div></footer>
+</main><script type="module" src="src/main.js"></script></body></html>

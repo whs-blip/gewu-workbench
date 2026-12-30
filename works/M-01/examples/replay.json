@@ -1,0 +1,53 @@
+{
+  "knobs": {
+    "themePreset": 0,
+    "explodeFactor": 18,
+    "solarDeclination": 0,
+    "curveTension": 0.65,
+    "strokeRatio": 0.75,
+    "poissonRadius": 48,
+    "accentLightness": 0.64,
+    "volume": 36,
+    "cx": -1.22,
+    "cy": 2.52,
+    "cz": 0.38,
+    "radius": 1.92,
+    "azimuth": 0,
+    "elevation": 0,
+    "noise": 9,
+    "burn": 7
+  },
+  "events": [
+    {
+      "tick": 72,
+      "key": "explodeFactor",
+      "value": 76
+    },
+    {
+      "tick": 180,
+      "key": "solarDeclination",
+      "value": -23.44
+    },
+    {
+      "tick": 230,
+      "key": "curveTension",
+      "value": 0.82
+    },
+    {
+      "tick": 370,
+      "key": "themePreset",
+      "value": 1
+    },
+    {
+      "tick": 385,
+      "key": "accentLightness",
+      "value": 0.41
+    },
+    {
+      "tick": 520,
+      "key": "explodeFactor",
+      "value": 18
+    }
+  ],
+  "endTick": 720
+}

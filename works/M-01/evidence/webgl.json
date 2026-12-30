@@ -1,0 +1,203 @@
+{
+  "env": {
+    "chromium": "156.0.8078.4",
+    "preview": false,
+    "sw": false,
+    "three": 187
+  },
+  "backend": "webgl",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+  "rows": [
+    {
+      "draw": 100,
+      "triangles": 261880,
+      "tokenHash": "27a75200",
+      "before": {
+        "geometries": 60,
+        "textures": 31
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "objects": 257,
+      "disposed": 257,
+      "remaining": 0,
+      "nodes": 0,
+      "canvases": 0,
+      "dialogs": 0
+    },
+    {
+      "draw": 100,
+      "triangles": 261880,
+      "tokenHash": "27a75200",
+      "before": {
+        "geometries": 60,
+        "textures": 31
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "objects": 257,
+      "disposed": 257,
+      "remaining": 0,
+      "nodes": 0,
+      "canvases": 0,
+      "dialogs": 0
+    },
+    {
+      "draw": 152,
+      "triangles": 14212,
+      "tokenHash": "27a75200",
+      "before": {
+        "geometries": 160,
+        "textures": 31
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "objects": 257,
+      "disposed": 257,
+      "remaining": 0,
+      "nodes": 0,
+      "canvases": 0,
+      "dialogs": 0
+    },
+    {
+      "draw": 142,
+      "triangles": 262384,
+      "tokenHash": "27a75200",
+      "before": {
+        "geometries": 60,
+        "textures": 31
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "objects": 257,
+      "disposed": 257,
+      "remaining": 0,
+      "nodes": 0,
+      "canvases": 0,
+      "dialogs": 0
+    },
+    {
+      "draw": 142,
+      "triangles": 262384,
+      "tokenHash": "27a75200",
+      "before": {
+        "geometries": 60,
+        "textures": 31
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "objects": 257,
+      "disposed": 257,
+      "remaining": 0,
+      "nodes": 0,
+      "canvases": 0,
+      "dialogs": 0
+    },
+    {
+      "draw": 142,
+      "triangles": 262384,
+      "tokenHash": "27a75200",
+      "before": {
+        "geometries": 60,
+        "textures": 31
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "objects": 257,
+      "disposed": 257,
+      "remaining": 0,
+      "nodes": 0,
+      "canvases": 0,
+      "dialogs": 0
+    },
+    {
+      "draw": 142,
+      "triangles": 262384,
+      "tokenHash": "27a75200",
+      "before": {
+        "geometries": 60,
+        "textures": 31
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "objects": 257,
+      "disposed": 257,
+      "remaining": 0,
+      "nodes": 0,
+      "canvases": 0,
+      "dialogs": 0
+    },
+    {
+      "draw": 142,
+      "triangles": 262384,
+      "tokenHash": "27a75200",
+      "before": {
+        "geometries": 60,
+        "textures": 31
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "objects": 257,
+      "disposed": 257,
+      "remaining": 0,
+      "nodes": 0,
+      "canvases": 0,
+      "dialogs": 0
+    },
+    {
+      "draw": 142,
+      "triangles": 262384,
+      "tokenHash": "27a75200",
+      "before": {
+        "geometries": 60,
+        "textures": 31
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "objects": 257,
+      "disposed": 257,
+      "remaining": 0,
+      "nodes": 0,
+      "canvases": 0,
+      "dialogs": 0
+    },
+    {
+      "draw": 142,
+      "triangles": 262384,
+      "tokenHash": "27a75200",
+      "before": {
+        "geometries": 60,
+        "textures": 31
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "objects": 257,
+      "disposed": 257,
+      "remaining": 0,
+      "nodes": 0,
+      "canvases": 0,
+      "dialogs": 0
+    }
+  ],
+  "failures": []
+}

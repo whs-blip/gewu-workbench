@@ -1,0 +1,174 @@
+{
+  "gltf": {
+    "primitives": 49,
+    "triangles": 517986,
+    "draco": 49,
+    "webp": 15,
+    "external": 0,
+    "parts": [
+      {
+        "name": "joinery",
+        "primitives": 5,
+        "triangles": 10348
+      },
+      {
+        "name": "optic",
+        "primitives": 5,
+        "triangles": 19536
+      },
+      {
+        "name": "array",
+        "primitives": 9,
+        "triangles": 162964
+      },
+      {
+        "name": "drive",
+        "primitives": 3,
+        "triangles": 45746
+      },
+      {
+        "name": "articulated",
+        "primitives": 9,
+        "triangles": 105212
+      },
+      {
+        "name": "measure",
+        "primitives": 6,
+        "triangles": 27968
+      },
+      {
+        "name": "bristles",
+        "primitives": 1,
+        "triangles": 128760
+      },
+      {
+        "name": "latch",
+        "primitives": 7,
+        "triangles": 6784
+      },
+      {
+        "name": "lever",
+        "primitives": 4,
+        "triangles": 10668
+      }
+    ]
+  },
+  "files": {
+    "bench-ao.bin": {
+      "bytes": 1124804,
+      "sha256": "fdd1c41f0f408430cd68e38f0b11663ae1eed78cb95f9467ec32757ec848ae61"
+    },
+    "bench-maps/brass-Color.webp": {
+      "bytes": 75656,
+      "sha256": "fdd48b8279085a3f34e2139788af8ca38b6096366a1b7585d3b4462a25d63283",
+      "width": 1024,
+      "height": 1024
+    },
+    "bench-maps/brass-Normal.webp": {
+      "bytes": 147212,
+      "sha256": "c2916fd87d3d9f2c3ce4f5abddbaa33d4fa3956ac931d19d32849158c0fdde55",
+      "width": 1024,
+      "height": 1024
+    },
+    "bench-maps/brass-Surface.webp": {
+      "bytes": 50388,
+      "sha256": "8377e5dde7e9d1294c991c35de725fb06cd22ba78b012ebdc472d3521198e8ac",
+      "width": 1024,
+      "height": 1024
+    },
+    "bench-maps/burl-Color.webp": {
+      "bytes": 266134,
+      "sha256": "3468f790597b07db310818fd8bd158d98ab7ffb0cea23caf7c6a5a9a48f8b9f6",
+      "width": 1024,
+      "height": 1024
+    },
+    "bench-maps/burl-Normal.webp": {
+      "bytes": 272862,
+      "sha256": "cafb4cf6162f110d519a3a26b858b3f3b49e6c08ef4a7254e97ba5bc4d291533",
+      "width": 1024,
+      "height": 1024
+    },
+    "bench-maps/burl-Surface.webp": {
+      "bytes": 151726,
+      "sha256": "135686dbbcecbc4d63c52d3f5062aaf3c90ed53c99d54bfd226b2718ec0af97a",
+      "width": 1024,
+      "height": 1024
+    },
+    "bench-maps/copper-Color.webp": {
+      "bytes": 57862,
+      "sha256": "a1b2d242c03cc28df54fb406e8514d0fa18090073b577821e123d44d717b2bc3",
+      "width": 1024,
+      "height": 1024
+    },
+    "bench-maps/copper-Normal.webp": {
+      "bytes": 148932,
+      "sha256": "33fbbe6c293793536042b24c18f97af258314ec0c5b246d363a3a6ad4d01a60a",
+      "width": 1024,
+      "height": 1024
+    },
+    "bench-maps/copper-Surface.webp": {
+      "bytes": 55192,
+      "sha256": "c2ece60c8d7e68cb9fa5c9730cc6d315186128e25167bd8e1ddbce84375cdee3",
+      "width": 1024,
+      "height": 1024
+    },
+    "bench-maps/steel-Color.webp": {
+      "bytes": 12914,
+      "sha256": "766a44b2458153818f9bd0e1bfbb633cd43ebdcf56cc692b31865f30214de8fd",
+      "width": 1024,
+      "height": 1024
+    },
+    "bench-maps/steel-Normal.webp": {
+      "bytes": 149568,
+      "sha256": "b9de4e5326581c45f44ac47a6aadadda49f228f76dafc0c26a9bac8feec6bc1e",
+      "width": 1024,
+      "height": 1024
+    },
+    "bench-maps/steel-Surface.webp": {
+      "bytes": 53954,
+      "sha256": "88f4465f78933e117ce1654b928b1ee6440ec12acb186f889be8e8e01555957a",
+      "width": 1024,
+      "height": 1024
+    },
+    "bench-maps/walnut-Color.webp": {
+      "bytes": 572816,
+      "sha256": "a166c8b17d03e9c86d5a91b379149de2da2574c4e8a4f73d9f75700a33f5fd4d",
+      "width": 2048,
+      "height": 2048
+    },
+    "bench-maps/walnut-Normal.webp": {
+      "bytes": 895212,
+      "sha256": "e14d1f67a1664191d428a7ecdccc5d1d3235b0ee708941bbbb28a845d96c3fb8",
+      "width": 2048,
+      "height": 2048
+    },
+    "bench-maps/walnut-Surface.webp": {
+      "bytes": 566132,
+      "sha256": "624c914b52b5f4b278756cdfe9080a6635233d34ef865caa9e3070a0a5402455",
+      "width": 2048,
+      "height": 2048
+    },
+    "bench.blend": {
+      "bytes": 18712818,
+      "sha256": "aa0140825eaa0299db5aa4926768f61b45e5a8771e523f2e2350e93c66409316"
+    },
+    "bench.glb": {
+      "bytes": 13619932,
+      "sha256": "dbc352fe64726196f2c160aceb55bbda76397ee8e717271baa8564b56f2555a2"
+    },
+    "folio-left.webp": {
+      "bytes": 2251880,
+      "sha256": "f83c7ee42a89578ff288854a9bd23754cf5608b857d946f18c09961c50198503",
+      "width": 2048,
+      "height": 3008
+    },
+    "folio-right.webp": {
+      "bytes": 2127896,
+      "sha256": "547cec12388ae94da74e949c6489f42a65efae3166165fb6e5cf5444f6b94275",
+      "width": 2048,
+      "height": 3008
+    }
+  },
+  "folio": "教学重排，非陶本原叶影像",
+  "ao": "bench-ao.bin 为压缩前顶点 AO，随顶点色写入 GLB。"
+}

@@ -1,0 +1,182 @@
+{
+  "env": {
+    "chromium": "156.0.8078.4",
+    "preview": false,
+    "sw": false,
+    "three": 187
+  },
+  "frames": [
+    {
+      "draw": 100,
+      "triangles": 261880,
+      "tick": 240,
+      "xyz": [
+        6.771162179948826,
+        7.887787902845217,
+        17.617194319917925
+      ],
+      "target": [
+        0.14,
+        2.25,
+        0
+      ],
+      "yaw": 0.36,
+      "pitch": 0.291,
+      "width": 3840,
+      "height": 2160,
+      "backend": "webgl",
+      "mode": "game",
+      "captions": false,
+      "tokenHash": "27a75200",
+      "knobs": {
+        "themePreset": 0,
+        "explodeFactor": 18,
+        "solarDeclination": 0,
+        "curveTension": 0.65,
+        "strokeRatio": 0.75,
+        "poissonRadius": 48,
+        "accentLightness": 0.64,
+        "volume": 36,
+        "cx": -1.22,
+        "cy": 2.52,
+        "cz": 0.38,
+        "radius": 1.92,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 9,
+        "burn": 7
+      },
+      "positions": [
+        0,
+        0.04695984,
+        0.09391968,
+        0.14087952,
+        0.18783936,
+        0.2347992,
+        0.28175904,
+        0.32871888000000005,
+        0.37567872
+      ],
+      "ticks": 240,
+      "rendered": 4,
+      "source": "r187",
+      "file": "evidence/game.png",
+      "sha256": "589e7742a683f1129b36dc61cc71ce29306922d7bfc4d8e0504bb532613571e0"
+    },
+    {
+      "draw": 100,
+      "triangles": 261880,
+      "tick": 240,
+      "xyz": [
+        6.771162179948826,
+        7.887787902845217,
+        17.617194319917925
+      ],
+      "target": [
+        0.14,
+        2.25,
+        0
+      ],
+      "yaw": 0.36,
+      "pitch": 0.291,
+      "width": 3840,
+      "height": 2160,
+      "backend": "webgl",
+      "mode": "dissolve",
+      "captions": false,
+      "tokenHash": "27a75200",
+      "knobs": {
+        "themePreset": 0,
+        "explodeFactor": 18,
+        "solarDeclination": 0,
+        "curveTension": 0.65,
+        "strokeRatio": 0.75,
+        "poissonRadius": 48,
+        "accentLightness": 0.64,
+        "volume": 36,
+        "cx": -1.22,
+        "cy": 2.52,
+        "cz": 0.38,
+        "radius": 1.92,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 9,
+        "burn": 7
+      },
+      "positions": [
+        0,
+        0.04695984,
+        0.09391968,
+        0.14087952,
+        0.18783936,
+        0.2347992,
+        0.28175904,
+        0.32871888000000005,
+        0.37567872
+      ],
+      "ticks": 240,
+      "rendered": 5,
+      "source": "r187",
+      "file": "evidence/dissolve.png",
+      "sha256": "0fd3640a4fc2d0fe6796696a76dd49f1b709f4daa4e41a6be7c1d8a930241b45"
+    },
+    {
+      "draw": 152,
+      "triangles": 14212,
+      "tick": 240,
+      "xyz": [
+        6.771162179948826,
+        7.887787902845217,
+        17.617194319917925
+      ],
+      "target": [
+        0.14,
+        2.25,
+        0
+      ],
+      "yaw": 0.36,
+      "pitch": 0.291,
+      "width": 3840,
+      "height": 2160,
+      "backend": "webgl",
+      "mode": "xray",
+      "captions": false,
+      "tokenHash": "27a75200",
+      "knobs": {
+        "themePreset": 0,
+        "explodeFactor": 18,
+        "solarDeclination": 0,
+        "curveTension": 0.65,
+        "strokeRatio": 0.75,
+        "poissonRadius": 48,
+        "accentLightness": 0.64,
+        "volume": 36,
+        "cx": -1.22,
+        "cy": 2.52,
+        "cz": 0.38,
+        "radius": 1.92,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 9,
+        "burn": 7
+      },
+      "positions": [
+        0,
+        0.04695984,
+        0.09391968,
+        0.14087952,
+        0.18783936,
+        0.2347992,
+        0.28175904,
+        0.32871888000000005,
+        0.37567872
+      ],
+      "ticks": 240,
+      "rendered": 6,
+      "source": "r187",
+      "file": "evidence/xray.png",
+      "sha256": "a211f4eb678167ac984c7e5ebc23cc96d0d6210b30878fb4232f5b45ea74cd56"
+    }
+  ],
+  "failures": []
+}
