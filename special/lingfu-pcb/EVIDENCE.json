@@ -1,0 +1,256 @@
+{
+  "version": "R1",
+  "recordedAt": "2026-12-28T00:48:40.438Z",
+  "runtime": "v24.18.0",
+  "platform": "darwin/arm64",
+  "artifact": {
+    "museumId": "中銅001540N000000000",
+    "title": "宋 错金银凫尊（台北故宫博物院藏）",
+    "artifactMm": {
+      "length": 345,
+      "width": 150,
+      "height": 293
+    },
+    "prototypeMm": {
+      "length": 132,
+      "width": 58,
+      "height": 112
+    },
+    "targetRatio": 0.8492753623188406,
+    "protoRatio": 0.8484848484848485,
+    "ratioErrorPct": 0.09308098045299751,
+    "disclaimer": "羽脉异形板框与丝印装饰属当代演绎；本案电气与结构参数为可制造参考设计，实板须按选定板厂工艺与教师安全复核后通电。"
+  },
+  "unit": {
+    "areaMm2": 1471.58,
+    "bounds": {
+      "minX": -21.2101806640625,
+      "maxX": 45.634472656250004,
+      "minY": 24.227758789062495,
+      "maxY": 59.545507812500006,
+      "width": 66.8446533203125,
+      "height": 35.317749023437514
+    },
+    "linkage": {
+      "grashofMargin": 19,
+      "gammaMin": 46.04336292673828,
+      "rockerSweepDeg": 48.2650551046739,
+      "nodDeg": 13.795799754079406,
+      "lo": 0.6712823642993733,
+      "hi": 1.5136664895324292
+    },
+    "revA": {
+      "rev": "A",
+      "items": [
+        {
+          "id": "J1_TOF",
+          "zTipMm": 15.3,
+          "refZMm": 17.5,
+          "inLinkageXY": true,
+          "clearanceMm": -2.2,
+          "collides": true
+        },
+        {
+          "id": "J2_SRV",
+          "zTipMm": 15.1,
+          "refZMm": 17.5,
+          "inLinkageXY": true,
+          "clearanceMm": -2.4,
+          "collides": true
+        },
+        {
+          "id": "J3_LED",
+          "zTipMm": 22.6,
+          "refZMm": 17.5,
+          "inLinkageXY": true,
+          "clearanceMm": 5.1,
+          "collides": false
+        },
+        {
+          "id": "J4_USB",
+          "zTipMm": 22.5,
+          "refZMm": 17.5,
+          "inLinkageXY": true,
+          "clearanceMm": 5,
+          "collides": false
+        }
+      ],
+      "minClearanceMm": -2.4,
+      "targetClearanceMm": 3.6,
+      "mechPass": false,
+      "baffleLipMm": 0,
+      "glareConeDeg": 42,
+      "glarePass": false,
+      "summary": "Rev.A 初版：背面直插排针侵入四连杆包络（-2.40 mm 干涉），且无木翼挡光檐导致 42° 刺眼漏光。"
+    },
+    "revB": {
+      "rev": "B",
+      "items": [
+        {
+          "id": "J1_TOF",
+          "zTipMm": 22.65,
+          "refZMm": 17.5,
+          "inLinkageXY": true,
+          "clearanceMm": 5.15,
+          "collides": false
+        },
+        {
+          "id": "J2_SRV",
+          "zTipMm": 22.62,
+          "refZMm": 18.5,
+          "inLinkageXY": true,
+          "clearanceMm": 4.12,
+          "collides": false
+        },
+        {
+          "id": "J3_LED",
+          "zTipMm": 22.75,
+          "refZMm": 17.5,
+          "inLinkageXY": true,
+          "clearanceMm": 5.25,
+          "collides": false
+        },
+        {
+          "id": "J4_USB",
+          "zTipMm": 22.7,
+          "refZMm": 17.5,
+          "inLinkageXY": true,
+          "clearanceMm": 5.2,
+          "collides": false
+        }
+      ],
+      "minClearanceMm": 4.12,
+      "targetClearanceMm": 3.6,
+      "mechPass": true,
+      "baffleLipMm": 3.2,
+      "glareConeDeg": 14,
+      "glarePass": true,
+      "summary": "Rev.B 改版：正面卧式侧插避让连杆包络（最小净距 +4.12 mm >= 3.60 mm），3.2 mm 木翼挡光檐收敛为 14° 温润掠光。"
+    },
+    "gpio": {
+      "used": [
+        {
+          "gpio": 6,
+          "owner": "J1_TOF"
+        },
+        {
+          "gpio": 7,
+          "owner": "J1_TOF"
+        },
+        {
+          "gpio": 5,
+          "owner": "J2_SRV"
+        },
+        {
+          "gpio": 4,
+          "owner": "J3_LED"
+        }
+      ],
+      "forbidden": [
+        2,
+        8,
+        9
+      ],
+      "conflicts": [],
+      "duplicateGpio": false,
+      "passed": true
+    },
+    "defaultSilkDrc": {
+      "density": 0.58,
+      "veinCount": 9,
+      "collisions": [],
+      "passed": true
+    },
+    "denseSilkDrc": {
+      "density": 0.9,
+      "veinCount": 14,
+      "collisions": [
+        "J1_TOF",
+        "J2_SRV",
+        "J3_LED",
+        "J4_USB"
+      ],
+      "passed": false
+    }
+  },
+  "browser": {
+    "software": true,
+    "externalRequests": [],
+    "badHttp": [],
+    "errors": [],
+    "remountMemory": [
+      {
+        "geometries": 91,
+        "textures": 18
+      },
+      {
+        "geometries": 91,
+        "textures": 18
+      },
+      {
+        "geometries": 91,
+        "textures": 18
+      }
+    ],
+    "labVerified": true,
+    "explainerImages": 6
+  },
+  "captures": [
+    {
+      "name": "closed-glint.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 3943379,
+      "sha256": "86c7ffb11ffe756f5fe39d491e5c201dd809b39f68e704cd86c8fafd4c0499df"
+    },
+    {
+      "name": "open-wing.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 3675812,
+      "sha256": "5de728b9b398986dcc637539e8af8e416d0362d438dc1700d0af0d7d95fcbc32"
+    },
+    {
+      "name": "pcb-detail.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 5100071,
+      "sha256": "d06a996c18318b8e3f0466ca41ff759afa9e174ea2ff2d74d7b396789976f73a"
+    },
+    {
+      "name": "revA-vs-revB.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 4061621,
+      "sha256": "99dae5dfe8c7177ec7819e355ec9dbe5e1dde980c10443a08639bd918c66ce4a"
+    },
+    {
+      "name": "xray-clearance.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 3619654,
+      "sha256": "491cd8340c8a717839b5651f10d79fc43603a900874fd0aee69decb6eebed704"
+    },
+    {
+      "name": "lab.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 1216020,
+      "sha256": "52004f9ab6989054f47d88ad6308ae6810bb7cb59c08e6c549b65a255f5d8215"
+    }
+  ],
+  "limits": "软件无头 Chromium 验证渲染链路、3 次重挂零泄漏、零外链请求与原生 4K 图版输出；电气与结构参数属可制造参考设计，实板须按选定板厂工艺及教师安全复核后通电。",
+  "passed": true
+}
