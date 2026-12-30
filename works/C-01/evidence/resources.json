@@ -1,0 +1,148 @@
+{
+  "rows": [
+    {
+      "before": {
+        "geometries": 195,
+        "textures": 34,
+        "sources": 1,
+        "audioContexts": 1
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0,
+        "sources": 0,
+        "audioContexts": 0
+      }
+    },
+    {
+      "before": {
+        "geometries": 195,
+        "textures": 34,
+        "sources": 1,
+        "audioContexts": 1
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0,
+        "sources": 0,
+        "audioContexts": 0
+      }
+    },
+    {
+      "before": {
+        "geometries": 195,
+        "textures": 34,
+        "sources": 1,
+        "audioContexts": 1
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0,
+        "sources": 0,
+        "audioContexts": 0
+      }
+    },
+    {
+      "before": {
+        "geometries": 195,
+        "textures": 34,
+        "sources": 1,
+        "audioContexts": 1
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0,
+        "sources": 0,
+        "audioContexts": 0
+      }
+    },
+    {
+      "before": {
+        "geometries": 195,
+        "textures": 34,
+        "sources": 1,
+        "audioContexts": 1
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0,
+        "sources": 0,
+        "audioContexts": 0
+      }
+    },
+    {
+      "before": {
+        "geometries": 195,
+        "textures": 34,
+        "sources": 1,
+        "audioContexts": 1
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0,
+        "sources": 0,
+        "audioContexts": 0
+      }
+    },
+    {
+      "before": {
+        "geometries": 195,
+        "textures": 34,
+        "sources": 1,
+        "audioContexts": 1
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0,
+        "sources": 0,
+        "audioContexts": 0
+      }
+    },
+    {
+      "before": {
+        "geometries": 195,
+        "textures": 34,
+        "sources": 1,
+        "audioContexts": 1
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0,
+        "sources": 0,
+        "audioContexts": 0
+      }
+    },
+    {
+      "before": {
+        "geometries": 195,
+        "textures": 34,
+        "sources": 1,
+        "audioContexts": 1
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0,
+        "sources": 0,
+        "audioContexts": 0
+      }
+    },
+    {
+      "before": {
+        "geometries": 195,
+        "textures": 34,
+        "sources": 1,
+        "audioContexts": 1
+      },
+      "after": {
+        "geometries": 0,
+        "textures": 0,
+        "sources": 0,
+        "audioContexts": 0
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "149.0.7827.0",
+  "backend": "WebGL2 · GLSL"
+}
