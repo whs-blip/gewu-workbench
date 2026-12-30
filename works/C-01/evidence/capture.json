@@ -1,0 +1,116 @@
+{
+  "shots": [
+    {
+      "mode": "game",
+      "width": 3840,
+      "height": 2160,
+      "tick": 360,
+      "camera": {
+        "position": [
+          115.30208976454512,
+          445.18276967649973,
+          1043.2030522717328
+        ],
+        "quaternion": [
+          -0.16398087615963916,
+          0.05668780603594097,
+          0.00943930557422594,
+          0.9847881317374947
+        ],
+        "fov": 27,
+        "aspect": 1.7777777777777777
+      },
+      "draws": 117,
+      "triangles": 265704,
+      "backend": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "file": "evidence/game.png",
+      "sha256": "cef2dfa3186f2d7d298abc8d80e4c6017e8b3c531a1f39f73aac9315f9632190"
+    },
+    {
+      "mode": "dissolve",
+      "width": 3840,
+      "height": 2160,
+      "tick": 360,
+      "camera": {
+        "position": [
+          115.30208976454512,
+          445.18276967649973,
+          1043.2030522717328
+        ],
+        "quaternion": [
+          -0.16398087615963916,
+          0.05668780603594097,
+          0.00943930557422594,
+          0.9847881317374947
+        ],
+        "fov": 27,
+        "aspect": 1.7777777777777777
+      },
+      "draws": 169,
+      "triangles": 167154,
+      "backend": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "file": "evidence/dissolve.png",
+      "sha256": "52f6e279f7048ae3bbcb0b48bc5be088bd259fd217672a41bcb18dd1e1dc3f9a"
+    },
+    {
+      "mode": "xray",
+      "width": 3840,
+      "height": 2160,
+      "tick": 360,
+      "camera": {
+        "position": [
+          115.30208976454512,
+          445.18276967649973,
+          1043.2030522717328
+        ],
+        "quaternion": [
+          -0.16398087615963916,
+          0.05668780603594097,
+          0.00943930557422594,
+          0.9847881317374947
+        ],
+        "fov": 27,
+        "aspect": 1.7777777777777777
+      },
+      "draws": 205,
+      "triangles": 159190,
+      "backend": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "file": "evidence/xray.png",
+      "sha256": "426a3c53637b8deb33ce400b932ae4980234af05eae895ae5560f166011b7f07"
+    }
+  ],
+  "world": {
+    "mode": "world",
+    "width": 3840,
+    "height": 2160,
+    "tick": 360,
+    "stage": 1,
+    "camera": {
+      "position": [
+        133.529993661146,
+        488.5940163532993,
+        1171.007211270573
+      ],
+      "quaternion": [
+        -0.16398087615963913,
+        0.05668780603594097,
+        0.009439305574225938,
+        0.9847881317374945
+      ],
+      "fov": 27,
+      "aspect": 1.7777777777777777
+    },
+    "draws": 126,
+    "triangles": 281778,
+    "backend": "WebGL2 · GLSL",
+    "asset": "Draco GLB",
+    "file": "evidence/world.png",
+    "sha256": "0f6ebdaf51c5e54b4d415917e39d5fd1536109d8a654ee04dfa19e3c57847db3"
+  },
+  "errors": [],
+  "external": [],
+  "browser": "149.0.7827.0"
+}
