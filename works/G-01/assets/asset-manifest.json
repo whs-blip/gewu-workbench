@@ -1,0 +1,469 @@
+{
+  "scene": "SundialCourt",
+  "authoring": "Blender 4.3.2",
+  "unit": "m",
+  "up": "Y",
+  "width": 12.6,
+  "depth": 12.2,
+  "waterDepth": 0.12,
+  "gearTeeth": [
+    36,
+    20,
+    28
+  ],
+  "mirrorRadius": 0.56,
+  "layers": [
+    "Cutaway",
+    "SunHall",
+    "Gnomon",
+    "Custodians",
+    "Drive",
+    "Desert",
+    "Pilgrim"
+  ],
+  "triangles": 235522,
+  "vertices": 206027,
+  "ao": {
+    "format": "u8 linear, one value per original vertex",
+    "samples": 12,
+    "radius": 0.23
+  },
+  "draco": true,
+  "meshes": {
+    "Sediment": {
+      "start": 0,
+      "count": 9802,
+      "triangles": 15510,
+      "layer": "Cutaway",
+      "material": "SedimentPBR"
+    },
+    "Basalt": {
+      "start": 9802,
+      "count": 2266,
+      "triangles": 2640,
+      "layer": "Cutaway",
+      "material": "BasaltPBR"
+    },
+    "Paving": {
+      "start": 12068,
+      "count": 14448,
+      "triangles": 7740,
+      "layer": "Cutaway",
+      "material": "PavingPBR"
+    },
+    "Threshold": {
+      "start": 26516,
+      "count": 11060,
+      "triangles": 7068,
+      "layer": "Cutaway",
+      "material": "ThresholdPBR"
+    },
+    "GateSlab": {
+      "start": 37576,
+      "count": 896,
+      "triangles": 480,
+      "layer": "Gate",
+      "material": "GateSlabPBR"
+    },
+    "GateBronze": {
+      "start": 38472,
+      "count": 2585,
+      "triangles": 2608,
+      "layer": "Gate",
+      "material": "GateBronzePBR"
+    },
+    "Archivolt": {
+      "start": 41057,
+      "count": 8831,
+      "triangles": 7560,
+      "layer": "SunHall",
+      "material": "ArchivoltPBR"
+    },
+    "Pillars": {
+      "start": 49888,
+      "count": 12432,
+      "triangles": 6900,
+      "layer": "SunHall",
+      "material": "PillarsPBR"
+    },
+    "Ornaments": {
+      "start": 62320,
+      "count": 13499,
+      "triangles": 18592,
+      "layer": "SunHall",
+      "material": "OrnamentsPBR"
+    },
+    "MirrorRim0": {
+      "start": 75819,
+      "count": 4031,
+      "triangles": 5096,
+      "layer": "Mirror0",
+      "material": "MirrorRim0PBR"
+    },
+    "MirrorDisc0": {
+      "start": 79850,
+      "count": 195,
+      "triangles": 256,
+      "layer": "Mirror0",
+      "material": "MirrorDisc0PBR"
+    },
+    "MirrorRim1": {
+      "start": 80045,
+      "count": 4031,
+      "triangles": 5096,
+      "layer": "Mirror1",
+      "material": "MirrorRim1PBR"
+    },
+    "MirrorDisc1": {
+      "start": 84076,
+      "count": 195,
+      "triangles": 256,
+      "layer": "Mirror1",
+      "material": "MirrorDisc1PBR"
+    },
+    "MirrorRim2": {
+      "start": 84271,
+      "count": 4031,
+      "triangles": 5096,
+      "layer": "Mirror2",
+      "material": "MirrorRim2PBR"
+    },
+    "MirrorDisc2": {
+      "start": 88302,
+      "count": 195,
+      "triangles": 256,
+      "layer": "Mirror2",
+      "material": "MirrorDisc2PBR"
+    },
+    "DialStone": {
+      "start": 88497,
+      "count": 966,
+      "triangles": 840,
+      "layer": "Gnomon",
+      "material": "DialStonePBR"
+    },
+    "DialTurret": {
+      "start": 89463,
+      "count": 8730,
+      "triangles": 13380,
+      "layer": "Gnomon",
+      "material": "DialTurretPBR"
+    },
+    "Receiver": {
+      "start": 98193,
+      "count": 315,
+      "triangles": 560,
+      "layer": "Gnomon",
+      "material": "ReceiverPBR"
+    },
+    "Sculpture0": {
+      "start": 98508,
+      "count": 1881,
+      "triangles": 2784,
+      "layer": "Warden0",
+      "material": "Sculpture0PBR"
+    },
+    "Amber0": {
+      "start": 100389,
+      "count": 208,
+      "triangles": 336,
+      "layer": "Warden0",
+      "material": "Amber0PBR"
+    },
+    "Sculpture1": {
+      "start": 100597,
+      "count": 1881,
+      "triangles": 2784,
+      "layer": "Warden1",
+      "material": "Sculpture1PBR"
+    },
+    "Amber1": {
+      "start": 102478,
+      "count": 208,
+      "triangles": 336,
+      "layer": "Warden1",
+      "material": "Amber1PBR"
+    },
+    "SentryPlinths": {
+      "start": 102686,
+      "count": 1344,
+      "triangles": 720,
+      "layer": "Custodians",
+      "material": "SentryPlinthsPBR"
+    },
+    "Gear0": {
+      "start": 104030,
+      "count": 4714,
+      "triangles": 6072,
+      "layer": "Drive",
+      "material": "Gear0PBR"
+    },
+    "Gear1": {
+      "start": 108744,
+      "count": 3670,
+      "triangles": 5016,
+      "layer": "Drive",
+      "material": "Gear1PBR"
+    },
+    "Gear2": {
+      "start": 112414,
+      "count": 4192,
+      "triangles": 5544,
+      "layer": "Drive",
+      "material": "Gear2PBR"
+    },
+    "Escapement": {
+      "start": 116606,
+      "count": 3564,
+      "triangles": 2496,
+      "layer": "Drive",
+      "material": "EscapementPBR"
+    },
+    "Crank": {
+      "start": 120170,
+      "count": 540,
+      "triangles": 732,
+      "layer": "Drive",
+      "material": "CrankPBR"
+    },
+    "Slider": {
+      "start": 120710,
+      "count": 112,
+      "triangles": 60,
+      "layer": "Drive",
+      "material": "SliderPBR"
+    },
+    "StoneFlakes": {
+      "start": 120822,
+      "count": 24740,
+      "triangles": 32092,
+      "layer": "Desert",
+      "material": "StoneFlakesPBR"
+    },
+    "DryStems": {
+      "start": 145562,
+      "count": 6588,
+      "triangles": 8640,
+      "layer": "Desert",
+      "material": "DryStemsPBR"
+    },
+    "SummerLeaves": {
+      "start": 152150,
+      "count": 38485,
+      "triangles": 42408,
+      "layer": "Desert",
+      "material": "SummerLeavesPBR"
+    },
+    "GloveRight": {
+      "start": 190635,
+      "count": 1558,
+      "triangles": 2574,
+      "layer": "ElbowRight",
+      "material": "Cloth_GloveRight"
+    },
+    "LampCage": {
+      "start": 192193,
+      "count": 2369,
+      "triangles": 3776,
+      "layer": "Pendulum",
+      "material": "Cloth_LampCage"
+    },
+    "LampWick": {
+      "start": 194562,
+      "count": 125,
+      "triangles": 192,
+      "layer": "Pendulum",
+      "material": "Cloth_LampWick"
+    },
+    "SleeveRight": {
+      "start": 194687,
+      "count": 200,
+      "triangles": 336,
+      "layer": "ShoulderRight",
+      "material": "Cloth_SleeveRight"
+    },
+    "GloveLeft": {
+      "start": 194887,
+      "count": 1558,
+      "triangles": 2574,
+      "layer": "ElbowLeft",
+      "material": "Cloth_GloveLeft"
+    },
+    "SleeveLeft": {
+      "start": 196445,
+      "count": 200,
+      "triangles": 336,
+      "layer": "ShoulderLeft",
+      "material": "Cloth_SleeveLeft"
+    },
+    "Tunic": {
+      "start": 196645,
+      "count": 613,
+      "triangles": 1000,
+      "layer": "Torso",
+      "material": "Cloth_Tunic"
+    },
+    "Cloak": {
+      "start": 197258,
+      "count": 2563,
+      "triangles": 4512,
+      "layer": "Mantle",
+      "material": "Cloth_Cloak"
+    },
+    "Hood": {
+      "start": 199821,
+      "count": 2515,
+      "triangles": 4308,
+      "layer": "Cowl",
+      "material": "Cloth_Hood"
+    },
+    "SunClasp": {
+      "start": 202336,
+      "count": 681,
+      "triangles": 1140,
+      "layer": "Cowl",
+      "material": "Cloth_SunClasp"
+    },
+    "SandalRight": {
+      "start": 203017,
+      "count": 391,
+      "triangles": 618,
+      "layer": "AnkleRight",
+      "material": "Cloth_SandalRight"
+    },
+    "GaiterRight": {
+      "start": 203408,
+      "count": 914,
+      "triangles": 1456,
+      "layer": "KneeRight",
+      "material": "Cloth_GaiterRight"
+    },
+    "BreechesRight": {
+      "start": 204322,
+      "count": 200,
+      "triangles": 336,
+      "layer": "HipRight",
+      "material": "Cloth_BreechesRight"
+    },
+    "SandalLeft": {
+      "start": 204522,
+      "count": 391,
+      "triangles": 618,
+      "layer": "AnkleLeft",
+      "material": "Cloth_SandalLeft"
+    },
+    "GaiterLeft": {
+      "start": 204913,
+      "count": 914,
+      "triangles": 1456,
+      "layer": "KneeLeft",
+      "material": "Cloth_GaiterLeft"
+    },
+    "BreechesLeft": {
+      "start": 205827,
+      "count": 200,
+      "triangles": 336,
+      "layer": "HipLeft",
+      "material": "Cloth_BreechesLeft"
+    }
+  },
+  "tiles": [
+    "basalt",
+    "bronze",
+    "linen",
+    "stone",
+    "strata"
+  ],
+  "files": [
+    {
+      "path": "sundial_court.blend",
+      "bytes": 16688455,
+      "sha256": "5e9602889afc7324679c6fc4be038e195576ad2cb3fd7dfc5880743b4a89e8e1"
+    },
+    {
+      "path": "sundial_court.glb",
+      "bytes": 12073032,
+      "sha256": "22917a5497226fc38df65ebe22678277d69f21c492a53c09d24f9f9a6963caf9"
+    },
+    {
+      "path": "vertex-ao.bin",
+      "bytes": 206027,
+      "sha256": "b8b59d14a16cacc706b537fd42647dc24b80c9f40b52105bdd3d5cf514829186"
+    },
+    {
+      "path": "textures/basalt-color.webp",
+      "bytes": 316040,
+      "sha256": "061be1b604e6baf46b479112ea25397d3ce3ae858fd60ec9774b44ffd84356ad"
+    },
+    {
+      "path": "textures/basalt-normal.webp",
+      "bytes": 1474718,
+      "sha256": "d105e0b99f76c3451c082ada366a122e7bba2d0465b8405d6fd760a60048e553"
+    },
+    {
+      "path": "textures/basalt-surface.webp",
+      "bytes": 260190,
+      "sha256": "f2be21c292e836240072191a12e1804e58301408409fd922ffc9cf3c4c695bed"
+    },
+    {
+      "path": "textures/bronze-color.webp",
+      "bytes": 373898,
+      "sha256": "bed1ee26d16a473a607c7a896795411558a0791645a7e8ab18affd538510354f"
+    },
+    {
+      "path": "textures/bronze-normal.webp",
+      "bytes": 892634,
+      "sha256": "1f1dbe9fad640ae6836f54d372b82618aeb91d8af9d17487541b0f6910036569"
+    },
+    {
+      "path": "textures/bronze-surface.webp",
+      "bytes": 343804,
+      "sha256": "542cea762e5aaee6aa945e6c263f685bb74a9f29e46ffe1dcbff2e0d1e4de008"
+    },
+    {
+      "path": "textures/linen-color.webp",
+      "bytes": 300446,
+      "sha256": "74285a1c389bb71e820a87e9463b54238f8728e9d217eef34e46930cb6c59ad9"
+    },
+    {
+      "path": "textures/linen-normal.webp",
+      "bytes": 1077830,
+      "sha256": "36462b3fd3e9c3c560c80662f4ce08bf6bdbfea7abd58484715d85916e0725b5"
+    },
+    {
+      "path": "textures/linen-surface.webp",
+      "bytes": 72922,
+      "sha256": "434dfda236b9de08fbc9049b6969ad08b9fe0c60611c3555a54b2b34deab84b6"
+    },
+    {
+      "path": "textures/stone-color.webp",
+      "bytes": 271140,
+      "sha256": "ac5b0544f2e2c852235b397dba8682e96c89bc6d7824e60b9cbc0ad97bd9bbdb"
+    },
+    {
+      "path": "textures/stone-normal.webp",
+      "bytes": 1220530,
+      "sha256": "db33cf59a002968e5a42bae45cd28b0abf5a1fe9e31f147bf05a03dbb5831d06"
+    },
+    {
+      "path": "textures/stone-surface.webp",
+      "bytes": 195848,
+      "sha256": "c32ae8e61f5c2a1c3ade263c0f3ab887c41649de6c3de4a0438cd8542a9f5f20"
+    },
+    {
+      "path": "textures/strata-color.webp",
+      "bytes": 280636,
+      "sha256": "e0e7d19646d25d3fd4b70f6390a498b08a74ec7e104493f74508b63d7a9e3863"
+    },
+    {
+      "path": "textures/strata-normal.webp",
+      "bytes": 1384166,
+      "sha256": "7abccfab74fb8dee016d4780e1e57f79f4442087fc33171d6a1cb476ad16d6c1"
+    },
+    {
+      "path": "textures/strata-surface.webp",
+      "bytes": 288874,
+      "sha256": "290a77434e8571dfd1c082427edb6433653a1a937d458ab2e5f134d0bfb8d08e"
+    }
+  ]
+}

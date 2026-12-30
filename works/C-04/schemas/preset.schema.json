@@ -1,0 +1,284 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "试榫 · preset",
+  "type": "object",
+  "properties": {
+    "caseId": {
+      "const": "C-04"
+    },
+    "revision": {
+      "const": "R1"
+    },
+    "type": {
+      "const": "preset"
+    },
+    "origin": {
+      "enum": [
+        "world",
+        "lab"
+      ]
+    },
+    "options": {
+      "type": "object",
+      "properties": {
+        "cx": {
+          "type": "number",
+          "minimum": -75,
+          "maximum": 75
+        },
+        "cy": {
+          "type": "number",
+          "minimum": -6,
+          "maximum": 112
+        },
+        "cz": {
+          "type": "number",
+          "minimum": -55,
+          "maximum": 55
+        },
+        "radius": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 85
+        },
+        "edge": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 4
+        },
+        "glow": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "grain": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "freq": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 4
+        },
+        "stage": {
+          "enum": [
+            "world",
+            "lab"
+          ]
+        },
+        "mode": {
+          "enum": [
+            "game",
+            "xray",
+            "dissolve"
+          ]
+        },
+        "still": {
+          "type": "boolean"
+        },
+        "flash": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        }
+      },
+      "required": [
+        "cx",
+        "cy",
+        "cz",
+        "radius",
+        "edge",
+        "glow",
+        "grain",
+        "freq",
+        "stage",
+        "mode",
+        "still",
+        "flash"
+      ],
+      "additionalProperties": false
+    },
+    "view": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 0
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 0
+              },
+              "key": {
+                "enum": [
+                  "paired",
+                  "double"
+                ]
+              },
+              "value": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 0
+              },
+              "key": {
+                "const": "slot"
+              },
+              "value": {
+                "enum": [
+                  2.75,
+                  2.8,
+                  2.85,
+                  2.9,
+                  2.95,
+                  3
+                ]
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 0
+              },
+              "key": {
+                "const": "weight"
+              },
+              "value": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 60
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 0
+              },
+              "key": {
+                "const": "k"
+              },
+              "value": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 0.24
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 0
+              },
+              "key": {
+                "const": "t"
+              },
+              "value": {
+                "type": "number",
+                "minimum": 2.85,
+                "maximum": 3.15
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 0
+              },
+              "key": {
+                "const": "r"
+              },
+              "value": {
+                "type": "number",
+                "minimum": 24,
+                "maximum": 50
+              }
+            },
+            "required": [
+              "tick",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "caseId",
+    "revision",
+    "type",
+    "origin",
+    "options",
+    "view",
+    "tick",
+    "events"
+  ],
+  "additionalProperties": false
+}

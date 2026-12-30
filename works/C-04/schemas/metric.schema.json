@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "试榫 · metric",
+  "type": "object",
+  "properties": {
+    "caseId": {
+      "enum": [
+        "C-04"
+      ]
+    },
+    "revision": {
+      "enum": [
+        "R1"
+      ]
+    },
+    "metricId": {
+      "type": "string",
+      "pattern": "^C04_P[1-6]_"
+    },
+    "value": {
+      "type": "number"
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origin": {
+      "enum": [
+        "derived",
+        "measured",
+        "simulated"
+      ]
+    },
+    "inputs": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "pattern": "^EVIDENCE[.]json#/probes/"
+        }
+      },
+      "required": [
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "formulaOrSource": {
+      "type": "string",
+      "minLength": 1
+    },
+    "precision": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9
+    },
+    "samplingWindow": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tolerance": {
+      "type": "number",
+      "minimum": 0
+    },
+    "environment": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "status": {
+      "enum": [
+        "pending-review"
+      ]
+    },
+    "evidencePath": {
+      "enum": [
+        "works/C-04/EVIDENCE.json"
+      ]
+    },
+    "reviewedBy": {
+      "enum": [
+        null
+      ]
+    },
+    "reason": {
+      "enum": [
+        null
+      ]
+    }
+  },
+  "required": [
+    "caseId",
+    "revision",
+    "metricId",
+    "value",
+    "unit",
+    "origin",
+    "inputs",
+    "formulaOrSource",
+    "precision",
+    "samplingWindow",
+    "tolerance",
+    "environment",
+    "status",
+    "evidencePath",
+    "reviewedBy",
+    "reason"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,130 @@
+{
+  "coyoteMs": {
+    "label": "悬崖宽容窗",
+    "min": 0,
+    "max": 220,
+    "step": 1,
+    "default": 120,
+    "unit": "ms"
+  },
+  "fallGravityScale": {
+    "label": "下落重力倍率",
+    "min": 1,
+    "max": 2.8,
+    "step": 0.05,
+    "default": 2.1,
+    "unit": "×"
+  },
+  "lanternFn": {
+    "label": "风灯固有频率",
+    "min": 0.8,
+    "max": 5,
+    "step": 0.05,
+    "default": 2.2,
+    "unit": "Hz"
+  },
+  "lanternZeta": {
+    "label": "风灯阻尼比",
+    "min": 0.15,
+    "max": 1.8,
+    "step": 0.01,
+    "default": 0.38,
+    "unit": "1"
+  },
+  "sunElevation": {
+    "label": "晴昼太阳仰角",
+    "min": 18,
+    "max": 62,
+    "step": 0.5,
+    "default": 34,
+    "unit": "°"
+  },
+  "mirrorAngle": {
+    "label": "主镜偏航偏移",
+    "min": -90,
+    "max": 90,
+    "step": 0.1,
+    "default": 0,
+    "unit": "°"
+  },
+  "rhythmBpm": {
+    "label": "日晷节拍",
+    "min": 50,
+    "max": 110,
+    "step": 1,
+    "default": 72,
+    "unit": "BPM"
+  },
+  "volume": {
+    "label": "声景音量",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "default": 55,
+    "unit": "%"
+  },
+  "cx": {
+    "label": "球心 X",
+    "min": -10,
+    "max": 10,
+    "step": 0.001,
+    "default": -0.9,
+    "unit": "m"
+  },
+  "cy": {
+    "label": "球心 Y",
+    "min": -5,
+    "max": 5,
+    "step": 0.001,
+    "default": 0.65,
+    "unit": "m"
+  },
+  "cz": {
+    "label": "球心 Z",
+    "min": -10,
+    "max": 10,
+    "step": 0.001,
+    "default": 0.18,
+    "unit": "m"
+  },
+  "radius": {
+    "label": "溶解半径",
+    "min": 0,
+    "max": 20,
+    "step": 0.01,
+    "default": 4.35,
+    "unit": "m"
+  },
+  "azimuth": {
+    "label": "法线方位",
+    "min": -180,
+    "max": 180,
+    "step": 1,
+    "default": 0,
+    "unit": "°"
+  },
+  "elevation": {
+    "label": "法线仰角",
+    "min": -90,
+    "max": 90,
+    "step": 1,
+    "default": 0,
+    "unit": "°"
+  },
+  "noise": {
+    "label": "边缘噪声",
+    "min": 0,
+    "max": 180,
+    "step": 0.1,
+    "default": 46,
+    "unit": "mm"
+  },
+  "burn": {
+    "label": "法向置换",
+    "min": 0,
+    "max": 20,
+    "step": 0.1,
+    "default": 4,
+    "unit": "mm"
+  }
+}
