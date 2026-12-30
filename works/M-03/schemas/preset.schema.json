@@ -1,0 +1,163 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "玫瑰仪 · 光学参数",
+  "type": "object",
+  "properties": {
+    "knobs": {
+      "type": "object",
+      "properties": {
+        "monthIndex": {
+          "title": "巡查月份",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 23,
+          "multipleOf": 1,
+          "default": 9
+        },
+        "encodingMode": {
+          "title": "线性半径反例",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 1,
+          "default": 0
+        },
+        "layoutMode": {
+          "title": "连续时序",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 1,
+          "default": 0
+        },
+        "barTruncatePct": {
+          "title": "柱底截断",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 65,
+          "multipleOf": 1,
+          "default": 0
+        },
+        "acrylicClarity": {
+          "title": "扇片透光",
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 1.5,
+          "multipleOf": 0.01,
+          "default": 1
+        },
+        "clinicalLight": {
+          "title": "顶光强度",
+          "type": "number",
+          "minimum": 0.3,
+          "maximum": 2,
+          "multipleOf": 0.01,
+          "default": 1
+        },
+        "sonifyTempo": {
+          "title": "巡演速度",
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 10,
+          "multipleOf": 1,
+          "default": 3
+        },
+        "volume": {
+          "title": "音量",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "multipleOf": 1,
+          "default": 40
+        },
+        "cx": {
+          "title": "球心 X",
+          "type": "number",
+          "minimum": -10,
+          "maximum": 10,
+          "multipleOf": 0.001,
+          "default": 2.55
+        },
+        "cy": {
+          "title": "球心 Y",
+          "type": "number",
+          "minimum": -5,
+          "maximum": 16,
+          "multipleOf": 0.001,
+          "default": 3.52
+        },
+        "cz": {
+          "title": "球心 Z",
+          "type": "number",
+          "minimum": -10,
+          "maximum": 10,
+          "multipleOf": 0.001,
+          "default": 1.39
+        },
+        "radius": {
+          "title": "溶解半径",
+          "type": "number",
+          "minimum": 0,
+          "maximum": 20,
+          "multipleOf": 0.01,
+          "default": 5.88
+        },
+        "azimuth": {
+          "title": "法线方位",
+          "type": "integer",
+          "minimum": -180,
+          "maximum": 180,
+          "multipleOf": 1,
+          "default": 18
+        },
+        "elevation": {
+          "title": "法线仰角",
+          "type": "integer",
+          "minimum": -90,
+          "maximum": 90,
+          "multipleOf": 1,
+          "default": 0
+        },
+        "noise": {
+          "title": "边缘噪声",
+          "type": "number",
+          "minimum": 0,
+          "maximum": 180,
+          "multipleOf": 0.1,
+          "default": 16
+        },
+        "burn": {
+          "title": "法向置换",
+          "type": "number",
+          "minimum": 0,
+          "maximum": 20,
+          "multipleOf": 0.1,
+          "default": 3.5
+        }
+      },
+      "required": [
+        "monthIndex",
+        "encodingMode",
+        "layoutMode",
+        "barTruncatePct",
+        "acrylicClarity",
+        "clinicalLight",
+        "sonifyTempo",
+        "volume",
+        "cx",
+        "cy",
+        "cz",
+        "radius",
+        "azimuth",
+        "elevation",
+        "noise",
+        "burn"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "knobs"
+  ],
+  "additionalProperties": false
+}

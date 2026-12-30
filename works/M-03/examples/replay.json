@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "hz": 120,
+  "tick": 2240,
+  "events": [
+    {
+      "at": 0,
+      "key": "monthIndex",
+      "value": 8
+    },
+    {
+      "at": 90,
+      "key": "monthIndex",
+      "value": 9
+    },
+    {
+      "at": 210,
+      "key": "encodingMode",
+      "value": 1
+    },
+    {
+      "at": 384,
+      "key": "encodingMode",
+      "value": 0
+    },
+    {
+      "at": 400,
+      "key": "barTruncatePct",
+      "value": 65
+    },
+    {
+      "at": 560,
+      "key": "barTruncatePct",
+      "value": 0
+    },
+    {
+      "at": 580,
+      "key": "layoutMode",
+      "value": 1
+    },
+    {
+      "at": 695,
+      "key": "tour",
+      "value": 1
+    },
+    {
+      "at": 1680,
+      "key": "layoutMode",
+      "value": 0
+    },
+    {
+      "at": 1800,
+      "key": "tamper",
+      "value": 1
+    },
+    {
+      "at": 1920,
+      "key": "tamper",
+      "value": 0
+    },
+    {
+      "at": 2000,
+      "key": "monthIndex",
+      "value": 12
+    }
+  ]
+}

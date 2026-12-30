@@ -1,0 +1,20 @@
+{
+  "knobs": {
+    "monthIndex": 9,
+    "encodingMode": 0,
+    "layoutMode": 0,
+    "barTruncatePct": 0,
+    "acrylicClarity": 1,
+    "clinicalLight": 1,
+    "sonifyTempo": 3,
+    "volume": 40,
+    "cx": 2.55,
+    "cy": 3.52,
+    "cz": 1.39,
+    "radius": 5.88,
+    "azimuth": 18,
+    "elevation": 0,
+    "noise": 16,
+    "burn": 3.5
+  }
+}

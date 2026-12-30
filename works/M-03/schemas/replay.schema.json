@@ -1,0 +1,522 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "玫瑰仪 · 重播",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "hz": {
+      "const": 120
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "monthIndex"
+              },
+              "value": {
+                "title": "巡查月份",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 23,
+                "multipleOf": 1,
+                "default": 9
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "encodingMode"
+              },
+              "value": {
+                "title": "线性半径反例",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1,
+                "multipleOf": 1,
+                "default": 0
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "layoutMode"
+              },
+              "value": {
+                "title": "连续时序",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1,
+                "multipleOf": 1,
+                "default": 0
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "barTruncatePct"
+              },
+              "value": {
+                "title": "柱底截断",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 65,
+                "multipleOf": 1,
+                "default": 0
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "acrylicClarity"
+              },
+              "value": {
+                "title": "扇片透光",
+                "type": "number",
+                "minimum": 0.2,
+                "maximum": 1.5,
+                "multipleOf": 0.01,
+                "default": 1
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "clinicalLight"
+              },
+              "value": {
+                "title": "顶光强度",
+                "type": "number",
+                "minimum": 0.3,
+                "maximum": 2,
+                "multipleOf": 0.01,
+                "default": 1
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "sonifyTempo"
+              },
+              "value": {
+                "title": "巡演速度",
+                "type": "integer",
+                "minimum": 2,
+                "maximum": 10,
+                "multipleOf": 1,
+                "default": 3
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "volume"
+              },
+              "value": {
+                "title": "音量",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100,
+                "multipleOf": 1,
+                "default": 40
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "cx"
+              },
+              "value": {
+                "title": "球心 X",
+                "type": "number",
+                "minimum": -10,
+                "maximum": 10,
+                "multipleOf": 0.001,
+                "default": 2.55
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "cy"
+              },
+              "value": {
+                "title": "球心 Y",
+                "type": "number",
+                "minimum": -5,
+                "maximum": 16,
+                "multipleOf": 0.001,
+                "default": 3.52
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "cz"
+              },
+              "value": {
+                "title": "球心 Z",
+                "type": "number",
+                "minimum": -10,
+                "maximum": 10,
+                "multipleOf": 0.001,
+                "default": 1.39
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "radius"
+              },
+              "value": {
+                "title": "溶解半径",
+                "type": "number",
+                "minimum": 0,
+                "maximum": 20,
+                "multipleOf": 0.01,
+                "default": 5.88
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "azimuth"
+              },
+              "value": {
+                "title": "法线方位",
+                "type": "integer",
+                "minimum": -180,
+                "maximum": 180,
+                "multipleOf": 1,
+                "default": 18
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "elevation"
+              },
+              "value": {
+                "title": "法线仰角",
+                "type": "integer",
+                "minimum": -90,
+                "maximum": 90,
+                "multipleOf": 1,
+                "default": 0
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "noise"
+              },
+              "value": {
+                "title": "边缘噪声",
+                "type": "number",
+                "minimum": 0,
+                "maximum": 180,
+                "multipleOf": 0.1,
+                "default": 16
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "burn"
+              },
+              "value": {
+                "title": "法向置换",
+                "type": "number",
+                "minimum": 0,
+                "maximum": 20,
+                "multipleOf": 0.1,
+                "default": 3.5
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "tour"
+              },
+              "value": {
+                "type": "integer",
+                "enum": [
+                  0,
+                  1
+                ]
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "tamper"
+              },
+              "value": {
+                "type": "integer",
+                "enum": [
+                  0,
+                  1
+                ]
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "key": {
+                "const": "plane"
+              },
+              "value": {
+                "type": "integer",
+                "enum": [
+                  0,
+                  1
+                ]
+              }
+            },
+            "required": [
+              "at",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "version",
+    "hz",
+    "tick",
+    "events"
+  ],
+  "additionalProperties": false
+}

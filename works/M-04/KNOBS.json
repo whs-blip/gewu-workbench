@@ -1,0 +1,130 @@
+{
+  "viewDistance": {
+    "label": "观展视距",
+    "min": 1.2,
+    "max": 6.8,
+    "step": 0.01,
+    "default": 4.2,
+    "unit": "m"
+  },
+  "eyeHeight": {
+    "label": "视点眼高",
+    "min": 1.2,
+    "max": 1.85,
+    "step": 0.01,
+    "default": 1.6,
+    "unit": "m"
+  },
+  "armElevation": {
+    "label": "抬臂仰角",
+    "min": 0,
+    "max": 120,
+    "step": 1,
+    "default": 28,
+    "unit": "°"
+  },
+  "sessionSeconds": {
+    "label": "连续交互",
+    "min": 0,
+    "max": 300,
+    "step": 1,
+    "default": 45,
+    "unit": "s"
+  },
+  "scrollProgress": {
+    "label": "叙事进度",
+    "min": 0,
+    "max": 100,
+    "step": 0.1,
+    "default": 35,
+    "unit": "%"
+  },
+  "slitDaylight": {
+    "label": "狭缝日光",
+    "min": 0.2,
+    "max": 2,
+    "step": 0.01,
+    "default": 1.15,
+    "unit": "×"
+  },
+  "kioskMode": {
+    "label": "无人展映",
+    "min": 0,
+    "max": 1,
+    "step": 1,
+    "default": 0,
+    "unit": "档"
+  },
+  "volume": {
+    "label": "声景音量",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "default": 48,
+    "unit": "%"
+  },
+  "cx": {
+    "label": "球心 X",
+    "min": -10,
+    "max": 10,
+    "step": 0.001,
+    "default": -0.56,
+    "unit": "m"
+  },
+  "cy": {
+    "label": "球心 Y",
+    "min": -5,
+    "max": 16,
+    "step": 0.001,
+    "default": 1.23,
+    "unit": "m"
+  },
+  "cz": {
+    "label": "球心 Z",
+    "min": -10,
+    "max": 10,
+    "step": 0.001,
+    "default": -1.22,
+    "unit": "m"
+  },
+  "radius": {
+    "label": "溶解半径",
+    "min": 0,
+    "max": 20,
+    "step": 0.01,
+    "default": 4.91,
+    "unit": "m"
+  },
+  "azimuth": {
+    "label": "法线方位",
+    "min": -180,
+    "max": 180,
+    "step": 1,
+    "default": 18,
+    "unit": "°"
+  },
+  "elevation": {
+    "label": "法线仰角",
+    "min": -90,
+    "max": 90,
+    "step": 1,
+    "default": 0,
+    "unit": "°"
+  },
+  "noise": {
+    "label": "边缘噪声",
+    "min": 0,
+    "max": 180,
+    "step": 0.1,
+    "default": 7,
+    "unit": "mm"
+  },
+  "burn": {
+    "label": "法向置换",
+    "min": 0,
+    "max": 20,
+    "step": 0.1,
+    "default": 4,
+    "unit": "mm"
+  }
+}

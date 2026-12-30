@@ -1,0 +1,268 @@
+{
+  "gltf": {
+    "gallery": {
+      "primitives": 32,
+      "triangles": 672548,
+      "draco": 32,
+      "webp": 27,
+      "external": 0,
+      "parts": [
+        {
+          "name": "cast",
+          "primitives": 14,
+          "triangles": 244956
+        },
+        {
+          "name": "fitout",
+          "primitives": 8,
+          "triangles": 245336
+        },
+        {
+          "name": "isolation",
+          "primitives": 10,
+          "triangles": 182256
+        }
+      ]
+    },
+    "visitor": {
+      "primitives": 35,
+      "triangles": 151506,
+      "draco": 35,
+      "webp": 0,
+      "external": 0,
+      "parts": [
+        {
+          "name": "Thorax_body",
+          "primitives": 4,
+          "triangles": 24296
+        },
+        {
+          "name": "Neck_body",
+          "primitives": 5,
+          "triangles": 19322
+        },
+        {
+          "name": "RightArm_body",
+          "primitives": 4,
+          "triangles": 10574
+        },
+        {
+          "name": "RightForeArm_body",
+          "primitives": 4,
+          "triangles": 5424
+        },
+        {
+          "name": "RightHand_body",
+          "primitives": 3,
+          "triangles": 5152
+        },
+        {
+          "name": "LeftArm_body",
+          "primitives": 4,
+          "triangles": 10574
+        },
+        {
+          "name": "LeftForeArm_body",
+          "primitives": 4,
+          "triangles": 5424
+        },
+        {
+          "name": "LeftHand_body",
+          "primitives": 3,
+          "triangles": 5152
+        },
+        {
+          "name": "LowerAssembly_body",
+          "primitives": 4,
+          "triangles": 65588
+        }
+      ]
+    },
+    "triangles": 824054
+  },
+  "files": {
+    "gallery-ao.bin": {
+      "bytes": 731341,
+      "sha256": "34b8a4e584d336fa58d893bdd89f5735bd1e889e09a0f48cccf7bc1fc90f8406"
+    },
+    "gallery-maps/aggregate-Color.webp": {
+      "bytes": 273172,
+      "sha256": "e0a440a2501ed2a5721497c3ab47f8a1a20b5b61d0a2bffe0db9cce08c6fb205",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/aggregate-Normal.webp": {
+      "bytes": 586378,
+      "sha256": "dd8c5859baed0aac6ef9a0a59889e99e3469ba3ef0963df5714af34593b9c0b5",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/aggregate-Surface.webp": {
+      "bytes": 141692,
+      "sha256": "1e3ca7a998440436f5123d996ae103a95ef109530acb2831627656574b5c596f",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/bronze-Color.webp": {
+      "bytes": 73054,
+      "sha256": "5d09b00c60fb08a25122ccdcdc910949cb06577d5f300ffdc9fd27eb6de68b14",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/bronze-Normal.webp": {
+      "bytes": 147212,
+      "sha256": "c2916fd87d3d9f2c3ce4f5abddbaa33d4fa3956ac931d19d32849158c0fdde55",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/bronze-Surface.webp": {
+      "bytes": 48760,
+      "sha256": "a9fd5adb9e5beb64b4299201264c992392ab1818d9714dffec84284324374b3f",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/concrete-Color.webp": {
+      "bytes": 726318,
+      "sha256": "56a6b662e06619aceb9ac9f3b05583659d97155d472a3ecdf1156c1f8002392d",
+      "width": 2048,
+      "height": 2048
+    },
+    "gallery-maps/concrete-Normal.webp": {
+      "bytes": 1057224,
+      "sha256": "71e508d0f97ca1b33b061209b7ba29c5e93c8857a8512b3ec13e0995c5cee6a7",
+      "width": 2048,
+      "height": 2048
+    },
+    "gallery-maps/concrete-Surface.webp": {
+      "bytes": 28494,
+      "sha256": "4134ecbe6cede61b7c2121ec4c845e4ae88ea28d79f70605e32eb302b5ff8ccd",
+      "width": 2048,
+      "height": 2048
+    },
+    "gallery-maps/felt-Color.webp": {
+      "bytes": 140936,
+      "sha256": "74897f424f4e096aba1c8c287bffe499cd3eaf5db52a6c5569ce2bd237ca40c8",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/felt-Normal.webp": {
+      "bytes": 584984,
+      "sha256": "6298f64a11e3493c97ce2288f7401517415113b42db856689e63a3825999c392",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/felt-Surface.webp": {
+      "bytes": 120580,
+      "sha256": "4699e674e93f3b713f6c4b14b281674447b8336b13a2e79710e6ae6f06236e2a",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/insulation-Color.webp": {
+      "bytes": 336938,
+      "sha256": "af2030cef8f0e70b4dfe307ecc5e947edbde28cc1b4704a653110b5024b92a1c",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/insulation-Normal.webp": {
+      "bytes": 550380,
+      "sha256": "0915f969b0e60c5f6c8ebda033b0479329fa9d6fbfdc1c42d2f4e39171c97e0a",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/insulation-Surface.webp": {
+      "bytes": 137620,
+      "sha256": "c0429c3c9c3a99ea6a8c12e27dd862ded78bd76701bed519f1963d9fb27a5353",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/oak-Color.webp": {
+      "bytes": 710514,
+      "sha256": "f8648b2a3f441a7c720b92c390d6ecc05e2eee52320f7bac4db2b10114d8057d",
+      "width": 2048,
+      "height": 2048
+    },
+    "gallery-maps/oak-Normal.webp": {
+      "bytes": 895212,
+      "sha256": "e14d1f67a1664191d428a7ecdccc5d1d3235b0ee708941bbbb28a845d96c3fb8",
+      "width": 2048,
+      "height": 2048
+    },
+    "gallery-maps/oak-Surface.webp": {
+      "bytes": 534876,
+      "sha256": "7523debe4b01ab289ac3fa801ee0c551ba4819b8837db88b76b9138caa544483",
+      "width": 2048,
+      "height": 2048
+    },
+    "gallery-maps/steel-Color.webp": {
+      "bytes": 13378,
+      "sha256": "cde3485fbd6d01dccf2edf896b62a921962098827c03e8b9829ad71bfd397230",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/steel-Normal.webp": {
+      "bytes": 148932,
+      "sha256": "33fbbe6c293793536042b24c18f97af258314ec0c5b246d363a3a6ad4d01a60a",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/steel-Surface.webp": {
+      "bytes": 47656,
+      "sha256": "2ba883ad738c27323651787dff09272932b249966754c23f08143a50a4e46e68",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/terrazzo-Color.webp": {
+      "bytes": 457168,
+      "sha256": "ad430ef025f96db5ccb64e0ba549e2d88554c33d625b2e63dacae21e572a4085",
+      "width": 2048,
+      "height": 2048
+    },
+    "gallery-maps/terrazzo-Normal.webp": {
+      "bytes": 187502,
+      "sha256": "898b36ad55ca041a7e7dda43c183cdf319f8014a731efc07f3eb4ce283b8e5ec",
+      "width": 2048,
+      "height": 2048
+    },
+    "gallery-maps/terrazzo-Surface.webp": {
+      "bytes": 44018,
+      "sha256": "734dbf85d46fe41eaf21891d76ecf3d0c5f1b3d7109f90f81a9fbe9d52174123",
+      "width": 2048,
+      "height": 2048
+    },
+    "gallery-maps/walnut-Color.webp": {
+      "bytes": 134658,
+      "sha256": "46beb83e4632d1bdc1c1c9b6eb9ca6e837b6b87f1bdc5c9e71be8c2142025341",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/walnut-Normal.webp": {
+      "bytes": 272862,
+      "sha256": "cafb4cf6162f110d519a3a26b858b3f3b49e6c08ef4a7254e97ba5bc4d291533",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery-maps/walnut-Surface.webp": {
+      "bytes": 152512,
+      "sha256": "47c0f7a01415d184f350d7f0285178cf8d69316aecf827ce15d041bc1642147a",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery.blend": {
+      "bytes": 27487652,
+      "sha256": "26f60b906a88b6b5258f9751c62ec8f74089a9cd8aeafe3e3486e7ad481de732"
+    },
+    "gallery.glb": {
+      "bytes": 18739716,
+      "sha256": "7c652704b81f185e265483d8fcc0add37d5f0c473199f123230cd186d06a5398"
+    },
+    "visitor.blend": {
+      "bytes": 2937564,
+      "sha256": "333bf071084ed6f65a436597ab20300ed4d7e2c306b6c248fd3d616511b5034c"
+    },
+    "visitor_rig.glb": {
+      "bytes": 1787080,
+      "sha256": "167ff2a1a9139549e1d475ea41c662572c99e9880add9b2caa695c87d4868927"
+    }
+  },
+  "ao": "gallery-ao.bin 为压缩前顶点 AO，随顶点色写入 GLB。"
+}

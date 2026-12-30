@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>玫瑰与手术刀 · 面积如何说实话</title>
+<link rel="icon" href="../../mark.svg">
+<style>
+:root{--blue:#21475c;--coal:#1b3039;--soft:#485e66;--accent:#993b27;--line:#c6cdc8;--stock:#f7f6f0;--paper:#fffef9;--song:"Songti SC","Noto Serif CJK SC",SimSun,serif}
+*{box-sizing:border-box}
+body{font:16px/1.85 system-ui,"Microsoft YaHei",sans-serif;color:var(--coal);background:var(--stock);margin:0;font-variant-numeric:tabular-nums}
+header,main,footer{width:min(1150px,91vw);margin:auto}
+header,footer,.bar,.controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+header,footer{font-size:14px;padding:20px 0;border-bottom:1px solid var(--blue)}
+header b{padding:6px 10px;background:var(--blue);color:white;letter-spacing:.08em;margin-right:16px}
+footer{padding-bottom:42px}
+nav{display:flex;gap:20px}
+a{color:var(--blue);text-underline-offset:5px}a:hover{color:var(--accent)}
+h1,h2,h3{font-family:var(--song);line-height:1.4;margin:0}
+h1{font-size:clamp(37px,4.65vw,61px);margin:.15em 0}
+h2{font-size:clamp(25px,3.3vw,35px);margin-bottom:20px}
+h3{font-size:21px;margin-bottom:.6em}
+p{margin:.4em 0 .9em}
+sup,sub{line-height:0}
+figure{margin:0}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+.pair,.cards,.fields,.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,62px)}
+.hero{align-items:center;grid-template-columns:4fr 5fr}
+.hero p{max-width:28em;font-size:17px}
+small,figcaption,.fine,.tag{color:var(--soft);font-size:14px;line-height:1.7}
+.tag{color:var(--accent);letter-spacing:.06em;font-weight:600;margin-bottom:5px}
+blockquote{margin:24px 0 0;border-left:3px solid var(--accent);padding-left:18px;font:16px/1.9 var(--song)}
+blockquote small{display:inline-block;font-size:13px}
+svg{display:block;width:100%;font:14px ui-monospace,monospace;fill:var(--coal)}
+#plates{background:#e9ede9;border:1px solid var(--line)}
+figcaption{margin-top:8px}
+#check:empty{display:none}
+#check,.warn{color:var(--accent);font-weight:600}
+.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+article,.panel,.callout{padding:clamp(18px,2vw,28px);border:1px solid var(--line);border-radius:5px;background:var(--paper)}
+article p{font-size:15px;color:#37474c;margin:0}
+article svg{margin:8px 0 22px;height:126px;stroke:var(--blue);stroke-width:1.5;fill:var(--paper);stroke-linejoin:round;stroke-linecap:round;background:#edf0eb}
+article svg .blue{fill:#6d91a4}
+article svg .red{stroke:var(--accent);fill:none}
+article svg text{stroke:none;fill:var(--blue)}
+.callout{background:var(--blue);color:#f7f9f3;margin-top:20px;font-weight:500}
+.callout strong{display:block;font:600 24px/1.65 var(--song)}
+.callout p{margin-bottom:0}
+.math{padding:10px 15px 12px;background:#e7ece9;font:19px/1.7 Georgia,serif;color:var(--blue);margin:1em 0}
+.fields,.readings{gap:14px;margin:.8em 0}
+label{font-size:14px;color:var(--soft)}
+button,select{font:inherit;padding:8px 12px;color:var(--coal);background:white;border:1px solid #9aa9ae;border-radius:4px;cursor:pointer}
+select{display:block;min-width:98px;width:100%;margin-top:5px}
+button{font-size:14px}button[aria-pressed=true]{background:var(--blue);color:white}
+button:disabled{cursor:default;color:#5e6364;background:#eee;border-color:#d5d6ce}
+button:enabled:hover,select:hover{background:#d2dfe4;color:var(--coal)}
+:focus-visible{outline:3px solid #b43f15;outline-offset:4px}
+input{min-width:100px;width:100%;accent-color:var(--blue);cursor:pointer}
+.controls{justify-content:start;margin:.75em 0;gap:8px}
+.readings{grid-template-columns:repeat(3,minmax(0,1fr));background:#edf0eb;text-align:center;padding:10px;gap:4px}
+.readings b{display:block;font-size:clamp(16px,2vw,22px);color:var(--blue);font-weight:600;line-height:1.45;overflow-wrap:anywhere}
+.readings span{font-size:13px;color:var(--soft)}
+#bar,#fans{max-height:240px;margin:14px auto}
+code{display:block;overflow-wrap:anywhere;white-space:normal;font-size:14px;line-height:1.6;color:var(--blue)}
+.panel p:last-child{margin-bottom:0}
+#sheet{overflow:auto;max-height:23rem;margin-top:16px}
+summary{cursor:pointer;color:var(--blue);text-decoration:underline;text-underline-offset:5px}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:right;white-space:nowrap}
+th,td{border-bottom:1px solid var(--line);padding:7px 12px}
+thead{position:sticky;top:0;background:#e5ebe9}
+tbody tr:nth-child(13){border-top:2px solid var(--blue)}
+tbody tr:hover{background:#efe4cf}
+.references{font-size:14px;line-height:1.8;color:#344a53;overflow-wrap:anywhere}
+ol{padding-left:1.6em}li{padding-left:7px;margin:.6em 0}
+@media(max-width:840px){.pair,.cards{grid-template-columns:minmax(0,1fr)}section{padding:30px 0}.hero p{max-width:none}header b{margin-right:8px}nav{gap:12px}}
+@media(max-width:450px){.controls button{padding-inline:8px}.readings{padding:8px 3px}header{font-size:13px;gap:7px}label{font-size:13px}.fields{gap:7px}select{padding-inline:7px}}
+@media print{body{background:white;font-size:11pt}header nav,footer,button,input,.hero a{display:none}.panel,article,figure{break-inside:avoid}#sheet{max-height:none}section{padding:22px 0}}
+</style>
+</head>
+<body>
+<header id="top"><span><b id="brand">格物工坊</b>第十一章　M-03</span><nav><a href="./review.html">审片册</a><a href="./live.html">进入展台 ↗</a></nav></header>
+<main>
+<section class="pair hero">
+<div><div class="tag">玫瑰与手术刀　/　原理与实验</div>
+<h1>半径翻倍以后</h1>
+<p>给两个同样宽的月份扇区，把其中一个的半径拉长到两倍。数据若只增加一倍，墨色却铺开到四倍。读者应该相信尺子，还是眼睛？</p>
+<a href="#try">用两个月的死亡率做一次实验 ↓</a>
+<blockquote>合抱之木，生于毫末　<small>《道德经》第六十四章</small><br>判天地之美，析万物之理　<small>《庄子·天下》</small></blockquote></div>
+<figure>
+<svg id="plates" viewBox="0 0 540 300" role="img" aria-label="两期疾病年化死亡率。右盘第一期，左盘第二期，均从九点钟方向顺时针起算。"></svg>
+<figcaption>图 01　东部英军疾病死亡率，两个圆盘共用一把尺。先看右盘，再看左盘。每月占 30°，九点钟方向起，顺时针读。本图只绘疾病一项。</figcaption>
+<div id="check" role="status">请从总工程的本地服务打开本页，载入月表后即可实验。</div>
+</figure>
+</section>
+<section><div class="tag">11.1　读懂图的来历</div><h2>1858 年，两种画法</h2>
+<div class="pair"><div>
+<h3>黑色“蝙蝠翼”错在哪里</h3>
+<p>翻开 1858 年皇家委员会报告附录的重印本 <i>Mortality of the British Army</i>，在图 I《Army in the East》上，先按月沿半径标出死亡率，再把相邻月份的端点连起来。右图中突出的深色轮廓得了“蝙蝠翼”这个名字。</p>
+<p>图版说明让人量径向线段，配文却把读者的注意力引向曼彻斯特参照圆外的整片黑色。两种读法会给出不同印象。相邻半径与中心围成的三角形面积为 <i>r₁r₂ sin θ / 2</i>，它同时受两个月影响。用这块黑色面积核算某一个月，会把邻月也算进去。</p>
+</div><div>
+<h3>把每个月单独划成一扇</h3>
+<p>据 Hugh Small（1998）的考证，南丁格尔为早期画法附上勘误条。她在同年出版的 <i>Notes on Matters Affecting the Health, Efficiency, and Hospital Administration of the British Army</i> 中采用分因扇区图。两份出版物同标 1858 年，辨认时要看书名和图题。</p>
+<p>在《东方军队死亡原因图》中，各死因的扇区从圆心起算。遇到重叠色层，应沿边界读回圆心，不能只量露出的外圈。展台把原图的蓝、红、黑改成蓝灰、红、象牙白，分别表示疾病、战伤与其他死因。切到连续单盘后，十二点起读，每月改占 15°。</p>
+</div></div></section>
+<section><div class="tag">11.2　重绘工作流</div><h2>先锁月表，再动半径</h2>
+<div class="cards">
+<article><div class="tag">01　原始记录</div>
+<svg viewBox="0 0 240 120" aria-hidden="true"><path d="M41 16h126v88H41z"/><path d="M41 36h126M41 54h126M41 72h126M41 90h126M84 16v88M125 16v88"/><path class="blue" d="M42 55h123v16H42z"/><path d="M146 62V46a19 19 0 0 1 38 0v16" fill="none" stroke-width="6"/><rect x="135" y="61" width="60" height="39" rx="5"/><path class="red" d="M164 76v10" stroke-width="5"/></svg>
+<h3>锁一手来源，冻结账本</h3><p>先查图题、年代和数据范围。核对转录表中的兵力、人数与年化率，再锁定月序与字段。保留可回查的数字，方便他人复算。</p></article>
+<article><div class="tag">02　面积校准</div>
+<svg viewBox="0 0 240 120" aria-hidden="true"><path d="M57 94L37 59a40 40 0 0 1 40 0Z" class="blue"/><path d="M154 94L114 24.72a80 80 0 0 1 80 0Z" class="blue"/><path class="red" d="M57 94V54M154 94V14M30 94h175"/><text x="67" y="81">r</text><text x="163" y="60">2r</text></svg>
+<h3>平方根与谎言因子</h3><p>让扇区面积随数据等比例变化，反求半径。切换到线性半径，量出相对变化被放大了多少。再把柱底抬高，观察另一种失真。</p></article>
+<article><div class="tag">03　交叉核验</div>
+<svg viewBox="0 0 240 120" aria-hidden="true"><path class="blue" d="M53 72L31 34a44 44 0 0 1 44 0Z"/><path d="M119 72h73M129 72V39h12v33M164 72V24h12v48"/><path class="red" d="M53 79v14h107V79"/><rect x="76" y="80" width="74" height="25" rx="4"/><text x="84" y="97">SHA-256</text></svg>
+<h3>单源联动与 SHA-256 验真</h3><p>让扇片、柱列和声音读取同一月表。改动副本中的一项，再与独立保存的摘要比较。数据完整性与画法是否诚实，需要分开查。</p></article>
+</div></section>
+<section>
+<div class="pair"><div><div class="tag">读数　/　人次与年化率</div><h2>一千人中会死去一千多人吗？</h2>
+<p>1855 年 1 月的疾病栏最容易误读。这里的疾病是原表所列可预防或减轻的疫病，战伤只计直接由伤致死者。表中的 Army 是当月平均兵力估计，D 是该月某一死因的死亡人数。按 HistData 的定义，月率折算为每千人年化率，保留一位小数。</p>
+<p class="math">v = D ÷ Army × 12 × 1,000</p>
+<p id="example"></p><p>年化是把一个月的强度换到全年尺度。人数会补充和轮换，率值可以超过 1,000。要回答当月有多少人死亡，直接查人数栏。</p></div>
+<div><div class="tag">边界　/　相关与因果</div><h2>营房与月表各讲什么</h2>
+<p>红砖、病床与暗沟以 1855 年斯库台医院为背景。卫生委员会在当年 3 月开展排水和通风等整治。展台用清淤前后的空间变化帮助理解卫生条件，月表覆盖的却是东部英军整体。两期按 4 月至次年 3 月划分，分界也与干预日期不完全重合。</p>
+<p>下方把每期 12 个疾病年化率等权平均。若按兵力加权，答案可能改变。季节、战况与人员组成也在变化，单靠这两期均值不能把差额归功于一次清淤。</p>
+<div id="periods" class="callout" hidden></div></div></div>
+<details><summary>展开 24 个月的冻结账本</summary><div id="sheet" tabindex="0" role="region" aria-label="可横向滚动的月表"><table>
+<caption>人数与每千人年化率分列</caption>
+<thead><tr><th>年月</th><th>平均兵力</th><th>疾病人数</th><th>战伤人数</th><th>其他人数</th><th>疾病率</th><th>战伤率</th><th>其他率</th></tr></thead>
+<tbody id="rows"></tbody></table></div></details>
+</section>
+<section id="try"><div class="tag">11.3　纸上实验</div><h2>同一组数字，可以画出多大的差别？</h2>
+<div class="pair">
+<div>
+<h3>固定角度，检查面积</h3>
+<p>设一盘有 <i>n</i> 个等角月份，每个扇区从圆心出发，圆心角 θ = 2π/n。面积若要与年化率 <i>v</i> 成正比，就要让半径随它的平方根增长。</p>
+<p class="math">A = θr² / 2 = πr² / n = c v<br>r = √(n c v / π)</p>
+<p>同一盘内的比例常数 <i>c</i> 必须固定。双盘之间也应共用尺度。换成 24 个月的单盘时，角度减半，若仍要保持相同的单位面积，半径需乘 √2。展台的单盘会按可用空间重新定标。只能在同一布局内比较面积。</p>
+<h3>从塔夫特的定义推到 k + 1</h3>
+<p>按 Tufte（2001）的相对变化口径，设 A 月数据为 <i>a</i>，B 月为 <i>b</i>，<i>a &gt; 0</i> 且 <i>k = b / a</i>。以面积作为读者感知的量，谎言因子 LF 衡量图上相对变化与数据相对变化之比。</p>
+<p class="math">LF = (面积比 − 1) / (k − 1)</p>
+<p>平方根编码给出面积比 <i>k</i>，所以 LF = 1。若让半径直接正比于数值，面积比变成 <i>k²</i>，于是 <b>LF = (k² − 1)/(k − 1) = k + 1</b>。相等时分母为零，LF 未定义。这个推导针对等角扇区，早期蝙蝠翼图使用连线多边形，不能直接套用。</p>
+</div>
+<div class="panel">
+<div class="tag">实验 A　/　扇区</div>
+<h3>任选两个疾病率</h3>
+<div class="fields"><label>A 月 · 基准<select id="from" disabled></select></label><label>B 月 · 比较<select id="to" disabled></select></label></div>
+<div class="controls"><button id="sqrt" disabled aria-pressed="true">√v　面积保真</button><button id="linear" disabled aria-pressed="false">v　线性半径</button></div>
+<svg id="fans" viewBox="0 0 380 230" role="img" aria-label="两个等角扇区从同一基线的圆心向上展开"></svg>
+<div class="readings" aria-live="polite"><span>数据比 k<b id="k"></b></span><span>面积比<b id="area"></b></span><span>LF<b id="lf"></b></span></div>
+<p id="result"></p><small>两个扇区都占 30°，按当前较大半径统一缩放。虚弧表示同组内的最大半径。试着把 A 和 B 都选成同一个月。</small></div>
+</div>
+</section>
+<section class="pair">
+<div class="panel">
+<div class="tag">实验 B　/　截断</div>
+<h3>抬高柱底会发生什么？</h3>
+<div class="bar"><label for="cut">截去较小值的比例</label><output id="percent" for="cut"></output></div>
+<input id="cut" type="range" min="0" max="65" step="1" value="0" disabled>
+<svg viewBox="0 0 380 220" id="bar" role="img" aria-label="1854 年 12 月和 1855 年 1 月的疾病率截断对照"></svg>
+<div class="readings" aria-live="polite"><span>柱底<b id="base"></b></span><span>可见高度比<b id="visual"></b></span><span>LF<b id="barlf"></b></span></div>
+<p id="hidden"></p><small>本组固定比较 1854 年 12 月与 1855 年 1 月，独立于实验 A 的选择。拖到最右再回零，留意图上和表里的变化。</small>
+</div>
+<div><div class="tag">读图　/　共同刻度</div><h2>用位置复查面积</h2>
+<p>Cleveland 与 McGill（1984）把读图分解成位置、长度、角度、面积等知觉任务。他们按预期判断精度排列任务，从易到难依次是共用刻度的位置、非对齐刻度的位置、长度与方向及角度、面积、体积与曲率、明暗与色彩饱和度。人在共用刻度上通常更容易比准两个位置。玫瑰图擅长呈现两期的季节轮廓，要精确比较相邻月份，最好用共用刻度的柱顶或数字表复核。</p>
+<p>如果从两根柱子都减去同一个底数 <i>t</i>，顶端之间的数值差仍然等于 <i>b − a</i>，可见高度比却从 <i>b/a</i> 变为 <i>(b − t)/(a − t)</i>。对本例 <i>0 ≤ t &lt; a &lt; b</i>，按可见长度计算，得到</p>
+<p class="math">LF = a / (a − t)</p>
+<p>挪动起点能让较矮的一根显得很短，低于起点的其他记录还可能完全消失。阅读时请找出基线，区分“缺失”“被截去”和“观测值为零”。</p></div>
+</section>
+<section class="pair"><div>
+<div class="tag">11.4　单源联动</div><h2>只改一格，其他视图怎么办？</h2>
+<p>在工作台打开声音并切换月份，检查扇片、柱列和声景是否对准同一条记录。同一个月的疾病死亡率越高，基频越低。听见低音时停下来，查一查当月的疾病与战伤人数。即使所有视图彼此一致，源数据若被换掉，它们仍可能一起出错。</p>
+<p>加载时先按固定行序与字段顺序把月表序列化，再对 UTF-8 字节计算 SHA-256。摘要匹配后，才冻结数组和每行。演练只改内存副本，不重写文件。原始 JSON 的缩进和换行不参与此规范化摘要。</p>
+<p>摘要能检出相对给定基准的变化，不能代替史料核对或发行者签名。若数据和基准同时被替换，本地一致也不足以证明来源。公开展出前请用独立保存的发行记录再次核验。</p></div>
+<div class="panel"><div class="tag">实验 C　/　完整性</div><h3>改动一人，核对摘要</h3>
+<p>把 1855 年 1 月疾病死亡人数在副本中增加一人，观察比对结果。再恢复原表，检查两条摘要能否重新吻合。</p>
+<div class="controls"><button id="tamper" disabled>修改副本 ＋1</button><button id="restore" disabled>恢复原表</button></div>
+<small>预期 SHA-256</small><code id="expected"></code>
+<p><small>本次复核 SHA-256</small><code id="actual"></code></p>
+<p id="integrity" role="status"></p>
+</div></section>
+<section class="references"><div class="tag">文献与复核线索</div><h2>沿图题回到版本</h2>
+<ol>
+<li>英国皇家委员会报告附录重印本，<i>Mortality of the British Army at Home and Abroad, and During the Russian War</i>，London，Harrison，1858。参看图 I “Army in the East” 及其说明，Wellcome Collection 馆藏 xvrq5ur4。数字本可检 mortalityofbriti00lond。</li>
+<li>Florence Nightingale，<i>Notes on Matters Affecting the Health, Efficiency, and Hospital Administration of the British Army</i>，London，Harrison，1858。图题 “Diagram of the Causes of Mortality in the Army in the East”。Wellcome Collection 馆藏 jxwtskzc。</li>
+<li>Hugh Small，<i>Florence Nightingale’s Statistical Diagrams</i>，1998 年 3 月 18 日，Stats &amp; Lamps Research Conference，Florence Nightingale Museum。勘误条的叙述取自该文，按其所列版本区分两种图。</li>
+<li>R 数据包 HistData，Nightingale 数据及说明。按数据包转录表取 24 个月份，整理为本章账本。另参见《Evidence-based Medicine and Hospital Reform》关于斯库台卫生条件的记述，PMCID PMC4386633。</li>
+<li>Edward R. Tufte，<i>The Visual Display of Quantitative Information</i>，第二版，Graphics Press，2001，参见 “Graphical Integrity”。</li>
+<li>William S. Cleveland 与 Robert McGill，<i>Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods</i>，1984，<i>Journal of the American Statistical Association</i> 79(387)，DOI 10.1080/01621459.1984.10478080。</li>
+</ol>
+</section></main>
+<footer><a href="#top">回到篇首 ↑</a><a href="./live.html">回到光学玫瑰仪 ↗</a></footer>
+<script type="module">
+import {BRAND_NAME} from '../../portal/brand.js'
+import {createLedger,bars,rose} from './src/ledger.js'
+const el=id=>document.getElementById(id)
+const put=(id,s)=>el(id).textContent=s
+put('brand',BRAND_NAME)
+const pi=Math.PI,rate='Disease.rate'
+function point(x,y,r,deg){
+ const a=deg*pi/180
+ return [x+r*Math.cos(a),y+r*Math.sin(a)].join(' ')
+}
+function arc(x,y,r,start){
+ return 'M'+point(x,y,r,start)+'A'+r+' '+r+' 0 0 1 '+point(x,y,r,start+30)
+}
+function fan(x,y,r,start,fill){
+ return '<path d="'+arc(x,y,r,start)+'L'+x+' '+y+'Z" fill="'+fill+'" stroke="#f7f6f0" stroke-width=".7"/>'
+}
+function txt(x,y,s){
+ return '<text x="'+x+'" y="'+y+'" text-anchor="middle">'+s+'</text>'
+}
+function plate(rows,x){
+ const ring=[30,60,90,120].map(r=>'<circle cx="'+x+'" cy="139" r="'+r+'" fill="none" stroke="#bdcbca"/>').join('')
+ const wedges=rows.map((r,i)=>{
+  const start=180+i*30
+  const axis='<path d="M'+x+' 139L'+point(x,139,120,start)+'" stroke="#b3c2c2"/>'
+  return axis+fan(x,139,120*Math.sqrt(r[rate]/maxRate),start,'#416e87')
+ }).join('')
+ return ring+wedges+txt(x,285,rows[0].date+' — '+rows[11].date)
+}
+let maxRate
+function run(ledger){
+ const {rows,totals}=ledger,dates=rows.map(r=>r.date)
+ const d=rows[dates.indexOf('1855-01')]
+ maxRate=Math.max(...rows.map(r=>r[rate]))
+ el('plates').innerHTML=plate(rows.slice(12),136)+plate(rows.slice(0,12),404)
+ el('rows').innerHTML=rows.map(r=>'<tr>'+Object.values(r).map((v,i)=>'<td>'+(i>=5?v.toFixed(1):v)+'</td>').join('')+'</tr>').join('')
+ put('example','以该月为例，疾病死亡 '+d.Disease+' 人，平均兵力估计为 '+d.Army+' 人。按上式折算为每千人年化 '+d[rate].toFixed(1)+'。')
+ el('periods').hidden=false
+ el('periods').innerHTML='<strong>两期月均疾病年化率下降 '+totals.drop[rate].toFixed(2)+'%</strong><p>第一期 '+totals.first.mean[rate].toFixed(2)+'，第二期 '+totals.second.mean[rate].toFixed(2)+'。单位为每千人年化。两期各 12 个月，等权计算。</p>'
+ let mode=0
+ function compare(){
+  const a=rows[+el('from').value][rate],b=rows[+el('to').value][rate]
+  const g=rose(a,b,mode),scale=160/Math.max(g.r1,g.r2)
+  el('fans').innerHTML=[a,b].map((v,i)=>{
+   const x=i?280:100
+   return '<path d="'+arc(x,180,160,255)+'" stroke="#75858c" stroke-dasharray="3,3" fill="none"/>'+fan(x,180,scale*(i?g.r2:g.r1),255,mode?'#ac503d':'#426f86')+txt(x,208,(i?'B　':'A　')+v.toFixed(1))
+  }).join('')
+  put('k',g.k.toFixed(3))
+  put('area',g.areaRatio<.001?g.areaRatio.toExponential(2):g.areaRatio.toFixed(3))
+  put('lf',g.lf===null?'未定义':g.lf.toFixed(3))
+  el('result').className=mode&&g.lf!==null?'warn':''
+  put('result',g.lf===null?'两月相同，无法计算相对变化之比。':mode?'△ 面积失真。图上相对变化约为数据变化的 '+g.lf.toFixed(3)+' 倍。':'✓ 两扇区的面积比与数据比一致。')
+  el('sqrt').setAttribute('aria-pressed',String(!mode))
+  el('linear').setAttribute('aria-pressed',String(!!mode))
+ }
+ for(const [id,month] of [['from','1854-12'],['to','1855-01']]){
+  el(id).innerHTML=dates.map((s,i)=>'<option value="'+i+'">'+s+'</option>').join('')
+  el(id).value=dates.indexOf(month)
+  el(id).onchange=compare
+ }
+ el('sqrt').onclick=()=>{mode=0;compare()}
+ el('linear').onclick=()=>{mode=1;compare()}
+ function trim(){
+  const pct=Number(el('cut').value),b=bars(rows,pct)
+  put('percent',pct+'%')
+  put('base',b.base.toFixed(3))
+  put('visual',b.visualRatio.toFixed(3))
+  put('barlf',b.lf.toFixed(3))
+  el('bar').innerHTML='<path d="M35 177H345" fill="none" stroke="#425866"/>'+[b.a,b.b].map((v,i)=>{
+   const h=145*(v-b.base)/(b.b-b.base),x=i?270:110
+   return '<rect x="'+(x-30)+'" y="'+(177-h)+'" width="60" height="'+h+'" fill="'+(b.alarm?'#a74935':'#426f86')+'"/>'+txt(x,169-h,v.toFixed(1))+txt(x,201,i?'1855-01':'1854-12')
+  }).join('')
+  el('hidden').className=b.alarm?'warn':''
+  put('hidden',(b.alarm?'△ 柱高夸大变化。':'✓ 柱底归零。')+'两月数据比保持 '+b.ratio.toFixed(3)+'。全表 '+b.values.flat().length+' 个率值中，'+b.hidden+' 个低于当前柱底。')
+ }
+ el('cut').oninput=trim
+ function audit(s){
+  put('expected',s.expected)
+  put('actual',s.hash)
+  el('integrity').className=s.tampered?'warn':''
+  put('integrity',s.tampered?'△ 摘要不符，拒用副本。图表仍读取原账本。':'✓ 当前月表与内置基准一致。')
+  el('restore').disabled=!s.tampered
+  el('tamper').disabled=s.tampered
+ }
+ ledger.subscribe(audit)
+ el('tamper').onclick=()=>ledger.tamper()
+ el('restore').onclick=()=>ledger.restore()
+ for(const key of ['from','to','linear','sqrt','cut'])el(key).disabled=false
+ compare()
+ trim()
+ audit(ledger.view())
+ put('check','')
+}
+try{
+ const reply=await fetch('./src/nightingale-1858.json')
+ if(!reply.ok)throw Error('未能读取月表。')
+ run(createLedger(await reply.json()))
+}catch(e){put('check','实验已暂停。'+e.message+' 请检查数据文件与本地服务。')}
+</script>
+</body></html>
