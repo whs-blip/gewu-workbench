@@ -1,0 +1,264 @@
+{
+  "caseId": "G-04",
+  "revision": "R1",
+  "title": "熄灯以北",
+  "chapter": 8,
+  "mountedFrom": "格物工坊_特展与放映归档/G-04_熄灯以北_导演放映合辑/G-04",
+  "screeningArchiveNote": "1080p 24fps 3 分钟导演放映片与母带声轨留存于《格物工坊_特展与放映归档/G-04_熄灯以北_导演放映合辑/》（未重复打入在线发布包），主工作台保留完整 WebGPU/TSL 实时互动引擎与燕鸥 128 控制点振翅实验室。",
+  "bookTruthLocal": {
+    "caseId": "G-04",
+    "title": "熄灯以北",
+    "chapter": 8,
+    "edition": 1,
+    "entry": "live.html",
+    "explainer": "explainer.html",
+    "skill": "SKILL.md",
+    "inputs": "KNOBS.json",
+    "example": "examples/night.json",
+    "program": {
+      "control": "src/game.js",
+      "air": "src/flight.js",
+      "lamps": "src/shops.js",
+      "director": "src/director.js",
+      "evidence": "src/debrief.js"
+    },
+    "world": {
+      "units": "m",
+      "up": "+Y",
+      "north": "-Z",
+      "origin": "照相馆和洗衣店之间的主街中点"
+    },
+    "temporal": {
+      "controlHz": 120,
+      "flightHz": 30,
+      "timeUnit": "s",
+      "cuts": [
+        0,
+        35,
+        46,
+        80,
+        110,
+        130,
+        145,
+        165,
+        180
+      ]
+    },
+    "measures": {
+      "deviation": "群心相邻采样点的方向偏出正北 ±8° 的累计秒数",
+      "detour": "实际路程减直达路程，单位为场景米"
+    },
+    "limits": "虚构情境，角色行为与引光系数是游戏设计值。不得据此推算真实鸟类损失。",
+    "art": "CREDITS.md",
+    "checks": [
+      "verify.mjs",
+      "tests/story.mjs",
+      "tests/standalone.mjs"
+    ]
+  },
+  "unit": {
+    "invalidReplaysRejected": 37,
+    "windowSets": 20,
+    "memoryRoutes": 40,
+    "oneWindowSwaps": 360,
+    "changedDetours": 126,
+    "changedDeviationTimes": 360,
+    "flights": 100,
+    "lowestCentreMetres": 19.15596323086119
+  },
+  "webgpu": {
+    "errors": [],
+    "warnings": [],
+    "info": {
+      "backend": "WebGPU · TSL",
+      "asset": "Blender · Draco",
+      "metrics": {
+        "calls": 94,
+        "tri": 184279
+      },
+      "size": [
+        1120,
+        680
+      ],
+      "backendClass": "WebGPUBackend",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+    },
+    "inputs": {
+      "tested": [
+        "wind",
+        "attraction",
+        "rain",
+        "bloom",
+        "exposure",
+        "fog",
+        "volume",
+        "cx",
+        "cy",
+        "cz",
+        "radius",
+        "azimuth",
+        "elevation",
+        "burn",
+        "noise"
+      ],
+      "events": [
+        {
+          "tick": 1440,
+          "type": "mark",
+          "value": 2
+        },
+        {
+          "tick": 5520,
+          "type": "blind",
+          "value": 0
+        },
+        {
+          "tick": 5520,
+          "type": "blind",
+          "value": 1
+        },
+        {
+          "tick": 5520,
+          "type": "blind",
+          "value": 2
+        },
+        {
+          "tick": 5520,
+          "type": "blind",
+          "value": 1
+        },
+        {
+          "tick": 5520,
+          "type": "blind",
+          "value": 1
+        },
+        {
+          "tick": 15600,
+          "type": "swap",
+          "value": 2
+        },
+        {
+          "tick": 15600,
+          "type": "swap",
+          "value": 3
+        }
+      ],
+      "desktopBottom": 482.3125
+    },
+    "mobile": {
+      "fit": true,
+      "bottom": 582.8125,
+      "top": 720.859375
+    },
+    "channels": [
+      {
+        "calls": 69,
+        "tri": 162355,
+        "channel": "albedo"
+      },
+      {
+        "calls": 69,
+        "tri": 162355,
+        "channel": "normal"
+      },
+      {
+        "calls": 69,
+        "tri": 162355,
+        "channel": "roughness"
+      },
+      {
+        "calls": 69,
+        "tri": 162355,
+        "channel": "ao"
+      },
+      {
+        "calls": 69,
+        "tri": 301959,
+        "channel": "wire"
+      },
+      {
+        "calls": 103,
+        "tri": 272995,
+        "channel": "pbr"
+      }
+    ]
+  },
+  "stills4K": [
+    {
+      "path": "evidence/game.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "9c3fc057988edf73bcbd75cb3b77cb63c316cfd1fda8a58d1257a4039ff64789",
+      "bytes": 8414266,
+      "calls": 94,
+      "tri": 184542,
+      "backend": "WebGL2 · GLSL",
+      "shot": "auto",
+      "time": 23.2,
+      "mode": "game",
+      "xray": false
+    },
+    {
+      "path": "evidence/flight.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "07ae6a87a0afd60dd59f91024d3dfcaa6ee848e27b5c119cb615b74afd74863f",
+      "bytes": 7248302,
+      "calls": 81,
+      "tri": 250784,
+      "backend": "WebGL2 · GLSL",
+      "shot": "bird",
+      "time": 94.2,
+      "mode": "game",
+      "xray": false
+    },
+    {
+      "path": "evidence/portrait.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "aea56aaeac9c93fd0f19109a5caa84b83233b599fe84d6e08438c27328f4b239",
+      "bytes": 6399417,
+      "calls": 92,
+      "tri": 277996,
+      "backend": "WebGL2 · GLSL",
+      "shot": "portrait",
+      "time": 105.4,
+      "mode": "game",
+      "xray": false
+    },
+    {
+      "path": "evidence/dissolve.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "7e0fcd7d9a61f9e0b09ff4b7f8d136fa4dfab7293efae1f4cb7a72cf37880ffb",
+      "bytes": 9523328,
+      "calls": 80,
+      "tri": 150870,
+      "backend": "WebGL2 · GLSL",
+      "shot": "auto",
+      "time": 59,
+      "mode": "dissolve",
+      "xray": false
+    },
+    {
+      "path": "evidence/xray.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "b4358fa26c30f9360cd5bacd870ca72ca0fca08008de797da0770ed2208a39e2",
+      "bytes": 6777419,
+      "calls": 63,
+      "tri": 203072,
+      "backend": "WebGL2 · GLSL",
+      "shot": "auto",
+      "time": 98.4,
+      "mode": "game",
+      "xray": true
+    }
+  ],
+  "previews": [
+    "works/G-04/assets/previews/game.webp",
+    "works/G-04/assets/previews/dissolve.webp",
+    "works/G-04/assets/previews/xray.webp"
+  ],
+  "wingLab": "works/G-04/lab/wing/index.html"
+}

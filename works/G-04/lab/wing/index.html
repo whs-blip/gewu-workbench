@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>燕鸥振翅 · 表面变形实验</title>
+<link rel="icon" href="../../mark.svg">
+<link rel="stylesheet" href="./wing.css">
+<script type="importmap">
+{"imports":{"three":"../../../../vendor/three/three.module.js"}}
+</script>
+<header>
+  <a href="../../live.html"><img src="../../mark.svg" alt=""><span id="brand"></span></a>
+  <span class="divider"></span>动作实验室
+  <a class="back" href="../../live.html">返回作品 ↗</a>
+</header>
+<main>
+  <div class="viewer">
+    <div id="stage">
+      <div class="cross"></div>
+      <div class="title"><small>FLIGHT STUDY　/　01</small><h1>燕鸥振翅</h1><p>固定同一张网格，只改变表面节点的位置。</p></div>
+      <div class="orbit"><button id="home">复位视角</button> <span>拖动旋转　滚轮缩放</span></div>
+      <div id="loading">构建羽片与控制点…</div>
+    </div>
+    <div class="transport">
+      <div class="wave"><canvas id="curve" aria-hidden="true"></canvas><input type="range" id="seek" min="0" max="119" value="0" step="1" aria-label="定位到指定帧"></div>
+      <div class="bar">
+        <button id="toggle">暂停</button><button id="step">下一帧</button>
+        <output id="frame"></output>
+        <label><span>倍速</span><select id="rate" aria-label="播放速度"><option value=".1">0.1×</option><option value=".25" selected>0.25×</option><option value=".5">0.5×</option><option value="1">1×</option></select></label>
+      </div>
+    </div>
+  </div>
+  <aside>
+    <section>
+      <h2><span>01</span> 形态身份</h2>
+      <div class="identity"><canvas id="code" width="88" height="44"></canvas><div><b>燕鸥 · 成鸟</b><br><code id="id"></code></div></div>
+      <p id="counts"></p>
+    </section>
+    <section>
+      <h2><span>02</span> 姿态对照</h2>
+      <div class="seg"><button data-mode="pose" aria-pressed="true">振翅</button><button data-mode="rest" aria-pressed="false">原位</button><button data-mode="pair" aria-pressed="false">重叠</button></div>
+      <label class="row"><i></i> <span id="showLabel">表面节点</span><input type="checkbox" id="show" checked></label>
+      <div class="row">最大节点位移<output id="delta"></output></div>
+      <p id="tip">下方曲线表示右翼尖相对原位的高度。</p>
+    </section>
+    <section>
+      <h2><span>03</span> 本地轨迹</h2>
+      <div class="row"><b id="source">内置振翅</b> <output id="freq"></output></div>
+      <div class="files"><button id="save">导出 JSON</button><button id="open">载入 JSON</button></div>
+      <input hidden type="file" accept=".json" id="file">
+      <button id="reset">恢复内置轨迹 ↺</button>
+      <p id="message" role="status">只接受匹配当前模型的节点位移。文件保留在本机。</p>
+    </section>
+    <p class="note">独立几何实验 · 使用程序振翅样本。未执行视频提取或模型推理。</p>
+  </aside>
+</main>
+<script type="module" src="./view.js"></script>
+</html>

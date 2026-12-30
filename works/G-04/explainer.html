@@ -1,0 +1,40 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>熄灯以北　创作笔记</title>
+<link rel="icon" href="./mark.svg">
+<style>
+*{box-sizing:border-box} body{margin:auto;padding:6vw 6vw 90px;max-width:960px;color:#c4dadf;background:#071923;font:16px/1.95 system-ui,'PingFang SC',sans-serif}
+h1,h2,blockquote{font-family:'Songti SC','Noto Serif CJK SC','SimSun',serif;color:#f7e9ce}h1{font-size:clamp(42px,7vw,78px);letter-spacing:.18em;margin:.38em 0}h2{font-size:26px;margin-top:2em}
+small,dt{color:#efc788;letter-spacing:.14em}dd{margin:0 0 18px}strong{color:#9fe1d5}blockquote{margin:0;padding:18px 0 18px 22px;border-left:2px solid #f6c588;font-size:20px}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;border-bottom:1px solid #2e4b56;padding:11px}td:first-child{color:#edc48e;white-space:nowrap}code{font:15px monospace;color:#9ae0d8}svg{width:100%;margin-top:36px;display:block;border-bottom:1px solid #476575}a{color:#9ae0d8}
+</style><body><small>智能艺术与创新设计　 /　 G-04　 /　 导演笔记</small>
+<h1>熄灯以北</h1><blockquote>谁需要这一扇窗的光？</blockquote>
+<p>我们把这个问题放进一座虚构的江口小城。骑车人靠店铺认路，燕鸥在桥上方遇见岸边的光。你能控制的只有六间店里的三扇窗。所有视觉、声音、路网和权重都为这件作品设计。故事从一次迁徙获得灵感，数值只描述这一局。</p>
+<svg viewBox="0 0 720 182" aria-label="开灯、落帘与复演三种状态示意">
+<defs><pattern id="p" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 2h12" stroke="#466070"/></pattern><g id="store"><rect x="8" y="22" width="174" height="104" stroke="#6b98a5" fill="#123042"/><path d="M20 22v104M170 22v104M0 17h190M0 132h190" stroke="#a0ccd5"/></g></defs>
+<use href="#store"/><use href="#store" x="250"/><use href="#store" x="500"/><circle cx="95" cy="74" r="37" fill="none" stroke="#fff5dc" stroke-width="6"/><circle cx="95" cy="74" r="29" fill="none" stroke="#83dfd4" stroke-width="2"/>
+<rect x="271" y="23" width="148" height="102" fill="url(#p)"/><circle cx="595" cy="74" r="36" fill="none" stroke="#83dfd4" stroke-width="4" stroke-dasharray="4 4"/><path d="M587 41a34 34 0 0 0 6 67" stroke="#ffd298" stroke-width="4" fill="none"/>
+<g fill="#d3e9eb" font-size="17"><text x="52" y="162">看见圆窗</text><text x="305" y="162">落下窗帘</text><text x="552" y="162">只换一窗</text></g></svg>
+<h2>第一次玩</h2><p>片头选择“开始骑行”可亲自决策。“导演放映”会采用随包示例的配方和输入自动演完整局，留出一段经过渡船的空镜。两者都使用即时绘制的三维城市。</p>
+<table><tr><th>片内时间</th><th>观众的动作</th></tr>
+<tr><td>00:00</td><td>沿主街自动骑行。长按 A、D 或点按钮横向移动。到达路口后，用 1、2 或按钮记住要转弯的地方。可改选。</td></tr>
+<tr><td>00:35</td><td>镜头贴近滚筒再升到屋顶。46 秒后，点击窗名或按 1 至 6 落帘。再按一次可撤销。</td></tr>
+<tr><td>01:20</td><td>跟随 22 只燕鸥，试试迎面、随飞与俯瞰。接着回到车上，观察哪一道光参与了路线判断。</td></tr>
+<tr><td>02:10</td><td>先重新点亮一扇暗窗，再给另一扇原先亮着的窗落帘。第二次飞行用 20 秒回看同一段 30 秒航程，第二次骑行以 15 秒回看 20 秒路程。</td></tr>
+<tr><td>03:00</td><td>分开看 A 和 B，再将它们叠合。点击辩词中的证据编号，检查一句话是否确实能从这些记录推出。</td></tr></table>
+<p>右侧带箭头的按钮可跳至下一段。时钟在缺少选择时会等你，选好后点继续或下一段。空格暂停，H 隐藏或恢复所有界面。进入工作台会暂停，便于从其他角度环视。重新播放会从第一条输入开始。回看中作出新选择会从该时刻改写后续操作。</p>
+<h2>鸟群的转向</h2>
+<p>每一只鸟有独立位置和速度。模拟每秒更新 30 次。相邻鸟影响朝向和间距，队形对每只鸟有柔和的回拉力。每盏未遮住的灯在鸟接近时施加侧向牵引和轻微高度扰动。风按模拟时间变化，A 和 B 使用完全相同的阵风序列。</p>
+<p>取所有鸟的位置平均值得到群心。将前后两次群心的水平位移记作 Δx、Δz。满足 <code>|Δx| &gt; tan(8°) × (−Δz)</code> 的时间步逐一累加。阈值、灯权及吸引范围都是游戏规则，偏航时长无法换算成鸟撞概率、死亡数或保护成效。</p>
+<h2>一个路口，三条回家路</h2>
+<p>白环在第 04 号窗。如果白环亮着，骑车人会认出第二个路口。白环熄灭时，记住第二个路口并同时看见照相馆和书店，仍能用它们夹出的街口辨路。否则，记住第一个街口的人误入南巷，记住第二个街口的人会沿北堤绕回。这个规则模拟有限线索下的辨认。</p>
+<p>三条路由路径节点和二次曲线圆角组成。以相邻采样点的欧氏距离求和，再减去直达路线长度。这里的“米”对应虚构世界尺寸。选择相同路线时，绕行差可以为零。比较两个指标时，建议分别写下谁受益、谁不确定。</p>
+<h2>打开一个画面</h2>
+<dl><dt>Scene</dt><dd>拖动旋转、滚轮缩放、右键平移。点层级树选中部件，W、E、R 切换位移、旋转和缩放，Q 收起手柄，F 聚焦。选择节点后可查看 PBR 工程材质。程序动画驱动的值会在下一帧重新求解。</dd>
+<dt>Dissolve</dt><dd>沿球面或平面查看六座建筑和燕鸥的结构。噪声只进入展示表面。天空、江面、摄影机及发光光晕保留场景参照。透视层标出六栋楼的范围、路线与飞行速度矢量。框线为定位辅助。</dd>
+<dt>Timeline</dt><dd>回到已经演过的任意时刻，或暂停逐步检查。一个 Step 前进两个 1/120 秒控制步。配方只含环境与实验参数。回放另含时序操作；相同输入与配方可重新求得相同轨迹。自由镜头、硬件画质与音频播放进度不写进回放。</dd>
+<dt>Profiler</dt><dd>最初显示帧间隔，确定三扇窗后绘制群心横向位置。帧间隔来自浏览器计时，绘制与三角形计数包含镜面和合成通道。</dd></dl>
+<h2>写两份相反的辩词</h2>
+<p>结算页先用固定句式组织两条有出处的陈述。点击“导出证据与提示词”，文件包含轨迹、事件和预期 JSON 格式。把文件交给你选用的语言模型，再用“读入 AI 辩词”载入它返回的 JSON。游戏不上传任何数据。它会拒绝场次不符和不存在的引文，但一个存在的引文仍可能被误读。</p>
+<blockquote>练习：在两份辩词里各删去一句缺乏证据的判断。你还需要知道什么，才能决定明晚哪三扇窗该暗下去？</blockquote>
+<p><a href="./live.html">返回《熄灯以北》实时作品 ↗</a>　·　<a href="./lab/wing/index.html">打开燕鸥振翅 128 控制点动作实验室 ↗</a>　·　<a href="../../portal/index.html">返回格物工坊总门户 ↗</a></p>
+</body></html>

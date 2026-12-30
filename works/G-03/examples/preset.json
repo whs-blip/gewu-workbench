@@ -1,0 +1,20 @@
+{
+  "knobs": {
+    "sunAngle": 32,
+    "dustDensity": 0.85,
+    "lanternGlow": 1.1,
+    "barrierOpacity": 0.55,
+    "simulatedLatencyMs": 320,
+    "circuitTimeoutMs": 2500,
+    "networkOffline": 0,
+    "volume": 48,
+    "cx": -1,
+    "cy": 2.76,
+    "cz": 1.15,
+    "radius": 4.26,
+    "azimuth": 0,
+    "elevation": 0,
+    "noise": 21,
+    "burn": 2
+  }
+}

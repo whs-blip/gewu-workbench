@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "hz": 120,
+  "knobs": {
+    "sunAngle": 32,
+    "dustDensity": 0.85,
+    "lanternGlow": 1.1,
+    "barrierOpacity": 0.55,
+    "simulatedLatencyMs": 320,
+    "circuitTimeoutMs": 2500,
+    "networkOffline": 0,
+    "volume": 48,
+    "cx": -1,
+    "cy": 2.76,
+    "cz": 1.15,
+    "radius": 4.26,
+    "azimuth": 0,
+    "elevation": 0,
+    "noise": 21,
+    "burn": 2
+  },
+  "tick": 900,
+  "events": [
+    {
+      "at": 0,
+      "event": {
+        "type": "all"
+      }
+    },
+    {
+      "at": 240,
+      "event": {
+        "type": "inspect",
+        "id": "ledger"
+      }
+    },
+    {
+      "at": 360,
+      "event": {
+        "type": "inspect",
+        "id": "seal"
+      }
+    },
+    {
+      "at": 480,
+      "event": {
+        "type": "inspect",
+        "id": "ash"
+      }
+    }
+  ]
+}

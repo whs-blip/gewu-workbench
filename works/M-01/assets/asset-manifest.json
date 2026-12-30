@@ -1,0 +1,176 @@
+{
+  "edition": "M-01 R1",
+  "unit": "m",
+  "up": "Y",
+  "authoring": "Blender 4.3.0",
+  "geometry": "eave.glb",
+  "collections": [
+    "栌斗",
+    "华拱",
+    "泥道拱",
+    "散斗",
+    "交互斗",
+    "耍头",
+    "昂",
+    "撩檐枋",
+    "角梁飞檐"
+  ],
+  "extensions": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "materials": [
+    "ink",
+    "gold",
+    "zhu",
+    "ox",
+    "cedar",
+    "green",
+    "tile"
+  ],
+  "embeddedImages": 21,
+  "faces": 128666,
+  "contactSamples": 339672,
+  "files": {
+    "REBUILD.md": {
+      "bytes": 1381,
+      "sha256": "3d96585a63d351b80920413c1e6eaed8ace9670492db6d368f1e044f431bc357"
+    },
+    "bounds.json": {
+      "bytes": 2380,
+      "sha256": "48f0539d8b86b29555e6920e3de16dc4d71989d9f1ced7140c1df61eabbc3d37"
+    },
+    "codec/LICENSE": {
+      "bytes": 13898,
+      "sha256": "d3709b0fb4b8a94bbb1d02b8a2e484f258b0d9c5c5a01f940391f3fe662cd1a4"
+    },
+    "codec/draco_decoder_gltf.wasm": {
+      "bytes": 192593,
+      "sha256": "712db3449ae2041d6e8a224c395bda6cedb49e51322fae38b7db9beb8b381889"
+    },
+    "codec/draco_decoder_gltf_nodejs.js": {
+      "bytes": 58456,
+      "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6"
+    },
+    "eave.blend": {
+      "bytes": 3254143,
+      "sha256": "389ea2d69e3d30f51e522449fa9dedc74fbce523fa9a2f04ced72b67d0aa6685"
+    },
+    "eave.glb": {
+      "bytes": 1827352,
+      "sha256": "3447d1b29e42ae8a9f51e6ff46e29846280c2aad9e72d637aae26c14aaffb0b3"
+    },
+    "previews/dissolve.webp": {
+      "bytes": 119330,
+      "sha256": "146743cfdd5d0eca029bca37fe6bb6bb86c279d3647033509065544fd982556b"
+    },
+    "previews/game.webp": {
+      "bytes": 137964,
+      "sha256": "47ee6306bacc972b689b9d5735726777f445fb92adc7339e28c3788ec6501218"
+    },
+    "previews/xray.webp": {
+      "bytes": 167068,
+      "sha256": "adf9c8c277fb601b3d6ac5bfeda21f2092aac31e1a583b4d67158230869eddf0"
+    },
+    "textures/cedar-Color.webp": {
+      "bytes": 45002,
+      "sha256": "a198f97836176fa97a8846a284494ca21bf181bf2b8958b4d6fa106e9e2ecda9"
+    },
+    "textures/cedar-Normal.webp": {
+      "bytes": 34998,
+      "sha256": "c13052ba78d3d474fcaa28cfed25a9966a3022c410800767228dcdbc67127b46"
+    },
+    "textures/cedar-Surface.webp": {
+      "bytes": 36128,
+      "sha256": "e75eeeb25c353f20d0d97db9996b9a0b0713b66fdf299b68b2b480d14892c7fb"
+    },
+    "textures/gold-Color.webp": {
+      "bytes": 19408,
+      "sha256": "6fb48c9b73159bcd71f07b3fa3b2ef3ef4040b8b15203817155574e840570501"
+    },
+    "textures/gold-Normal.webp": {
+      "bytes": 35910,
+      "sha256": "8ff909170ce4ce944d0e28452a50f8817b819319e45105aa0fe32bfb78404823"
+    },
+    "textures/gold-Surface.webp": {
+      "bytes": 37850,
+      "sha256": "63b5b6756bb36d410675962ecc9130b96ddfff9ccf167fd7c6355372e90af9ea"
+    },
+    "textures/green-Color.webp": {
+      "bytes": 22966,
+      "sha256": "27a5f06fc2d5c315d02f547c410533c73a63fac90f98f2f248c18f951fad53fb"
+    },
+    "textures/green-Normal.webp": {
+      "bytes": 36706,
+      "sha256": "cc59f505642ea316e801f57d142b6708f0f6572aeb1e4e337e77f11079be4e36"
+    },
+    "textures/green-Surface.webp": {
+      "bytes": 37650,
+      "sha256": "69fc2162dd3f8b7bb34a74086e44ac721734f66f34d6048609e1032a94fca22f"
+    },
+    "textures/ink-Color.webp": {
+      "bytes": 10980,
+      "sha256": "dc5c42e0c32060e7f56702a13cceaeae3b4e89d12f63b63c885bcda0440320a8"
+    },
+    "textures/ink-Normal.webp": {
+      "bytes": 36330,
+      "sha256": "e15b90e98f3a3dc9d6eccbc0d90997c07ca82c54d4506e42e238483f2d0d1140"
+    },
+    "textures/ink-Surface.webp": {
+      "bytes": 36852,
+      "sha256": "5c64b646dbb4fec9c4afb108962a4a1073dc780baa39d59aa6957f650964e2cd"
+    },
+    "textures/ox-Color.webp": {
+      "bytes": 16420,
+      "sha256": "a762267100ff4cbffde7974799b8fd50ff9b58c88869bea0a571c82b12cdd37e"
+    },
+    "textures/ox-Normal.webp": {
+      "bytes": 35936,
+      "sha256": "dae413b73196562b36a417246e82e2e6d0be9f75ea7edad73bf7f26333753726"
+    },
+    "textures/ox-Surface.webp": {
+      "bytes": 37976,
+      "sha256": "671b5a7c7eae8bd920b53ad7c7938b59291a064779b92e6b4896df282b43cb51"
+    },
+    "textures/stone-Color.webp": {
+      "bytes": 19706,
+      "sha256": "8cb6372ca36bb58611f6d49b6ceb46952f9793f0642b9c2fbb6ff734d1fcf959"
+    },
+    "textures/stone-Normal.webp": {
+      "bytes": 48024,
+      "sha256": "ce9685524b5280b16622352df6fc87e122298ed2acc85c266dd13fa6e4c233f2"
+    },
+    "textures/stone-Surface.webp": {
+      "bytes": 36628,
+      "sha256": "a54ef3694f24a8ab0f9bd7f6f7c3686e7149bf2ebca5e1ee09bd417f0b90d2b3"
+    },
+    "textures/tile-Color.webp": {
+      "bytes": 27074,
+      "sha256": "13507480e94dae3457937017e712b3d1f8c8b4e416c69d5870aaa84499f416e4"
+    },
+    "textures/tile-Normal.webp": {
+      "bytes": 48272,
+      "sha256": "5fbf1131e5656eed39b01a4fa78405eb1caf77f11efb072f9a9eab3be51fe843"
+    },
+    "textures/tile-Surface.webp": {
+      "bytes": 36748,
+      "sha256": "b01a912e5d563de87d66b32bdcf84e2e23166ff3c77d2f31e2292c9676a725cb"
+    },
+    "textures/zhu-Color.webp": {
+      "bytes": 31054,
+      "sha256": "11c4c9163d8440f5f151988dc8089f586d4b92ae027a31b8520a52e5c409e97a"
+    },
+    "textures/zhu-Normal.webp": {
+      "bytes": 36298,
+      "sha256": "f8b45900f9167290e1c4468bcf80ba5749a3b3de38be34ee314cf858fb9e45d0"
+    },
+    "textures/zhu-Surface.webp": {
+      "bytes": 38164,
+      "sha256": "83e86f3de090a7ac6ad4eabf71d751ab84eac222732c82230f5e615c9c62da0a"
+    },
+    "vertex-ao.bin": {
+      "bytes": 339672,
+      "sha256": "c6ec4f965cdcc6df33a4996c28d7062b6a0b8b8fefea02b9bbdc3425306f5bf5"
+    }
+  }
+}

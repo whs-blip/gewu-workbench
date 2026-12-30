@@ -1,0 +1,64 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--line:#ffffff1a;--soft:#a7bbc4;--warm:#f0bf7d;--ice:#98e1dc;font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif;color:#e6eff0;background:#0d181f;font-variant-numeric:tabular-nums}
+body,p,h1,h2{margin:0}
+body{min-height:100vh}
+header,header a,.bar,.row,.seg,.identity,.orbit,.files,.bar label{display:flex;align-items:center;gap:10px}
+header{padding:0 3vw;height:62px;border-bottom:1px solid var(--line);color:var(--soft);font-size:13px;letter-spacing:.08em}
+header img{width:29px;height:29px}
+a{color:inherit;text-decoration:none}
+header a:first-child{color:#fff;font-weight:650;font-size:15px}
+.divider{height:16px;border-left:1px solid var(--line);margin:0 8px}
+.back{margin-left:auto}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,24vw,390px);min-height:calc(100dvh - 62px)}
+.viewer{display:grid;grid-template-rows:minmax(475px,1fr) 116px}
+#stage{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 40% 34%,#35525b 0%,#213b45 41%,#0e202b 90%)}
+#stage:before,.cross,#stage canvas{position:absolute;inset:0;width:100%;height:100%}
+#stage:before{content:"";background:linear-gradient(90deg,#afced308 1px,transparent 1px),linear-gradient(#afced308 1px,transparent 1px);background-size:52px 52px}
+.cross{pointer-events:none;border:1px solid #eafaff18;border-radius:50%;width:auto;height:77%;aspect-ratio:1;margin:auto}
+#stage canvas{cursor:grab}
+#stage canvas:active{cursor:grabbing}
+.title,.orbit,#loading{position:absolute;z-index:1;left:4.5%}
+.title{pointer-events:none;top:5%}
+.title small{color:var(--warm);letter-spacing:.24em;font:11px ui-monospace,monospace;letter-spacing:.2em}
+h1{font:500 clamp(32px,3vw,48px)/1.45 "Songti SC",STSong,"Noto Serif CJK SC",serif;letter-spacing:.08em;margin-top:4px}
+p,.orbit,.bar label{color:var(--soft);font-size:12px}
+#loading{top:50%;left:50%;transform:translate(-50%,-50%);width:80%;text-align:center}
+.orbit{bottom:4.5%;gap:16px}
+button,select{font:inherit;color:inherit;background:#a6c5ce08;border:1px solid #afc7d038;padding:7px 12px;border-radius:6px;cursor:pointer;white-space:nowrap}
+button:hover,select:hover{background:#bfdfe51a}
+button:active{transform:translateY(1px)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--warm)}
+.orbit button,.bar button,select{padding:5px 11px;font-size:13px}
+.transport{border-top:1px solid var(--line);padding:17px 4.5%;background:#0f1d25}
+.wave{position:relative;height:34px;margin-bottom:13px}
+#curve,#seek{position:absolute;inset:0;width:100%;height:100%;margin:0}
+#seek{opacity:.01;cursor:ew-resize}
+.wave:focus-within{outline:1px solid var(--warm)}
+.bar label,.row input,.row output{margin-left:auto}
+#toggle{background:var(--ice);border-color:transparent;color:#0b1d24;font-weight:600}
+output,code{font:13px ui-monospace,monospace}
+#frame{margin-left:6px}
+aside{padding:6px clamp(20px,2vw,34px) 20px;border-left:1px solid var(--line);display:flex;flex-direction:column;background:#101d24}
+section{border-bottom:1px solid var(--line);padding:22px 0}
+h2{font-size:15px;font-weight:550;letter-spacing:.06em;margin-bottom:15px}
+h2 span{font:12px ui-monospace,monospace;color:var(--ice);margin-right:5px}
+.identity{gap:14px;margin-bottom:10px}
+#code{width:72px;height:36px}
+.identity code{font-size:11px;color:var(--soft)}
+.seg{gap:0;border-radius:6px;border:1px solid var(--line);overflow:hidden}
+.seg button,.files button{flex:1;font-size:13px}
+.seg button{border:0;border-radius:0}
+.seg button[aria-pressed=true]{background:#29505a;color:#c9fffb}
+.row{margin:13px 0;font-size:13px}
+.row i{width:7px;height:7px;border-radius:50%;background:var(--warm);box-shadow:0 0 6px #f0bf7d70}
+.row input{accent-color:var(--ice);width:17px;height:17px}
+.row output{color:var(--ice)}
+#reset{padding:6px 0;color:var(--ice);font-size:12px;border:0;background:none;margin:3px 0}
+#message{min-height:3.1em}
+#message.error{color:#ff9d8e}
+.note{padding-top:17px;margin-top:auto}
+@media(max-width:790px){
+ main{display:block}.viewer{grid-template-rows:max(380px,54dvh) 110px}.title{top:20px}.title p{font-size:11px}
+ aside{border:0}.bar{gap:6px}.bar label span{display:none}.bar button,select{padding:6px 8px}#frame{font-size:11px}
+ header{gap:7px;height:52px;padding:0 16px;font-size:12px}.divider{margin:0 4px}.cross{width:75%;height:auto}
+}

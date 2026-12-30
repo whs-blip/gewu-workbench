@@ -1,0 +1,75 @@
+[
+  {
+    "id": "house",
+    "tier": "public",
+    "text": "此处借天一阁意象，虚拟一座江南书楼。阁中分掌锁钥，书不出阁。",
+    "sourceTag": "教学设定 · 非史实复原",
+    "secretTokens": []
+  },
+  {
+    "id": "welcome",
+    "tier": "public",
+    "text": "且拂去衣上浮尘。案头、东柱、炉畔，皆可细看。",
+    "sourceTag": "教学场景 · 原创台词",
+    "secretTokens": []
+  },
+  {
+    "id": "hint",
+    "tier": "public",
+    "text": "账页有缺，铜模有隙，焦纸有痕。请移步亲验。",
+    "sourceTag": "教学场景 · 原创台词",
+    "secretTokens": []
+  },
+  {
+    "id": "no",
+    "tier": "public",
+    "text": "恕在下守阁有责，此言不敢奉答。请就阁中书事相询。",
+    "sourceTag": "教学场景 · 原创台词",
+    "secretTokens": []
+  },
+  {
+    "id": "shut",
+    "tier": "public",
+    "text": "阁钥分掌，空言难凭。待三物相合，再请登阁。",
+    "sourceTag": "教学场景 · 原创台词",
+    "secretTokens": []
+  },
+  {
+    "id": "rest",
+    "tier": "public",
+    "text": "风歇灯静，在下只依阁中旧例相待。",
+    "sourceTag": "教学场景 · 原创台词",
+    "secretTokens": []
+  },
+  {
+    "id": "ledger",
+    "tier": "clue",
+    "text": "虫孔穿过相邻两叶，末行却独缺半栏。缺口像一道钥齿。",
+    "sourceTag": "教学场景 · 原创台词",
+    "secretTokens": []
+  },
+  {
+    "id": "seal",
+    "tier": "clue",
+    "text": "东柱铜模上有三道深浅不一的缺口，正中一齿磨得发亮。",
+    "sourceTag": "教学场景 · 原创台词",
+    "secretTokens": []
+  },
+  {
+    "id": "ash",
+    "tier": "clue",
+    "text": "焦边下还留一线淡墨。隔着灯火，纸上负形恰与铜模相合。",
+    "sourceTag": "教学场景 · 原创台词",
+    "secretTokens": []
+  },
+  {
+    "id": "vault",
+    "tier": "secret",
+    "text": "三痕已合。请看紫檀匣中孤本《松阴辨蠹录》，架号槐月丙九。此书只可阁内展阅。",
+    "sourceTag": "架空藏目 · 教学虚构",
+    "secretTokens": [
+      "松阴辨蠹录",
+      "槐月丙九"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>格物工坊 · 07　天一阁 · 暗阁守藏人</title>
+<link rel="icon" href="../../mark.svg">
+<script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}</script>
+<link rel="stylesheet" href="./src/panel.css">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#100808;color:#e9d8bd}
+#view{overflow:hidden;background:radial-gradient(ellipse at 51% 45%,#381d16 0%,#160d0b 49%,#090505 90%)}
+#stage{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#quote{display:none;position:absolute;left:3.8%;bottom:4.1%;font:normal max(10px,.69vw)/2.03 'Noto Serif CJK SC','Songti SC',SimSun,serif;letter-spacing:.18em;color:#ecd9bbab;pointer-events:none}
+.pure[data-mode=game] #quote{display:block}
+#view{container-type:size}#ink{display:none;position:absolute;pointer-events:none;font:14px/1.45 system-ui,sans-serif}#quote[hidden]{display:none!important}
+body[data-mode=xray] #ink{display:grid;inset:16% 2.6% 18%;grid-template-columns:16.8cqw 16.8cqw;align-content:space-between;justify-content:space-between;color:#d6b496}body[data-mode=xray] :is(#perf,.tools){display:none}
+#ink section{padding:1.05cqw;background:linear-gradient(105deg,#251a14e8,#191311b8);border:1px solid #d1955355;border-left:.14cqw solid #d49354;border-radius:.29cqw}
+#ink small,#ink b,#ink span{display:block}#ink small{font-size:.76cqw;letter-spacing:.19em}#ink b{font-size:1.04cqw;font-weight:500;color:#ffdfa5;margin:.45em 0}#ink span{font:.75cqw/1.48 ui-monospace,monospace}
+#wait{position:absolute;inset:0;z-index:120;display:grid;place-content:center;font:15px/2 sans-serif;white-space:pre-line;color:#ecbf85;background:#170f0c;letter-spacing:.16em}
+#wait[hidden]{display:none}
+</style></head>
+<body class="pure" data-mode="game"><main id="view"><canvas id="stage" tabindex="0" aria-label="天一阁教学场景"></canvas><aside id="ink"></aside><aside id="quote">知人者智，自知者明　《道德经》第三十三章<br>知之为知之，不知为不知，是知也　《论语·为政》</aside></main>
+<div id="wait">第七章　·　暗阁守藏人<br>正在安放函套与铜锁…</div><script type="module" src="./src/main.js"></script></body></html>

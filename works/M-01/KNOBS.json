@@ -1,0 +1,130 @@
+{
+  "themePreset": {
+    "label": "棚色主题",
+    "min": 0,
+    "max": 2,
+    "step": 1,
+    "default": 0,
+    "unit": "档"
+  },
+  "explodeFactor": {
+    "label": "榫卯拆解",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "default": 18,
+    "unit": "%"
+  },
+  "solarDeclination": {
+    "label": "太阳赤纬",
+    "min": -23.44,
+    "max": 23.44,
+    "step": 0.01,
+    "default": 0,
+    "unit": "°"
+  },
+  "curveTension": {
+    "label": "挑角张力",
+    "min": 0.25,
+    "max": 0.95,
+    "step": 0.01,
+    "default": 0.65,
+    "unit": ""
+  },
+  "strokeRatio": {
+    "label": "横竖笔画比",
+    "min": 0.45,
+    "max": 1,
+    "step": 0.01,
+    "default": 0.75,
+    "unit": ""
+  },
+  "poissonRadius": {
+    "label": "最小点距",
+    "min": 24,
+    "max": 96,
+    "step": 1,
+    "default": 48,
+    "unit": "px"
+  },
+  "accentLightness": {
+    "label": "强调色明度",
+    "min": 0.3,
+    "max": 0.85,
+    "step": 0.001,
+    "default": 0.64,
+    "unit": "L"
+  },
+  "volume": {
+    "label": "声景音量",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "default": 36,
+    "unit": "%"
+  },
+  "cx": {
+    "label": "球心 X",
+    "min": -10,
+    "max": 10,
+    "step": 0.001,
+    "default": -1.22,
+    "unit": "m"
+  },
+  "cy": {
+    "label": "球心 Y",
+    "min": -5,
+    "max": 16,
+    "step": 0.001,
+    "default": 2.52,
+    "unit": "m"
+  },
+  "cz": {
+    "label": "球心 Z",
+    "min": -10,
+    "max": 10,
+    "step": 0.001,
+    "default": 0.38,
+    "unit": "m"
+  },
+  "radius": {
+    "label": "溶解半径",
+    "min": 0,
+    "max": 20,
+    "step": 0.01,
+    "default": 1.92,
+    "unit": "m"
+  },
+  "azimuth": {
+    "label": "法线方位",
+    "min": -180,
+    "max": 180,
+    "step": 1,
+    "default": 0,
+    "unit": "°"
+  },
+  "elevation": {
+    "label": "法线仰角",
+    "min": -90,
+    "max": 90,
+    "step": 1,
+    "default": 0,
+    "unit": "°"
+  },
+  "noise": {
+    "label": "切边噪声",
+    "min": 0,
+    "max": 180,
+    "step": 0.1,
+    "default": 9,
+    "unit": "mm"
+  },
+  "burn": {
+    "label": "切边宽度",
+    "min": 0,
+    "max": 20,
+    "step": 0.1,
+    "default": 7,
+    "unit": "mm"
+  }
+}

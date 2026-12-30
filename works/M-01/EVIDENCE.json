@@ -1,0 +1,1393 @@
+{
+  "caseId": "M-01",
+  "revision": "R2",
+  "recordedAt": "2026-12-23T06:59:21.994Z",
+  "tests": {
+    "P1": [
+      {
+        "themePreset": 0,
+        "low": 1.3497073153865091,
+        "fixed": 4.510097896155455,
+        "deltaH": 7.270873538800515e-7,
+        "lightness": 0.604
+      },
+      {
+        "themePreset": 1,
+        "low": 1.4189454638848122,
+        "fixed": 4.510921688210845,
+        "deltaH": 0.000012864754467045714,
+        "lightness": 0.553
+      },
+      {
+        "themePreset": 2,
+        "low": 1.27226848955084,
+        "fixed": 4.518198476506261,
+        "deltaH": 2.520487214496825e-7,
+        "lightness": 0.603
+      }
+    ],
+    "P2": [
+      {
+        "w": 1600,
+        "h": 900,
+        "r": 24,
+        "count": 1575,
+        "min": 24.00202286659992
+      },
+      {
+        "w": 1600,
+        "h": 900,
+        "r": 48,
+        "count": 407,
+        "min": 48.01010236277378
+      },
+      {
+        "w": 1600,
+        "h": 900,
+        "r": 96,
+        "count": 105,
+        "min": 96.35279006936912
+      },
+      {
+        "w": 1080,
+        "h": 1350,
+        "r": 24,
+        "count": 1590,
+        "min": 24.002022866599987
+      },
+      {
+        "w": 1080,
+        "h": 1350,
+        "r": 48,
+        "count": 417,
+        "min": 48.004045733199746
+      },
+      {
+        "w": 1080,
+        "h": 1350,
+        "r": 96,
+        "count": 108,
+        "min": 96.22047405768254
+      },
+      {
+        "w": 1080,
+        "h": 1920,
+        "r": 24,
+        "count": 2258,
+        "min": 24.000809095597152
+      },
+      {
+        "w": 1080,
+        "h": 1920,
+        "r": 48,
+        "count": 570,
+        "min": 48.004045733199746
+      },
+      {
+        "w": 1080,
+        "h": 1920,
+        "r": 96,
+        "count": 146,
+        "min": 96.07388348818587
+      }
+    ],
+    "P3": [
+      {
+        "latitude": 34.8,
+        "declination": 23.44,
+        "projection": 2.4,
+        "angle": 78.64,
+        "shadow": 0.48218149438104124,
+        "wallShadow": 11.94570937939852
+      },
+      {
+        "latitude": 34.8,
+        "declination": 0,
+        "projection": 2.4,
+        "angle": 55.2,
+        "shadow": 1.6680434532569974,
+        "wallShadow": 3.4531474517364082
+      },
+      {
+        "latitude": 34.8,
+        "declination": -23.44,
+        "projection": 2.4,
+        "angle": 31.760000000000005,
+        "shadow": 3.8768444705284217,
+        "wallShadow": 1.4857444098640615
+      }
+    ],
+    "P4": {
+      "horizontal": 81,
+      "vertical": 108,
+      "ratio": 0.75,
+      "curvature": -1.1774126582440576,
+      "maxError": 3.6493005950433144e-8,
+      "closed": [
+        16,
+        16,
+        16
+      ]
+    },
+    "P5": {
+      "bounds": [
+        [
+          0,
+          1.197998285293579
+        ],
+        [
+          1.2079999446868896,
+          1.6410012245178223
+        ],
+        [
+          1.6460000276565552,
+          2.0680108070373535
+        ],
+        [
+          2.0739998817443848,
+          2.385000228881836
+        ],
+        [
+          2.388000011444092,
+          2.7199997901916504
+        ],
+        [
+          2.7300000190734863,
+          3.086000680923462
+        ],
+        [
+          3.0959999561309814,
+          3.557011842727661
+        ],
+        [
+          3.565999984741211,
+          3.9739930629730225
+        ],
+        [
+          3.982,
+          5.661171913146973
+        ]
+      ],
+      "minGap": 0.0029997825622558594,
+      "pairs": 3636,
+      "hz": [
+        30,
+        60,
+        120
+      ],
+      "ticks": 720
+    },
+    "P6": {
+      "layouts": [
+        {
+          "themePreset": 0,
+          "tokenHash": "27a75200",
+          "views": 15,
+          "testedPairs": 246
+        },
+        {
+          "themePreset": 1,
+          "tokenHash": "7055ffdb",
+          "views": 15,
+          "testedPairs": 246
+        },
+        {
+          "themePreset": 2,
+          "tokenHash": "1ab7f45b",
+          "views": 15,
+          "testedPairs": 246
+        }
+      ],
+      "rewind": 0
+    }
+  },
+  "frames": {
+    "env": {
+      "chromium": "156.0.8078.4",
+      "preview": false,
+      "sw": false,
+      "three": 187
+    },
+    "frames": [
+      {
+        "draw": 100,
+        "triangles": 261880,
+        "tick": 240,
+        "xyz": [
+          6.771162179948826,
+          7.887787902845217,
+          17.617194319917925
+        ],
+        "target": [
+          0.14,
+          2.25,
+          0
+        ],
+        "yaw": 0.36,
+        "pitch": 0.291,
+        "width": 3840,
+        "height": 2160,
+        "backend": "webgl",
+        "mode": "game",
+        "captions": false,
+        "tokenHash": "27a75200",
+        "knobs": {
+          "themePreset": 0,
+          "explodeFactor": 18,
+          "solarDeclination": 0,
+          "curveTension": 0.65,
+          "strokeRatio": 0.75,
+          "poissonRadius": 48,
+          "accentLightness": 0.64,
+          "volume": 36,
+          "cx": -1.22,
+          "cy": 2.52,
+          "cz": 0.38,
+          "radius": 1.92,
+          "azimuth": 0,
+          "elevation": 0,
+          "noise": 9,
+          "burn": 7
+        },
+        "positions": [
+          0,
+          0.04695984,
+          0.09391968,
+          0.14087952,
+          0.18783936,
+          0.2347992,
+          0.28175904,
+          0.32871888000000005,
+          0.37567872
+        ],
+        "ticks": 240,
+        "rendered": 4,
+        "source": "r187",
+        "file": "evidence/game.png",
+        "sha256": "589e7742a683f1129b36dc61cc71ce29306922d7bfc4d8e0504bb532613571e0"
+      },
+      {
+        "draw": 100,
+        "triangles": 261880,
+        "tick": 240,
+        "xyz": [
+          6.771162179948826,
+          7.887787902845217,
+          17.617194319917925
+        ],
+        "target": [
+          0.14,
+          2.25,
+          0
+        ],
+        "yaw": 0.36,
+        "pitch": 0.291,
+        "width": 3840,
+        "height": 2160,
+        "backend": "webgl",
+        "mode": "dissolve",
+        "captions": false,
+        "tokenHash": "27a75200",
+        "knobs": {
+          "themePreset": 0,
+          "explodeFactor": 18,
+          "solarDeclination": 0,
+          "curveTension": 0.65,
+          "strokeRatio": 0.75,
+          "poissonRadius": 48,
+          "accentLightness": 0.64,
+          "volume": 36,
+          "cx": -1.22,
+          "cy": 2.52,
+          "cz": 0.38,
+          "radius": 1.92,
+          "azimuth": 0,
+          "elevation": 0,
+          "noise": 9,
+          "burn": 7
+        },
+        "positions": [
+          0,
+          0.04695984,
+          0.09391968,
+          0.14087952,
+          0.18783936,
+          0.2347992,
+          0.28175904,
+          0.32871888000000005,
+          0.37567872
+        ],
+        "ticks": 240,
+        "rendered": 5,
+        "source": "r187",
+        "file": "evidence/dissolve.png",
+        "sha256": "0fd3640a4fc2d0fe6796696a76dd49f1b709f4daa4e41a6be7c1d8a930241b45"
+      },
+      {
+        "draw": 152,
+        "triangles": 14212,
+        "tick": 240,
+        "xyz": [
+          6.771162179948826,
+          7.887787902845217,
+          17.617194319917925
+        ],
+        "target": [
+          0.14,
+          2.25,
+          0
+        ],
+        "yaw": 0.36,
+        "pitch": 0.291,
+        "width": 3840,
+        "height": 2160,
+        "backend": "webgl",
+        "mode": "xray",
+        "captions": false,
+        "tokenHash": "27a75200",
+        "knobs": {
+          "themePreset": 0,
+          "explodeFactor": 18,
+          "solarDeclination": 0,
+          "curveTension": 0.65,
+          "strokeRatio": 0.75,
+          "poissonRadius": 48,
+          "accentLightness": 0.64,
+          "volume": 36,
+          "cx": -1.22,
+          "cy": 2.52,
+          "cz": 0.38,
+          "radius": 1.92,
+          "azimuth": 0,
+          "elevation": 0,
+          "noise": 9,
+          "burn": 7
+        },
+        "positions": [
+          0,
+          0.04695984,
+          0.09391968,
+          0.14087952,
+          0.18783936,
+          0.2347992,
+          0.28175904,
+          0.32871888000000005,
+          0.37567872
+        ],
+        "ticks": 240,
+        "rendered": 6,
+        "source": "r187",
+        "file": "evidence/xray.png",
+        "sha256": "a211f4eb678167ac984c7e5ebc23cc96d0d6210b30878fb4232f5b45ea74cd56"
+      }
+    ],
+    "failures": []
+  },
+  "backends": [
+    {
+      "env": {
+        "chromium": "156.0.8078.4",
+        "preview": false,
+        "sw": false,
+        "three": 187
+      },
+      "backend": "webgl",
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+      "rows": [
+        {
+          "draw": 100,
+          "triangles": 261880,
+          "tokenHash": "27a75200",
+          "before": {
+            "geometries": 60,
+            "textures": 31
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 100,
+          "triangles": 261880,
+          "tokenHash": "27a75200",
+          "before": {
+            "geometries": 60,
+            "textures": 31
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 152,
+          "triangles": 14212,
+          "tokenHash": "27a75200",
+          "before": {
+            "geometries": 160,
+            "textures": 31
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 142,
+          "triangles": 262384,
+          "tokenHash": "27a75200",
+          "before": {
+            "geometries": 60,
+            "textures": 31
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 142,
+          "triangles": 262384,
+          "tokenHash": "27a75200",
+          "before": {
+            "geometries": 60,
+            "textures": 31
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 142,
+          "triangles": 262384,
+          "tokenHash": "27a75200",
+          "before": {
+            "geometries": 60,
+            "textures": 31
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 142,
+          "triangles": 262384,
+          "tokenHash": "27a75200",
+          "before": {
+            "geometries": 60,
+            "textures": 31
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 142,
+          "triangles": 262384,
+          "tokenHash": "27a75200",
+          "before": {
+            "geometries": 60,
+            "textures": 31
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 142,
+          "triangles": 262384,
+          "tokenHash": "27a75200",
+          "before": {
+            "geometries": 60,
+            "textures": 31
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 142,
+          "triangles": 262384,
+          "tokenHash": "27a75200",
+          "before": {
+            "geometries": 60,
+            "textures": 31
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        }
+      ],
+      "failures": []
+    },
+    {
+      "env": {
+        "chromium": "156.0.8078.4",
+        "preview": false,
+        "sw": true,
+        "three": 187
+      },
+      "backend": "webgpu",
+      "gpu": "swiftshader",
+      "rows": [
+        {
+          "draw": 101,
+          "triangles": 261881,
+          "tokenHash": "27a75200",
+          "before": {
+            "attributes": 202,
+            "attributesSize": 12067590,
+            "geometries": 61,
+            "indexAttributes": 59,
+            "indexAttributesSize": 1571316,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 24,
+            "programsSize": 97385,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 33,
+            "texturesSize": 122566132,
+            "uniformBuffers": 112,
+            "uniformBuffersSize": 31136,
+            "total": 136333559
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 63,
+          "triangles": 133215,
+          "tokenHash": "27a75200",
+          "before": {
+            "attributes": 202,
+            "attributesSize": 12067590,
+            "geometries": 61,
+            "indexAttributes": 59,
+            "indexAttributesSize": 1571316,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 24,
+            "programsSize": 97385,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 33,
+            "texturesSize": 122566132,
+            "uniformBuffers": 112,
+            "uniformBuffersSize": 31136,
+            "total": 136333559
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 153,
+          "triangles": 271545,
+          "tokenHash": "27a75200",
+          "before": {
+            "attributes": 354,
+            "attributesSize": 12246414,
+            "geometries": 161,
+            "indexAttributes": 149,
+            "indexAttributesSize": 3661020,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 24,
+            "programsSize": 94168,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 33,
+            "texturesSize": 122566132,
+            "uniformBuffers": 250,
+            "uniformBuffersSize": 46496,
+            "total": 138614230
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 143,
+          "triangles": 262385,
+          "tokenHash": "27a75200",
+          "before": {
+            "attributes": 202,
+            "attributesSize": 12067590,
+            "geometries": 61,
+            "indexAttributes": 59,
+            "indexAttributesSize": 1571316,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 24,
+            "programsSize": 97385,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 33,
+            "texturesSize": 122566132,
+            "uniformBuffers": 112,
+            "uniformBuffersSize": 31136,
+            "total": 136333559
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 143,
+          "triangles": 262385,
+          "tokenHash": "27a75200",
+          "before": {
+            "attributes": 202,
+            "attributesSize": 12067590,
+            "geometries": 61,
+            "indexAttributes": 59,
+            "indexAttributesSize": 1571316,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 24,
+            "programsSize": 97385,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 33,
+            "texturesSize": 122566132,
+            "uniformBuffers": 112,
+            "uniformBuffersSize": 31136,
+            "total": 136333559
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 143,
+          "triangles": 262385,
+          "tokenHash": "27a75200",
+          "before": {
+            "attributes": 202,
+            "attributesSize": 12067590,
+            "geometries": 61,
+            "indexAttributes": 59,
+            "indexAttributesSize": 1571316,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 24,
+            "programsSize": 97385,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 33,
+            "texturesSize": 122566132,
+            "uniformBuffers": 112,
+            "uniformBuffersSize": 31136,
+            "total": 136333559
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 143,
+          "triangles": 262385,
+          "tokenHash": "27a75200",
+          "before": {
+            "attributes": 202,
+            "attributesSize": 12067590,
+            "geometries": 61,
+            "indexAttributes": 59,
+            "indexAttributesSize": 1571316,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 24,
+            "programsSize": 97385,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 33,
+            "texturesSize": 122566132,
+            "uniformBuffers": 112,
+            "uniformBuffersSize": 31136,
+            "total": 136333559
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 143,
+          "triangles": 262385,
+          "tokenHash": "27a75200",
+          "before": {
+            "attributes": 202,
+            "attributesSize": 12067590,
+            "geometries": 61,
+            "indexAttributes": 59,
+            "indexAttributesSize": 1571316,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 24,
+            "programsSize": 97385,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 33,
+            "texturesSize": 122566132,
+            "uniformBuffers": 112,
+            "uniformBuffersSize": 31136,
+            "total": 136333559
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 143,
+          "triangles": 262385,
+          "tokenHash": "27a75200",
+          "before": {
+            "attributes": 202,
+            "attributesSize": 12067590,
+            "geometries": 61,
+            "indexAttributes": 59,
+            "indexAttributesSize": 1571316,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 24,
+            "programsSize": 97385,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 33,
+            "texturesSize": 122566132,
+            "uniformBuffers": 112,
+            "uniformBuffersSize": 31136,
+            "total": 136333559
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        },
+        {
+          "draw": 143,
+          "triangles": 262385,
+          "tokenHash": "27a75200",
+          "before": {
+            "attributes": 202,
+            "attributesSize": 12067590,
+            "geometries": 61,
+            "indexAttributes": 59,
+            "indexAttributesSize": 1571316,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 24,
+            "programsSize": 97385,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 33,
+            "texturesSize": 122566132,
+            "uniformBuffers": 112,
+            "uniformBuffersSize": 31136,
+            "total": 136333559
+          },
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "objects": 257,
+          "disposed": 257,
+          "remaining": 0,
+          "nodes": 0,
+          "canvases": 0,
+          "dialogs": 0
+        }
+      ],
+      "failures": []
+    }
+  ],
+  "ui": {
+    "env": {
+      "chromium": "156.0.8078.4",
+      "preview": false,
+      "sw": false,
+      "three": 187
+    },
+    "reports": {
+      "results": [
+        [
+          1.3497073153865091,
+          4.510097896155455,
+          7.270873538800515e-7
+        ],
+        [
+          1.4189454638848122,
+          4.510921688210846,
+          0.000012864754239672038
+        ],
+        [
+          1.27226848955084,
+          4.518198476506261,
+          2.520487214496825e-7
+        ]
+      ],
+      "layout": [
+        {
+          "id": "poster",
+          "format": "16:9",
+          "tokenHash": "f3defc4a",
+          "rects": 6,
+          "pairs": 15
+        },
+        {
+          "id": "magazine",
+          "format": "16:9",
+          "tokenHash": "f3defc4a",
+          "rects": 9,
+          "pairs": 36
+        },
+        {
+          "id": "model",
+          "format": "16:9",
+          "tokenHash": "f3defc4a",
+          "rects": 1,
+          "pairs": 0
+        },
+        {
+          "id": "hall",
+          "format": "16:9",
+          "tokenHash": "f3defc4a",
+          "rects": 5,
+          "pairs": 10
+        },
+        {
+          "id": "mobile",
+          "format": "16:9",
+          "tokenHash": "f3defc4a",
+          "rects": 7,
+          "pairs": 21
+        },
+        {
+          "id": "poster",
+          "format": "4:5",
+          "tokenHash": "f3defc4a",
+          "rects": 6,
+          "pairs": 15
+        },
+        {
+          "id": "magazine",
+          "format": "4:5",
+          "tokenHash": "f3defc4a",
+          "rects": 9,
+          "pairs": 36
+        },
+        {
+          "id": "model",
+          "format": "4:5",
+          "tokenHash": "f3defc4a",
+          "rects": 1,
+          "pairs": 0
+        },
+        {
+          "id": "hall",
+          "format": "4:5",
+          "tokenHash": "f3defc4a",
+          "rects": 5,
+          "pairs": 10
+        },
+        {
+          "id": "mobile",
+          "format": "4:5",
+          "tokenHash": "f3defc4a",
+          "rects": 7,
+          "pairs": 21
+        },
+        {
+          "id": "poster",
+          "format": "9:16",
+          "tokenHash": "f3defc4a",
+          "rects": 6,
+          "pairs": 15
+        },
+        {
+          "id": "magazine",
+          "format": "9:16",
+          "tokenHash": "f3defc4a",
+          "rects": 9,
+          "pairs": 36
+        },
+        {
+          "id": "model",
+          "format": "9:16",
+          "tokenHash": "f3defc4a",
+          "rects": 1,
+          "pairs": 0
+        },
+        {
+          "id": "hall",
+          "format": "9:16",
+          "tokenHash": "f3defc4a",
+          "rects": 5,
+          "pairs": 10
+        },
+        {
+          "id": "mobile",
+          "format": "9:16",
+          "tokenHash": "f3defc4a",
+          "rects": 7,
+          "pairs": 21
+        }
+      ],
+      "rewind": [
+        [
+          0,
+          0.23036512,
+          0.46073024,
+          0.69109536,
+          0.92146048,
+          1.1518256,
+          1.38219072,
+          1.61255584,
+          1.84292096
+        ],
+        [
+          0,
+          0.23036512,
+          0.46073024,
+          0.69109536,
+          0.92146048,
+          1.1518256,
+          1.38219072,
+          1.61255584,
+          1.84292096
+        ]
+      ],
+      "advance": 2,
+      "captionText": "[声] 夏至 · 正午 78.64°（深挑遮阳）",
+      "deepLink": "http://127.0.0.1:56309/works/M-01/live.html?manual=1&backend=webgl&stage=summer&mode=dissolve&clean=1&captions=1#%7B%22themePreset%22%3A2%2C%22explodeFactor%22%3A18%2C%22solarDeclination%22%3A23.44%2C%22curveTension%22%3A0.65%2C%22strokeRatio%22%3A0.75%2C%22poissonRadius%22%3A48%2C%22accentLightness%22%3A0.603%2C%22volume%22%3A36%2C%22cx%22%3A-1.22%2C%22cy%22%3A2.52%2C%22cz%22%3A0.38%2C%22radius%22%3A1.92%2C%22azimuth%22%3A0%2C%22elevation%22%3A0%2C%22noise%22%3A9%2C%22burn%22%3A7%7D",
+      "stillOk": true,
+      "resizes": [
+        {
+          "w": 420,
+          "h": 452.390625,
+          "cw": 420,
+          "ch": 452,
+          "diff": 0.0008023378750241505
+        },
+        {
+          "w": 934,
+          "h": 597,
+          "cw": 934,
+          "ch": 597,
+          "diff": 0
+        }
+      ],
+      "deepProcedural": {
+        "mode": "dissolve",
+        "captions": true,
+        "dec": 23.44,
+        "source": "procedural · r187",
+        "draw": 94,
+        "tri": 17908
+      }
+    },
+    "failures": []
+  },
+  "scope": "资源归零统计作品持有的几何、材质、纹理 dispose 事件与场景、画布、弹窗残留。保留引擎内存计数，不等同驱动显存测量。",
+  "sha256": {
+    "CREDITS.md": "e6ec11a381ae725b0fcc5a5d4b8045d822219b9d1fddf259a179db9194451597",
+    "KNOBS.json": "038269ab75decc328a2ec62a526e3441a452af0a6edcf61560643ea4ec7f61ec",
+    "README.md": "6c6d583b92484b26d7d5dbef29573dbddc493ded4e8283b5a55f8434c95bebfc",
+    "SKILL.md": "b795969c6edcc8c17804f2db6b16422e85316424a91cf0ed4887c909251e616c",
+    "assets/REBUILD.md": "3d96585a63d351b80920413c1e6eaed8ace9670492db6d368f1e044f431bc357",
+    "assets/asset-manifest.json": "f3878fafd6dfe383170dd69d6b4e0386ec11477ff39172b47bb1169292d88660",
+    "assets/bounds.json": "48f0539d8b86b29555e6920e3de16dc4d71989d9f1ced7140c1df61eabbc3d37",
+    "assets/codec/LICENSE": "d3709b0fb4b8a94bbb1d02b8a2e484f258b0d9c5c5a01f940391f3fe662cd1a4",
+    "assets/codec/draco_decoder_gltf.wasm": "712db3449ae2041d6e8a224c395bda6cedb49e51322fae38b7db9beb8b381889",
+    "assets/codec/draco_decoder_gltf_nodejs.js": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+    "assets/eave.blend": "389ea2d69e3d30f51e522449fa9dedc74fbce523fa9a2f04ced72b67d0aa6685",
+    "assets/eave.glb": "3447d1b29e42ae8a9f51e6ff46e29846280c2aad9e72d637aae26c14aaffb0b3",
+    "assets/previews/dissolve.webp": "b6a099b3e4eae9d02313ecddf79387c05fc7724903e30de8280a2c8e8195aed8",
+    "assets/previews/game.webp": "2c8948b6e082643f3e0186f110385340dbfcfbd32bb172bc9760968b045e7290",
+    "assets/previews/xray.webp": "f0e54766b33a0ddef32cf2c25d9ccae8d4059f3f19df4fb7ad057ec5b5a34d09",
+    "assets/textures/cedar-Color.webp": "a198f97836176fa97a8846a284494ca21bf181bf2b8958b4d6fa106e9e2ecda9",
+    "assets/textures/cedar-Normal.webp": "c13052ba78d3d474fcaa28cfed25a9966a3022c410800767228dcdbc67127b46",
+    "assets/textures/cedar-Surface.webp": "e75eeeb25c353f20d0d97db9996b9a0b0713b66fdf299b68b2b480d14892c7fb",
+    "assets/textures/gold-Color.webp": "6fb48c9b73159bcd71f07b3fa3b2ef3ef4040b8b15203817155574e840570501",
+    "assets/textures/gold-Normal.webp": "8ff909170ce4ce944d0e28452a50f8817b819319e45105aa0fe32bfb78404823",
+    "assets/textures/gold-Surface.webp": "63b5b6756bb36d410675962ecc9130b96ddfff9ccf167fd7c6355372e90af9ea",
+    "assets/textures/green-Color.webp": "27a5f06fc2d5c315d02f547c410533c73a63fac90f98f2f248c18f951fad53fb",
+    "assets/textures/green-Normal.webp": "cc59f505642ea316e801f57d142b6708f0f6572aeb1e4e337e77f11079be4e36",
+    "assets/textures/green-Surface.webp": "69fc2162dd3f8b7bb34a74086e44ac721734f66f34d6048609e1032a94fca22f",
+    "assets/textures/ink-Color.webp": "dc5c42e0c32060e7f56702a13cceaeae3b4e89d12f63b63c885bcda0440320a8",
+    "assets/textures/ink-Normal.webp": "e15b90e98f3a3dc9d6eccbc0d90997c07ca82c54d4506e42e238483f2d0d1140",
+    "assets/textures/ink-Surface.webp": "5c64b646dbb4fec9c4afb108962a4a1073dc780baa39d59aa6957f650964e2cd",
+    "assets/textures/ox-Color.webp": "a762267100ff4cbffde7974799b8fd50ff9b58c88869bea0a571c82b12cdd37e",
+    "assets/textures/ox-Normal.webp": "dae413b73196562b36a417246e82e2e6d0be9f75ea7edad73bf7f26333753726",
+    "assets/textures/ox-Surface.webp": "671b5a7c7eae8bd920b53ad7c7938b59291a064779b92e6b4896df282b43cb51",
+    "assets/textures/stone-Color.webp": "8cb6372ca36bb58611f6d49b6ceb46952f9793f0642b9c2fbb6ff734d1fcf959",
+    "assets/textures/stone-Normal.webp": "ce9685524b5280b16622352df6fc87e122298ed2acc85c266dd13fa6e4c233f2",
+    "assets/textures/stone-Surface.webp": "a54ef3694f24a8ab0f9bd7f6f7c3686e7149bf2ebca5e1ee09bd417f0b90d2b3",
+    "assets/textures/tile-Color.webp": "13507480e94dae3457937017e712b3d1f8c8b4e416c69d5870aaa84499f416e4",
+    "assets/textures/tile-Normal.webp": "5fbf1131e5656eed39b01a4fa78405eb1caf77f11efb072f9a9eab3be51fe843",
+    "assets/textures/tile-Surface.webp": "b01a912e5d563de87d66b32bdcf84e2e23166ff3c77d2f31e2292c9676a725cb",
+    "assets/textures/zhu-Color.webp": "11c4c9163d8440f5f151988dc8089f586d4b92ae027a31b8520a52e5c409e97a",
+    "assets/textures/zhu-Normal.webp": "f8b45900f9167290e1c4468bcf80ba5749a3b3de38be34ee314cf858fb9e45d0",
+    "assets/textures/zhu-Surface.webp": "83e86f3de090a7ac6ad4eabf71d751ab84eac222732c82230f5e615c9c62da0a",
+    "assets/vertex-ao.bin": "c6ec4f965cdcc6df33a4996c28d7062b6a0b8b8fefea02b9bbdc3425306f5bf5",
+    "design-unit.mjs": "ea1ef9e993ef84e1ff81b0aaac390bf9c44f9981c069cb5d9a57e88e2ed01bbe",
+    "evidence/dissolve.png": "0fd3640a4fc2d0fe6796696a76dd49f1b709f4daa4e41a6be7c1d8a930241b45",
+    "evidence/frames.json": "6f784b7a3236dd4c2332bc2d01e99a0b09c83f8d84987110db5cc290c0012c47",
+    "evidence/game.png": "589e7742a683f1129b36dc61cc71ce29306922d7bfc4d8e0504bb532613571e0",
+    "evidence/ui.json": "935732c28974db5b4462bfeb75a7a00086dbf767cb86ee0a4fc7d7d96fdd3695",
+    "evidence/webgl.json": "051991d51f9f792e397a1dd04158cc199bfa75a136ace112b0a56c3c759d566f",
+    "evidence/webgpu.json": "0ee63200ed6d7692a6f7bb81994db0288e576eb08f3b50b28d3a95d21f77f0fc",
+    "evidence/xray.png": "a211f4eb678167ac984c7e5ebc23cc96d0d6210b30878fb4232f5b45ea74cd56",
+    "examples/preset.json": "af8507282ac99a76a543f2c799916a68910a61ab958ba47197b2dd2d0e4833f8",
+    "examples/replay.json": "b94043999aef560325671e35448b32e671843b0923ac44142ccc577a78692bcf",
+    "explainer.html": "090ef39d7be7ef1c0781de7b61966d1dc2328ca112fea6045864341a1997c37e",
+    "live.html": "b915f3a10185a922abaf10810c47ddf1e5ffa19a16e400798f2ee093d43e15e8",
+    "package.json": "182ff27408b2ead84a0f41be4d10a98a8b860e98e17e86724a00b7be4e76487d",
+    "register.mjs": "a84ce1c8321c6a2202579c79f9c31549f4c044f30f91b9c166d51ef419bf899d",
+    "schemas/preset.schema.json": "c0be93fa673c9469a43f0a52eead08641302f77b3356d9e6ff5b740743a3f690",
+    "schemas/replay.schema.json": "34ef7e068ceee8804899299fba3d44076cc26feced79f676e90857fc8767f0c8",
+    "serve.mjs": "fab8ce401f40b3648a440565262df78ff6c30466e5471d5e01164fa38ca2758f",
+    "src/cut.js": "da9a152051acb1794de6814741122efd7e20994c996170eeaf3fcdfc24f3940b",
+    "src/design.js": "69ec73cf92fdbacb863c5f9e12fcc2070538d507129e220d0173186a87e72329",
+    "src/kinetic.js": "e9ba460304c27d4c51cd5863050e30f4b45019ffa6ddcea70657f94da43dc1e4",
+    "src/main.js": "3ff9e66b63a2cfd22e05050fd8bf45c52507f5f389fcca34da155914f290ab93",
+    "src/media.css": "717c1d02a1b7ebfce0b2497f1a83521883f0275f73683579b2986d13aaa0e9ca",
+    "src/media.js": "2d8b1373f70118e357bacbd026b2e4f787aa9eb612561bbf84997219965e2942",
+    "src/model.js": "4c03c36fe1e18d48b4c22358bf4ff2a8d12a2bf2b61b445b5e1ecfb700ddcdf5",
+    "src/plates.js": "3b2e28d71a45df371d12f2d624187651346d522b0603c8d9e7396a47d4921aac",
+    "src/stage.js": "d49f0308e4005e8b742386b596d78ad753207027a8d04a7179f13e6e51970616",
+    "src/work.css": "ab9264d09d92d9a1c251946a6a90ca6aa407640ebef3a8cc6578c6ff45c2af3f",
+    "unit.mjs": "1767942176651a9b1e3bd05d3ba627fc9f49a5302c931334de34e5a075462db6",
+    "verify.mjs": "5a31c85930a62c4698ce58ee1ecf5d36f25310c12b404ce5db8623382c5f4bf0"
+  }
+}

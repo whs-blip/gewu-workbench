@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>阁中十一帧　·　天一阁暗阁守藏人</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#110d0b;color:#e7dcc8;--c:#d0a36f;font:15px/1.8 -apple-system,"Microsoft YaHei",sans-serif}
+header,footer,figcaption,nav,.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header,footer{border-bottom:1px solid #49362b;padding:12px 0}header b{letter-spacing:.07em;font-weight:500}small,em,.code{color:var(--c);font:12px/1.6 ui-monospace,monospace;letter-spacing:.11em}
+em{font-style:normal;border:1px solid #845a34;border-radius:2px;padding:4px 7px}
+.wrap{max-width:1990px;margin:auto;padding:1vw 3.6vw}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(280px,22vw,390px);gap:3vw;margin:2vw auto 1vw;align-items:start}
+h1,h2{margin:0;font-weight:500;letter-spacing:.05em;font-family:"Songti SC","Noto Serif CJK SC",serif}
+h1{font-size:clamp(25px,2.35vw,44px);margin-bottom:1vw}h2{font-size:clamp(19px,1.41vw,27px);line-height:1.45;color:#f2dfbe}
+figure{margin:0}#photo{aspect-ratio:16/9;display:block;width:100%;object-fit:contain;cursor:zoom-in;background:#090505}figcaption{padding:10px 0;font-size:12px;color:#aa9a85}
+p{font-size:14px;color:#c3b4a1;line-height:1.95;min-height:5.9em;margin:10px 0 15px}
+button{cursor:pointer;border:0;color:inherit;background:none;padding:7px;font:inherit}
+button:hover,button.active{color:#f8ce97;background:#2c2018}
+button:focus-visible{outline:1px solid #f5c387}#index{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #574331}
+#index button{text-align:left;border-bottom:1px solid #342920;font-size:14px;padding:9px 4px}
+#index span{display:inline-block;color:#997651;font:11px monospace;width:2.4em}
+#index .active span{color:#efae64}
+nav{margin:1em 0}nav button{border:1px solid #725436;padding:3px 15px;border-radius:3px}
+footer{border-top:1px solid #49362b;border-bottom:0;font-size:12px;color:#988878}
+dialog{border:0;padding:0;color:white;background:transparent;max-width:98vw;max-height:96vh}dialog::backdrop{background:#070505f7}
+dialog img{display:block;max-width:98vw;max-height:95vh;cursor:zoom-out;object-fit:contain}
+@media(max-width:910px){.wrap{padding:0 4vw}main{display:block;margin-top:24px}h1{margin-bottom:14px}p{min-height:0}footer{flex-wrap:wrap}figcaption{font-size:11px;flex-wrap:wrap;gap:0 6px}#index button{font-size:13px}small{font-size:10px}header b{font-size:13px}nav{margin:8px 0}aside{margin-top:16px}}
+</style>
+<body><div class="wrap"><header><b>格物工坊　／　卷七</b><small>G-03　 ·　 R2　 /　 视觉审片</small></header>
+<main><section><div class="row"><h1>天一阁 · 暗阁守藏人</h1><small id="counter"></small></div><figure><img id="photo" alt="藏书阁" tabindex="0"><figcaption><span id="cap"></span><span class="code" id="stats"></span></figcaption></figure></section>
+<aside><nav><button id="back" aria-label="上一帧">←</button><em id="badge"></em><button id="next" aria-label="下一帧">→</button></nav><h2 id="title"></h2><p id="desc"></p><div id="index"></div></aside></main>
+<footer><span>三态取自同一步原生 4K 图的缩览，八个特写独立取景。点图放大，左右键翻阅。</span><span>江南藏书楼教学创作　·　非实测复原</span></footer></div>
+<dialog id="light"><img id="large" alt="放大查看"></dialog>
+<script>
+const list=[{"name":"game","label":"作品态","title":"第三把锁转过以后","caption":"楼上暖光落在秘匣上。两扇格门各带一枚铜轮向内转过直角，第三枚铜轮留在门楣。","src":"assets/previews/game.webp","tick":900,"calls":124,"mode":"game"},{"name":"dissolve","label":"溶解态","title":"先看木作，再看光","caption":"同一球面切过屋瓦、楼板与案沿。由白胚走向丹漆，窗格、梁架和书柜的位置都没有变。","src":"assets/previews/dissolve.webp","tick":900,"calls":104,"mode":"dissolve"},{"name":"xray","label":"透视态","title":"一扇门的三个条件","caption":"从案上三件物证向上追踪光丝。三件物证均已入账，状态环亮至 S3，铜锁随门扇到达开启位置。","src":"assets/previews/xray.webp","tick":900,"calls":95,"mode":"xray"},{"name":"table","label":"前厅","title":"案前两盏光","caption":"宣纸灯贴近案台，东窗光落向瓷碟。视线经过印盒和笔架，最后落在守藏人的手上。","src":"assets/details/table.webp","tick":432,"calls":94,"mode":"game"},{"name":"actor","label":"守藏人","title":"目光低于来客","caption":"方巾之下的眼神随着查验对象移动。手臂按双骨关节解算，指节与衣袖保留上传角色的造型。","src":"assets/details/actor.webp","tick":452,"calls":86,"mode":"game"},{"name":"ledger","label":"虫蛀残目","title":"沿朱丝栏读纸","caption":"从印章上移，留意栏线中断与虫口的关系。卷页和缺口都在网格上，纸面题字为本章拟写。","src":"assets/details/ledger.webp","tick":310,"calls":81,"mode":"game"},{"name":"seal","label":"分房铜钥模","title":"看齿，不只看铜色","caption":"对照三处钥齿和木盒的凹槽。黄铜云纹的高光来自柔光箱环境，细小氧化斑留在暗部。","src":"assets/details/seal.webp","tick":423,"calls":82,"mode":"game"},{"name":"ash","label":"残灰密笺","title":"青瓷留住一页灰","caption":"看残片缺口与钥齿的呼应。纸边的焦痕、墨字与青釉开片在不同的尺度上交叠。","src":"assets/details/ash.webp","tick":544,"calls":87,"mode":"game"},{"name":"cellar","label":"地下传动","title":"防潮地垅下的机关","caption":"切面露出砖拱、齿轮轴系和两列连杆。齿轮在退栓期间传动，门扇此时仍然闭合。","src":"assets/details/cellar.webp","tick":545,"calls":101,"mode":"game"},{"name":"door","label":"锁定","title":"铜轮留在锁槽内","caption":"两道门扇分别承托一枚铜轮，门楣保留第三枚。三件物证未齐，门闩保持在闭合位置。","src":"assets/details/door.webp","tick":448,"calls":98,"mode":"game"},{"name":"opening","label":"启阁","title":"两扇门各自带走一枚锁轮","caption":"三栓已退，门扇沿偏心导向向内打开。门楣的铜轮已转过直角，仍留在梁上。另外两枚随各自门扇移动。","src":"assets/details/opening.webp","tick":676,"calls":98,"mode":"game"}],get=id=>document.getElementById(id),num=i=>String(i).padStart(2,'0')
+let i=0
+const keys=list.map((p,j)=>{
+ const b=document.createElement('button'),s=document.createElement('span')
+ s.textContent=num(j+1);b.append(s,p.label);b.onclick=()=>select(j);get('index').append(b);return b
+})
+function select(n){
+ i=(n+list.length)%list.length;const p=list[i]
+ keys.forEach((b,j)=>{b.classList.toggle('active',j===i);b.setAttribute('aria-pressed',String(j===i))})
+ get('photo').src=get('large').src=p.src;get('photo').alt=p.title
+ get('title').textContent=p.title;get('desc').textContent=p.caption;get('badge').textContent=p.label
+ get('cap').textContent='取景　／　'+(i<3?'全景 · '+p.label:p.label)
+ get('counter').textContent=num(i+1)+'  /  '+num(list.length)
+ get('stats').textContent='TICK '+p.tick+'　·　'+p.calls+' CALLS'
+}
+get('back').onclick=()=>select(i-1);get('next').onclick=()=>select(i+1)
+get('photo').onclick=()=>get('light').showModal()
+get('light').onclick=()=>get('light').close()
+document.onkeydown=e=>{if(e.key==='ArrowRight')select(i+1);if(e.key==='ArrowLeft')select(i-1);if(e.key==='Enter'&&e.target===get('photo'))get('light').showModal()}
+select(0)
+</script></body></html>

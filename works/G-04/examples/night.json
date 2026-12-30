@@ -1,0 +1,86 @@
+{
+  "game": "G-04",
+  "version": 1,
+  "preset": {
+    "version": 1,
+    "caseId": "G-04",
+    "seed": 484,
+    "units": {
+      "wind": "",
+      "attraction": "×",
+      "rain": "",
+      "bloom": "",
+      "exposure": "×",
+      "fog": "‰",
+      "volume": "%",
+      "cx": "m",
+      "cy": "m",
+      "cz": "m",
+      "radius": "m",
+      "azimuth": "°",
+      "elevation": "°",
+      "burn": "m",
+      "noise": "m"
+    },
+    "knobs": {
+      "wind": 0.28,
+      "attraction": 1,
+      "rain": 0.59,
+      "bloom": 0.45,
+      "exposure": 1.07,
+      "fog": 9,
+      "volume": 71,
+      "cx": 5.94,
+      "cy": 2.35,
+      "cz": 0,
+      "radius": 8.5,
+      "azimuth": 30,
+      "elevation": 0,
+      "burn": 0.06,
+      "noise": 0.67
+    }
+  },
+  "events": [
+    {
+      "tick": 840,
+      "type": "lane",
+      "value": -1
+    },
+    {
+      "tick": 1440,
+      "type": "lane",
+      "value": 0
+    },
+    {
+      "tick": 2760,
+      "type": "mark",
+      "value": 1
+    },
+    {
+      "tick": 6120,
+      "type": "blind",
+      "value": 0
+    },
+    {
+      "tick": 6360,
+      "type": "blind",
+      "value": 1
+    },
+    {
+      "tick": 6720,
+      "type": "blind",
+      "value": 2
+    },
+    {
+      "tick": 15960,
+      "type": "swap",
+      "value": 2
+    },
+    {
+      "tick": 16440,
+      "type": "swap",
+      "value": 3
+    }
+  ],
+  "end": 21600
+}

@@ -1,0 +1,701 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "knobs": {
+      "type": "object",
+      "properties": {
+        "sunAngle": {
+          "type": "number",
+          "minimum": 18,
+          "maximum": 56,
+          "multipleOf": 0.5,
+          "default": 32,
+          "description": "窗光斜角 °"
+        },
+        "dustDensity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.5,
+          "multipleOf": 0.01,
+          "default": 0.85,
+          "description": "尘光浓度"
+        },
+        "lanternGlow": {
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 2,
+          "multipleOf": 0.01,
+          "default": 1.1,
+          "description": "油灯暖度 ×"
+        },
+        "barrierOpacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 0.01,
+          "default": 0.55,
+          "description": "结界可见度"
+        },
+        "simulatedLatencyMs": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 4000,
+          "default": 320,
+          "description": "模拟推理延迟 ms",
+          "anyOf": [
+            {
+              "multipleOf": 50
+            },
+            {
+              "const": 320
+            }
+          ]
+        },
+        "circuitTimeoutMs": {
+          "type": "number",
+          "minimum": 500,
+          "maximum": 4000,
+          "multipleOf": 100,
+          "default": 2500,
+          "description": "熔断阈值 ms"
+        },
+        "networkOffline": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 1,
+          "default": 0,
+          "description": "断网演练 档"
+        },
+        "volume": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "multipleOf": 1,
+          "default": 48,
+          "description": "声景音量 %"
+        },
+        "cx": {
+          "type": "number",
+          "minimum": -10,
+          "maximum": 10,
+          "multipleOf": 0.001,
+          "default": -1,
+          "description": "球心 X m"
+        },
+        "cy": {
+          "type": "number",
+          "minimum": -5,
+          "maximum": 16,
+          "multipleOf": 0.001,
+          "default": 2.76,
+          "description": "球心 Y m"
+        },
+        "cz": {
+          "type": "number",
+          "minimum": -10,
+          "maximum": 10,
+          "multipleOf": 0.001,
+          "default": 1.15,
+          "description": "球心 Z m"
+        },
+        "radius": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 20,
+          "multipleOf": 0.01,
+          "default": 4.26,
+          "description": "溶解半径 m"
+        },
+        "azimuth": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180,
+          "multipleOf": 1,
+          "default": 0,
+          "description": "法线方位 °"
+        },
+        "elevation": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90,
+          "multipleOf": 1,
+          "default": 0,
+          "description": "法线仰角 °"
+        },
+        "noise": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 180,
+          "multipleOf": 0.1,
+          "default": 21,
+          "description": "边缘噪声 mm"
+        },
+        "burn": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 20,
+          "multipleOf": 0.1,
+          "default": 2,
+          "description": "法向置换 mm"
+        }
+      },
+      "required": [
+        "sunAngle",
+        "dustDensity",
+        "lanternGlow",
+        "barrierOpacity",
+        "simulatedLatencyMs",
+        "circuitTimeoutMs",
+        "networkOffline",
+        "volume",
+        "cx",
+        "cy",
+        "cz",
+        "radius",
+        "azimuth",
+        "elevation",
+        "noise",
+        "burn"
+      ],
+      "additionalProperties": false
+    },
+    "version": {
+      "const": 1
+    },
+    "hz": {
+      "const": 120
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "at": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "event": {
+            "oneOf": [
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "all",
+                      "reset"
+                    ]
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "inspect"
+                  },
+                  "id": {
+                    "enum": [
+                      "ledger",
+                      "seal",
+                      "ash"
+                    ]
+                  }
+                },
+                "required": [
+                  "type",
+                  "id"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "ask"
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type",
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "red"
+                  },
+                  "index": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 4
+                  }
+                },
+                "required": [
+                  "type",
+                  "index"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "sunAngle"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": 18,
+                    "maximum": 56,
+                    "multipleOf": 0.5,
+                    "default": 32,
+                    "description": "窗光斜角 °"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "dustDensity"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1.5,
+                    "multipleOf": 0.01,
+                    "default": 0.85,
+                    "description": "尘光浓度"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "lanternGlow"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": 0.2,
+                    "maximum": 2,
+                    "multipleOf": 0.01,
+                    "default": 1.1,
+                    "description": "油灯暖度 ×"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "barrierOpacity"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "multipleOf": 0.01,
+                    "default": 0.55,
+                    "description": "结界可见度"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "simulatedLatencyMs"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 4000,
+                    "default": 320,
+                    "description": "模拟推理延迟 ms",
+                    "anyOf": [
+                      {
+                        "multipleOf": 50
+                      },
+                      {
+                        "const": 320
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "circuitTimeoutMs"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": 500,
+                    "maximum": 4000,
+                    "multipleOf": 100,
+                    "default": 2500,
+                    "description": "熔断阈值 ms"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "networkOffline"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "multipleOf": 1,
+                    "default": 0,
+                    "description": "断网演练 档"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "volume"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 100,
+                    "multipleOf": 1,
+                    "default": 48,
+                    "description": "声景音量 %"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "cx"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": -10,
+                    "maximum": 10,
+                    "multipleOf": 0.001,
+                    "default": -1,
+                    "description": "球心 X m"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "cy"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": -5,
+                    "maximum": 16,
+                    "multipleOf": 0.001,
+                    "default": 2.76,
+                    "description": "球心 Y m"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "cz"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": -10,
+                    "maximum": 10,
+                    "multipleOf": 0.001,
+                    "default": 1.15,
+                    "description": "球心 Z m"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "radius"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 20,
+                    "multipleOf": 0.01,
+                    "default": 4.26,
+                    "description": "溶解半径 m"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "azimuth"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": -180,
+                    "maximum": 180,
+                    "multipleOf": 1,
+                    "default": 0,
+                    "description": "法线方位 °"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "elevation"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": -90,
+                    "maximum": 90,
+                    "multipleOf": 1,
+                    "default": 0,
+                    "description": "法线仰角 °"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "noise"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 180,
+                    "multipleOf": 0.1,
+                    "default": 21,
+                    "description": "边缘噪声 mm"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "knob"
+                  },
+                  "key": {
+                    "const": "burn"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 20,
+                    "multipleOf": 0.1,
+                    "default": 2,
+                    "description": "法向置换 mm"
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        },
+        "required": [
+          "at",
+          "event"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "knobs",
+    "version",
+    "hz",
+    "tick",
+    "events"
+  ],
+  "additionalProperties": false
+}
