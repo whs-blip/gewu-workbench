@@ -1,0 +1,452 @@
+{
+  "output": {
+    "config": {
+      "backend": "WebGL2 · GLSL",
+      "asset": "Blender · Draco / WebP",
+      "metrics": {
+        "calls": 187,
+        "tri": 616590,
+        "renderCalls": null,
+        "law": 1,
+        "tick": 0,
+        "theta": 0,
+        "omega": 0,
+        "focused": true,
+        "gate": 0,
+        "gear": 0,
+        "elapsed": 0,
+        "left": 0
+      },
+      "canvas": [
+        268,
+        75
+      ],
+      "quality": "low",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+    },
+    "lesson": {
+      "demos": [
+        {
+          "law": 1,
+          "ticks": 315,
+          "won": true,
+          "stopped": true,
+          "identical": true
+        },
+        {
+          "law": 2,
+          "ticks": 400,
+          "won": true,
+          "stopped": true,
+          "identical": true
+        },
+        {
+          "law": 3,
+          "ticks": 360,
+          "won": true,
+          "stopped": true,
+          "identical": true
+        },
+        {
+          "law": 4,
+          "ticks": 455,
+          "won": true,
+          "stopped": true,
+          "identical": true
+        },
+        {
+          "law": 5,
+          "ticks": 650,
+          "won": true,
+          "stopped": true,
+          "identical": true
+        }
+      ],
+      "laws": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "motion": true,
+      "qe": true,
+      "drag": true,
+      "distance": [
+        1.6,
+        1,
+        0.7
+      ],
+      "sneak": true,
+      "beat": 1,
+      "cameraCount": 5,
+      "frozen": {
+        "ms": 79.99999999999949,
+        "remaining": 40.00000000000051,
+        "stopped": true,
+        "xray": true
+      },
+      "sound": {
+        "live": true,
+        "layers": 5,
+        "voices": 3,
+        "panners": 4
+      },
+      "quiet": true
+    },
+    "knobs": {
+      "seen": {
+        "coyoteMs": [
+          120,
+          121,
+          120
+        ],
+        "fallGravityScale": [
+          2.1,
+          2.15,
+          2.1
+        ],
+        "lanternFn": [
+          2.2,
+          2.25,
+          2.2
+        ],
+        "lanternZeta": [
+          0.38,
+          0.39,
+          0.38
+        ],
+        "sunElevation": [
+          34,
+          34.5,
+          34
+        ],
+        "mirrorAngle": [
+          0,
+          0.1,
+          0
+        ],
+        "rhythmBpm": [
+          72,
+          73,
+          72
+        ],
+        "volume": [
+          55,
+          56,
+          55
+        ],
+        "cx": [
+          -0.9,
+          -0.899,
+          -0.9
+        ],
+        "cy": [
+          0.65,
+          0.651,
+          0.65
+        ],
+        "cz": [
+          0.18,
+          0.181,
+          0.18
+        ],
+        "radius": [
+          4.35,
+          4.36,
+          4.35
+        ],
+        "azimuth": [
+          0,
+          1,
+          0
+        ],
+        "elevation": [
+          0,
+          1,
+          0
+        ],
+        "noise": [
+          46,
+          46.1,
+          46
+        ],
+        "burn": [
+          4,
+          4.1,
+          4
+        ]
+      },
+      "same": true,
+      "tick": 2
+    },
+    "samples": [
+      {
+        "before": {
+          "geometries": 56,
+          "textures": 25
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 1,
+        "releasedTargets": 1,
+        "voices": 0,
+        "wind": 0,
+        "layers": 0,
+        "activeLayers": 5,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 56,
+          "textures": 25
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 1,
+        "releasedTargets": 1,
+        "voices": 0,
+        "wind": 0,
+        "layers": 0,
+        "activeLayers": 5,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 56,
+          "textures": 25
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 1,
+        "releasedTargets": 1,
+        "voices": 0,
+        "wind": 0,
+        "layers": 0,
+        "activeLayers": 5,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 56,
+          "textures": 25
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 1,
+        "releasedTargets": 1,
+        "voices": 0,
+        "wind": 0,
+        "layers": 0,
+        "activeLayers": 5,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 56,
+          "textures": 25
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 1,
+        "releasedTargets": 1,
+        "voices": 0,
+        "wind": 0,
+        "layers": 0,
+        "activeLayers": 5,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 56,
+          "textures": 25
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 1,
+        "releasedTargets": 1,
+        "voices": 0,
+        "wind": 0,
+        "layers": 0,
+        "activeLayers": 5,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 56,
+          "textures": 25
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 1,
+        "releasedTargets": 1,
+        "voices": 0,
+        "wind": 0,
+        "layers": 0,
+        "activeLayers": 5,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 56,
+          "textures": 25
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 1,
+        "releasedTargets": 1,
+        "voices": 0,
+        "wind": 0,
+        "layers": 0,
+        "activeLayers": 5,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 56,
+          "textures": 25
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 1,
+        "releasedTargets": 1,
+        "voices": 0,
+        "wind": 0,
+        "layers": 0,
+        "activeLayers": 5,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 56,
+          "textures": 25
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "targets": 1,
+        "releasedTargets": 1,
+        "voices": 0,
+        "wind": 0,
+        "layers": 0,
+        "activeLayers": 5,
+        "filters": 0,
+        "closed": true,
+        "attached": 1,
+        "disconnected": true,
+        "aborted": true,
+        "oldChildren": 0,
+        "cache": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      }
+    ]
+  },
+  "report": {
+    "warnings": [],
+    "errors": [],
+    "browser": "158.0.8127.0",
+    "softwareRequested": true
+  }
+}

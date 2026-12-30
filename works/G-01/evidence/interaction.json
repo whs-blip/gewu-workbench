@@ -1,0 +1,101 @@
+{
+  "lesson": {
+    "demos": [
+      {
+        "law": 1,
+        "ticks": 315,
+        "won": true,
+        "stopped": true,
+        "identical": true
+      },
+      {
+        "law": 2,
+        "ticks": 400,
+        "won": true,
+        "stopped": true,
+        "identical": true
+      },
+      {
+        "law": 3,
+        "ticks": 360,
+        "won": true,
+        "stopped": true,
+        "identical": true
+      },
+      {
+        "law": 4,
+        "ticks": 455,
+        "won": true,
+        "stopped": true,
+        "identical": true
+      },
+      {
+        "law": 5,
+        "ticks": 650,
+        "won": true,
+        "stopped": true,
+        "identical": true
+      }
+    ],
+    "laws": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "motion": true,
+    "qe": true,
+    "drag": true,
+    "distance": [
+      1.6,
+      1,
+      0.7
+    ],
+    "sneak": true,
+    "beat": 1,
+    "cameraCount": 5,
+    "frozen": {
+      "ms": 79.99999999999949,
+      "remaining": 40.00000000000051,
+      "stopped": true,
+      "xray": true
+    },
+    "sound": {
+      "live": true,
+      "layers": 5,
+      "voices": 3,
+      "panners": 4
+    },
+    "quiet": true
+  },
+  "branch": {
+    "mode": "scene",
+    "held": true,
+    "multiplier": 1.6,
+    "advanced": 58,
+    "restored": 56,
+    "ready": true,
+    "camera": {
+      "ortho": false,
+      "pos": [
+        -10.079799999999999,
+        14.271300000000002,
+        31.43756
+      ],
+      "target": [
+        0,
+        -0.05,
+        0.28
+      ],
+      "zoom": 1
+    },
+    "same": true
+  },
+  "report": {
+    "warnings": [],
+    "errors": [],
+    "browser": "158.0.8127.0",
+    "softwareRequested": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "output": {
+    "label": "WebGL2 · GLSL",
+    "source": "Blender · Draco / WebP",
+    "stats": {
+      "calls": 189,
+      "tri": 616878,
+      "renderCalls": null,
+      "law": 1,
+      "tick": 56,
+      "theta": 0.0956687522412519,
+      "omega": -0.30648475171385525,
+      "focused": true,
+      "gate": 0.6066666666666676,
+      "gear": 0.28905171376576966,
+      "elapsed": 79.99999999999949,
+      "left": 40.00000000000051
+    },
+    "plane": {
+      "calls": 191,
+      "tri": 616878,
+      "renderCalls": null,
+      "law": 1,
+      "tick": 56,
+      "theta": 0.0956687522412519,
+      "omega": -0.30648475171385525,
+      "focused": true,
+      "gate": 0.6066666666666676,
+      "gear": 0.28905171376576966,
+      "elapsed": 79.99999999999949,
+      "left": 40.00000000000051
+    },
+    "xray": {
+      "calls": 193,
+      "tri": 615446,
+      "renderCalls": null,
+      "law": 1,
+      "tick": 56,
+      "theta": 0.0956687522412519,
+      "omega": -0.30648475171385525,
+      "focused": true,
+      "gate": 0.6066666666666676,
+      "gear": 0.28905171376576966,
+      "elapsed": 79.99999999999949,
+      "left": 40.00000000000051
+    },
+    "digest": "a07dbb87f8ece88e0b8d0bdff2f3c0a793c2e4807235d8c8b48ead83c7d86446"
+  },
+  "report": {
+    "warnings": [],
+    "errors": [],
+    "browser": "158.0.8127.0",
+    "softwareRequested": true
+  }
+}

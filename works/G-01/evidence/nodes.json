@@ -1,0 +1,60 @@
+{
+  "output": {
+    "label": "WebGL2 · TSL",
+    "source": "程序网格 / WebP",
+    "stats": {
+      "calls": 236,
+      "tri": 779883,
+      "renderCalls": 54,
+      "law": 1,
+      "tick": 56,
+      "theta": 0.0956687522412519,
+      "omega": -0.30648475171385525,
+      "focused": true,
+      "gate": 0.6066666666666676,
+      "gear": 0.28905171376576966,
+      "elapsed": 79.99999999999949,
+      "left": 40.00000000000051
+    },
+    "plane": {
+      "calls": 77,
+      "tri": 238625,
+      "renderCalls": 56,
+      "law": 1,
+      "tick": 56,
+      "theta": 0.0956687522412519,
+      "omega": -0.30648475171385525,
+      "focused": true,
+      "gate": 0.6066666666666676,
+      "gear": 0.28905171376576966,
+      "elapsed": 79.99999999999949,
+      "left": 40.00000000000051
+    },
+    "xray": {
+      "calls": 78,
+      "tri": 238965,
+      "renderCalls": 58,
+      "law": 1,
+      "tick": 56,
+      "theta": 0.0956687522412519,
+      "omega": -0.30648475171385525,
+      "focused": true,
+      "gate": 0.6066666666666676,
+      "gear": 0.28905171376576966,
+      "elapsed": 79.99999999999949,
+      "left": 40.00000000000051
+    },
+    "digest": "185e135f24bf50121efbdc57c1d6baacc6687b58e0c15cc0e4d49325d4362675"
+  },
+  "report": {
+    "warnings": [
+      "[.WebGL-0x2afc00b28400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+      "[.WebGL-0x2afc00b28400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+      "[.WebGL-0x2afc00b28400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+      "[.WebGL-0x2afc00b28400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now. (this message will no longer repeat)"
+    ],
+    "errors": [],
+    "browser": "158.0.8127.0",
+    "softwareRequested": true
+  }
+}
