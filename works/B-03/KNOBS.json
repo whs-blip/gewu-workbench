@@ -1,0 +1,130 @@
+{
+  "inflowSpeed": {
+    "label": "江流速度",
+    "min": 0.2,
+    "max": 2.8,
+    "step": 0.05,
+    "default": 1.6,
+    "unit": "m/s"
+  },
+  "viscosity": {
+    "label": "运动黏度",
+    "min": 0.002,
+    "max": 0.025,
+    "step": 0.0005,
+    "default": 0.004,
+    "unit": "m²/s"
+  },
+  "vorticity": {
+    "label": "涡量限制",
+    "min": 0,
+    "max": 3.5,
+    "step": 0.1,
+    "default": 1.5,
+    "unit": "s⁻¹"
+  },
+  "snowFallSpeed": {
+    "label": "降雪沉降速度",
+    "min": 0.2,
+    "max": 3,
+    "step": 0.1,
+    "default": 0.9,
+    "unit": "m/s"
+  },
+  "crossWind": {
+    "label": "江面横风",
+    "min": 0,
+    "max": 2,
+    "step": 0.05,
+    "default": 0.8,
+    "unit": "m/s"
+  },
+  "lanternGlow": {
+    "label": "渔灯亮度",
+    "min": 0.2,
+    "max": 2,
+    "step": 0.02,
+    "default": 1.16,
+    "unit": "×"
+  },
+  "fogDensity": {
+    "label": "寒江雾浓度",
+    "min": 0,
+    "max": 0.08,
+    "step": 0.001,
+    "default": 0.027,
+    "unit": "m⁻¹"
+  },
+  "volume": {
+    "label": "声景音量",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "default": 45,
+    "unit": "%"
+  },
+  "radius": {
+    "label": "溶解半径",
+    "min": 0,
+    "max": 20,
+    "step": 0.01,
+    "default": 4.42,
+    "unit": "m"
+  },
+  "cx": {
+    "label": "球心 X",
+    "min": -10,
+    "max": 10,
+    "step": 0.001,
+    "default": 0.55,
+    "unit": "m"
+  },
+  "cy": {
+    "label": "球心 Y",
+    "min": -5,
+    "max": 5,
+    "step": 0.001,
+    "default": 0.45,
+    "unit": "m"
+  },
+  "cz": {
+    "label": "球心 Z",
+    "min": -10,
+    "max": 10,
+    "step": 0.001,
+    "default": -1.85,
+    "unit": "m"
+  },
+  "azimuth": {
+    "label": "法线方位",
+    "min": -180,
+    "max": 180,
+    "step": 1,
+    "default": 0,
+    "unit": "°"
+  },
+  "elevation": {
+    "label": "法线仰角",
+    "min": -90,
+    "max": 90,
+    "step": 1,
+    "default": 0,
+    "unit": "°"
+  },
+  "noise": {
+    "label": "边缘噪声",
+    "min": 0,
+    "max": 180,
+    "step": 0.1,
+    "default": 46,
+    "unit": "mm"
+  },
+  "burn": {
+    "label": "法向置换",
+    "min": 0,
+    "max": 20,
+    "step": 0.1,
+    "default": 4,
+    "unit": "mm"
+  }
+}

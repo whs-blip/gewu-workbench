@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "caseId": "B-02",
+  "rate": 1,
+  "camera": {
+    "pos": [
+      7.2,
+      7,
+      22.2
+    ],
+    "target": [
+      0,
+      -0.72,
+      0
+    ],
+    "ortho": false,
+    "zoom": 1
+  },
+  "timeline": {
+    "version": 1,
+    "initial": {
+      "version": 1,
+      "caseId": "B-02",
+      "seed": 126122,
+      "units": {
+        "rainRateMmHr": "mm/h",
+        "permeability": "",
+        "culvertCapacity": "×",
+        "windAngleDeg": "°",
+        "poolCap": "个",
+        "contractMode": "",
+        "lamp": "",
+        "volume": "%",
+        "radius": "m",
+        "cx": "m",
+        "cy": "m",
+        "cz": "m",
+        "azimuth": "°",
+        "elevation": "°",
+        "noise": "mm",
+        "burn": "mm"
+      },
+      "knobs": {
+        "rainRateMmHr": 200,
+        "permeability": 0.55,
+        "culvertCapacity": 1,
+        "windAngleDeg": 8,
+        "poolCap": 1200,
+        "contractMode": 0,
+        "lamp": 1,
+        "volume": 65,
+        "radius": 5.6,
+        "cx": 0,
+        "cy": -0.45,
+        "cz": 2,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 46,
+        "burn": 4
+      }
+    },
+    "events": [
+      {
+        "tick": 120,
+        "seq": 0,
+        "key": "windAngleDeg",
+        "value": -18
+      },
+      {
+        "tick": 240,
+        "seq": 1,
+        "key": "lamp",
+        "value": 0
+      },
+      {
+        "tick": 360,
+        "seq": 2,
+        "key": "lamp",
+        "value": 1
+      },
+      {
+        "tick": 480,
+        "seq": 3,
+        "key": "contractMode",
+        "value": 1
+      },
+      {
+        "tick": 1200,
+        "seq": 4,
+        "key": "contractMode",
+        "value": 0
+      },
+      {
+        "tick": 1320,
+        "seq": 5,
+        "key": "poolCap",
+        "value": 6000
+      },
+      {
+        "tick": 1320,
+        "seq": 6,
+        "key": "rainRateMmHr",
+        "value": 220
+      },
+      {
+        "tick": 1440,
+        "seq": 7,
+        "key": "permeability",
+        "value": 0.95
+      }
+    ],
+    "end": 1920
+  }
+}

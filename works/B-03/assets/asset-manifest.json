@@ -1,0 +1,293 @@
+{
+  "scene": "RiverBoat",
+  "authoring": "Blender 4.3.2",
+  "unit": "m",
+  "up": "Y",
+  "length": 4.6,
+  "beam": 1.08,
+  "layers": [
+    "Angler",
+    "Hull",
+    "Lantern",
+    "Reef"
+  ],
+  "triangles": 197896,
+  "vertices": 130915,
+  "ao": {
+    "format": "u8 linear, one value per original vertex",
+    "samples": 12,
+    "radius": 0.23
+  },
+  "draco": true,
+  "meshes": {
+    "IndigoTwills": {
+      "start": 0,
+      "count": 2696,
+      "triangles": 4776,
+      "layer": "Angler",
+      "material": "cloth"
+    },
+    "StrawRaincoat": {
+      "start": 2696,
+      "count": 3663,
+      "triangles": 6600,
+      "layer": "Angler",
+      "material": "cape"
+    },
+    "ReedBundles": {
+      "start": 6359,
+      "count": 32175,
+      "triangles": 44048,
+      "layer": "Angler",
+      "material": "cape"
+    },
+    "SilverWhiskers": {
+      "start": 38534,
+      "count": 6555,
+      "triangles": 8992,
+      "layer": "Angler",
+      "material": "hair"
+    },
+    "CoirBinding": {
+      "start": 45089,
+      "count": 4026,
+      "triangles": 6348,
+      "layer": "Angler",
+      "material": "stubble"
+    },
+    "AnglerFaceHands": {
+      "start": 49115,
+      "count": 1535,
+      "triangles": 2448,
+      "layer": "Angler",
+      "material": "skin"
+    },
+    "WovenHat": {
+      "start": 50650,
+      "count": 10197,
+      "triangles": 15960,
+      "layer": "Angler",
+      "material": "bamboo"
+    },
+    "SettledFrost": {
+      "start": 60847,
+      "count": 7591,
+      "triangles": 9984,
+      "layer": "Angler",
+      "material": "flake"
+    },
+    "FishingPole": {
+      "start": 68438,
+      "count": 620,
+      "triangles": 1098,
+      "layer": "Angler",
+      "material": "bamboo"
+    },
+    "SilkTrace": {
+      "start": 69058,
+      "count": 95,
+      "triangles": 144,
+      "layer": "Angler",
+      "material": "strand"
+    },
+    "LappedCedar": {
+      "start": 69153,
+      "count": 5236,
+      "triangles": 8592,
+      "layer": "Hull",
+      "material": "plank"
+    },
+    "Gunwale": {
+      "start": 74389,
+      "count": 5123,
+      "triangles": 8928,
+      "layer": "Hull",
+      "material": "gunwale"
+    },
+    "PitchSeams": {
+      "start": 79512,
+      "count": 4478,
+      "triangles": 7296,
+      "layer": "Hull",
+      "material": "tar"
+    },
+    "Rivets": {
+      "start": 83990,
+      "count": 4160,
+      "triangles": 5824,
+      "layer": "Hull",
+      "material": "iron"
+    },
+    "SnowOnTimber": {
+      "start": 88150,
+      "count": 11202,
+      "triangles": 15408,
+      "layer": "Hull",
+      "material": "flake"
+    },
+    "MooringHemp": {
+      "start": 99352,
+      "count": 1080,
+      "triangles": 1756,
+      "layer": "Hull",
+      "material": "bamboo"
+    },
+    "LitRicePaper": {
+      "start": 100432,
+      "count": 2015,
+      "triangles": 3840,
+      "layer": "Lantern",
+      "material": "rice"
+    },
+    "BentBamboo": {
+      "start": 102447,
+      "count": 5271,
+      "triangles": 8450,
+      "layer": "Lantern",
+      "material": "bamboo"
+    },
+    "LampEndGrain": {
+      "start": 107718,
+      "count": 518,
+      "triangles": 864,
+      "layer": "Lantern",
+      "material": "gunwale"
+    },
+    "Handle": {
+      "start": 108236,
+      "count": 28,
+      "triangles": 24,
+      "layer": "Lantern",
+      "material": "iron"
+    },
+    "MetamorphicRock": {
+      "start": 108264,
+      "count": 8735,
+      "triangles": 16564,
+      "layer": "Reef",
+      "material": "granite"
+    },
+    "ReefSleet": {
+      "start": 116999,
+      "count": 13916,
+      "triangles": 19952,
+      "layer": "Reef",
+      "material": "flake"
+    }
+  },
+  "tiles": [
+    "cedar",
+    "cloth",
+    "powder",
+    "reed",
+    "rice",
+    "slate"
+  ],
+  "files": [
+    {
+      "path": "river_boat.blend",
+      "bytes": 10145334,
+      "sha256": "1b4c926460eb5682f9f2c21f712fc41c9c6c59b44970ed9f06f67137a4cb283f"
+    },
+    {
+      "path": "river_boat.glb",
+      "bytes": 5725788,
+      "sha256": "efec3290d2fe802c008a0d592a4c2ab7473d21d0de81924f4f330828fbea68bc"
+    },
+    {
+      "path": "vertex-ao.bin",
+      "bytes": 130915,
+      "sha256": "ea0126ea14f090033f0e8dce2d0d5a0853a09d31485b62fff7d808225f84348b"
+    },
+    {
+      "path": "textures/cedar-color.webp",
+      "bytes": 117728,
+      "sha256": "6f80d5f8db0aa2669e7625f42d891744ea723982df38bbdc1003326892a5ae44"
+    },
+    {
+      "path": "textures/cedar-normal.webp",
+      "bytes": 411250,
+      "sha256": "568d9458683b99b86627e0951ecfe195b637427e166b27261804fc7837dddcf7"
+    },
+    {
+      "path": "textures/cedar-surface.webp",
+      "bytes": 55292,
+      "sha256": "4bcf139de9f497f5a33228092ac890d9784ad29d2f35fad4c959cf40ae9991a4"
+    },
+    {
+      "path": "textures/cloth-color.webp",
+      "bytes": 107006,
+      "sha256": "6c71bd822cc5d368fb7c56a3ad8b2e6b913defd2429e781a9e1292441d55712a"
+    },
+    {
+      "path": "textures/cloth-normal.webp",
+      "bytes": 488802,
+      "sha256": "6df982a405c8eb8ae92008ccc0869d0ce6309f8bb9bba23f06531573faee35d3"
+    },
+    {
+      "path": "textures/cloth-surface.webp",
+      "bytes": 96092,
+      "sha256": "9ccf8b8893ab290b239c92e029d966ecacf1712b6ed6a91be0980a5574100634"
+    },
+    {
+      "path": "textures/powder-color.webp",
+      "bytes": 113972,
+      "sha256": "a28449b8f01a3dc5c9a5eebcfeb6d58db56434c9e8635392c87e0c3b3109a99a"
+    },
+    {
+      "path": "textures/powder-normal.webp",
+      "bytes": 499496,
+      "sha256": "c4cbed8374dae118c49ea285d9c4d6900a9137719828102d0c626d91e3e2f694"
+    },
+    {
+      "path": "textures/powder-surface.webp",
+      "bytes": 57476,
+      "sha256": "3545353ebf195f8de025bc7d3c2cc2c48278c59e98bed24ee9b4859ac33cf084"
+    },
+    {
+      "path": "textures/reed-color.webp",
+      "bytes": 97486,
+      "sha256": "e70c53e90e7a8acb8d2bf7493d4cb187118d3f4e4d4ebcd1c7a8ed52a76362e8"
+    },
+    {
+      "path": "textures/reed-normal.webp",
+      "bytes": 312076,
+      "sha256": "1d68f7747d633588f2d0f0bf48aae508bf60af2630bf666811d9339fa647a6cc"
+    },
+    {
+      "path": "textures/reed-surface.webp",
+      "bytes": 77438,
+      "sha256": "ab22b5e9db92a78d45017c346c6162e0a9da838d4de5954d85490db2d791d1d3"
+    },
+    {
+      "path": "textures/rice-color.webp",
+      "bytes": 152512,
+      "sha256": "76a7c5703e24230f72bd2cdafe28776562412373f81db4953b9a399549dd1a52"
+    },
+    {
+      "path": "textures/rice-normal.webp",
+      "bytes": 367000,
+      "sha256": "ee6ca95557d67f64e996906fbc02f5824127d5d293d2846453885afe3b268961"
+    },
+    {
+      "path": "textures/rice-surface.webp",
+      "bytes": 32350,
+      "sha256": "b9edf6c709da198ae24436d51848238fe4c68132a70c0c3ee951b777995b8c44"
+    },
+    {
+      "path": "textures/slate-color.webp",
+      "bytes": 118172,
+      "sha256": "9be6b738e703899b117f617e473f5bc42024527c46ffdebf52747c69e236a352"
+    },
+    {
+      "path": "textures/slate-normal.webp",
+      "bytes": 535116,
+      "sha256": "6c303c3cf0363be1412bf8f77a06a6ac9e706a38c4da46e41c7a45c16947307b"
+    },
+    {
+      "path": "textures/slate-surface.webp",
+      "bytes": 37404,
+      "sha256": "5c4678f76ac9fdca2e8323a42107752bdff733292eaee4a1caba2e4fd020a195"
+    }
+  ]
+}

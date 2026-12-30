@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "B-02",
+  "seed": 126122,
+  "units": {
+    "rainRateMmHr": "mm/h",
+    "permeability": "",
+    "culvertCapacity": "×",
+    "windAngleDeg": "°",
+    "poolCap": "个",
+    "contractMode": "",
+    "lamp": "",
+    "volume": "%",
+    "radius": "m",
+    "cx": "m",
+    "cy": "m",
+    "cz": "m",
+    "azimuth": "°",
+    "elevation": "°",
+    "noise": "mm",
+    "burn": "mm"
+  },
+  "knobs": {
+    "rainRateMmHr": 200,
+    "permeability": 0.55,
+    "culvertCapacity": 1,
+    "windAngleDeg": 8,
+    "poolCap": 1200,
+    "contractMode": 0,
+    "lamp": 1,
+    "volume": 65,
+    "radius": 5.6,
+    "cx": 0,
+    "cy": -0.45,
+    "cz": 2,
+    "azimuth": 0,
+    "elevation": 0,
+    "noise": 46,
+    "burn": 4
+  }
+}

@@ -1,0 +1,2362 @@
+{
+  "caseId": "B-03",
+  "revision": "R1",
+  "reviewed": false,
+  "spec": {
+    "stage": [
+      12.6,
+      12.2
+    ],
+    "waterDepth": 2.1,
+    "fov": 26,
+    "model": "MAC 168 × 64 · MacCormack · SOR 8 · 120 Hz"
+  },
+  "capture": {
+    "software": true,
+    "errors": [],
+    "warnings": [],
+    "external": [],
+    "result": {
+      "config": {
+        "backend": "WebGL2 · GLSL",
+        "asset": "Blender · Draco / WebP",
+        "size": [
+          3840,
+          2160
+        ],
+        "metrics": {
+          "calls": 143,
+          "tri": 1724865,
+          "renderCalls": null,
+          "dispatches": 0,
+          "snow": 65000
+        },
+        "browser": "158.0.8127.0"
+      },
+      "frames": [
+        {
+          "mode": "game",
+          "tick": 1920,
+          "seconds": 16,
+          "angle": 0.04534907755627689,
+          "fall": 14.400000000000356,
+          "signal": 1.3077645301818848,
+          "f": 0.7069329446219768,
+          "St": 0.22091654519436774,
+          "backend": "WebGL2 · GLSL",
+          "source": "Blender · Draco / WebP",
+          "size": [
+            3840,
+            2160
+          ],
+          "camera": {
+            "ortho": false,
+            "pos": [
+              10.55,
+              6.8599999999999985,
+              24.5
+            ],
+            "target": [
+              -0.47,
+              -0.39000000000000007,
+              0.4000000000000001
+            ],
+            "zoom": 1
+          },
+          "fov": 26,
+          "stats": {
+            "calls": 143,
+            "tri": 1724865,
+            "renderCalls": null,
+            "dispatches": 0,
+            "snow": 65000
+          },
+          "path": "evidence/game.png",
+          "width": 3840,
+          "height": 2160,
+          "sha256": "1654b7405a41a1762028defb192151e35fd38f466282940b2cf2e281230f9f07",
+          "bytes": 8931569,
+          "metrics": {
+            "calls": 143,
+            "tri": 1724865,
+            "renderCalls": null,
+            "dispatches": 0,
+            "snow": 65000
+          },
+          "preview": "assets/previews/game.webp"
+        },
+        {
+          "mode": "dissolve",
+          "tick": 1920,
+          "seconds": 16,
+          "angle": 0.04534907755627689,
+          "fall": 14.400000000000356,
+          "signal": 1.3077645301818848,
+          "f": 0.7069329446219768,
+          "St": 0.22091654519436774,
+          "backend": "WebGL2 · GLSL",
+          "source": "Blender · Draco / WebP",
+          "size": [
+            3840,
+            2160
+          ],
+          "camera": {
+            "ortho": false,
+            "pos": [
+              10.55,
+              6.8599999999999985,
+              24.5
+            ],
+            "target": [
+              -0.47,
+              -0.39000000000000007,
+              0.4000000000000001
+            ],
+            "zoom": 1
+          },
+          "fov": 26,
+          "stats": {
+            "calls": 124,
+            "tri": 1724845,
+            "renderCalls": null,
+            "dispatches": 0,
+            "snow": 65000
+          },
+          "path": "evidence/dissolve.png",
+          "width": 3840,
+          "height": 2160,
+          "sha256": "7bec8217100d16519ae71eb7daddea803479918e45a9983e6d268bdff11461c0",
+          "bytes": 9482293,
+          "metrics": {
+            "calls": 124,
+            "tri": 1724845,
+            "renderCalls": null,
+            "dispatches": 0,
+            "snow": 65000
+          },
+          "preview": "assets/previews/dissolve.webp"
+        },
+        {
+          "mode": "xray",
+          "tick": 1920,
+          "seconds": 16,
+          "angle": 0.04534907755627689,
+          "fall": 14.400000000000356,
+          "signal": 1.3077645301818848,
+          "f": 0.7069329446219768,
+          "St": 0.22091654519436774,
+          "backend": "WebGL2 · GLSL",
+          "source": "Blender · Draco / WebP",
+          "size": [
+            3840,
+            2160
+          ],
+          "camera": {
+            "ortho": false,
+            "pos": [
+              10.55,
+              6.8599999999999985,
+              24.5
+            ],
+            "target": [
+              -0.47,
+              -0.39000000000000007,
+              0.4000000000000001
+            ],
+            "zoom": 1
+          },
+          "fov": 26,
+          "stats": {
+            "calls": 84,
+            "tri": 1084978,
+            "renderCalls": null,
+            "dispatches": 0,
+            "snow": 0
+          },
+          "path": "evidence/xray.png",
+          "width": 3840,
+          "height": 2160,
+          "sha256": "0a05f3702cad4dbb6d54ce4ebae0cbbe59fb1497e83c1874601ba07634811cfc",
+          "bytes": 8584489,
+          "metrics": {
+            "calls": 84,
+            "tri": 1084978,
+            "renderCalls": null,
+            "dispatches": 0,
+            "snow": 0
+          },
+          "preview": "assets/previews/xray.webp"
+        }
+      ]
+    }
+  },
+  "probes": {
+    "software": true,
+    "errors": [],
+    "warnings": [
+      "[.WebGL-0x3a34003b1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3a34003b1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3a34003b1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3a34003b1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ],
+    "external": [],
+    "result": {
+      "config": "WebGL2 · GLSL",
+      "P1": {
+        "on": {
+          "amber": 31691,
+          "glow": 1.16,
+          "power": 1.7864
+        },
+        "off": {
+          "amber": 3287,
+          "glow": 0,
+          "power": 0
+        },
+        "frozen": {
+          "amber": 31476,
+          "glow": 1.16,
+          "power": 0
+        },
+        "region": "38 × 47 px below the projected emitter"
+      },
+      "P2": {
+        "projected": 0.21753077395260334,
+        "skipped": 6.9774329662323,
+        "unit": "s^-1",
+        "tick": 1921
+      },
+      "P3": {
+        "crossings": [
+          1002.8166702690049,
+          1172.784288291421,
+          1340.3658709392982,
+          1512.2113574877617,
+          1681.6736039142247,
+          1851.5534628665578
+        ],
+        "frequency": 0.7069329446219768,
+        "St": 0.22091654519436774,
+        "short": null,
+        "expired": null,
+        "afterEdit": null
+      },
+      "P4": {
+        "duration": 2,
+        "rows": [
+          {
+            "hz": 30,
+            "frames": 60,
+            "substeps": 4,
+            "steps": 240,
+            "tick": 2160,
+            "frequency": 0.7072559783817053,
+            "st": 0.22101749324428294,
+            "snow": 1.8000000000000664,
+            "angleDeg": -6.042423268362705,
+            "wrong": 0.9000000000000007
+          },
+          {
+            "hz": 60,
+            "frames": 120,
+            "substeps": 2,
+            "steps": 240,
+            "tick": 2160,
+            "frequency": 0.7072559783817053,
+            "st": 0.22101749324428294,
+            "snow": 1.8000000000000664,
+            "angleDeg": -6.042423268362705,
+            "wrong": 1.7999999999999956
+          },
+          {
+            "hz": 120,
+            "frames": 240,
+            "substeps": 1,
+            "steps": 240,
+            "tick": 2160,
+            "frequency": 0.7072559783817053,
+            "st": 0.22101749324428294,
+            "snow": 1.8000000000000664,
+            "angleDeg": -6.042423268362705,
+            "wrong": 3.6000000000000076
+          }
+        ],
+        "maxDiff": 0,
+        "byteCountPerState": 405504
+      },
+      "P5": {
+        "pausedTicks": 0,
+        "singleStep": 2,
+        "snowMm": 15.000000000000568,
+        "wrongStep": 1,
+        "after1sStall": 6
+      },
+      "P6": {
+        "type": "RangeError",
+        "message": "Fo = 0.8000，超过 0.25　·　Δt = 500.00 ms",
+        "trialStep": 0.5,
+        "Fo": 0.7999999999999998,
+        "tick": 1920,
+        "restored": {
+          "maxAbs": 0,
+          "bytes": 405504
+        }
+      }
+    }
+  },
+  "cycles": {
+    "software": true,
+    "errors": [],
+    "warnings": [],
+    "external": [],
+    "result": {
+      "config": {
+        "backend": "WebGL2 · GLSL",
+        "asset": "Blender · Draco / WebP",
+        "metrics": {
+          "calls": 123,
+          "tri": 1724845,
+          "renderCalls": null,
+          "dispatches": 0,
+          "snow": 65000
+        },
+        "size": [
+          524,
+          183
+        ],
+        "backendClass": "WebGLRenderer",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+      },
+      "samples": [
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        },
+        {
+          "before": {
+            "geometries": 55,
+            "textures": 57
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "activeLayers": 5,
+          "layers": 0,
+          "filters": 0,
+          "closed": true,
+          "attached": 1,
+          "disconnected": true,
+          "gpuReleased": true,
+          "aborted": true,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "cache": 0,
+          "lost": true,
+          "oldBodyDetached": true,
+          "normalUsers": [
+            {
+              "node": "Bank_soil",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_rubble",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_moraine",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_sand",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_granite",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_roots",
+              "tile": "cedar"
+            },
+            {
+              "node": "Bank_crag",
+              "tile": "shore-granite"
+            },
+            {
+              "node": "Bank_snow",
+              "tile": "powder"
+            },
+            {
+              "node": "Bank_green",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_stalk",
+              "tile": "reed"
+            },
+            {
+              "node": "Bank_treads",
+              "tile": "slate"
+            },
+            {
+              "node": "Bank_tree",
+              "tile": "cedar"
+            }
+          ],
+          "normalMaps": 5,
+          "disposedMaps": 5
+        }
+      ]
+    }
+  },
+  "backends": {
+    "software": true,
+    "errors": [],
+    "warnings": [
+      "[.WebGL-0x3a34003b1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3a34003b1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3a34003b1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3a34003b1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+      "[.WebGL-0x229c003b7a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x229c003b7a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x229c003b7a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x229c003b7a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ],
+    "external": [],
+    "result": [
+      {
+        "info": {
+          "backend": "WebGPU · TSL",
+          "asset": "Blender · Draco / WebP",
+          "metrics": {
+            "calls": 162,
+            "tri": 2232859,
+            "renderCalls": 57,
+            "dispatches": 0,
+            "snow": 65000
+          }
+        },
+        "status": {
+          "label": "WebGPU · TSL",
+          "asset": "Blender · Draco / WebP",
+          "solver": "WebGPU · WGSL compute",
+          "start": {
+            "stats": {
+              "calls": 162,
+              "tri": 2232859,
+              "renderCalls": 57,
+              "dispatches": 0,
+              "snow": 65000
+            },
+            "reef": [
+              1.294921875,
+              1.3046875,
+              11.265625,
+              0.712890625
+            ],
+            "boat": [
+              -0.56787109375,
+              0.443115234375,
+              -1.958984375,
+              0.346923828125
+            ],
+            "tick": 1920,
+            "updates": 1
+          },
+          "next": {
+            "stats": {
+              "calls": 164,
+              "tri": 2232859,
+              "renderCalls": 63,
+              "dispatches": 20,
+              "snow": 65000
+            },
+            "reef": [
+              1.28125,
+              1.177734375,
+              12.1796875,
+              0.77001953125
+            ],
+            "boat": [
+              -0.62451171875,
+              0.50048828125,
+              -1.8466796875,
+              0.335693359375
+            ],
+            "tick": 1922,
+            "updates": 2
+          },
+          "values": {
+            "low": 8000,
+            "medium": 20000,
+            "high": 65000
+          },
+          "plane": {
+            "calls": 164,
+            "tri": 2232859,
+            "renderCalls": 63,
+            "dispatches": 20,
+            "snow": 65000
+          }
+        }
+      },
+      {
+        "info": {
+          "backend": "WebGL2 · GLSL",
+          "asset": "Blender · Draco / WebP",
+          "metrics": {
+            "calls": 123,
+            "tri": 1724845,
+            "renderCalls": null,
+            "dispatches": 0,
+            "snow": 65000
+          }
+        },
+        "status": {
+          "label": "WebGL2 · GLSL",
+          "asset": "Blender · Draco / WebP",
+          "solver": "WebGL2 · GLSL FBO ping-pong",
+          "start": {
+            "stats": {
+              "calls": 123,
+              "tri": 1724845,
+              "renderCalls": null,
+              "dispatches": 0,
+              "snow": 65000
+            },
+            "reef": [
+              1.294921875,
+              1.3046875,
+              11.265625,
+              0.712890625
+            ],
+            "boat": [
+              -0.56787109375,
+              0.443115234375,
+              -1.958984375,
+              0.346923828125
+            ],
+            "tick": 1920,
+            "updates": 1
+          },
+          "next": {
+            "stats": {
+              "calls": 144,
+              "tri": 1724865,
+              "renderCalls": null,
+              "dispatches": 0,
+              "snow": 65000
+            },
+            "reef": [
+              1.28125,
+              1.177734375,
+              12.1796875,
+              0.77001953125
+            ],
+            "boat": [
+              -0.62451171875,
+              0.50048828125,
+              -1.8466796875,
+              0.335693359375
+            ],
+            "tick": 1922,
+            "updates": 2
+          },
+          "values": {
+            "low": 8000,
+            "medium": 20000,
+            "high": 65000
+          },
+          "plane": {
+            "calls": 144,
+            "tri": 1724865,
+            "renderCalls": null,
+            "dispatches": 0,
+            "snow": 65000
+          },
+          "P1": {
+            "on": {
+              "amber": 31691,
+              "glow": 1.16,
+              "power": 1.7864
+            },
+            "off": {
+              "amber": 3287,
+              "glow": 0,
+              "power": 0
+            },
+            "frozen": {
+              "amber": 31476,
+              "glow": 1.16,
+              "power": 0
+            },
+            "region": "38 × 47 px below the projected emitter"
+          }
+        }
+      },
+      {
+        "info": {
+          "backend": "WebGL2 · TSL",
+          "asset": "程序网格 / WebP",
+          "metrics": {
+            "calls": 182,
+            "tri": 2232879,
+            "renderCalls": 63,
+            "dispatches": 0,
+            "snow": 65000
+          }
+        },
+        "status": {
+          "label": "WebGL2 · TSL",
+          "asset": "程序网格 / WebP",
+          "solver": "WebGL2 · GLSL FBO ping-pong",
+          "start": {
+            "stats": {
+              "calls": 182,
+              "tri": 2232879,
+              "renderCalls": 63,
+              "dispatches": 0,
+              "snow": 65000
+            },
+            "reef": [
+              1.294921875,
+              1.3046875,
+              11.265625,
+              0.712890625
+            ],
+            "boat": [
+              -0.56787109375,
+              0.443115234375,
+              -1.958984375,
+              0.346923828125
+            ],
+            "tick": 1920,
+            "updates": 2
+          },
+          "next": {
+            "stats": {
+              "calls": 75,
+              "tri": 840954,
+              "renderCalls": 66,
+              "dispatches": 0,
+              "snow": 65000
+            },
+            "reef": [
+              1.28125,
+              1.177734375,
+              12.1796875,
+              0.77001953125
+            ],
+            "boat": [
+              -0.62451171875,
+              0.50048828125,
+              -1.8466796875,
+              0.335693359375
+            ],
+            "tick": 1922,
+            "updates": 3
+          },
+          "values": {
+            "low": 8000,
+            "medium": 20000,
+            "high": 65000
+          },
+          "plane": {
+            "calls": 75,
+            "tri": 840954,
+            "renderCalls": 66,
+            "dispatches": 0,
+            "snow": 65000
+          }
+        }
+      }
+    ]
+  },
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "linux",
+    "architecture": "x64",
+    "browser": "158.0.8127.0"
+  },
+  "gltfReport": "evidence/gltf-validation.json",
+  "numeric": {
+    "caseId": "B-03",
+    "h": 0.008333333333333333,
+    "initial": {
+      "tick": 1920,
+      "Re": 200,
+      "flowD": 0.5,
+      "peak": 36.71141815185547,
+      "CFL": 0.6362893978754679,
+      "divergence": 0.26794489473104477,
+      "signal": 1.3077645301818848
+    },
+    "parameterCount": 16,
+    "P2": {
+      "projected": 0.21753077395260334,
+      "skipped": 6.9774329662323,
+      "unit": "s^-1",
+      "tick": 1921
+    },
+    "P3": {
+      "crossings": [
+        1002.8166702690049,
+        1172.784288291421,
+        1340.3658709392982,
+        1512.2113574877617,
+        1681.6736039142247,
+        1851.5534628665578
+      ],
+      "frequency": 0.7069329446219768,
+      "St": 0.22091654519436774,
+      "short": null,
+      "expired": null,
+      "afterEdit": null
+    },
+    "P4": {
+      "duration": 2,
+      "rows": [
+        {
+          "hz": 30,
+          "frames": 60,
+          "substeps": 4,
+          "steps": 240,
+          "tick": 2160,
+          "frequency": 0.7072559783817053,
+          "st": 0.22101749324428294,
+          "snow": 1.8000000000000664,
+          "angleDeg": -6.042423268362705,
+          "wrong": 0.9000000000000007
+        },
+        {
+          "hz": 60,
+          "frames": 120,
+          "substeps": 2,
+          "steps": 240,
+          "tick": 2160,
+          "frequency": 0.7072559783817053,
+          "st": 0.22101749324428294,
+          "snow": 1.8000000000000664,
+          "angleDeg": -6.042423268362705,
+          "wrong": 1.7999999999999956
+        },
+        {
+          "hz": 120,
+          "frames": 240,
+          "substeps": 1,
+          "steps": 240,
+          "tick": 2160,
+          "frequency": 0.7072559783817053,
+          "st": 0.22101749324428294,
+          "snow": 1.8000000000000664,
+          "angleDeg": -6.042423268362705,
+          "wrong": 3.6000000000000076
+        }
+      ],
+      "maxDiff": 0,
+      "byteCountPerState": 405504
+    },
+    "P5": {
+      "pausedTicks": 0,
+      "singleStep": 2,
+      "snowMm": 15.000000000000568,
+      "wrongStep": 1,
+      "after1sStall": 6
+    },
+    "P6": {
+      "type": "RangeError",
+      "message": "Fo = 0.8000，超过 0.25　·　Δt = 500.00 ms",
+      "trialStep": 0.5,
+      "Fo": 0.7999999999999998,
+      "tick": 1920,
+      "restored": {
+        "maxAbs": 0,
+        "bytes": 405504
+      }
+    },
+    "replay": {
+      "end": 1922,
+      "events": 2,
+      "sequence": [
+        0,
+        1
+      ]
+    },
+    "assets": {
+      "meshes": 22,
+      "triangles": 197896,
+      "webp": 18,
+      "extensions": [
+        "EXT_texture_webp",
+        "KHR_draco_mesh_compression"
+      ],
+      "vertexAO": 130915,
+      "checked": 21
+    }
+  },
+  "sources": {
+    "CREDITS.md": "d1d18ead25e928c5d5aac1874ba14657b6b7d9ee0faadf648c063ccf301f8437",
+    "KNOBS.json": "87bde3b8e077b870411c54ba11875112021850d3b03583ea1acceb7a57b9e5b5",
+    "README.md": "19f87caf5b3aef5d5c7710441889b4e127f54d85316c04cd12da7dc872bb676c",
+    "SKILL.md": "765072451640ea8e8c78f9408f0484cbc0713c736ff7d57be9228ae867747bf9",
+    "bindings.mjs": "ac1e26fd790ad44550a51089d584ee1ddcedc916af742e1b1c6fd812098b0f3f",
+    "coldcheck.mjs": "38a7ac4106e21490b4d7a4594b2efd1a64a802c5be72974b3f5ec00e35897d3e",
+    "explainer.html": "daafc362f6322740e3f1fc8a96bfa19534ddbe01b27d99a73d2afc875819984f",
+    "lesson-check.mjs": "142921862846454787a3dfaacaecbb1a69b9a9dea16ddab29bf8a624645d1b30",
+    "live.html": "73883f7310a73e50fd00f326134a55b5a3d7107bb9638680fa27dfb4c89fbcd5",
+    "register.mjs": "c993021a9cfbe8715650d984d74ddcedced26b23a357e8600d8b135669376e54",
+    "start.bat": "eaf48daada81494fd379a6925b703c00a0a971ed1b881574c2975037ce370198",
+    "start.command": "758c714ba496b06417498b95bf7e177a48e5e601fd4f4cda739b8822c0a72a80",
+    "start.mjs": "849d62a289247a480fb4c33bcfecd3df7e4098f59cda133a1252f5497a45897d",
+    "unit.mjs": "42115ba3a78eb68b7a4e3a9f31e08b17e1d078bf329e96340748872aac7680ea",
+    "verify.mjs": "bb31748aeaba4a010b00eb0e7824c0c39a5064200c6349f759da4b56810c1ef5",
+    "workbench-check.mjs": "fb18b5ebc6568df9e467ed0ed5c780ed46311dac828412f5018cac7a2021bf82",
+    "src/air.js": "844a5932331eede3458931df42c3e276678a17a64bb80fca1e350c01713b9f38",
+    "src/audio.js": "071c20ede0050eb6654aadd9c28d26e02d25bf939c0fd3115416f702ca9e608c",
+    "src/bed-geometry.js": "4fb863ff2bf82627411e55af21c1a6994c28a01a2af8c2a2b7574db22842e0b6",
+    "src/bed.js": "b5a9d34bbf5656b28a36c86643eec35aec39459f9c0c27617bdf2f1d599f369a",
+    "src/boat-form.js": "11c8c95debc29ed598a023edcc96988323046ed3716de9565b1ccad8357a7fa0",
+    "src/boat.js": "c82796e09098804f998e351f12794c7d0915d10bbeb959a08ad314e74b7cce6e",
+    "src/fluid-bake.mjs": "282ee4cc493f458a7490fdd3744f50f5fcc281f9457dae1fe9d16c5cf6a390bd",
+    "src/fluid-cold.js": "be363bc6da8f966384ffe0b8986a7a02209f6b6ba9db7540606d4893ae5868e9",
+    "src/fluid-glsl.js": "11d354ad9ad74bb8e8bb00714bcf2e84f1b86ae3be2e46720a0eaee4e49b6869",
+    "src/fluid-gpu.js": "5099fd03e3014293f1f419ceff70639c4112669f1f12e0b09cbe5f0d2df6aa54",
+    "src/fluid-warm.js": "6db4d80455ce84e166597435a08a910a074e213a9880c389f962d43778127907",
+    "src/fluid-wgsl.js": "0ed652ebe00b316564b3185930f6e14952925406317e0608f8b8d46770c5d5cc",
+    "src/fluid.js": "0aaeba73e44da85a9e111478f4f141a543d93a1f6f99eae2319b5b662e6cb2a7",
+    "src/glass.js": "b920408b8eaa2915431f0cdecf16356e7b41264bc06388815498a60948d640f4",
+    "src/lesson-clock.js": "5fb1ec51075ca0a5b7ee3455c19ef1c6037a278ddf96350933423a541af36156",
+    "src/lesson-survey.js": "32de0d306cbfdfa2944ec192fdd9ed66bc3c2da8a92a40a192bc2054d4c5cd99",
+    "src/lesson.css": "77a26b99722a8f916f780124f3803784041483bda3d64d2c132fc6a23815dab3",
+    "src/lesson.js": "e96627d8f4d18c3be9e1dae1b4238fad18740b0385ee9e016721358592825f3d",
+    "src/main.js": "e81d60a4cb90161c229e3ef007f3c57971a019982ebae3f0c0b1f80fe1c68f5d",
+    "src/orbit.js": "d695a4b856895f9f5b1d41fa73a185d9dfedeaa8a433794d22337b04b8719183",
+    "src/river.js": "5571f4e532fcd2ee1baca658e5c6dfd555ce1b26fd21e75dad6d1c07cb8734ac",
+    "src/scene.js": "f3ec0c925c1e07bb1e98e4c4a9f1b73b39b82e49c991e8215b5959c98a8048d5",
+    "src/shore.js": "43521129bfd43fc5fa70f90310906913ab90ab2049f0b5ac96241079ce79ea85",
+    "src/studio.js": "412bd0ebf4cf247856c59c22d959970cf61451677179cf92fb0e728d1480646a",
+    "src/timeline.js": "21051fa3fed36ce92a37ed9a6b5ab5f0ee81a1770fd4c44fbcd05214d955d2a6",
+    "src/weather.js": "787bbe1d23aa1e15cee3801696889cdb46bb351259b7a7df2d177eb68e9d8455",
+    "schemas/preset.schema.json": "c2e55d5505166a3a0023bb51ab334bbe9bbf2500da6f982ea5e158c4e192181c",
+    "schemas/replay.schema.json": "b478b96fc185ee02429ee87636cafbf32e73623e8109146e46e952b965d17ef4",
+    "examples/preset.json": "b0896304f6785805b73747aa376a34dddecd3c1fd1b3a82cfe43ddf29781030f",
+    "examples/replay.json": "a7f716387036c4fb647388f5d95595d29b6f1d59ea1f0e63c19204e6604118e0",
+    "assets/REBUILD.md": "20937733441a9930239110e25ac8ee8a5826d0ec2b325b33ab8d4c48a253607b",
+    "assets/asset-manifest.json": "a1a3077b856449173c2c19c8a5f233775d91c8d5b392b83ce234dcdafea2d06c",
+    "assets/bed_field.png": "f7d0622ac4c9b283e53a65579521a6ad33e7fe934bb529609bb0c48d62011ef3",
+    "assets/bed_maps.py": "d96e65bdc5d7750e72d7746759378a7c5e04a1e3bd4d8d06c130f681e0ac4006",
+    "assets/build_assets.py": "20444443c1af129b7af11a7646feb75a77b36f7ef230b3e30d150296d845e6c3",
+    "assets/compress.mjs": "3afab4ebf525dc91a08daa7ad418416badcabb6299ec68dd9d44f2659e49842f",
+    "assets/geometry.mjs": "320507dfa584d26c3f4da3864667cd7797ff6f3ac3d302d309e11259b3a1dadc",
+    "assets/resolver.mjs": "a6ffef4940341f87bdf6cf1fb84200f54b90a810361617ddad4391d2cedd6708",
+    "assets/ripple_field.py": "4d1fc96bc3127358de940f633e51771526ded2441ace190c5f8084397107263e",
+    "assets/ripples.png": "f2166b336cdb48e7866a161e52198d9c4fa0b725f76e57e9d285f9cf7df54c4c",
+    "assets/river_boat.blend": "1b4c926460eb5682f9f2c21f712fc41c9c6c59b44970ed9f06f67137a4cb283f",
+    "assets/river_boat.glb": "efec3290d2fe802c008a0d592a4c2ab7473d21d0de81924f4f330828fbea68bc",
+    "assets/shore-export.mjs": "836128261cd3e87979be0b55dadc9e2e4d20578074f48bd7f9e9abaf18e4c023",
+    "assets/shore-granite-color.webp": "ae89bb6f1f1b955f7700419b00d0e255a8e177ea219a61a788590b377898e1e2",
+    "assets/shore-granite-normal.webp": "bc8e091f1fe91c0b3b4bb1c63cf33fcf8a10df04e5c89f9d0fc8fc895fa3f933",
+    "assets/shore-granite-surface.webp": "7d0cd971d3fb06e60009a9e97c346a3a2a3ba75213745722b4cd6201c5e485bd",
+    "assets/shore_scene.blend": "bf157096bc799f9c0a8d18ffa6cc186f0ff91079a85b02044a41dc0ee4362a5b",
+    "assets/shore_scene.py": "dc600e0d0b6774dc0ef8364cb78cf74abbe631017b2df1d2c07ac06012829871",
+    "assets/shore_tiles.py": "dcb6387a3a047d0468a8210a745a748cff4fb379797c7df6ddb21a5042191e1a",
+    "assets/textures.py": "bbcf8f1687d6093bcc4c399a8135403a652878ea2d0ab682dc79ef1f845c8603",
+    "assets/vertex-ao.bin": "ea0126ea14f090033f0e8dce2d0d5a0853a09d31485b62fff7d808225f84348b",
+    "assets/textures/cedar-color.webp": "6f80d5f8db0aa2669e7625f42d891744ea723982df38bbdc1003326892a5ae44",
+    "assets/textures/cedar-normal.webp": "568d9458683b99b86627e0951ecfe195b637427e166b27261804fc7837dddcf7",
+    "assets/textures/cedar-surface.webp": "4bcf139de9f497f5a33228092ac890d9784ad29d2f35fad4c959cf40ae9991a4",
+    "assets/textures/cloth-color.webp": "6c71bd822cc5d368fb7c56a3ad8b2e6b913defd2429e781a9e1292441d55712a",
+    "assets/textures/cloth-normal.webp": "6df982a405c8eb8ae92008ccc0869d0ce6309f8bb9bba23f06531573faee35d3",
+    "assets/textures/cloth-surface.webp": "9ccf8b8893ab290b239c92e029d966ecacf1712b6ed6a91be0980a5574100634",
+    "assets/textures/powder-color.webp": "a28449b8f01a3dc5c9a5eebcfeb6d58db56434c9e8635392c87e0c3b3109a99a",
+    "assets/textures/powder-normal.webp": "c4cbed8374dae118c49ea285d9c4d6900a9137719828102d0c626d91e3e2f694",
+    "assets/textures/powder-surface.webp": "3545353ebf195f8de025bc7d3c2cc2c48278c59e98bed24ee9b4859ac33cf084",
+    "assets/textures/reed-color.webp": "e70c53e90e7a8acb8d2bf7493d4cb187118d3f4e4d4ebcd1c7a8ed52a76362e8",
+    "assets/textures/reed-normal.webp": "1d68f7747d633588f2d0f0bf48aae508bf60af2630bf666811d9339fa647a6cc",
+    "assets/textures/reed-surface.webp": "ab22b5e9db92a78d45017c346c6162e0a9da838d4de5954d85490db2d791d1d3",
+    "assets/textures/rice-color.webp": "76a7c5703e24230f72bd2cdafe28776562412373f81db4953b9a399549dd1a52",
+    "assets/textures/rice-normal.webp": "ee6ca95557d67f64e996906fbc02f5824127d5d293d2846453885afe3b268961",
+    "assets/textures/rice-surface.webp": "b9edf6c709da198ae24436d51848238fe4c68132a70c0c3ee951b777995b8c44",
+    "assets/textures/slate-color.webp": "9be6b738e703899b117f617e473f5bc42024527c46ffdebf52747c69e236a352",
+    "assets/textures/slate-normal.webp": "6c303c3cf0363be1412bf8f77a06a6ac9e706a38c4da46e41c7a45c16947307b",
+    "assets/textures/slate-surface.webp": "5c4678f76ac9fdca2e8323a42107752bdff733292eaee4a1caba2e4fd020a195",
+    "assets/previews/dissolve.webp": "4db7ecdd2e43b8f7165ac02e60d6a8a1306c81990683db5ef8f91ad6aa7aa3f6",
+    "assets/previews/game.webp": "e4eaadb5c798b5ad58f1bce9994f3bf86cebc09d065a5dcd9f5c24551bc88eac",
+    "assets/previews/xray.webp": "6cfca9ececce51a1a7956d5e0b7bc26f92e8fd14e7582b77cd5ecb63ecc08691"
+  },
+  "manifest": {
+    "CREDITS.md": {
+      "sha256": "d1d18ead25e928c5d5aac1874ba14657b6b7d9ee0faadf648c063ccf301f8437",
+      "bytes": 3204
+    },
+    "KNOBS.json": {
+      "sha256": "87bde3b8e077b870411c54ba11875112021850d3b03583ea1acceb7a57b9e5b5",
+      "bytes": 2161
+    },
+    "README.md": {
+      "sha256": "19f87caf5b3aef5d5c7710441889b4e127f54d85316c04cd12da7dc872bb676c",
+      "bytes": 7836
+    },
+    "SKILL.md": {
+      "sha256": "765072451640ea8e8c78f9408f0484cbc0713c736ff7d57be9228ae867747bf9",
+      "bytes": 3206
+    },
+    "bindings.mjs": {
+      "sha256": "ac1e26fd790ad44550a51089d584ee1ddcedc916af742e1b1c6fd812098b0f3f",
+      "bytes": 1655
+    },
+    "coldcheck.mjs": {
+      "sha256": "38a7ac4106e21490b4d7a4594b2efd1a64a802c5be72974b3f5ec00e35897d3e",
+      "bytes": 964
+    },
+    "explainer.html": {
+      "sha256": "daafc362f6322740e3f1fc8a96bfa19534ddbe01b27d99a73d2afc875819984f",
+      "bytes": 17493
+    },
+    "lesson-check.mjs": {
+      "sha256": "142921862846454787a3dfaacaecbb1a69b9a9dea16ddab29bf8a624645d1b30",
+      "bytes": 4762
+    },
+    "live.html": {
+      "sha256": "73883f7310a73e50fd00f326134a55b5a3d7107bb9638680fa27dfb4c89fbcd5",
+      "bytes": 11514
+    },
+    "register.mjs": {
+      "sha256": "c993021a9cfbe8715650d984d74ddcedced26b23a357e8600d8b135669376e54",
+      "bytes": 2892
+    },
+    "start.bat": {
+      "sha256": "eaf48daada81494fd379a6925b703c00a0a971ed1b881574c2975037ce370198",
+      "bytes": 213
+    },
+    "start.command": {
+      "sha256": "758c714ba496b06417498b95bf7e177a48e5e601fd4f4cda739b8822c0a72a80",
+      "bytes": 273
+    },
+    "start.mjs": {
+      "sha256": "849d62a289247a480fb4c33bcfecd3df7e4098f59cda133a1252f5497a45897d",
+      "bytes": 529
+    },
+    "unit.mjs": {
+      "sha256": "42115ba3a78eb68b7a4e3a9f31e08b17e1d078bf329e96340748872aac7680ea",
+      "bytes": 7469
+    },
+    "verify.mjs": {
+      "sha256": "bb31748aeaba4a010b00eb0e7824c0c39a5064200c6349f759da4b56810c1ef5",
+      "bytes": 11405
+    },
+    "workbench-check.mjs": {
+      "sha256": "fb18b5ebc6568df9e467ed0ed5c780ed46311dac828412f5018cac7a2021bf82",
+      "bytes": 4322
+    },
+    "src/air.js": {
+      "sha256": "844a5932331eede3458931df42c3e276678a17a64bb80fca1e350c01713b9f38",
+      "bytes": 1887
+    },
+    "src/audio.js": {
+      "sha256": "071c20ede0050eb6654aadd9c28d26e02d25bf939c0fd3115416f702ca9e608c",
+      "bytes": 5812
+    },
+    "src/bed-geometry.js": {
+      "sha256": "4fb863ff2bf82627411e55af21c1a6994c28a01a2af8c2a2b7574db22842e0b6",
+      "bytes": 10209
+    },
+    "src/bed.js": {
+      "sha256": "b5a9d34bbf5656b28a36c86643eec35aec39459f9c0c27617bdf2f1d599f369a",
+      "bytes": 7239
+    },
+    "src/boat-form.js": {
+      "sha256": "11c8c95debc29ed598a023edcc96988323046ed3716de9565b1ccad8357a7fa0",
+      "bytes": 15794
+    },
+    "src/boat.js": {
+      "sha256": "c82796e09098804f998e351f12794c7d0915d10bbeb959a08ad314e74b7cce6e",
+      "bytes": 3534
+    },
+    "src/fluid-bake.mjs": {
+      "sha256": "282ee4cc493f458a7490fdd3744f50f5fcc281f9457dae1fe9d16c5cf6a390bd",
+      "bytes": 1356
+    },
+    "src/fluid-cold.js": {
+      "sha256": "be363bc6da8f966384ffe0b8986a7a02209f6b6ba9db7540606d4893ae5868e9",
+      "bytes": 3989549
+    },
+    "src/fluid-glsl.js": {
+      "sha256": "11d354ad9ad74bb8e8bb00714bcf2e84f1b86ae3be2e46720a0eaee4e49b6869",
+      "bytes": 2348
+    },
+    "src/fluid-gpu.js": {
+      "sha256": "5099fd03e3014293f1f419ceff70639c4112669f1f12e0b09cbe5f0d2df6aa54",
+      "bytes": 9341
+    },
+    "src/fluid-warm.js": {
+      "sha256": "6db4d80455ce84e166597435a08a910a074e213a9880c389f962d43778127907",
+      "bytes": 574866
+    },
+    "src/fluid-wgsl.js": {
+      "sha256": "0ed652ebe00b316564b3185930f6e14952925406317e0608f8b8d46770c5d5cc",
+      "bytes": 2875
+    },
+    "src/fluid.js": {
+      "sha256": "0aaeba73e44da85a9e111478f4f141a543d93a1f6f99eae2319b5b662e6cb2a7",
+      "bytes": 10685
+    },
+    "src/glass.js": {
+      "sha256": "b920408b8eaa2915431f0cdecf16356e7b41264bc06388815498a60948d640f4",
+      "bytes": 8895
+    },
+    "src/lesson-clock.js": {
+      "sha256": "5fb1ec51075ca0a5b7ee3455c19ef1c6037a278ddf96350933423a541af36156",
+      "bytes": 1303
+    },
+    "src/lesson-survey.js": {
+      "sha256": "32de0d306cbfdfa2944ec192fdd9ed66bc3c2da8a92a40a192bc2054d4c5cd99",
+      "bytes": 6960
+    },
+    "src/lesson.css": {
+      "sha256": "77a26b99722a8f916f780124f3803784041483bda3d64d2c132fc6a23815dab3",
+      "bytes": 5782
+    },
+    "src/lesson.js": {
+      "sha256": "e96627d8f4d18c3be9e1dae1b4238fad18740b0385ee9e016721358592825f3d",
+      "bytes": 13720
+    },
+    "src/main.js": {
+      "sha256": "e81d60a4cb90161c229e3ef007f3c57971a019982ebae3f0c0b1f80fe1c68f5d",
+      "bytes": 1669
+    },
+    "src/orbit.js": {
+      "sha256": "d695a4b856895f9f5b1d41fa73a185d9dfedeaa8a433794d22337b04b8719183",
+      "bytes": 388
+    },
+    "src/river.js": {
+      "sha256": "5571f4e532fcd2ee1baca658e5c6dfd555ce1b26fd21e75dad6d1c07cb8734ac",
+      "bytes": 11744
+    },
+    "src/scene.js": {
+      "sha256": "f3ec0c925c1e07bb1e98e4c4a9f1b73b39b82e49c991e8215b5959c98a8048d5",
+      "bytes": 6479
+    },
+    "src/shore.js": {
+      "sha256": "43521129bfd43fc5fa70f90310906913ab90ab2049f0b5ac96241079ce79ea85",
+      "bytes": 20523
+    },
+    "src/studio.js": {
+      "sha256": "412bd0ebf4cf247856c59c22d959970cf61451677179cf92fb0e728d1480646a",
+      "bytes": 2405
+    },
+    "src/timeline.js": {
+      "sha256": "21051fa3fed36ce92a37ed9a6b5ab5f0ee81a1770fd4c44fbcd05214d955d2a6",
+      "bytes": 6752
+    },
+    "src/weather.js": {
+      "sha256": "787bbe1d23aa1e15cee3801696889cdb46bb351259b7a7df2d177eb68e9d8455",
+      "bytes": 5075
+    },
+    "schemas/preset.schema.json": {
+      "sha256": "c2e55d5505166a3a0023bb51ab334bbe9bbf2500da6f982ea5e158c4e192181c",
+      "bytes": 4609
+    },
+    "schemas/replay.schema.json": {
+      "sha256": "b478b96fc185ee02429ee87636cafbf32e73623e8109146e46e952b965d17ef4",
+      "bytes": 7033
+    },
+    "examples/preset.json": {
+      "sha256": "b0896304f6785805b73747aa376a34dddecd3c1fd1b3a82cfe43ddf29781030f",
+      "bytes": 763
+    },
+    "examples/replay.json": {
+      "sha256": "a7f716387036c4fb647388f5d95595d29b6f1d59ea1f0e63c19204e6604118e0",
+      "bytes": 1902
+    },
+    "evidence/bindings.json": {
+      "sha256": "63da291751ba3a44b00bec1aed06ed5109081a9d191d0410d4f9824c79ea291e",
+      "bytes": 5767
+    },
+    "evidence/capture.json": {
+      "sha256": "1c648c81bad46cb07d77fc37202df65ff26b61da790eed38cd889b2eb3af7318",
+      "bytes": 3082
+    },
+    "evidence/coldcheck.log": {
+      "sha256": "e0d1551601b97fc2644f5390db8357423f134235c4180acf627a51750408c137",
+      "bytes": 374
+    },
+    "evidence/dissolve.png": {
+      "sha256": "7bec8217100d16519ae71eb7daddea803479918e45a9983e6d268bdff11461c0",
+      "bytes": 9482293
+    },
+    "evidence/game.png": {
+      "sha256": "1654b7405a41a1762028defb192151e35fd38f466282940b2cf2e281230f9f07",
+      "bytes": 8931569
+    },
+    "evidence/gltf-validation.json": {
+      "sha256": "a7a38bf6901e8be5a89826a391af086729372a45a471d1e2ad9717d8543ea061",
+      "bytes": 11557
+    },
+    "evidence/nodes.json": {
+      "sha256": "7d8ac0ba600b0358ed1507678dcabff4385addc4c14ae8ad3932f13a6f83d926",
+      "bytes": 1863
+    },
+    "evidence/webgl.json": {
+      "sha256": "1dc61c175e0ac7726cd9d3bf9a308bffb65ee86548232a7cc703bd22beb87086",
+      "bytes": 2225
+    },
+    "evidence/webgpu.json": {
+      "sha256": "f5a1cc88e96ff1063f2e95660277f3438dbd8ab0bb03185c655a50a38ec48068",
+      "bytes": 1326
+    },
+    "evidence/workbench.json": {
+      "sha256": "118d3cc4b253ab07f10d6ddbea6fd1eecae14b6a49162f70833e106615af3ac1",
+      "bytes": 28860
+    },
+    "evidence/xray.png": {
+      "sha256": "0a05f3702cad4dbb6d54ce4ebae0cbbe59fb1497e83c1874601ba07634811cfc",
+      "bytes": 8584489
+    },
+    "assets/REBUILD.md": {
+      "sha256": "20937733441a9930239110e25ac8ee8a5826d0ec2b325b33ab8d4c48a253607b",
+      "bytes": 6511
+    },
+    "assets/asset-manifest.json": {
+      "sha256": "a1a3077b856449173c2c19c8a5f233775d91c8d5b392b83ce234dcdafea2d06c",
+      "bytes": 7094
+    },
+    "assets/bed_field.png": {
+      "sha256": "f7d0622ac4c9b283e53a65579521a6ad33e7fe934bb529609bb0c48d62011ef3",
+      "bytes": 1291608
+    },
+    "assets/bed_maps.py": {
+      "sha256": "d96e65bdc5d7750e72d7746759378a7c5e04a1e3bd4d8d06c130f681e0ac4006",
+      "bytes": 1309
+    },
+    "assets/build_assets.py": {
+      "sha256": "20444443c1af129b7af11a7646feb75a77b36f7ef230b3e30d150296d845e6c3",
+      "bytes": 13208
+    },
+    "assets/compress.mjs": {
+      "sha256": "3afab4ebf525dc91a08daa7ad418416badcabb6299ec68dd9d44f2659e49842f",
+      "bytes": 908
+    },
+    "assets/geometry.mjs": {
+      "sha256": "320507dfa584d26c3f4da3864667cd7797ff6f3ac3d302d309e11259b3a1dadc",
+      "bytes": 2167
+    },
+    "assets/resolver.mjs": {
+      "sha256": "a6ffef4940341f87bdf6cf1fb84200f54b90a810361617ddad4391d2cedd6708",
+      "bytes": 416
+    },
+    "assets/ripple_field.py": {
+      "sha256": "4d1fc96bc3127358de940f633e51771526ded2441ace190c5f8084397107263e",
+      "bytes": 877
+    },
+    "assets/ripples.png": {
+      "sha256": "f2166b336cdb48e7866a161e52198d9c4fa0b725f76e57e9d285f9cf7df54c4c",
+      "bytes": 3053745
+    },
+    "assets/river_boat.blend": {
+      "sha256": "1b4c926460eb5682f9f2c21f712fc41c9c6c59b44970ed9f06f67137a4cb283f",
+      "bytes": 10145334
+    },
+    "assets/river_boat.glb": {
+      "sha256": "efec3290d2fe802c008a0d592a4c2ab7473d21d0de81924f4f330828fbea68bc",
+      "bytes": 5725788
+    },
+    "assets/shore-export.mjs": {
+      "sha256": "836128261cd3e87979be0b55dadc9e2e4d20578074f48bd7f9e9abaf18e4c023",
+      "bytes": 3085
+    },
+    "assets/shore-granite-color.webp": {
+      "sha256": "ae89bb6f1f1b955f7700419b00d0e255a8e177ea219a61a788590b377898e1e2",
+      "bytes": 152910
+    },
+    "assets/shore-granite-normal.webp": {
+      "sha256": "bc8e091f1fe91c0b3b4bb1c63cf33fcf8a10df04e5c89f9d0fc8fc895fa3f933",
+      "bytes": 595260
+    },
+    "assets/shore-granite-surface.webp": {
+      "sha256": "7d0cd971d3fb06e60009a9e97c346a3a2a3ba75213745722b4cd6201c5e485bd",
+      "bytes": 119168
+    },
+    "assets/shore_scene.blend": {
+      "sha256": "bf157096bc799f9c0a8d18ffa6cc186f0ff91079a85b02044a41dc0ee4362a5b",
+      "bytes": 29408305
+    },
+    "assets/shore_scene.py": {
+      "sha256": "dc600e0d0b6774dc0ef8364cb78cf74abbe631017b2df1d2c07ac06012829871",
+      "bytes": 12023
+    },
+    "assets/shore_tiles.py": {
+      "sha256": "dcb6387a3a047d0468a8210a745a748cff4fb379797c7df6ddb21a5042191e1a",
+      "bytes": 2035
+    },
+    "assets/textures.py": {
+      "sha256": "bbcf8f1687d6093bcc4c399a8135403a652878ea2d0ab682dc79ef1f845c8603",
+      "bytes": 2428
+    },
+    "assets/vertex-ao.bin": {
+      "sha256": "ea0126ea14f090033f0e8dce2d0d5a0853a09d31485b62fff7d808225f84348b",
+      "bytes": 130915
+    },
+    "assets/textures/cedar-color.webp": {
+      "sha256": "6f80d5f8db0aa2669e7625f42d891744ea723982df38bbdc1003326892a5ae44",
+      "bytes": 117728
+    },
+    "assets/textures/cedar-normal.webp": {
+      "sha256": "568d9458683b99b86627e0951ecfe195b637427e166b27261804fc7837dddcf7",
+      "bytes": 411250
+    },
+    "assets/textures/cedar-surface.webp": {
+      "sha256": "4bcf139de9f497f5a33228092ac890d9784ad29d2f35fad4c959cf40ae9991a4",
+      "bytes": 55292
+    },
+    "assets/textures/cloth-color.webp": {
+      "sha256": "6c71bd822cc5d368fb7c56a3ad8b2e6b913defd2429e781a9e1292441d55712a",
+      "bytes": 107006
+    },
+    "assets/textures/cloth-normal.webp": {
+      "sha256": "6df982a405c8eb8ae92008ccc0869d0ce6309f8bb9bba23f06531573faee35d3",
+      "bytes": 488802
+    },
+    "assets/textures/cloth-surface.webp": {
+      "sha256": "9ccf8b8893ab290b239c92e029d966ecacf1712b6ed6a91be0980a5574100634",
+      "bytes": 96092
+    },
+    "assets/textures/powder-color.webp": {
+      "sha256": "a28449b8f01a3dc5c9a5eebcfeb6d58db56434c9e8635392c87e0c3b3109a99a",
+      "bytes": 113972
+    },
+    "assets/textures/powder-normal.webp": {
+      "sha256": "c4cbed8374dae118c49ea285d9c4d6900a9137719828102d0c626d91e3e2f694",
+      "bytes": 499496
+    },
+    "assets/textures/powder-surface.webp": {
+      "sha256": "3545353ebf195f8de025bc7d3c2cc2c48278c59e98bed24ee9b4859ac33cf084",
+      "bytes": 57476
+    },
+    "assets/textures/reed-color.webp": {
+      "sha256": "e70c53e90e7a8acb8d2bf7493d4cb187118d3f4e4d4ebcd1c7a8ed52a76362e8",
+      "bytes": 97486
+    },
+    "assets/textures/reed-normal.webp": {
+      "sha256": "1d68f7747d633588f2d0f0bf48aae508bf60af2630bf666811d9339fa647a6cc",
+      "bytes": 312076
+    },
+    "assets/textures/reed-surface.webp": {
+      "sha256": "ab22b5e9db92a78d45017c346c6162e0a9da838d4de5954d85490db2d791d1d3",
+      "bytes": 77438
+    },
+    "assets/textures/rice-color.webp": {
+      "sha256": "76a7c5703e24230f72bd2cdafe28776562412373f81db4953b9a399549dd1a52",
+      "bytes": 152512
+    },
+    "assets/textures/rice-normal.webp": {
+      "sha256": "ee6ca95557d67f64e996906fbc02f5824127d5d293d2846453885afe3b268961",
+      "bytes": 367000
+    },
+    "assets/textures/rice-surface.webp": {
+      "sha256": "b9edf6c709da198ae24436d51848238fe4c68132a70c0c3ee951b777995b8c44",
+      "bytes": 32350
+    },
+    "assets/textures/slate-color.webp": {
+      "sha256": "9be6b738e703899b117f617e473f5bc42024527c46ffdebf52747c69e236a352",
+      "bytes": 118172
+    },
+    "assets/textures/slate-normal.webp": {
+      "sha256": "6c303c3cf0363be1412bf8f77a06a6ac9e706a38c4da46e41c7a45c16947307b",
+      "bytes": 535116
+    },
+    "assets/textures/slate-surface.webp": {
+      "sha256": "5c4678f76ac9fdca2e8323a42107752bdff733292eaee4a1caba2e4fd020a195",
+      "bytes": 37404
+    },
+    "assets/previews/dissolve.webp": {
+      "sha256": "4db7ecdd2e43b8f7165ac02e60d6a8a1306c81990683db5ef8f91ad6aa7aa3f6",
+      "bytes": 248268
+    },
+    "assets/previews/game.webp": {
+      "sha256": "e4eaadb5c798b5ad58f1bce9994f3bf86cebc09d065a5dcd9f5c24551bc88eac",
+      "bytes": 261034
+    },
+    "assets/previews/xray.webp": {
+      "sha256": "6cfca9ececce51a1a7956d5e0b7bc26f92e8fd14e7582b77cd5ecb63ecc08691",
+      "bytes": 269202
+    }
+  },
+  "bindings": [
+    {
+      "key": "inflowSpeed",
+      "target": 1.65,
+      "observed": [
+        1.65,
+        1.65,
+        1.65,
+        1.65,
+        1.65
+      ],
+      "initial": 1.6,
+      "restored": [
+        1.6,
+        1.6,
+        1.6,
+        1.6
+      ],
+      "event": "inflowSpeed"
+    },
+    {
+      "key": "viscosity",
+      "target": 0.0045,
+      "observed": [
+        0.0045,
+        0.0045,
+        0.0045,
+        0.0045,
+        0.0045
+      ],
+      "initial": 0.004,
+      "restored": [
+        0.004,
+        0.004,
+        0.004,
+        0.004
+      ],
+      "event": "viscosity"
+    },
+    {
+      "key": "vorticity",
+      "target": 1.6,
+      "observed": [
+        1.6,
+        1.6,
+        1.6,
+        1.6,
+        1.6
+      ],
+      "initial": 1.5,
+      "restored": [
+        1.5,
+        1.5,
+        1.5,
+        1.5
+      ],
+      "event": "vorticity"
+    },
+    {
+      "key": "snowFallSpeed",
+      "target": 1,
+      "observed": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "initial": 0.9,
+      "restored": [
+        0.9,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "event": "snowFallSpeed"
+    },
+    {
+      "key": "crossWind",
+      "target": 0.85,
+      "observed": [
+        0.85,
+        0.85,
+        0.85,
+        0.85,
+        0.85
+      ],
+      "initial": 0.8,
+      "restored": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "event": "crossWind"
+    },
+    {
+      "key": "lanternGlow",
+      "target": 1.18,
+      "observed": [
+        1.18,
+        1.18,
+        1.18,
+        1.18,
+        1.18
+      ],
+      "initial": 1.16,
+      "restored": [
+        1.16,
+        1.16,
+        1.16,
+        1.16
+      ],
+      "event": "lanternGlow"
+    },
+    {
+      "key": "fogDensity",
+      "target": 0.028,
+      "observed": [
+        0.028,
+        0.028,
+        0.028,
+        0.028,
+        0.028
+      ],
+      "initial": 0.027,
+      "restored": [
+        0.027,
+        0.027,
+        0.027,
+        0.027
+      ],
+      "event": "fogDensity"
+    },
+    {
+      "key": "volume",
+      "target": 46,
+      "observed": [
+        46,
+        46,
+        46,
+        46,
+        46
+      ],
+      "initial": 45,
+      "restored": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "event": "volume"
+    },
+    {
+      "key": "radius",
+      "target": 4.43,
+      "observed": [
+        4.43,
+        4.43,
+        4.43,
+        4.43,
+        4.43
+      ],
+      "initial": 4.42,
+      "restored": [
+        4.42,
+        4.42,
+        4.42,
+        4.42
+      ],
+      "event": "radius"
+    },
+    {
+      "key": "cx",
+      "target": 0.551,
+      "observed": [
+        0.551,
+        0.551,
+        0.551,
+        0.551,
+        0.551
+      ],
+      "initial": 0.55,
+      "restored": [
+        0.55,
+        0.55,
+        0.55,
+        0.55
+      ],
+      "event": "cx"
+    },
+    {
+      "key": "cy",
+      "target": 0.451,
+      "observed": [
+        0.451,
+        0.451,
+        0.451,
+        0.451,
+        0.451
+      ],
+      "initial": 0.45,
+      "restored": [
+        0.45,
+        0.45,
+        0.45,
+        0.45
+      ],
+      "event": "cy"
+    },
+    {
+      "key": "cz",
+      "target": -1.849,
+      "observed": [
+        -1.849,
+        -1.849,
+        -1.849,
+        -1.849,
+        -1.849
+      ],
+      "initial": -1.85,
+      "restored": [
+        -1.85,
+        -1.85,
+        -1.85,
+        -1.85
+      ],
+      "event": "cz"
+    },
+    {
+      "key": "azimuth",
+      "target": 1,
+      "observed": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "initial": 0,
+      "restored": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "event": "azimuth"
+    },
+    {
+      "key": "elevation",
+      "target": 1,
+      "observed": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "initial": 0,
+      "restored": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "event": "elevation"
+    },
+    {
+      "key": "noise",
+      "target": 46.1,
+      "observed": [
+        46.1,
+        46.1,
+        46.1,
+        46.1,
+        46.1
+      ],
+      "initial": 46,
+      "restored": [
+        46,
+        46,
+        46,
+        46
+      ],
+      "event": "noise"
+    },
+    {
+      "key": "burn",
+      "target": 4.1,
+      "observed": [
+        4.1,
+        4.1,
+        4.1,
+        4.1,
+        4.1
+      ],
+      "initial": 4,
+      "restored": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "event": "burn"
+    }
+  ],
+  "lesson": {
+    "laminar": {
+      "tick": 0,
+      "Re": 10,
+      "version": 1
+    },
+    "wake": {
+      "tick": 1920,
+      "St": 0.22091654519436774,
+      "version": 2
+    },
+    "caps": [
+      30,
+      60,
+      120
+    ],
+    "lenses": [
+      "river",
+      "lantern",
+      "glass",
+      "wake",
+      "map"
+    ],
+    "schedules": [
+      {
+        "hz": 30,
+        "frames": 60,
+        "steps": 240,
+        "f": 0.7072559783817053,
+        "snow": 1.8000000000000664,
+        "mismatch": 0,
+        "values": 101376,
+        "wrong": 0.9000000000000007
+      },
+      {
+        "hz": 60,
+        "frames": 120,
+        "steps": 240,
+        "f": 0.7072559783817053,
+        "snow": 1.8000000000000664,
+        "mismatch": 0,
+        "values": 101376,
+        "wrong": 1.7999999999999956
+      },
+      {
+        "hz": 120,
+        "frames": 240,
+        "steps": 240,
+        "f": 0.7072559783817053,
+        "snow": 1.8000000000000664,
+        "mismatch": 0,
+        "values": 101376,
+        "wrong": 3.6000000000000076
+      }
+    ],
+    "knob": [
+      1.2,
+      1.2,
+      1.2,
+      1.2
+    ],
+    "preset": 1.2,
+    "sequence": [
+      0,
+      1
+    ],
+    "replay": {
+      "tick": 2,
+      "angle": true,
+      "wind": true,
+      "pressure": true
+    },
+    "audio": {
+      "voices": 5,
+      "running": true,
+      "silent": true
+    },
+    "steps": 2,
+    "mm": 15.000000000000568,
+    "fault": {
+      "type": "RangeError",
+      "reason": "Fo = 0.8000，超过 0.25　·　Δt = 500.00 ms",
+      "stopped": true,
+      "console": true,
+      "source": "checkStep(flow, h) ← Timeline.step(h)　·　src/timeline.js 第 15 行，第 11 列"
+    },
+    "rollback": true
+  },
+  "deviceNote": "浏览器验收记录实际后端，软件光栅出片耗时不能预估独显帧率。WebGL2 读回显存可能产生 ReadPixels 性能警告。"
+}

@@ -1,0 +1,289 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "海绵城市 · 120 Hz 回放",
+  "description": "初始状态为干燥汇水区。第 t 步事件在完成 t 步水量积分后且在第 t+1 步前按序提交。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "caseId",
+    "rate",
+    "camera",
+    "timeline"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "caseId": {
+      "const": "B-02"
+    },
+    "rate": {
+      "enum": [
+        0.1,
+        0.5,
+        1
+      ]
+    },
+    "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pos",
+        "target",
+        "ortho",
+        "zoom"
+      ],
+      "properties": {
+        "pos": {
+          "$ref": "#/$defs/vector"
+        },
+        "target": {
+          "$ref": "#/$defs/vector"
+        },
+        "ortho": {
+          "type": "boolean"
+        },
+        "zoom": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 12
+        }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "initial",
+        "events",
+        "end"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "initial": {
+          "$ref": "preset.schema.json"
+        },
+        "end": {
+          "$ref": "#/$defs/tick"
+        },
+        "events": {
+          "description": "src/hydro.js 另查 seq 为数组下标、tick 单调不减且不超过 end。",
+          "type": "array",
+          "maxItems": 199999,
+          "items": {
+            "$ref": "#/$defs/event"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "vector": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": -200,
+        "exclusiveMaximum": 200
+      }
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4320000
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seq",
+        "tick",
+        "key",
+        "value"
+      ],
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 199998
+        },
+        "tick": {
+          "$ref": "#/$defs/tick"
+        },
+        "key": {
+          "type": "string"
+        },
+        "value": {
+          "type": "number"
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "key": {
+              "const": "rainRateMmHr"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/rainRateMmHr"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "permeability"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/permeability"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "culvertCapacity"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/culvertCapacity"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "windAngleDeg"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/windAngleDeg"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "poolCap"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/poolCap"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "contractMode"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/contractMode"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "lamp"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/lamp"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "volume"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/volume"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "radius"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/radius"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cx"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cx"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cy"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cy"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cz"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cz"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "azimuth"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/azimuth"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "elevation"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/elevation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "noise"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/noise"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "burn"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/burn"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
