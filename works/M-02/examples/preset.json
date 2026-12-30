@@ -1,0 +1,20 @@
+{
+  "knobs": {
+    "backlightLux": 690,
+    "lampWarmth": 1.2,
+    "fiberTranslucency": 0.87,
+    "filamentGlow": 1.24,
+    "magnifierZoom": 1.85,
+    "uiChaosState": 2,
+    "colorblindSafe": 0,
+    "volume": 38,
+    "cx": -0.82,
+    "cy": 0.22,
+    "cz": 0.18,
+    "radius": 3.79,
+    "azimuth": 0,
+    "elevation": 0,
+    "noise": 14,
+    "burn": 2
+  }
+}

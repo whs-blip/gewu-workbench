@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "hz": 120,
+  "tick": 2500,
+  "events": [
+    {
+      "at": 30,
+      "event": {
+        "type": "task",
+        "index": 0
+      }
+    },
+    {
+      "at": 410,
+      "event": {
+        "type": "approve"
+      }
+    },
+    {
+      "at": 515,
+      "event": {
+        "type": "task",
+        "index": 2
+      }
+    },
+    {
+      "at": 650,
+      "event": {
+        "type": "vote",
+        "index": 2,
+        "value": 0
+      }
+    },
+    {
+      "at": 765,
+      "event": {
+        "type": "vote",
+        "index": 5,
+        "value": 0
+      }
+    },
+    {
+      "at": 855,
+      "event": {
+        "type": "approve"
+      }
+    },
+    {
+      "at": 1012,
+      "event": {
+        "type": "undo"
+      }
+    },
+    {
+      "at": 1150,
+      "event": {
+        "type": "redo"
+      }
+    },
+    {
+      "at": 1290,
+      "event": {
+        "type": "undo"
+      }
+    },
+    {
+      "at": 1415,
+      "event": {
+        "type": "safe",
+        "value": 1
+      }
+    },
+    {
+      "at": 1488,
+      "event": {
+        "type": "chaos",
+        "value": 0
+      }
+    },
+    {
+      "at": 1610,
+      "event": {
+        "type": "chaos",
+        "value": 1
+      }
+    },
+    {
+      "at": 1844,
+      "event": {
+        "type": "cancel"
+      }
+    },
+    {
+      "at": 1990,
+      "event": {
+        "type": "chaos",
+        "value": 3
+      }
+    },
+    {
+      "at": 2150,
+      "event": {
+        "type": "chaos",
+        "value": 4
+      }
+    },
+    {
+      "at": 2320,
+      "event": {
+        "type": "chaos",
+        "value": 2
+      }
+    },
+    {
+      "at": 2390,
+      "event": {
+        "type": "safe",
+        "value": 0
+      }
+    }
+  ]
+}

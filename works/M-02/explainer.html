@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>典籍循证策展 · 一句展签的证据链</title>
+<link rel="icon" href="../../mark.svg">
+<style>
+:root{--ink:#24241e;--soft:#625d51;--line:#cfc9bb;--accent:#99351f;--green:#185340;--paper:#f8f6f0;--song:"Noto Serif CJK SC","Songti SC",SimSun,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 system-ui,"Microsoft YaHei",sans-serif}
+header,main,footer{width:min(1120px,91vw);margin:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header,footer{font-size:14px;padding:21px 0;border-bottom:1px solid var(--ink)}
+header b{background:var(--ink);color:white;letter-spacing:1px;padding:5px 10px;margin-right:16px}
+a{color:var(--green);text-underline-offset:5px}
+p{margin:.45em 0 .9em}
+h1,h2,h3{font-family:var(--song);line-height:1.35;margin:0}
+h1{font-size:clamp(36px,5vw,63px);margin:.25em 0}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:18px}
+h3{font-size:21px;margin-bottom:.65em}
+small,.label,code,figcaption{font-size:13px;line-height:1.6;color:var(--soft)}
+.label{font-family:ui-monospace,monospace;color:var(--accent);font-weight:bold;letter-spacing:.1em}
+section{padding:46px 0;border-bottom:1px solid var(--line)}
+.pair,.steps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,55px)}
+.hero{align-items:center}
+.hero p{max-width:27em;font-size:17px}
+blockquote{margin:24px 0 0;border-left:2px solid #ad573b;padding-left:18px;font:16px/1.9 var(--song)}
+blockquote small{display:inline-block}
+figure{margin:0}
+.print{display:block;height:clamp(250px,26vw,350px);overflow:hidden;position:relative;background:#e6d9c4;border:1px solid #d1b886}
+.print img{display:block;width:100%;position:absolute;top:-18%;transition:transform .45s}
+.print:hover img,.print:focus img{transform:translateY(-10%)}
+figcaption{margin-top:11px}
+.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+article,.panel{padding:clamp(17px,2vw,26px);border:1px solid var(--line);background:#fffefa;border-radius:7px}
+article p{font-size:15px;color:#474238;margin-bottom:0}
+svg{display:block;width:100%;height:132px;margin:15px 0 23px;background:#f3f0e8;color:#3c3c32;stroke:currentColor;stroke-width:1.7;fill:#fffefa;stroke-linejoin:round;stroke-linecap:round}
+svg .red{stroke:var(--accent);fill:none} svg .green{stroke:var(--green);fill:none} svg text{font:14px monospace;stroke:none;fill:currentColor}
+button{font:inherit;font-size:14px;line-height:1.4;padding:10px 13px;border-radius:4px;background:#fffefa;color:var(--ink);border:1px solid #aaa392;cursor:pointer}
+button.primary{background:var(--green);color:white;border-color:var(--green)}
+button:not(:disabled):hover{background:#eee4d0;color:var(--ink)}
+button:disabled{background:#edebe4;color:#666159;border-color:#dbd6cc;cursor:default}
+:focus-visible{outline:3px solid #045082;outline-offset:3px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+#rows{padding-left:1.6em;margin:0}
+#rows li{padding:12px 0;border-bottom:1px solid var(--line)}
+#rows button{margin-left:10px;padding:6px 11px}
+#rows details{margin:5px 0;color:var(--green);font-size:14px}
+summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#rows .unset{font-size:14px;color:var(--accent);font-weight:bold}
+#diff{font-size:14px;line-height:2.2;max-height:250px;overflow:auto}
+.add{background:#e7f2ee;color:#154f38;border:1px solid #66947f}
+.del{background:#fff0e9;color:#792712;border:1px dashed #aa735f;text-decoration:line-through}
+#lab{gap:15px;align-items:start}
+#report{font-size:14px;color:var(--green)}
+.panel code{display:block;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#official{font-family:var(--song);line-height:2}
+.chart{background:#1c3c34;color:#fffaf0;padding:28px;border-radius:5px;align-self:center}
+.chart small{color:#e5e3d9}
+.chart div{margin-top:14px}
+.chart b{display:block;background:#ecd1a2;color:#302412;padding:6px 12px;font-family:ui-monospace,monospace;font-size:16px;margin:4px 0 15px}
+.chart b:last-of-type{width:66.363636%;background:#f9f6e7}
+ul{padding-left:1.2em}li{margin:.4em 0}
+.refs{font-size:14px;color:#494639;line-height:1.7;overflow-wrap:anywhere}
+footer{padding-bottom:45px}
+@media(max-width:800px){.pair,.steps{grid-template-columns:1fr}section{padding:29px 0}.hero p{max-width:none}header b{margin-right:6px}header{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.print img{transition:none}}
+@media print{.actions,button,header a,footer{display:none}article,.panel,.chart{break-inside:avoid}#diff{max-height:none}body{font-size:12pt;background:white}}
+</style></head><body>
+<header id="top"><span><b id="brand">格物工坊</b>第十章　M-02</span><a href="./live.html">返回策展光桌 ↗</a></header>
+<main>
+<section class="pair hero">
+<div><div class="label">典籍循证策展　/　原理与实验</div>
+<h1>一句展签的证据链</h1>
+<p>“材分八等”可以在卷四找到。“第一等材只准用于皇帝的藏书楼”又在哪里？沿着光桌上的琥珀色光丝，看看一句话从哪几个字开始越出了原文。</p>
+<a href="#try">动手审一张展签 ↓</a>
+<blockquote>信言不美，美言不信　<small>《道德经》第八十一章</small><br>博学之，审问之，慎思之，明辨之，笃行之　<small>《礼记·中庸》</small></blockquote></div>
+<figure><a class="print" href="./assets/folio-right.webp" aria-label="放大右叶教学重排图"><img src="./assets/folio-right.webp" alt="竖排本《营造法式》卷四，右起第四栏标出材有八等"></a>
+<figcaption>图 01　《营造法式》卷四“大木作制度一·材”。点图查看右叶，或<a href="./assets/folio-left.webp">展读左叶</a>。朱丝栏、圈点与印记为教学重排。</figcaption></figure>
+</section>
+<section><p class="label">10.1　从原页到展柜</p><h2>三步看清谁在作决定</h2>
+<div class="steps">
+<article><span class="label">01　原文定位</span>
+<svg viewBox="0 0 250 120" aria-hidden="true"><path d="M54 17h70v87H54zM124 17h70v87h-70z"/><path stroke-width="4" stroke-dasharray="2 6" d="M70 32v58m14-58v58m14-58v58m12-58v58m28-58v58m14-58v58m14-58v58m14-58v58"/><rect class="red" x="144" y="27" width="16" height="40"/><path class="red" d="M160 48h53v24"/><circle cx="213" cy="75" r="3" class="red"/><text x="205" y="96">F2</text></svg>
+<h3>锁一手原典</h3><p>摘录原句，记下版本、卷次和条目。光桌把编号 F2 绑定到右叶的“材有八等”。移动放大镜，连同下一行的适用条件一起读。</p></article>
+<article><span class="label">02　逐句审读</span>
+<svg viewBox="0 0 250 120" aria-hidden="true"><path d="M34 22h73v79H34zM144 22h73v79h-73z"/><path d="M46 38h45M46 51h45M46 65h35M46 79h43"/><path class="green" d="M157 38h47m-47 14h29m-29 28h39M96 42Q134 6 153 38"/><path class="red" d="M155 60h50v11h-50zM129 57l-11 19h22zM129 65v4"/><circle cx="129" cy="72" r=".6" class="red"/></svg>
+<h3>Dry-Run 溯源预览</h3><p>把委托结果先写在校样上。逐词对照指出哪里改了，逐句引文说明依据在哪里。缺证句单独亮出警告，未处置前不能签发。</p></article>
+<article><span class="label">03　版本复原</span>
+<svg viewBox="0 0 250 120" aria-hidden="true"><path class="green" d="M57 62h137M183 71l10-9-10-9"/><circle cx="57" cy="62" r="16"/><circle cx="125" cy="62" r="16"/><circle cx="194" cy="62" r="16"/><text x="48" y="67">V0</text><text x="116" y="67">V1</text><text x="185" y="67">V2</text><path class="red" d="M192 37Q162 6 126 37m1-12-1 12 13-1"/><path d="M50 95h155" stroke-dasharray="2 6"/></svg>
+<h3>原子撤销与四态兜底</h3><p>签发时整组保存正文与来源。撤销一次，两者一起恢复。正常就绪以外再试四种情况，看看已审版能否经受空载、弱网、超长和故障。</p></article>
+</div></section>
+<section id="try"><div class="label">10.2　纸上实验</div><h2>拦下两句，再签发一次</h2>
+<p>展开依据，找出两个多出来的断言，逐条剔除。签发后撤销，核对正式版的 SHA-256 是否回到起点。实验与光桌共用审校逻辑，分别保管各自的版本。</p>
+<div id="lab" class="pair">
+<div class="panel"><div class="row"><h3>委托校样</h3><span class="label" id="phase"></span></div>
+<ol id="rows"></ol>
+<div class="actions"><button id="task">混入两句臆断</button><button id="approve" class="primary" disabled>签发入展</button></div>
+<div id="report" role="status">正在载入内置文献。请从总工程的本地服务打开本页。</div>
+</div>
+<div class="panel"><h3>已审展签 <span id="rev" class="label"></span></h3><p id="official"></p><small>当前快照　SHA-256</small><code id="hash"></code><p id="match"></p>
+<div class="actions"><button id="undo" disabled>↶ 原子撤销</button><button id="redo" disabled>重做 ↷</button></div>
+<details open><summary>逐词对照</summary><p id="diff"></p></details>
+</div></div></section>
+<section class="pair">
+<div><div class="label">10.3　证据的边界</div><h2>街机热潮让硬币增产了吗？</h2><p>把传闻拆成三个问题。日本在 1978 年造了更多百日元硬币吗？某个街区一度缺零钱吗？短缺由街机引起吗？</p><p>造币局的两行数据能回答第一问。要回答后两问，还需同时期的兑换记录、地域和时间分布，以及能排除其他解释的证据。用全年的铸造量判断店里的找零状况，会跨过这几步。</p></div>
+<aside class="chart"><strong>日本 100 日元硬币年产量</strong><div>1977 年</div><b>4.40 亿枚</b><div>1978 年</div><b>2.92 亿枚</b><small>日本造币局《年銘別貨幣製造枚数》100 円列，原表单位为千枚。两年相差 1.48 亿枚。</small></aside>
+</section>
+<section><div class="label">10.4　人机协作的检查点</div><h2>把审校权留在人的手里</h2>
+<div class="pair">
+<div><h3>每次操作都应该看得见</h3>
+<p>Shneiderman 在 1983 年讨论直接操纵时，强调让对象持续可见，让动作小而可逆，并迅速显示结果。试着拒绝一句话。你能立刻看到删改，也能看到已审展签仍停在原版。若要在两个页面之间来回复制文本才看得见差异，校对成本就落到了人的记忆上。</p>
+<p>他的《以人为本的人工智能》（2022）把人的控制力和自动化程度分开考虑。光桌可以自动定位字行、生成对照，同时由人核对句意、决定签发。此处的委托采用离线模板与预先绑定的来源编号。编号能定位出处，出处能否支持整句话，仍须阅读上下文。</p>
+<h3>怎样测试可用性</h3>
+<p>用 Nielsen（1993）的可用性工程方法设计一次同伴测试。请同伴不看提示试签，记录首次找到缺证句的时间、第二次完成所需操作数及错签次数。隔日再试，观察能否记住撤销入口，最后问哪一步最让人拿不准。依次观察易学性、效率、错误、记忆与满意度。</p>
+</div>
+<div><h3>出错时给人一把手柄</h3>
+<p>Amershi 等人（CHI 2019）把人机交互建议分布在初次接触、使用中、出错时和长期使用四个阶段。以高效纠错为例，遇到一条臆断，审校人可以只删这一条，保留其余已核对的句子。命中率仅统计带来源编号的段数占比，不衡量文献质量。</p>
+<ul><li>空载给出第一步，弱网允许中途取消。取消后继续看已审版，检查迟到的字有没有混入。</li><li>超长时在框内滚动，故障时保留已审签。根据 WCAG 2.2 的 1.4.1 与 1.4.3，增删同时用符号和边框区分，普通字号正文以至少 4.5∶1 的对比度为目标。</li></ul>
+<h3>什么资料可以上桌</h3>
+<p>自录文献只需相关摘句和可复查的出处。口述史里出现捐赠人住址、电话或病史时，先剔除无关信息。离线操作也要考虑回放文件会交给谁。</p>
+<p>按《中华人民共和国个人信息保护法》第六、十三、十七条，先明确目的和处理依据，限于必要范围并依法告知。涉及敏感个人信息，还要核对第二十八至三十条的特定目的、充分必要性、严格保护措施及告知要求。以同意为依据时，处理敏感个人信息须取得单独同意。</p>
+</div></div></section>
+<section class="refs"><div class="label">查核索引</div><h2>文献与版本</h2>
+<p>李诫《营造法式》卷四“大木作制度一·材”。桌上两叶据四库本录文选排，展签加现代句读、转简体。陶湘校、民国十四年（1925）武进陶氏仿宋重刊本可检 Serica Project，Sinica 3772。另见影宋朱丝栏钞本，馆藏号 04882。教学重排未使用陶本原叶扫描。</p>
+<p>日本造币局，<i>Number of Coin Production (calendar year)</i>，1977、1978 年，100 yen 栏。延伸检索可查 Andrew Williams（2017）<i>History of Digital Games</i> 与克劳斯世界硬币目录。图中数字直接取自造币局。</p>
+<ul>
+<li>Ben Shneiderman，<i>Direct Manipulation: A Step Beyond Programming Languages</i>，1983，DOI 10.1109/MC.1983.1654471。</li>
+<li>Ben Shneiderman，<i>Human-Centered AI</i>，Oxford University Press，2022，DOI 10.1093/oso/9780192845290.001.0001。</li>
+<li>Jakob Nielsen，<i>Usability Engineering</i>，1993。</li>
+<li>Saleema Amershi 等，<i>Guidelines for Human-AI Interaction</i>，CHI 2019，DOI 10.1145/3290605.3300233。</li>
+<li>W3C，<i>Web Content Accessibility Guidelines (WCAG) 2.2</i>，成功准则 1.4.1、1.4.3。</li>
+<li>《中华人民共和国个人信息保护法》，2021 年 8 月 20 日通过，第二章“个人信息处理规则”及第一章第六条。</li>
+</ul></section>
+</main>
+<footer><a href="#top">回到篇首 ↑</a><a href="./live.html">进入三维光桌 ↗</a></footer>
+<script type="module">
+import {BRAND_NAME} from '../../portal/brand.js'
+import {createCurator} from './src/curator.js'
+const el=id=>document.getElementById(id)
+el('brand').textContent=BRAND_NAME
+function node(tag,text,cls=''){
+ const obj=document.createElement(tag)
+ obj.textContent=text
+ obj.className=cls
+ return obj
+}
+const catalog=await (await fetch('./src/sources.json')).json()
+const app=createCurator(catalog),origin=app.hash()
+function render(v){
+ el('phase').textContent=v.phase
+ el('rows').replaceChildren()
+ v.rows.forEach((row,i)=>{
+  const li=node('li',row.text)
+  if(row.sourceId){
+   const source=catalog.find(s=>s.id===row.sourceId),detail=node('details','')
+   detail.append(node('summary',source.id+' · 查阅依据'),node('div',source.quote),node('small',source.locator))
+   li.append(detail)
+  }else{
+   const btn=node('button',row.resolved?'恢复待审':'剔除此句')
+   btn.id='decision'+i
+   btn.onclick=()=>{
+    if(!row.resolved)app.send({type:'vote',index:i,value:0})
+    else{
+     const other=v.rows.flatMap((r,j)=>!r.sourceId&&r.resolved&&j!==i?[j]:[])
+     app.send({type:'task',index:2})
+     for(const index of other)app.send({type:'vote',index,value:0})
+    }
+    el(btn.id).focus()
+   }
+   li.append(node('br',''),node('span',row.resolved?'[－删] 已剔除':row.label,'unset'),btn)
+  }
+  el('rows').append(li)
+ })
+ const pending=v.rows.filter(r=>!r.resolved).length
+ el('report').textContent=v.preview?(pending?'还有 '+pending+' 处缺证，请逐条处理。':'缺证句已全部剔除，可以签发。'):'当前展示已审版。可重新委托或检查版本。'
+ el('rev').textContent='V'+v.version
+ el('hash').textContent=v.hash
+ el('match').textContent=v.hash===origin?'与初始快照一致':'当前版本与初始快照不同'
+ el('official').textContent=v.approvedText
+ el('diff').replaceChildren(...v.diff.map(d=>node('span',d.label+d.text,d.kind)))
+ if(!v.diff.length)el('diff').textContent='当前没有预览差异。'
+ for(const op of ['undo','redo','approve'])el(op).disabled=!v['can'+op[0].toUpperCase()+op.slice(1)]
+ el('task').disabled=v.preview
+}
+for(const type of ['undo','redo','approve','task'])el(type).onclick=()=>app.send({type,index:2})
+app.subscribe(render)
+app.send({type:'task',index:2})
+</script>
+</body></html>

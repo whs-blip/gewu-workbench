@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>典籍循证策展 · 宣纸善本玻璃灯箱光桌</title>
+<link rel="icon" href="../../mark.svg">
+<link rel="stylesheet" href="src/workbench.css"><link rel="stylesheet" href="src/editor.css">
+<script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}</script></head>
+<body class="pure" data-mode="game">
+<header class="chrome"><a href="../../portal/index.html" id="brand">格物工坊</a><b>典籍循证策展</b>
+<nav id="modes"><button data-mode="scene">Scene</button><button data-mode="game">Game</button><button data-mode="dissolve">Dissolve</button><button data-mode="xray">透视 X</button><a href="./explainer.html" target="_blank" rel="noopener">原理 ↗</a></nav>
+<nav><button id="play">▶</button><button id="pause">Ⅱ</button><button id="step">单步</button><select id="rate" aria-label="倍速"><option value=".1">0.1×</option><option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option></select></nav>
+<nav><button id="sound">开声</button><select id="quality" aria-label="画质"><option value="high">高</option><option value="medium">中</option><option value="low">低</option></select><select id="path" aria-label="渲染路径"><option value="auto">自动后端</option><option value="webgpu">WebGPU · TSL</option><option value="webgl">WebGL2 · GLSL</option><option value="nodes">WebGL2 · TSL</option></select><button id="pure">隐藏 H</button><button id="full">全屏</button><button id="rail">检视</button></nav></header>
+<main id="view"><aside id="motto">信言不美，美言不信　<span>《道德经》第八十一章</span><br>博学之，审问之，慎思之，明辨之，笃行之　<span>《礼记·中庸》</span></aside>
+<div id="telemetry"></div>
+<div id="flow"><span>Draft</span>⟶<span>Dry-Run</span>⟶<span>Approved</span>⇄<span>Rolled-Back</span></div>
+<div id="warning">△ [待核实推断]</div>
+<nav class="chrome" id="poses"><button data-shot="wide">全景</button><button data-shot="paper">善本</button><button data-shot="ledger">展签</button><button data-shot="coin">考据卡</button><button data-shot="lamp">铜灯</button><button data-shot="mechanism">传动</button></nav>
+<canvas id="gizmo" class="chrome" width="192" height="192" aria-label="点击坐标轴切换机位"></canvas>
+<div id="watch" class="chrome"><div id="stats"></div><canvas id="graph" width="328" height="58"></canvas></div></main>
+<aside id="inspector" class="chrome"><div id="deck"></div><div id="editor"></div>
+<details id="tree"><summary>Hierarchy　构件显隐</summary><div></div></details>
+<details open id="props"><summary>Inspector　光学与界面参数</summary>
+<nav><button id="slice">球形溶解</button><button id="preset">存配方</button><button id="record">存回放</button><button id="import">读入</button></nav>
+<input hidden id="pick" type="file" accept=".json">
+<div id="ranges"></div><small>支持拖入配方与回放。自录回放会包含自填文献和出处。</small>
+</details></aside>
+<footer class="chrome"><nav id="tabs"><button data-pane="logs">Console</button><button data-pane="timeline">Timeline</button><button data-pane="profile">Profiler</button><button id="demo">演示回放</button><span id="counter"></span></nav>
+<section id="logs" hidden></section><section id="timeline" hidden><p>逻辑步　·　120 Hz</p><input id="seek" type="range" min="0" max="1" value="0"><small>拖动时间轴恢复策展事件。回退后操作会开启新分支。</small></section>
+<section id="profile" hidden><span>琥珀　溯源命中率　　冷青　光学头速度　　灰　帧间隔</span><canvas id="scope" width="1440" height="108"></canvas></section></footer>
+<div id="status" class="chrome"></div><div id="wait">卷 十　 ·　 典 籍 循 证 策 展<br>正在装配透射光桌与文献索引</div>
+<script type="module" src="./src/main.js"></script></body></html>

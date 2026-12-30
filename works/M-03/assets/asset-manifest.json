@@ -1,0 +1,243 @@
+{
+  "gltf": {
+    "primitives": 38,
+    "triangles": 644784,
+    "draco": 38,
+    "webp": 27,
+    "external": 0,
+    "parts": [
+      {
+        "name": "architecture",
+        "primitives": 9,
+        "triangles": 187460
+      },
+      {
+        "name": "silt",
+        "primitives": 1,
+        "triangles": 19944
+      },
+      {
+        "name": "window0R",
+        "primitives": 2,
+        "triangles": 484
+      },
+      {
+        "name": "window0L",
+        "primitives": 2,
+        "triangles": 484
+      },
+      {
+        "name": "window1R",
+        "primitives": 2,
+        "triangles": 484
+      },
+      {
+        "name": "window1L",
+        "primitives": 2,
+        "triangles": 484
+      },
+      {
+        "name": "window2R",
+        "primitives": 2,
+        "triangles": 484
+      },
+      {
+        "name": "window2L",
+        "primitives": 2,
+        "triangles": 484
+      },
+      {
+        "name": "window3R",
+        "primitives": 2,
+        "triangles": 484
+      },
+      {
+        "name": "window3L",
+        "primitives": 2,
+        "triangles": 484
+      },
+      {
+        "name": "ward",
+        "primitives": 12,
+        "triangles": 433508
+      }
+    ]
+  },
+  "files": {
+    "ward-ao.bin": {
+      "bytes": 614965,
+      "sha256": "067b5d578e611070ce68f32942477e47900c1765195e61a427ce66ffca476499"
+    },
+    "ward-maps/brass-Color.webp": {
+      "bytes": 59862,
+      "sha256": "4a92a73877593f694ba5251319d9ed3fc15974eb34f2fd97140362b0c0a18659",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/brass-Normal.webp": {
+      "bytes": 147212,
+      "sha256": "c2916fd87d3d9f2c3ce4f5abddbaa33d4fa3956ac931d19d32849158c0fdde55",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/brass-Surface.webp": {
+      "bytes": 52476,
+      "sha256": "ba829e5e73c19f6dfe3cf26c4fc30f630471499dd7b341a1208143128e878f46",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/brick-Color.webp": {
+      "bytes": 1495068,
+      "sha256": "8a2f8dfac49f52cddbc876d373129ad6eeec1950fd24355d01962835fc37df4b",
+      "width": 2048,
+      "height": 2048
+    },
+    "ward-maps/brick-Normal.webp": {
+      "bytes": 2293548,
+      "sha256": "eb220db1cd589be78093a165ea4d182ed0b526ef3bb3517df19e18d4d8f0b48c",
+      "width": 2048,
+      "height": 2048
+    },
+    "ward-maps/brick-Surface.webp": {
+      "bytes": 377522,
+      "sha256": "82f0ad70835a356360d98470da8c36d10c751ead2e92dae77eff18f5fbd91db7",
+      "width": 2048,
+      "height": 2048
+    },
+    "ward-maps/frame-Color.webp": {
+      "bytes": 160310,
+      "sha256": "ab707c3b55803d306bf78995eeb42e9dbdf05008516912217b8fb9e6295731a2",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/frame-Normal.webp": {
+      "bytes": 272862,
+      "sha256": "cafb4cf6162f110d519a3a26b858b3f3b49e6c08ef4a7254e97ba5bc4d291533",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/frame-Surface.webp": {
+      "bytes": 153310,
+      "sha256": "a7b8a2dd7bbbb346a9ea46cd539d722f2004c471e058fa041201f0fe72836949",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/iron-Color.webp": {
+      "bytes": 18440,
+      "sha256": "f2555d4d09fb3683e123f49166205c744168df05f0adce450345de5b13ab2895",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/iron-Normal.webp": {
+      "bytes": 148932,
+      "sha256": "33fbbe6c293793536042b24c18f97af258314ec0c5b246d363a3a6ad4d01a60a",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/iron-Surface.webp": {
+      "bytes": 52554,
+      "sha256": "9ab822935597fb2d36dfcb69036debfd5ac9a0706a42527b887e4f471882fc12",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/linen-Color.webp": {
+      "bytes": 1170918,
+      "sha256": "991bd1101dced1ea190217fbd9e52e4c1f16b935c285b14150a23bca40ebba04",
+      "width": 2048,
+      "height": 2048
+    },
+    "ward-maps/linen-Normal.webp": {
+      "bytes": 2330474,
+      "sha256": "872d3f1096732f63ee713afd31830615cb55d0424a747edb0a0e08cf06e0eaf8",
+      "width": 2048,
+      "height": 2048
+    },
+    "ward-maps/linen-Surface.webp": {
+      "bytes": 389558,
+      "sha256": "ed395bc12c5ee209acdf33a6d3303c3a79c07696b9ce0c8df394b3f85c475fbc",
+      "width": 2048,
+      "height": 2048
+    },
+    "ward-maps/mortar-Color.webp": {
+      "bytes": 399356,
+      "sha256": "aa1aa434e968de9d6053010f7181ae1861cb0aeaa5aab60ca2394cb6efb18ac9",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/mortar-Normal.webp": {
+      "bytes": 576456,
+      "sha256": "293095ff6efcfd049d1993bae38760301ca0c98d70a0ee5a21c3b20d4a812f97",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/mortar-Surface.webp": {
+      "bytes": 104834,
+      "sha256": "a28a63e174685b19c1c1d04a099c2af020731d2adc57945e4d6f196f99964c3b",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/oak-Color.webp": {
+      "bytes": 866268,
+      "sha256": "137419247eb9b14e5a8e4c964a1ebc73cd234b81ea683d0d1025200c6f5faa84",
+      "width": 2048,
+      "height": 2048
+    },
+    "ward-maps/oak-Normal.webp": {
+      "bytes": 895212,
+      "sha256": "e14d1f67a1664191d428a7ecdccc5d1d3235b0ee708941bbbb28a845d96c3fb8",
+      "width": 2048,
+      "height": 2048
+    },
+    "ward-maps/oak-Surface.webp": {
+      "bytes": 563328,
+      "sha256": "0fb84c7e277763deb559263f3e985465db82c68027d39bae71e2ae84123811e0",
+      "width": 2048,
+      "height": 2048
+    },
+    "ward-maps/sediment-Color.webp": {
+      "bytes": 244684,
+      "sha256": "b5579f0cfc0453b697d64cb4142ea3d2b3a2ffe183eec68665aa770c643308a1",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/sediment-Normal.webp": {
+      "bytes": 573786,
+      "sha256": "351808c9563a7c161a97d3b180a9468d4220f5b96061cd77beb26eed861fe30a",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/sediment-Surface.webp": {
+      "bytes": 98270,
+      "sha256": "fc289ebedf71792b814372b07c87a7c064b72851046f3cb83aa0a679f23f1727",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/slate-Color.webp": {
+      "bytes": 311690,
+      "sha256": "70db7bc3a01684936690a3bf17f38afec6d7ffd78b1369bc057c7cbf10a9022e",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/slate-Normal.webp": {
+      "bytes": 575314,
+      "sha256": "550305b37fd13f7f6d48b2bf143152c6abf00923de7a1709dead36c9161b11d2",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward-maps/slate-Surface.webp": {
+      "bytes": 104108,
+      "sha256": "097f5418a7a7acad29ae7c3115e6ceda5233a8dd44d756339b40e09d5f9374f2",
+      "width": 1024,
+      "height": 1024
+    },
+    "ward.blend": {
+      "bytes": 33678145,
+      "sha256": "60b16502bc05f4abd34027d32e3f421e49644ff8229c8230d54f6fcc474083b6"
+    },
+    "ward.glb": {
+      "bytes": 24128696,
+      "sha256": "c1b812af71053b147ac2de7d3efa114d21488048bac17b48072e7b6ce6cb95f1"
+    }
+  },
+  "ao": "ward-ao.bin 为压缩前顶点 AO，随顶点色写入 GLB。"
+}

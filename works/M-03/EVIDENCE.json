@@ -1,0 +1,4200 @@
+{
+  "caseId": "M-03",
+  "revision": "R1",
+  "environment": {
+    "node": "v24.24.0",
+    "chromium": "158.0.8127.0",
+    "software": "SwiftShader",
+    "offline": true,
+    "sharedBundleSHA256": "b546dfd5df23b451a6818847f1e38abf83b33d9a216eb4c0aa25727649ca8c69",
+    "sharedModules": {
+      "shared/renderer.js": "f67c0d44d969602b374ed39f0bb826ec3f0194f225ce727fcc618cb6deb7fe63",
+      "shared/clock.js": "ce549c4fac03939dd16ce8112a49390ac347af7e2c7a1123472b43dc8c6cae4a",
+      "portal/brand.js": "1a8ff5508080cfa9b68ed844af4dde91f5bbe4f2029cabcb3885b441f4ec3d4b",
+      "vendor/three/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "vendor/three/three.webgpu.js": "eafead3154ec06093f3108bddceab360f048a6fcebd7c085d5aae0ab5404bd25",
+      "vendor/three/three.tsl.js": "d8f3cdb8b85b799a5631bd9a8d77e185d88ce1eb1bb051f48b332728a5423e3f"
+    }
+  },
+  "remountEnv": {
+    "node": "v24.24.0",
+    "chromium": "158.0.8127.0",
+    "software": "SwiftShader",
+    "offline": true,
+    "sharedBundleSHA256": "b546dfd5df23b451a6818847f1e38abf83b33d9a216eb4c0aa25727649ca8c69",
+    "sharedModules": {
+      "shared/renderer.js": "f67c0d44d969602b374ed39f0bb826ec3f0194f225ce727fcc618cb6deb7fe63",
+      "shared/clock.js": "ce549c4fac03939dd16ce8112a49390ac347af7e2c7a1123472b43dc8c6cae4a",
+      "portal/brand.js": "1a8ff5508080cfa9b68ed844af4dde91f5bbe4f2029cabcb3885b441f4ec3d4b",
+      "vendor/three/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "vendor/three/three.webgpu.js": "eafead3154ec06093f3108bddceab360f048a6fcebd7c085d5aae0ab5404bd25",
+      "vendor/three/three.tsl.js": "d8f3cdb8b85b799a5631bd9a8d77e185d88ce1eb1bb051f48b332728a5423e3f"
+    },
+    "width": 320,
+    "height": 180
+  },
+  "checks": {
+    "skill": "honest-data-story",
+    "knobs": 16,
+    "credits": true,
+    "metrics": {
+      "primitives": 38,
+      "triangles": 644784,
+      "draco": 38,
+      "webp": 27,
+      "external": 0
+    },
+    "scannedText": 39,
+    "issues": []
+  },
+  "unit": {
+    "P1": {
+      "months": 24,
+      "frozen": true,
+      "firstSum": 4298,
+      "secondSum": 1018.2,
+      "firstMean": 358.1666666666667,
+      "secondMean": 84.85000000000001,
+      "dropPct": 76.30991158678455,
+      "maxError": 2.2737367544323206e-13
+    },
+    "P2": {
+      "pairs": 276,
+      "maxError": 1.4551915228366852e-11,
+      "areaLF": 0.9999999999999997,
+      "linearLF": 2.619635787806809
+    },
+    "P3": {
+      "zeroLF": 1,
+      "cutLF": 2.8571428571428577,
+      "ratio": 1.619635787806809,
+      "visualRatio": 2.770387965162312,
+      "base": 410.475,
+      "alarm": true,
+      "hidden": 68
+    },
+    "P4": {
+      "vectors": 2,
+      "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+      "tampered": true,
+      "restored": true,
+      "byteChecks": 2986
+    },
+    "P5": {
+      "rates": [
+        30,
+        60,
+        120
+      ],
+      "ticks": 600,
+      "samples": 150,
+      "transitionSamples": 79,
+      "months": 24,
+      "lowHz": 110,
+      "highHz": 657.641258449377,
+      "maxError": 0
+    },
+    "P6": {
+      "ticks": 2241,
+      "events": 12,
+      "tamperTicks": 120,
+      "oldNotes": 0,
+      "maxError": 0,
+      "trace": "b6a6e0c0942984d3e803af8ba74d83ab91f8a429a77c830b5f2028cfa9e381a4"
+    }
+  },
+  "render": {
+    "backend": "webgl",
+    "details": false,
+    "environment": {
+      "width": 3840,
+      "height": 2160,
+      "deviceScaleFactor": 1,
+      "swiftShaderRequested": true,
+      "chromium": "158.0.8127.0"
+    },
+    "frames": [
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 3840,
+        "height": 2160,
+        "eye": [
+          10.049999999999997,
+          11.579999999999997,
+          33.93999999999999
+        ],
+        "target": [
+          0,
+          3.2699999999999996,
+          0
+        ],
+        "pmrem": true,
+        "drawCalls": 77,
+        "triangles": 774080,
+        "visibleTriangles": 738278,
+        "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "month": "1855-01",
+        "tampered": false,
+        "encoding": 0,
+        "layout": 0,
+        "lf": 0.9999999999999989,
+        "air": 0,
+        "windows": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "pose": "wide",
+        "file": "evidence/game.png",
+        "preview": "assets/previews/game.webp",
+        "sha256": "9f8f339326cabd0dae37ca00a4b7259ade4a3bb4d2800e164add60f8be7765c8",
+        "previewSha256": "8f5d8d6bae1c2c4a2c6e6f22f42b07f22e6d58e2b27d74c8e2ce0c302b0c34b8",
+        "bytes": 4757178,
+        "previewBytes": 185610
+      },
+      {
+        "mode": "dissolve",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 3840,
+        "height": 2160,
+        "eye": [
+          10.049999999999997,
+          11.579999999999997,
+          33.93999999999999
+        ],
+        "target": [
+          0,
+          3.2699999999999996,
+          0
+        ],
+        "pmrem": true,
+        "drawCalls": 80,
+        "triangles": 774080,
+        "visibleTriangles": 738278,
+        "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "month": "1855-01",
+        "tampered": false,
+        "encoding": 0,
+        "layout": 0,
+        "lf": 0.9999999999999989,
+        "air": 0,
+        "windows": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "pose": "wide",
+        "file": "evidence/dissolve.png",
+        "preview": "assets/previews/dissolve.webp",
+        "sha256": "d94736658520021e6714329b83f0b20e6d46ea7a2e91e667c45207573b4a9243",
+        "previewSha256": "0167e0762815f1a4f2490966e1d3cc1e784f45bd5e96e5f708ec389b2bf72ddf",
+        "bytes": 4274442,
+        "previewBytes": 169452
+      },
+      {
+        "mode": "xray",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 3840,
+        "height": 2160,
+        "eye": [
+          10.049999999999997,
+          11.579999999999997,
+          33.93999999999999
+        ],
+        "target": [
+          0,
+          3.2699999999999996,
+          0
+        ],
+        "pmrem": true,
+        "drawCalls": 66,
+        "triangles": 5090,
+        "visibleTriangles": 742840,
+        "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "month": "1855-01",
+        "tampered": false,
+        "encoding": 0,
+        "layout": 0,
+        "lf": 0.9999999999999989,
+        "air": 0,
+        "windows": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "pose": "wide",
+        "file": "evidence/xray.png",
+        "preview": "assets/previews/xray.webp",
+        "sha256": "d44b73b64c66628fcaa318befef74d7ef517ac7068fe0e0f0f152b166c614bb5",
+        "previewSha256": "0bc122094fdc5d6b9975167d253108106cd3d2d0b153a34ed22b81b8970148ce",
+        "bytes": 5729718,
+        "previewBytes": 204274
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "release": {
+      "before": {
+        "geometries": 71,
+        "textures": 38
+      },
+      "remaining": 0,
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "canvases": 0,
+      "aborted": true,
+      "audio": 0,
+      "children": 0
+    }
+  },
+  "details": {
+    "backend": "webgl",
+    "details": true,
+    "environment": {
+      "width": 1600,
+      "height": 900,
+      "deviceScaleFactor": 1,
+      "swiftShaderRequested": true,
+      "chromium": "158.0.8127.0"
+    },
+    "frames": [
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "eye": [
+          4.32,
+          8.699999999999996,
+          15.349999999999998
+        ],
+        "target": [
+          3.34,
+          7.309999999999998,
+          0.22999999999999998
+        ],
+        "pmrem": true,
+        "drawCalls": 73,
+        "triangles": 771164,
+        "visibleTriangles": 738278,
+        "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "month": "1855-01",
+        "tampered": false,
+        "encoding": 0,
+        "layout": 0,
+        "lf": 0.9999999999999989,
+        "air": 0,
+        "windows": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "pose": "rose",
+        "file": "assets/details/rose.webp",
+        "sha256": "c73f07ba5715a8e75c2091390595e7fda6909e83cf5c704e8e75c0587177f1d3",
+        "bytes": 252000
+      },
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "eye": [
+          2.2999999999999994,
+          6.700000000000001,
+          14.249999999999995
+        ],
+        "target": [
+          0,
+          1.35,
+          -0.51
+        ],
+        "pmrem": true,
+        "drawCalls": 72,
+        "triangles": 773490,
+        "visibleTriangles": 738170,
+        "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "month": "1855-07",
+        "tampered": false,
+        "encoding": 0,
+        "layout": 0,
+        "lf": 1,
+        "air": 1,
+        "windows": [
+          [
+            0,
+            -0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            -0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            -0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            -0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            0.6011984385140411,
+            0,
+            0.7990997669429512
+          ]
+        ],
+        "pose": "ward",
+        "file": "assets/details/ward.webp",
+        "sha256": "5cd048a29f9cf477646ddfa209c36518e00ba0f7c85158d6d84ac4a44c49a936",
+        "bytes": 488874
+      },
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "eye": [
+          5.99,
+          1.4100000000000001,
+          11.36
+        ],
+        "target": [
+          2.66,
+          -0.67,
+          4.94
+        ],
+        "pmrem": true,
+        "drawCalls": 46,
+        "triangles": 735550,
+        "visibleTriangles": 738278,
+        "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "month": "1855-01",
+        "tampered": false,
+        "encoding": 0,
+        "layout": 0,
+        "lf": 0.9999999999999989,
+        "air": 0,
+        "windows": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "pose": "drain",
+        "file": "assets/details/drain.webp",
+        "sha256": "d69b9228b6950fb56a90c939b1520da0eda8f05a3f7376d6972527ded4dadce3",
+        "bytes": 321866
+      },
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "eye": [
+          0.12000000000000005,
+          2.94,
+          -0.23999999999999932
+        ],
+        "target": [
+          -0.465,
+          1.19,
+          -2.78
+        ],
+        "pmrem": true,
+        "drawCalls": 52,
+        "triangles": 717540,
+        "visibleTriangles": 738278,
+        "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "month": "1855-01",
+        "tampered": false,
+        "encoding": 0,
+        "layout": 0,
+        "lf": 0.9999999999999989,
+        "air": 0,
+        "windows": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "pose": "tools",
+        "file": "assets/details/tools.webp",
+        "sha256": "79e61afce040057619f1647b71f652c94b890fadd760f9807d5989cc5b016d9e",
+        "bytes": 369492
+      },
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "eye": [
+          1.4500000000000004,
+          8.41,
+          16.48
+        ],
+        "target": [
+          0,
+          7.52,
+          0.31
+        ],
+        "pmrem": true,
+        "drawCalls": 67,
+        "triangles": 754028,
+        "visibleTriangles": 720950,
+        "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "month": "1855-01",
+        "tampered": false,
+        "encoding": 0,
+        "layout": 1,
+        "lf": 0.9999999999999989,
+        "air": 0,
+        "windows": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "pose": "modern",
+        "file": "assets/details/modern.webp",
+        "sha256": "25ff08bdba4f4ec1f7f47fcc208a4844142904cc7472b2c9cd35db4c0af069e2",
+        "bytes": 235980
+      },
+      {
+        "mode": "game",
+        "tick": 360,
+        "backend": "webgl",
+        "width": 1600,
+        "height": 900,
+        "eye": [
+          4.32,
+          8.699999999999996,
+          15.349999999999998
+        ],
+        "target": [
+          3.34,
+          7.309999999999998,
+          0.22999999999999998
+        ],
+        "pmrem": true,
+        "drawCalls": 73,
+        "triangles": 771164,
+        "visibleTriangles": 738278,
+        "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "month": "1855-01",
+        "tampered": false,
+        "encoding": 1,
+        "layout": 0,
+        "lf": 2.619635787806809,
+        "air": 0,
+        "windows": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "pose": "linear",
+        "file": "assets/details/linear.webp",
+        "sha256": "4ab602994a80721c507837808eef848dc8c2eea561576d174cb98cf9e3e44d31",
+        "bytes": 245798
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "release": {
+      "before": {
+        "geometries": 71,
+        "textures": 39
+      },
+      "remaining": 0,
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "canvases": 0,
+      "aborted": true,
+      "audio": 0,
+      "children": 0
+    }
+  },
+  "review": {
+    "backend": "webgl",
+    "errors": [],
+    "warnings": [],
+    "offsite": [],
+    "chromium": "158.0.8127.0",
+    "frame": {
+      "mode": "game",
+      "tick": 0,
+      "backend": "webgl",
+      "width": 1075,
+      "height": 800,
+      "eye": [
+        10.049999999999997,
+        11.579999999999997,
+        33.93999999999999
+      ],
+      "target": [
+        0,
+        3.2699999999999996,
+        0
+      ],
+      "pmrem": true,
+      "drawCalls": 77,
+      "triangles": 774080,
+      "visibleTriangles": 738278,
+      "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+      "month": "1855-01",
+      "tampered": false,
+      "encoding": 0,
+      "layout": 0,
+      "lf": 0.9999999999999989,
+      "air": 0,
+      "windows": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "pointer": {
+      "i": 10,
+      "x": 634.5930230532382,
+      "y": 320.38474459776086,
+      "initial": 9,
+      "date": "1855-02",
+      "y0": 7.309999942779541,
+      "z0": 0.3100000023841858,
+      "silt": 1,
+      "stroke": "柱长 LF 1.000",
+      "voicesBefore": 1,
+      "groups": 24
+    },
+    "hover": {
+      "index": 10,
+      "knob": 10,
+      "input": 10,
+      "steps": 2,
+      "partial": 0.041961384236443924
+    },
+    "lift": {
+      "index": 10,
+      "selected": 10,
+      "date": "1855-02",
+      "y": 7.369999885559082,
+      "z": 0.3499999940395355,
+      "complete": 1,
+      "k": 1.302929532858274,
+      "lf": 2.302929532858274,
+      "bar": "⚠ 柱长 LF 2.857",
+      "label": "⚠ 面积 LF 2.303",
+      "alert": true,
+      "cut": 65,
+      "rate": 822.8,
+      "expectedRate": 822.8
+    },
+    "controls": {
+      "selected": 12,
+      "changed": [
+        "monthIndex",
+        "encodingMode",
+        "layoutMode",
+        "barTruncatePct",
+        "acrylicClarity",
+        "clinicalLight",
+        "sonifyTempo",
+        "volume",
+        "cx",
+        "cy",
+        "cz",
+        "radius",
+        "azimuth",
+        "elevation",
+        "noise",
+        "burn"
+      ],
+      "toggled": true,
+      "restored": true,
+      "plane": 1,
+      "mode": "dissolve",
+      "xray": "xray",
+      "scene": "scene",
+      "game": "game"
+    },
+    "tour": {
+      "months": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "ticks": 960,
+      "budget": 960,
+      "active": 0,
+      "voices": 25,
+      "muted": true,
+      "reopened": true
+    },
+    "after": {
+      "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+      "attack": {
+        "hash": "e03d0857312a4dbb704f82bce45d63a23ea08d8067bd9197cdb9d6fbeaf1e4b9",
+        "expected": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "tampered": true
+      },
+      "blocked": true,
+      "guarded": true,
+      "isolated": true,
+      "restored": true,
+      "stats": {
+        "mode": "game",
+        "tick": 1072,
+        "backend": "webgl",
+        "width": 1075,
+        "height": 800,
+        "eye": [
+          10.049999999999999,
+          11.579999999999997,
+          33.94
+        ],
+        "target": [
+          0,
+          3.2699999999999996,
+          0
+        ],
+        "pmrem": true,
+        "drawCalls": 70,
+        "triangles": 756644,
+        "visibleTriangles": 720842,
+        "hash": "e03d0857312a4dbb704f82bce45d63a23ea08d8067bd9197cdb9d6fbeaf1e4b9",
+        "month": "1856-03",
+        "tampered": true,
+        "encoding": 0,
+        "layout": 1,
+        "lf": 1,
+        "air": 1,
+        "windows": [
+          [
+            0,
+            -0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            -0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            -0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            -0.6011984385140411,
+            0,
+            0.7990997669429512
+          ],
+          [
+            0,
+            0.6011984385140411,
+            0,
+            0.7990997669429512
+          ]
+        ]
+      },
+      "angles": [
+        1.29,
+        1.29,
+        1.29,
+        1.29,
+        1.29,
+        1.29,
+        1.29,
+        1.29
+      ],
+      "silt": 0.015,
+      "quiet": 1,
+      "silentSeek": true,
+      "chart": {
+        "date": "1856-03",
+        "bar": "柱长 LF 1.000",
+        "normal": true
+      },
+      "finalIndex": 23
+    },
+    "imports": {
+      "knobs": {
+        "monthIndex": 9,
+        "encodingMode": 0,
+        "layoutMode": 0,
+        "barTruncatePct": 0,
+        "acrylicClarity": 1,
+        "clinicalLight": 1,
+        "sonifyTempo": 3,
+        "volume": 40,
+        "cx": 2.55,
+        "cy": 3.52,
+        "cz": 1.39,
+        "radius": 5.88,
+        "azimuth": 18,
+        "elevation": 0,
+        "noise": 16,
+        "burn": 3.5
+      },
+      "invalidRejected": true,
+      "events": 12
+    },
+    "release": {
+      "before": {
+        "geometries": 72,
+        "textures": 39
+      },
+      "remaining": 0,
+      "after": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "canvases": 0,
+      "aborted": true,
+      "audio": 0,
+      "children": 0
+    },
+    "paper": {
+      "rows": 24,
+      "zero": 1,
+      "k": 1.62,
+      "linear": 2.62,
+      "same": "未定义",
+      "end": 1,
+      "cut": 2.857,
+      "baseline": 1,
+      "intercepted": true,
+      "actual": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f"
+    },
+    "passed": true
+  },
+  "remount": [
+    {
+      "backend": "webgl",
+      "chromium": "158.0.8127.0",
+      "swiftShaderRequested": true,
+      "rows": [
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 77,
+          "triangles": 774080,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "geometries": 64,
+            "textures": 38
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 1
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 77,
+          "triangles": 774080,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "geometries": 64,
+            "textures": 38
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 2
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 77,
+          "triangles": 774080,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "geometries": 64,
+            "textures": 38
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 3
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 77,
+          "triangles": 774080,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "geometries": 64,
+            "textures": 38
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 4
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 77,
+          "triangles": 774080,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "geometries": 64,
+            "textures": 38
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 5
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 77,
+          "triangles": 774080,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "geometries": 64,
+            "textures": 38
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 6
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 77,
+          "triangles": 774080,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "geometries": 64,
+            "textures": 38
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 7
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 77,
+          "triangles": 774080,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "geometries": 64,
+            "textures": 38
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 8
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 77,
+          "triangles": 774080,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "geometries": 64,
+            "textures": 38
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 9
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgl",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 77,
+          "triangles": 774080,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "geometries": 64,
+            "textures": 38
+          },
+          "remaining": 0,
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 10
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "backend": "webgpu",
+      "chromium": "158.0.8127.0",
+      "swiftShaderRequested": true,
+      "rows": [
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 78,
+          "triangles": 774081,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "attributes": 194,
+            "attributesSize": 25059832,
+            "geometries": 65,
+            "indexAttributes": 47,
+            "indexAttributesSize": 7743900,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 32,
+            "programsSize": 270796,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 40,
+            "texturesSize": 360615544,
+            "uniformBuffers": 89,
+            "uniformBuffersSize": 24064,
+            "total": 393714136
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 1
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 78,
+          "triangles": 774081,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "attributes": 194,
+            "attributesSize": 25059832,
+            "geometries": 65,
+            "indexAttributes": 47,
+            "indexAttributesSize": 7743900,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 32,
+            "programsSize": 270796,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 40,
+            "texturesSize": 360615544,
+            "uniformBuffers": 89,
+            "uniformBuffersSize": 24064,
+            "total": 393714136
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 2
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 78,
+          "triangles": 774081,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "attributes": 194,
+            "attributesSize": 25059832,
+            "geometries": 65,
+            "indexAttributes": 47,
+            "indexAttributesSize": 7743900,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 32,
+            "programsSize": 270796,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 40,
+            "texturesSize": 360615544,
+            "uniformBuffers": 89,
+            "uniformBuffersSize": 24064,
+            "total": 393714136
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 3
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 78,
+          "triangles": 774081,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "attributes": 194,
+            "attributesSize": 25059832,
+            "geometries": 65,
+            "indexAttributes": 47,
+            "indexAttributesSize": 7743900,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 32,
+            "programsSize": 270796,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 40,
+            "texturesSize": 360615544,
+            "uniformBuffers": 89,
+            "uniformBuffersSize": 24064,
+            "total": 393714136
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 4
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 78,
+          "triangles": 774081,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "attributes": 194,
+            "attributesSize": 25059832,
+            "geometries": 65,
+            "indexAttributes": 47,
+            "indexAttributesSize": 7743900,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 32,
+            "programsSize": 270796,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 40,
+            "texturesSize": 360615544,
+            "uniformBuffers": 89,
+            "uniformBuffersSize": 24064,
+            "total": 393714136
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 5
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 78,
+          "triangles": 774081,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "attributes": 194,
+            "attributesSize": 25059832,
+            "geometries": 65,
+            "indexAttributes": 47,
+            "indexAttributesSize": 7743900,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 32,
+            "programsSize": 270796,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 40,
+            "texturesSize": 360615544,
+            "uniformBuffers": 89,
+            "uniformBuffersSize": 24064,
+            "total": 393714136
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 6
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 78,
+          "triangles": 774081,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "attributes": 194,
+            "attributesSize": 25059832,
+            "geometries": 65,
+            "indexAttributes": 47,
+            "indexAttributesSize": 7743900,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 32,
+            "programsSize": 270796,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 40,
+            "texturesSize": 360615544,
+            "uniformBuffers": 89,
+            "uniformBuffersSize": 24064,
+            "total": 393714136
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 7
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 78,
+          "triangles": 774081,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "attributes": 194,
+            "attributesSize": 25059832,
+            "geometries": 65,
+            "indexAttributes": 47,
+            "indexAttributesSize": 7743900,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 32,
+            "programsSize": 270796,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 40,
+            "texturesSize": 360615544,
+            "uniformBuffers": 89,
+            "uniformBuffersSize": 24064,
+            "total": 393714136
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 8
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 78,
+          "triangles": 774081,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "attributes": 194,
+            "attributesSize": 25059832,
+            "geometries": 65,
+            "indexAttributes": 47,
+            "indexAttributesSize": 7743900,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 32,
+            "programsSize": 270796,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 40,
+            "texturesSize": 360615544,
+            "uniformBuffers": 89,
+            "uniformBuffersSize": 24064,
+            "total": 393714136
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 9
+        },
+        {
+          "mode": "game",
+          "tick": 0,
+          "backend": "webgpu",
+          "width": 320,
+          "height": 180,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 78,
+          "triangles": 774081,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "before": {
+            "attributes": 194,
+            "attributesSize": 25059832,
+            "geometries": 65,
+            "indexAttributes": 47,
+            "indexAttributesSize": 7743900,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 32,
+            "programsSize": 270796,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 4,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 40,
+            "texturesSize": 360615544,
+            "uniformBuffers": 89,
+            "uniformBuffersSize": 24064,
+            "total": 393714136
+          },
+          "remaining": 0,
+          "after": {
+            "attributes": 0,
+            "attributesSize": 0,
+            "geometries": 0,
+            "indexAttributes": 0,
+            "indexAttributesSize": 0,
+            "indirectStorageAttributes": 0,
+            "indirectStorageAttributesSize": 0,
+            "programs": 0,
+            "programsSize": 0,
+            "readbackBuffers": 0,
+            "readbackBuffersSize": 0,
+            "renderTargets": 0,
+            "storageAttributes": 0,
+            "storageAttributesSize": 0,
+            "textures": 0,
+            "texturesSize": 0,
+            "uniformBuffers": 0,
+            "uniformBuffersSize": 0,
+            "total": 0
+          },
+          "canvases": 0,
+          "aborted": true,
+          "audio": 0,
+          "children": 0,
+          "cycle": 10
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "offlineGallery": {
+    "offline": true,
+    "errors": [],
+    "desktop": [
+      [
+        "game.webp",
+        1600,
+        900,
+        3840,
+        2160
+      ],
+      [
+        "dissolve.webp",
+        1600,
+        900,
+        3840,
+        2160
+      ],
+      [
+        "xray.webp",
+        1600,
+        900,
+        3840,
+        2160
+      ],
+      [
+        "rose.webp",
+        1600,
+        900
+      ],
+      [
+        "ward.webp",
+        1600,
+        900
+      ],
+      [
+        "drain.webp",
+        1600,
+        900
+      ],
+      [
+        "tools.webp",
+        1600,
+        900
+      ],
+      [
+        "modern.webp",
+        1600,
+        900
+      ],
+      [
+        "linear.webp",
+        1600,
+        900
+      ]
+    ],
+    "mobile": [
+      [
+        "game.webp",
+        1600,
+        900,
+        3840,
+        2160
+      ],
+      [
+        "dissolve.webp",
+        1600,
+        900,
+        3840,
+        2160
+      ],
+      [
+        "xray.webp",
+        1600,
+        900,
+        3840,
+        2160
+      ],
+      [
+        "rose.webp",
+        1600,
+        900
+      ],
+      [
+        "ward.webp",
+        1600,
+        900
+      ],
+      [
+        "drain.webp",
+        1600,
+        900
+      ],
+      [
+        "tools.webp",
+        1600,
+        900
+      ],
+      [
+        "modern.webp",
+        1600,
+        900
+      ],
+      [
+        "linear.webp",
+        1600,
+        900
+      ]
+    ]
+  },
+  "modeChecks": [
+    {
+      "backend": "webgpu",
+      "frames": [
+        {
+          "mode": "game",
+          "tick": 360,
+          "backend": "webgpu",
+          "width": 760,
+          "height": 428,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 78,
+          "triangles": 774081,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "mode": "dissolve",
+          "tick": 360,
+          "backend": "webgpu",
+          "width": 760,
+          "height": 428,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 81,
+          "triangles": 774081,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "mode": "xray",
+          "tick": 360,
+          "backend": "webgpu",
+          "width": 760,
+          "height": 428,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 67,
+          "triangles": 1480595,
+          "visibleTriangles": 742840,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "release": {
+        "before": {
+          "attributes": 201,
+          "attributesSize": 25527880,
+          "geometries": 72,
+          "indexAttributes": 102,
+          "indexAttributesSize": 19835724,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 46,
+          "programsSize": 425830,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 4,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 40,
+          "texturesSize": 363827704,
+          "uniformBuffers": 214,
+          "uniformBuffersSize": 53120,
+          "total": 409670258
+        },
+        "remaining": 0,
+        "after": {
+          "attributes": 0,
+          "attributesSize": 0,
+          "geometries": 0,
+          "indexAttributes": 0,
+          "indexAttributesSize": 0,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 0,
+          "programsSize": 0,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 0,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 0,
+          "texturesSize": 0,
+          "uniformBuffers": 0,
+          "uniformBuffersSize": 0,
+          "total": 0
+        },
+        "canvases": 0,
+        "aborted": true,
+        "audio": 0,
+        "children": 0
+      }
+    },
+    {
+      "backend": "webgl",
+      "frames": [
+        {
+          "mode": "game",
+          "tick": 360,
+          "backend": "webgl",
+          "width": 1200,
+          "height": 675,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 77,
+          "triangles": 774080,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "mode": "dissolve",
+          "tick": 360,
+          "backend": "webgl",
+          "width": 1200,
+          "height": 675,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 80,
+          "triangles": 774080,
+          "visibleTriangles": 738278,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "mode": "xray",
+          "tick": 360,
+          "backend": "webgl",
+          "width": 1200,
+          "height": 675,
+          "eye": [
+            10.049999999999997,
+            11.579999999999997,
+            33.93999999999999
+          ],
+          "target": [
+            0,
+            3.2699999999999996,
+            0
+          ],
+          "pmrem": true,
+          "drawCalls": 66,
+          "triangles": 5090,
+          "visibleTriangles": 742840,
+          "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+          "month": "1855-01",
+          "tampered": false,
+          "encoding": 0,
+          "layout": 0,
+          "lf": 0.9999999999999989,
+          "air": 0,
+          "windows": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "release": {
+        "before": {
+          "geometries": 71,
+          "textures": 38
+        },
+        "remaining": 0,
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "canvases": 0,
+        "aborted": true,
+        "audio": 0,
+        "children": 0
+      }
+    }
+  ],
+  "notes": [
+    "三态小样与十轮重挂检验渲染、资源释放。回放栏同步与导入校验另见交互记录，局部镜头以 details 为准。",
+    "月表按 R 包 HistData 的 Nightingale 数据转录，口径是东部英军各月年化千分率。斯库台营房为教学模型。",
+    "可见三角面为可见节点的索引或顶点展开数，提交值取底座渲染器。",
+    "重挂记录反映所测浏览器的资源计数、画布和监听器释放，不测独立显卡帧率或驱动内部缓存。",
+    "透明光学效果采用 PMREM、解析折射方向与透明合成。未模拟亚克力层间的多次内反射。",
+    "SHA-256 按文件内容逐项计算，排除 EVIDENCE.json 自身。"
+  ],
+  "sha256": {
+    "CREDITS.md": "d084496449e1fe304fd514eadbcfa816c4366ff5a01bacb16ad3576bc689a455",
+    "KNOBS.json": "720cef9b4ae9a28a409999ff5927e2687bffdf3d1ffb1f8332489db1ebb2014e",
+    "README.md": "f23bcda37dabbed72e262066d29553e30422ba58093d151f001740cc45c230a7",
+    "SKILL.md": "6f88a83a0c60fcbc90e28a4f2713acc1c2df28f78b553a3161535fc15281c458",
+    "assets/README.md": "aba84ef96dee0852db21cbcf714a9424d2e12bc6b2b54e68bb23159adbefe5d7",
+    "assets/asset-manifest.json": "cb982381031f0bd6f6de99d4f8bb6c53f4fe7074baa1002b7dd00e3fda776352",
+    "assets/details/drain.webp": "d69b9228b6950fb56a90c939b1520da0eda8f05a3f7376d6972527ded4dadce3",
+    "assets/details/linear.webp": "4ab602994a80721c507837808eef848dc8c2eea561576d174cb98cf9e3e44d31",
+    "assets/details/modern.webp": "25ff08bdba4f4ec1f7f47fcc208a4844142904cc7472b2c9cd35db4c0af069e2",
+    "assets/details/rose.webp": "c73f07ba5715a8e75c2091390595e7fda6909e83cf5c704e8e75c0587177f1d3",
+    "assets/details/tools.webp": "79e61afce040057619f1647b71f652c94b890fadd760f9807d5989cc5b016d9e",
+    "assets/details/ward.webp": "5cd048a29f9cf477646ddfa209c36518e00ba0f7c85158d6d84ac4a44c49a936",
+    "assets/previews/dissolve.webp": "0167e0762815f1a4f2490966e1d3cc1e784f45bd5e96e5f708ec389b2bf72ddf",
+    "assets/previews/game.webp": "8f5d8d6bae1c2c4a2c6e6f22f42b07f22e6d58e2b27d74c8e2ce0c302b0c34b8",
+    "assets/previews/xray.webp": "0bc122094fdc5d6b9975167d253108106cd3d2d0b153a34ed22b81b8970148ce",
+    "assets/ward-ao.bin": "067b5d578e611070ce68f32942477e47900c1765195e61a427ce66ffca476499",
+    "assets/ward-maps/brass-Color.webp": "4a92a73877593f694ba5251319d9ed3fc15974eb34f2fd97140362b0c0a18659",
+    "assets/ward-maps/brass-Normal.webp": "c2916fd87d3d9f2c3ce4f5abddbaa33d4fa3956ac931d19d32849158c0fdde55",
+    "assets/ward-maps/brass-Surface.webp": "ba829e5e73c19f6dfe3cf26c4fc30f630471499dd7b341a1208143128e878f46",
+    "assets/ward-maps/brick-Color.webp": "8a2f8dfac49f52cddbc876d373129ad6eeec1950fd24355d01962835fc37df4b",
+    "assets/ward-maps/brick-Normal.webp": "eb220db1cd589be78093a165ea4d182ed0b526ef3bb3517df19e18d4d8f0b48c",
+    "assets/ward-maps/brick-Surface.webp": "82f0ad70835a356360d98470da8c36d10c751ead2e92dae77eff18f5fbd91db7",
+    "assets/ward-maps/frame-Color.webp": "ab707c3b55803d306bf78995eeb42e9dbdf05008516912217b8fb9e6295731a2",
+    "assets/ward-maps/frame-Normal.webp": "cafb4cf6162f110d519a3a26b858b3f3b49e6c08ef4a7254e97ba5bc4d291533",
+    "assets/ward-maps/frame-Surface.webp": "a7b8a2dd7bbbb346a9ea46cd539d722f2004c471e058fa041201f0fe72836949",
+    "assets/ward-maps/iron-Color.webp": "f2555d4d09fb3683e123f49166205c744168df05f0adce450345de5b13ab2895",
+    "assets/ward-maps/iron-Normal.webp": "33fbbe6c293793536042b24c18f97af258314ec0c5b246d363a3a6ad4d01a60a",
+    "assets/ward-maps/iron-Surface.webp": "9ab822935597fb2d36dfcb69036debfd5ac9a0706a42527b887e4f471882fc12",
+    "assets/ward-maps/linen-Color.webp": "991bd1101dced1ea190217fbd9e52e4c1f16b935c285b14150a23bca40ebba04",
+    "assets/ward-maps/linen-Normal.webp": "872d3f1096732f63ee713afd31830615cb55d0424a747edb0a0e08cf06e0eaf8",
+    "assets/ward-maps/linen-Surface.webp": "ed395bc12c5ee209acdf33a6d3303c3a79c07696b9ce0c8df394b3f85c475fbc",
+    "assets/ward-maps/mortar-Color.webp": "aa1aa434e968de9d6053010f7181ae1861cb0aeaa5aab60ca2394cb6efb18ac9",
+    "assets/ward-maps/mortar-Normal.webp": "293095ff6efcfd049d1993bae38760301ca0c98d70a0ee5a21c3b20d4a812f97",
+    "assets/ward-maps/mortar-Surface.webp": "a28a63e174685b19c1c1d04a099c2af020731d2adc57945e4d6f196f99964c3b",
+    "assets/ward-maps/oak-Color.webp": "137419247eb9b14e5a8e4c964a1ebc73cd234b81ea683d0d1025200c6f5faa84",
+    "assets/ward-maps/oak-Normal.webp": "e14d1f67a1664191d428a7ecdccc5d1d3235b0ee708941bbbb28a845d96c3fb8",
+    "assets/ward-maps/oak-Surface.webp": "0fb84c7e277763deb559263f3e985465db82c68027d39bae71e2ae84123811e0",
+    "assets/ward-maps/sediment-Color.webp": "b5579f0cfc0453b697d64cb4142ea3d2b3a2ffe183eec68665aa770c643308a1",
+    "assets/ward-maps/sediment-Normal.webp": "351808c9563a7c161a97d3b180a9468d4220f5b96061cd77beb26eed861fe30a",
+    "assets/ward-maps/sediment-Surface.webp": "fc289ebedf71792b814372b07c87a7c064b72851046f3cb83aa0a679f23f1727",
+    "assets/ward-maps/slate-Color.webp": "70db7bc3a01684936690a3bf17f38afec6d7ffd78b1369bc057c7cbf10a9022e",
+    "assets/ward-maps/slate-Normal.webp": "550305b37fd13f7f6d48b2bf143152c6abf00923de7a1709dead36c9161b11d2",
+    "assets/ward-maps/slate-Surface.webp": "097f5418a7a7acad29ae7c3115e6ceda5233a8dd44d756339b40e09d5f9374f2",
+    "assets/ward.blend": "60b16502bc05f4abd34027d32e3f421e49644ff8229c8230d54f6fcc474083b6",
+    "assets/ward.glb": "c1b812af71053b147ac2de7d3efa114d21488048bac17b48072e7b6ce6cb95f1",
+    "capture.mjs": "af0ba7acd06072b59d926ca2a9d9e082f38fcce90eba7fa807819efebe1332da",
+    "evidence/dissolve.png": "d94736658520021e6714329b83f0b20e6d46ea7a2e91e667c45207573b4a9243",
+    "evidence/game.png": "9f8f339326cabd0dae37ca00a4b7259ade4a3bb4d2800e164add60f8be7765c8",
+    "evidence/xray.png": "d44b73b64c66628fcaa318befef74d7ef517ac7068fe0e0f0f152b166c614bb5",
+    "examples/preset.json": "604563040d5a75796fda22e56842b115b059a95a957f9f0a611e5447e17f0f8a",
+    "examples/replay.json": "7bba4e5ebe4707b8f095e5154255fcf0103fd839e445e1d2aec5e4643c590017",
+    "explainer.html": "8801b982564dd7428b5136acaf0bf3b43bcfb726778526271355262c1b5838ce",
+    "interact.mjs": "714e9491708e27dee047393272aed973bca8913096d499e9106038905947b9eb",
+    "ledger-test.mjs": "a682b3107224d493defca10cf408536b4c87a4feaa87c519194a79e16c08d3dd",
+    "live.html": "4e211e03d1e47868f362416be0668b5e36d4154e84d9ca4a192bffd51f8f33f2",
+    "package.json": "89c47db7851f89caec72da4f215ebc21cf1e294aeef3b45d2583562d846ab035",
+    "register.mjs": "96d7cf522646d71f7b1fd224084bc9682009375794db390ae6cb889d51cb1d15",
+    "review.html": "49362913761282fb994139eb2830db16879172e5ec2158f69c7490930d60df33",
+    "schemas/preset.schema.json": "6891b3f6f5782b3a0ee48bb579b38e8dabdb7eec9cd68bce344503d06ef1bac5",
+    "schemas/replay.schema.json": "ee6ee6da5ec4767477ac602e74d047d075ceb920db994980d6e35710a965c9d2",
+    "serve.mjs": "979f6b53fc885012cc41fcce7fcda71c18a40a72046132c0c5c03a9170f0d0e1",
+    "src/charts.css": "b132d9e404d66d6066bb35b088a4418a33f2dcf09259632a482ee3c1816647fd",
+    "src/charts.js": "42cd111753c3a69dc1d59cce455876ddc61c5d518ccdf7b24d232ac934bcb6f4",
+    "src/instrument.js": "d99d6d82190bc0dde5afb7fa938ec4c39e4ebe88aca712e820965a0bfafb6c7e",
+    "src/kit.js": "8a84148dd37ad4cb3781b1ba111b8720d80e16339c4e159ffbdf7a55e7f0cc20",
+    "src/ledger.js": "0d733252f9b4a5be8bce64bd5d0806cdae0ce7042871b763dfbe6333b54920c6",
+    "src/main.js": "6463f402745f32a385622c919d14d47ed5e2d0436feaae1ec6271722e9b5510e",
+    "src/meter.js": "01f597f07b49431d435069452096b8321229187f15ef365f00f1d8feddfec558",
+    "src/music.js": "1641fa25249ae6b69bb64a81992938a0ff869de3fef04992cd982b72a35453e9",
+    "src/nightingale-1858.json": "b5295ff5ec116af7e7ced3f79822285382e81a38a8cc3e5d1589f8e2edd24501",
+    "src/panels.js": "8de84c739cbaafbf7c8f3178336ca51cfad21df1a1483b3651df607a46de7227",
+    "src/section.js": "8cbfe066191e0123a03e2a2c44617bf7d13c296f8080dbc793a2e6ef6552862c",
+    "src/simulation.js": "05da9ae73297b8f4917585e41708483616142fdb4caba6e42e945e28d7922776",
+    "src/stage.js": "2bd8a7bcabfdf321f105bec95445240df392223aaecc55fa78410872faf67611",
+    "src/studio.js": "abf1ae1bbd04c54c202c77d23d8b1681057eebf378e9fa5157568e2fbbab0f5d",
+    "src/vent.js": "59c7b71c61bfee07040846c0d281a4b0c96e55c5be89fc287e0408211bf00f76",
+    "src/workbench.css": "cac73754b77c96aff9815c54f3ef357e3a7b86ff7da4e7ce85460f02afdb3f6c",
+    "start.bat": "0fc81fb718456706dde2c99cf43953f24f3bef67f9588b0cf4055ea4ef3562ff",
+    "start.command": "b5760fed04a7b7a394080a4ce4d2d8d7a1061f3f05e2f576c3b58a1eaa5a6122",
+    "unit.mjs": "f5836600e8a5dde7f2d9aad8a809563b987cba539e71bea7a234be0789d8a003",
+    "verify.mjs": "611960afa55b378c2f94f0d4c1d4fe18669352c9e150fd64316325ad26f25198"
+  }
+}
