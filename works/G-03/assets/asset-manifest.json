@@ -1,0 +1,1040 @@
+{
+  "caseId": "G-03",
+  "revision": "R2",
+  "units": "m",
+  "glTFUpAxis": "Y",
+  "front": "+Z",
+  "scope": "GLB 计数按每份网格的图元统计，含独立备选角色。实际绘制另计实例化书函、动态连杆、灯光与诊断图层。以 EVIDENCE.json 的浏览器记录为准。",
+  "shelfSlots": 264,
+  "ao": {
+    "file": "vertex-ao.bin",
+    "type": "uint8",
+    "samples": 726372,
+    "ordering": "Draco 编码前按图元、拆点后的顶点顺序"
+  },
+  "mappings": {
+    "building": "library_pavilion.glb",
+    "artifacts": "clues/artifacts.glb",
+    "preferred": "keeper_rig.glb",
+    "fallback": "keeper_default.glb"
+  },
+  "models": {
+    "clues/artifacts.glb": {
+      "generator": "Workshop G-03 | plate, folio and lost-wax objects",
+      "extensionsRequired": [
+        "EXT_texture_webp"
+      ],
+      "meshes": 19,
+      "primitives": 19,
+      "triangles": 57483,
+      "draco": 0,
+      "roots": [
+        "ledger",
+        "seal",
+        "ash",
+        "brazier",
+        "desk"
+      ],
+      "materials": [
+        "G03_paint",
+        "G03_ledger",
+        "G03_wood",
+        "G03_metal",
+        "G03_ceramic",
+        "G03_ash",
+        "G03_bronze",
+        "G03_mask",
+        "G03_ember",
+        "G03_coal",
+        "G03_lacquer"
+      ],
+      "skinJoints": [],
+      "clips": [],
+      "images": [
+        {
+          "index": 0,
+          "name": "ledger",
+          "mimeType": "image/webp",
+          "width": 2048,
+          "height": 2048,
+          "sha256": "c68fdd3c7860a669319beab800a01a3b08636591ac65c4bbd9cfcb754885f066"
+        },
+        {
+          "index": 1,
+          "name": "ledgerM",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "366bfb9126125edfa6c6b2e4ffb9573a2e34a5c9d3b1b34d293a7210efe986f2"
+        },
+        {
+          "index": 2,
+          "name": "ledgerN",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "04e51571245af5993d6132909430ccf786c169c96c707f442c02bead27249748"
+        },
+        {
+          "index": 3,
+          "name": "wood",
+          "mimeType": "image/webp",
+          "width": 2048,
+          "height": 2048,
+          "sha256": "86b2cf0adcbb1a13da36365b2baea6c554317131e5cd99d15c22b01be393e24c"
+        },
+        {
+          "index": 4,
+          "name": "woodM",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "f1d276fffd969bc32c8a0d369791ab82c3a887917dfe94ce2a077d72c3903827"
+        },
+        {
+          "index": 5,
+          "name": "woodN",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "53d78ebe6042d37309816948fde80d7a9ef6bb84ba11f2dbf8c8a430c62c7bdd"
+        },
+        {
+          "index": 6,
+          "name": "metal",
+          "mimeType": "image/webp",
+          "width": 2048,
+          "height": 2048,
+          "sha256": "2910e1fd93de77a8da9898d7837ab90d257953644b0b295283ce05bd3038a0ad"
+        },
+        {
+          "index": 7,
+          "name": "metalM",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "d57e04b942ec8cf552d48af72d47b976c4b592d291ddef5cd9070df38f78d80d"
+        },
+        {
+          "index": 8,
+          "name": "metalN",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "68969bab7b085f5aeacdcd7539f6d72da537f3d1fa83a06634be75ec471006a9"
+        },
+        {
+          "index": 9,
+          "name": "ceramic",
+          "mimeType": "image/webp",
+          "width": 2048,
+          "height": 2048,
+          "sha256": "c236baee6cbba7006247f814930a48782738d3739c28264f9e0a5f95c0caab2c"
+        },
+        {
+          "index": 10,
+          "name": "ceramicM",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "c5cfcada1e77e2c674b08c9a2a295f2171aa59a2550225c863f98922d7127262"
+        },
+        {
+          "index": 11,
+          "name": "ceramicN",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "fa7a54900028422815831e828a19ce808ea73a2217bc74525a81a5f4d1ef624a"
+        },
+        {
+          "index": 12,
+          "name": "ash",
+          "mimeType": "image/webp",
+          "width": 2048,
+          "height": 2048,
+          "sha256": "9043d38f4ccbe074373a22107d9be79428f085eb534e720d977d5a177c535c90"
+        },
+        {
+          "index": 13,
+          "name": "ashM",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "cca9bd0f3bdf04b1e548ace1fbc8d560fb8c29d4801e31ad51b1d0d1078293cb"
+        },
+        {
+          "index": 14,
+          "name": "ashN",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "272b8a8760abb095bae7a28f7d46b09aac62299973466a2dd63ce873ff358d9f"
+        },
+        {
+          "index": 15,
+          "name": "mask",
+          "mimeType": "image/webp",
+          "width": 2048,
+          "height": 2048,
+          "sha256": "e148a2ca6281f1c5fa130d92d412dcac454ef78771aa2d6969480c7419900b7e"
+        },
+        {
+          "index": 16,
+          "name": "maskM",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "78b2848b09c997e33cc8aa50955a4411390dcbc617a8f0f9895652812b11b63e"
+        },
+        {
+          "index": 17,
+          "name": "maskN",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "65af1f892a3120765ead0e48eeacb771de40200e37ff54a35249ed033cb4bd17"
+        }
+      ]
+    },
+    "keeper_default.glb": {
+      "generator": "G-03 / Blender 4.3.2",
+      "sourceSHA256": "a830580355b7176447b3c638f08fd04896c297133febf05f202387cf06305718",
+      "extensionsRequired": [],
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 57999,
+      "draco": 0,
+      "roots": [
+        "Hips",
+        "Keeper"
+      ],
+      "materials": [
+        "Scholar_Robe"
+      ],
+      "skinJoints": [
+        43
+      ],
+      "clips": [],
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "56a705a2efe2403d68789f5953998fd31b2122ab80b6710002343a021d210513"
+        },
+        {
+          "index": 1,
+          "mimeType": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "dc9c5f2f172c7dc0d2e750f8cbebc66ac5499e9f291a2c846ae0d96c00ca039d"
+        },
+        {
+          "index": 2,
+          "mimeType": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "6052433862a992de495f44549c91e42d8b609ec1ea08a6cc6c207eec94b3adf0"
+        }
+      ]
+    },
+    "keeper_rig.glb": {
+      "generator": "G-03 / Blender 4.3.2",
+      "sourceSHA256": "a830580355b7176447b3c638f08fd04896c297133febf05f202387cf06305718",
+      "extensionsRequired": [],
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 106991,
+      "draco": 0,
+      "roots": [
+        "Hips",
+        "Keeper"
+      ],
+      "materials": [
+        "Scholar_Robe"
+      ],
+      "skinJoints": [
+        43
+      ],
+      "clips": [],
+      "images": [
+        {
+          "index": 0,
+          "mimeType": "image/jpeg",
+          "width": 2048,
+          "height": 2048,
+          "sha256": "8b6d49b966ccf3a170b80e48b544c000964485c6111c720478cd6cebf4b6ae45"
+        },
+        {
+          "index": 1,
+          "mimeType": "image/jpeg",
+          "width": 2048,
+          "height": 2048,
+          "sha256": "b25de998e09524e7837c160f59d9c6acbc315ab68767b279209805bf1d5cf0a0"
+        },
+        {
+          "index": 2,
+          "mimeType": "image/png",
+          "width": 2048,
+          "height": 2048,
+          "sha256": "ab18889dcd881077661c3e1d0700b4aaf4a8b33a7aa72d76c740319c847ded90"
+        }
+      ]
+    },
+    "library_pavilion.glb": {
+      "generator": "Blender 4.3.2 / G03 atelier R2",
+      "extensionsRequired": [
+        "KHR_draco_mesh_compression",
+        "EXT_texture_webp"
+      ],
+      "meshes": 20,
+      "primitives": 78,
+      "triangles": 322256,
+      "draco": 78,
+      "roots": [
+        "foundation",
+        "frame",
+        "ladder",
+        "desk",
+        "archive",
+        "doorL",
+        "doorR",
+        "wheel0",
+        "bolt0",
+        "wheel1",
+        "bolt1",
+        "wheel2",
+        "bolt2",
+        "gear0",
+        "gear1",
+        "gear2",
+        "gear3",
+        "gear4",
+        "lightwork",
+        "roof"
+      ],
+      "materials": [
+        "clay",
+        "stone",
+        "mortar",
+        "brick",
+        "bronze",
+        "tile",
+        "li",
+        "nan",
+        "gold",
+        "red",
+        "straw",
+        "cloth",
+        "paper",
+        "copper"
+      ],
+      "skinJoints": [],
+      "clips": [],
+      "images": [
+        {
+          "index": 0,
+          "name": "clay-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "0a46b18659c2d179eea23c52a7d36a675280c4934610f36e177504929653e778"
+        },
+        {
+          "index": 1,
+          "name": "clay-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "b3074bff8555da1323ca90996067ff7fd57b1b9fb537705d4f400e385c973690"
+        },
+        {
+          "index": 2,
+          "name": "clay-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "21b4755064ec9aadfc9073836f44ad42a70b2ef02121fc6c70a28e0cae760fdf"
+        },
+        {
+          "index": 3,
+          "name": "stone-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "b96b0c14b0468aa2c95a9c09303fce3e140bad17035e45cde2af392fc0f53c06"
+        },
+        {
+          "index": 4,
+          "name": "stone-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "86c7afd5a72041173453c6eb419a687d3782417fa47e2167f31c371e64a1a05e"
+        },
+        {
+          "index": 5,
+          "name": "stone-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "8546407c11d3bfb997128cf97575bc4a3502a9b60a10c47b3377f8577986e732"
+        },
+        {
+          "index": 6,
+          "name": "mortar-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "585f84c15dcd08f8b451cd9acde2893413add465469b160bdb1d8814bab38668"
+        },
+        {
+          "index": 7,
+          "name": "mortar-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "e26efc5c77cf26fd27d693e514d905c127779bd4daf2de3e0bdcd0ad63b3d874"
+        },
+        {
+          "index": 8,
+          "name": "mortar-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "fb1974b56483edbf3d88cd4d231dbee7bdffb07c1a27631306f152e1de2312b7"
+        },
+        {
+          "index": 9,
+          "name": "brick-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "2a07cba90829f0e80a6d271bcabf2813dda28f0fcde9141256a0d2ea006d43ff"
+        },
+        {
+          "index": 10,
+          "name": "brick-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "4dac6e238fd4743f383fe48716e3ed1aae38e90511c64fc17cc013ab1d0aa6fd"
+        },
+        {
+          "index": 11,
+          "name": "brick-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "1c5b025f157d4f03a72c1ea033ae8a9f47bb4e86842add64f4e66bf608114999"
+        },
+        {
+          "index": 12,
+          "name": "bronze-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "29976ed10ad6daed39f79bdf75def9e449b500ab65cc4e8c9da3b9a538c6c286"
+        },
+        {
+          "index": 13,
+          "name": "bronze-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "337df9df55a5ab088ca099ea0fdda2bd8fa747653747771faa00c7f3c128a29d"
+        },
+        {
+          "index": 14,
+          "name": "bronze-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "e8e1f42245112252303090ab973fd89156d4ddb2e8dcfb9f62c7c010796c674b"
+        },
+        {
+          "index": 15,
+          "name": "tile-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "0730ce1c5ee0a04f056cb3129eb30b05f33612769ad4cfc9fe6ae8bc535c7c03"
+        },
+        {
+          "index": 16,
+          "name": "tile-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "eee0d8094580b8a052ae256ca333055ba6a2dd84f14c9c4c7329df2b8f0dd915"
+        },
+        {
+          "index": 17,
+          "name": "tile-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "8ccb582963a2af6645d8d284812fe24471a97d1daa7ae4f05eb434a41f083137"
+        },
+        {
+          "index": 18,
+          "name": "li-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "8631feb214d4fde1e9e67db02f9fd1a1b3d29fd1f0e984db588c541af8e13fcb"
+        },
+        {
+          "index": 19,
+          "name": "li-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "b80d1d3e73a98c7b8a0d04b615e20c1d125d7c6cf67f91d6b40767b4b46c6624"
+        },
+        {
+          "index": 20,
+          "name": "li-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "f025f7f5a54955d9abb398bd0bbab04600373ee38107d3ebf0ce4802af0ab7a7"
+        },
+        {
+          "index": 21,
+          "name": "nan-Color",
+          "mimeType": "image/webp",
+          "width": 2048,
+          "height": 2048,
+          "sha256": "aa155de96ccc189c3cfd5b5f877b5a4c070ac00e3f9eb50ed0602fbebe69d226"
+        },
+        {
+          "index": 22,
+          "name": "nan-Surface",
+          "mimeType": "image/webp",
+          "width": 2048,
+          "height": 2048,
+          "sha256": "b09041b2a2c1dbd903028f20e81368bb7ea3aa218439d3d8056f6c01b69984a1"
+        },
+        {
+          "index": 23,
+          "name": "nan-Normal",
+          "mimeType": "image/webp",
+          "width": 2048,
+          "height": 2048,
+          "sha256": "001fd9c48b4c1c60c01ba385a00eb26b2980cdec971557b7d2ae4b50f41923a4"
+        },
+        {
+          "index": 24,
+          "name": "gold-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "c0c2b8dac82d945fc58e7827c655b30b1e8a70d518b68e18f91e135bbdc540a9"
+        },
+        {
+          "index": 25,
+          "name": "gold-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "e1ba38422397b3242f9f08ccb98ddeb90683f61f6ff660c041f4582f8bcadc0a"
+        },
+        {
+          "index": 26,
+          "name": "gold-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "400322c8b03805ed0230ec4c9992c59b565ef9cf724e64407f84c29586e101a8"
+        },
+        {
+          "index": 27,
+          "name": "red-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "8fabf570aa4af16e2ff63ec9559dd0db543558d6ad05c1ef4e5cd82c29a34947"
+        },
+        {
+          "index": 28,
+          "name": "red-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "3ec460dab1cd73783988aba4a2679eb0c84fd3c657861345020485897e0e1c2b"
+        },
+        {
+          "index": 29,
+          "name": "red-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "9dd0a89251f0805f7e51288da5a904bdb93d1c028ae79ab37c8c9c75c7a16037"
+        },
+        {
+          "index": 30,
+          "name": "straw-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "cb39c8632f0d0a5375311280765df638ed2243dfdb42e22d44fc869f7c2f21b4"
+        },
+        {
+          "index": 31,
+          "name": "straw-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "0abae7ad1cc6c2b29a18a46b2115d416d786ee7a4868e0c25c33d6a308c7e275"
+        },
+        {
+          "index": 32,
+          "name": "straw-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "662982da45d1e7358c45ef601bd8429fa93e3abf658fd7fbe966605e62bdbb79"
+        },
+        {
+          "index": 33,
+          "name": "cloth-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "89ba2e6e1701fcfd840d31ef05e5ca7d5855466fcea720c9d2f4d135ce8c07c0"
+        },
+        {
+          "index": 34,
+          "name": "cloth-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "dd837b014bb812968069790e6c47dae3faacf61d1a2e5187bf20640e6fcdfaf8"
+        },
+        {
+          "index": 35,
+          "name": "cloth-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "0a3fbaec54b477d91fddfa3c471463de9d27eb63e4c8ffc702371080a6f472eb"
+        },
+        {
+          "index": 36,
+          "name": "paper-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "f849ce9d2aa5375858fdecc15237f3a788fdf6b2ee8397b7c8f95bec247a2a52"
+        },
+        {
+          "index": 37,
+          "name": "paper-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "577d1e8dfd9d458f063483f9113393912979a3a06c06b59eee65aceeb48dcb80"
+        },
+        {
+          "index": 38,
+          "name": "paper-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "15cce06bbf87b6f9bef600d48c62039fac346db6cb1b9c6e79f2fe32c713a316"
+        },
+        {
+          "index": 39,
+          "name": "copper-Color",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "a9a2c3cf837faaf1bd840600d666162da5a48d7b7d5ed855a61ffc71a6cb262d"
+        },
+        {
+          "index": 40,
+          "name": "copper-Surface",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "75d930f8d240dd783fa0fbc1d4e06f8f837cfeba3d61f16a765ee9129bef0913"
+        },
+        {
+          "index": 41,
+          "name": "copper-Normal",
+          "mimeType": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "5b88a3a383fa15143c3c21bef485a27ea793367827f9690d599bc19082a6a28c"
+        }
+      ]
+    }
+  },
+  "files": {
+    "assembly.bin": {
+      "bytes": 9961896,
+      "sha256": "cd10cbd28a8704bad36b717ed5b5c0b681a550f8d84252e802016fc793f45510"
+    },
+    "assembly.json": {
+      "bytes": 16743,
+      "sha256": "eaf78a1b40158d9e73d1f3087738e1a2c79cebbc2413a4641c122e1543a63a9b"
+    },
+    "clues/artifacts.glb": {
+      "bytes": 10604856,
+      "sha256": "9bbda19280279e6f0b6351ab631045a9af3051cb8b4c87b621a74cf59a1fb3ce"
+    },
+    "details/actor.webp": {
+      "bytes": 326778,
+      "sha256": "338cbf432ace0c08d86b996a3ad6da3e8a3a82b14ea7cc8dd79a9963513203d9",
+      "width": 1600,
+      "height": 900
+    },
+    "details/ash.webp": {
+      "bytes": 331460,
+      "sha256": "92048a801cb50914f7ba8ceb198ef7588619307186db6cd79486fd3283c9962a",
+      "width": 1600,
+      "height": 900
+    },
+    "details/cellar.webp": {
+      "bytes": 461564,
+      "sha256": "a44fee0b74a5772885b124e17a6a4d423b23a855fde080207618e8dd434fd0fd",
+      "width": 1600,
+      "height": 900
+    },
+    "details/door.webp": {
+      "bytes": 403822,
+      "sha256": "944775569cad18cfb19077028641c809732a07944bea38826e4d53513408a028",
+      "width": 1600,
+      "height": 900
+    },
+    "details/ledger.webp": {
+      "bytes": 363764,
+      "sha256": "7e26159769b3a24afaa6b360a8a527e34bfec742d6bde50e3dc53f674f750758",
+      "width": 1600,
+      "height": 900
+    },
+    "details/opening.webp": {
+      "bytes": 418230,
+      "sha256": "12d2ae60678348400fb6267249c8bd33388b0778db77885951ca7a548e9dcf84",
+      "width": 1600,
+      "height": 900
+    },
+    "details/seal.webp": {
+      "bytes": 251058,
+      "sha256": "02b36ed122e995472999269fbd93a8c8f3777eb394da69201c987ea775c3b369",
+      "width": 1600,
+      "height": 900
+    },
+    "details/table.webp": {
+      "bytes": 390992,
+      "sha256": "bc2380e6ed08e59cb142494c3e71e617e85554ddf7c92bac03760a587215b5ea",
+      "width": 1600,
+      "height": 900
+    },
+    "keeper_default.blend": {
+      "bytes": 2947955,
+      "sha256": "5acfea8aaf61eb9eca8a812a151f82879e57e770142a78c4b1e1dedd21c3c4fd"
+    },
+    "keeper_default.glb": {
+      "bytes": 2825240,
+      "sha256": "e7fff9dd6b364518a5e574a05fa945e53b7391d316959392e83fae59248736b1"
+    },
+    "keeper_rig.glb": {
+      "bytes": 8626572,
+      "sha256": "ff4fdec078ed95099febf1f60ed0da702994a5d88e7aa0ab5459f24b5bce84f7"
+    },
+    "library_pavilion.blend": {
+      "bytes": 20511075,
+      "sha256": "284ef6fbb2dbb0f66ab9ea9c88809bbc13e069ac40d1d1cdef524b797f85503f"
+    },
+    "library_pavilion.glb": {
+      "bytes": 18564304,
+      "sha256": "62127abe3f061841d1270b319370cd69a5ff99c064663d260cab766279843d45"
+    },
+    "previews/dissolve.webp": {
+      "bytes": 184494,
+      "sha256": "09cdc962a2efd74e96cc9c2596ef15d948816e4279cf8706672f71e74476fddb",
+      "width": 1600,
+      "height": 900
+    },
+    "previews/game.webp": {
+      "bytes": 199578,
+      "sha256": "899636307867cb5beefeda412a6c48e78b85d7a2bc3740dcb2dd815a4bd080c7",
+      "width": 1600,
+      "height": 900
+    },
+    "previews/xray.webp": {
+      "bytes": 250482,
+      "sha256": "ccdce853ba59c7382b9ec752b1be3dfb0763c4fa5488290ce70d210db33b0130",
+      "width": 1600,
+      "height": 900
+    },
+    "REBUILD.md": {
+      "bytes": 5192,
+      "sha256": "b27d1c4bfc7c2053ac6673fb4b4c0f54ff3bdc64ca44112054b7977ae06f948a"
+    },
+    "shelves.json": {
+      "bytes": 12824,
+      "sha256": "1078075063bac1a8b9db52f30b2937372e108116847082bc4d60578fccd02d19"
+    },
+    "textures/brick-Color.webp": {
+      "bytes": 238422,
+      "sha256": "2a07cba90829f0e80a6d271bcabf2813dda28f0fcde9141256a0d2ea006d43ff",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/brick-Normal.webp": {
+      "bytes": 479844,
+      "sha256": "1c5b025f157d4f03a72c1ea033ae8a9f47bb4e86842add64f4e66bf608114999",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/brick-Surface.webp": {
+      "bytes": 188158,
+      "sha256": "4dac6e238fd4743f383fe48716e3ed1aae38e90511c64fc17cc013ab1d0aa6fd",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/bronze-Color.webp": {
+      "bytes": 126720,
+      "sha256": "29976ed10ad6daed39f79bdf75def9e449b500ab65cc4e8c9da3b9a538c6c286",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/bronze-Normal.webp": {
+      "bytes": 353820,
+      "sha256": "e8e1f42245112252303090ab973fd89156d4ddb2e8dcfb9f62c7c010796c674b",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/bronze-Surface.webp": {
+      "bytes": 122900,
+      "sha256": "337df9df55a5ab088ca099ea0fdda2bd8fa747653747771faa00c7f3c128a29d",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/clay-Color.webp": {
+      "bytes": 263198,
+      "sha256": "0a46b18659c2d179eea23c52a7d36a675280c4934610f36e177504929653e778",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/clay-Normal.webp": {
+      "bytes": 478652,
+      "sha256": "21b4755064ec9aadfc9073836f44ad42a70b2ef02121fc6c70a28e0cae760fdf",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/clay-Surface.webp": {
+      "bytes": 190552,
+      "sha256": "b3074bff8555da1323ca90996067ff7fd57b1b9fb537705d4f400e385c973690",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/cloth-Color.webp": {
+      "bytes": 194484,
+      "sha256": "89ba2e6e1701fcfd840d31ef05e5ca7d5855466fcea720c9d2f4d135ce8c07c0",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/cloth-Normal.webp": {
+      "bytes": 506406,
+      "sha256": "0a3fbaec54b477d91fddfa3c471463de9d27eb63e4c8ffc702371080a6f472eb",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/cloth-Surface.webp": {
+      "bytes": 148278,
+      "sha256": "dd837b014bb812968069790e6c47dae3faacf61d1a2e5187bf20640e6fcdfaf8",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/copper-Color.webp": {
+      "bytes": 141776,
+      "sha256": "a9a2c3cf837faaf1bd840600d666162da5a48d7b7d5ed855a61ffc71a6cb262d",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/copper-Normal.webp": {
+      "bytes": 348362,
+      "sha256": "5b88a3a383fa15143c3c21bef485a27ea793367827f9690d599bc19082a6a28c",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/copper-Surface.webp": {
+      "bytes": 127840,
+      "sha256": "75d930f8d240dd783fa0fbc1d4e06f8f837cfeba3d61f16a765ee9129bef0913",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/gold-Color.webp": {
+      "bytes": 247130,
+      "sha256": "c0c2b8dac82d945fc58e7827c655b30b1e8a70d518b68e18f91e135bbdc540a9",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/gold-Normal.webp": {
+      "bytes": 350052,
+      "sha256": "400322c8b03805ed0230ec4c9992c59b565ef9cf724e64407f84c29586e101a8",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/gold-Surface.webp": {
+      "bytes": 122010,
+      "sha256": "e1ba38422397b3242f9f08ccb98ddeb90683f61f6ff660c041f4582f8bcadc0a",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/li-Color.webp": {
+      "bytes": 65428,
+      "sha256": "8631feb214d4fde1e9e67db02f9fd1a1b3d29fd1f0e984db588c541af8e13fcb",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/li-Normal.webp": {
+      "bytes": 206800,
+      "sha256": "f025f7f5a54955d9abb398bd0bbab04600373ee38107d3ebf0ce4802af0ab7a7",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/li-Surface.webp": {
+      "bytes": 142074,
+      "sha256": "b80d1d3e73a98c7b8a0d04b615e20c1d125d7c6cf67f91d6b40767b4b46c6624",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/mortar-Color.webp": {
+      "bytes": 364758,
+      "sha256": "585f84c15dcd08f8b451cd9acde2893413add465469b160bdb1d8814bab38668",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/mortar-Normal.webp": {
+      "bytes": 480114,
+      "sha256": "fb1974b56483edbf3d88cd4d231dbee7bdffb07c1a27631306f152e1de2312b7",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/mortar-Surface.webp": {
+      "bytes": 189500,
+      "sha256": "e26efc5c77cf26fd27d693e514d905c127779bd4daf2de3e0bdcd0ad63b3d874",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/nan-Color.webp": {
+      "bytes": 632812,
+      "sha256": "aa155de96ccc189c3cfd5b5f877b5a4c070ac00e3f9eb50ed0602fbebe69d226",
+      "width": 2048,
+      "height": 2048
+    },
+    "textures/nan-Normal.webp": {
+      "bytes": 762526,
+      "sha256": "001fd9c48b4c1c60c01ba385a00eb26b2980cdec971557b7d2ae4b50f41923a4",
+      "width": 2048,
+      "height": 2048
+    },
+    "textures/nan-Surface.webp": {
+      "bytes": 520712,
+      "sha256": "b09041b2a2c1dbd903028f20e81368bb7ea3aa218439d3d8056f6c01b69984a1",
+      "width": 2048,
+      "height": 2048
+    },
+    "textures/paper-Color.webp": {
+      "bytes": 193872,
+      "sha256": "f849ce9d2aa5375858fdecc15237f3a788fdf6b2ee8397b7c8f95bec247a2a52",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/paper-Normal.webp": {
+      "bytes": 308732,
+      "sha256": "15cce06bbf87b6f9bef600d48c62039fac346db6cb1b9c6e79f2fe32c713a316",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/paper-Surface.webp": {
+      "bytes": 141276,
+      "sha256": "577d1e8dfd9d458f063483f9113393912979a3a06c06b59eee65aceeb48dcb80",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/red-Color.webp": {
+      "bytes": 81970,
+      "sha256": "8fabf570aa4af16e2ff63ec9559dd0db543558d6ad05c1ef4e5cd82c29a34947",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/red-Normal.webp": {
+      "bytes": 204606,
+      "sha256": "9dd0a89251f0805f7e51288da5a904bdb93d1c028ae79ab37c8c9c75c7a16037",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/red-Surface.webp": {
+      "bytes": 133642,
+      "sha256": "3ec460dab1cd73783988aba4a2679eb0c84fd3c657861345020485897e0e1c2b",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/stone-Color.webp": {
+      "bytes": 312652,
+      "sha256": "b96b0c14b0468aa2c95a9c09303fce3e140bad17035e45cde2af392fc0f53c06",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/stone-Normal.webp": {
+      "bytes": 478674,
+      "sha256": "8546407c11d3bfb997128cf97575bc4a3502a9b60a10c47b3377f8577986e732",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/stone-Surface.webp": {
+      "bytes": 187090,
+      "sha256": "86c7afd5a72041173453c6eb419a687d3782417fa47e2167f31c371e64a1a05e",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/straw-Color.webp": {
+      "bytes": 301966,
+      "sha256": "cb39c8632f0d0a5375311280765df638ed2243dfdb42e22d44fc869f7c2f21b4",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/straw-Normal.webp": {
+      "bytes": 506650,
+      "sha256": "662982da45d1e7358c45ef601bd8429fa93e3abf658fd7fbe966605e62bdbb79",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/straw-Surface.webp": {
+      "bytes": 157410,
+      "sha256": "0abae7ad1cc6c2b29a18a46b2115d416d786ee7a4868e0c25c33d6a308c7e275",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/tile-Color.webp": {
+      "bytes": 162856,
+      "sha256": "0730ce1c5ee0a04f056cb3129eb30b05f33612769ad4cfc9fe6ae8bc535c7c03",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/tile-Normal.webp": {
+      "bytes": 479342,
+      "sha256": "8ccb582963a2af6645d8d284812fe24471a97d1daa7ae4f05eb434a41f083137",
+      "width": 1024,
+      "height": 1024
+    },
+    "textures/tile-Surface.webp": {
+      "bytes": 186502,
+      "sha256": "eee0d8094580b8a052ae256ca333055ba6a2dd84f14c9c4c7329df2b8f0dd915",
+      "width": 1024,
+      "height": 1024
+    },
+    "vertex-ao.bin": {
+      "bytes": 726372,
+      "sha256": "77d789058234d7fbb97d5cc57e299457f9e6a80355d9587a543ebe9e5eb902b9"
+    }
+  }
+}
