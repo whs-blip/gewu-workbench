@@ -1,0 +1,40 @@
+{
+  "source": "131fb3c2dde795674d697e7ea1b3976ac2d6cdd250d137cf68784364a52eddb5",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "ticks": 6400,
+  "transitions": [
+    [
+      96,
+      1
+    ],
+    [
+      816,
+      2
+    ],
+    [
+      2177,
+      3
+    ],
+    [
+      3617,
+      0
+    ]
+  ],
+  "maxError": {
+    "angle": 4.440892098500626e-16,
+    "light": 7.771561172376096e-16,
+    "cm": 0
+  },
+  "beats": 4,
+  "resets": 1,
+  "discreteMismatch": 0,
+  "compared": [
+    "mode",
+    "angle",
+    "light",
+    "beatCount",
+    "drive",
+    "cm",
+    "resetCount"
+  ]
+}

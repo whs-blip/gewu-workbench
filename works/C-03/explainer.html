@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../../mark.svg">
+<script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}</script>
+<title>候息 · 平静电路与节律图鉴</title>
+<style>
+@font-face{font-family:brush;src:url(assets/brush.woff)}
+*{box-sizing:border-box}body{margin:0;background:#0c1c21;color:#e8dbbf;font:17px/1.88 "Songti SC","Noto Serif CJK SC",serif}
+a{color:#f6d298;text-decoration:none}a:hover,button:hover{color:#fff0c2;border-color:#ffc574}
+main,header,footer{width:min(1160px,90%);margin:auto}
+header,footer{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:20px 0;letter-spacing:.12em;font-size:15px}
+.hero{position:relative;background:#1b170f;isolation:isolate;overflow:hidden;border-block:1px solid #96794b}
+.hero img{width:100%;display:block}.hero div{position:absolute;left:7%;top:15%;color:#ffe1a0}
+h1,h2,h3{font-family:brush,serif;font-weight:400;color:#ffdb98;line-height:1.3;margin:.3em 0}
+h1{font-size:clamp(50px,7vw,105px);writing-mode:vertical-rl;letter-spacing:.16em}
+h2{font-size:clamp(30px,4vw,51px)}h3{font-size:26px}
+section{padding:clamp(26px,5vw,72px) 0;border-bottom:1px solid #a384535e}
+.small,small,figcaption{color:#adbdb2;font-size:.86em}em{font-style:normal;color:#9bdfcd}b{color:#fed795}
+p{margin:.6em 0}.n{font:17px brush,serif;color:#84bbae;letter-spacing:.18em}.ink{padding:1em 1.3em;margin:1em 0;border-left:2px solid #ce9953;background:#47362842}
+.pair{display:grid;grid-template-columns:1.2fr 1fr;gap:4%;align-items:center}
+img,canvas{max-width:100%;height:auto;display:block}canvas{width:100%;border:1px solid #957749}
+figure{margin:0}figcaption{margin:6px auto}
+button,.seal{padding:.52em 1em;min-height:38px;background:#19292a;cursor:pointer;border:1px solid #876b4a;color:#ffe5ab;font-family:inherit;font-size:.94em;letter-spacing:.05em}
+button[aria-pressed=true],.seal{background:#813521;border:1px solid #df8958}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:3%;margin:22px 0}
+article{padding:1.2em 0;border-block:1px solid #997e55aa}
+article svg{display:block;margin:auto;width:min(100%,270px);height:auto}
+article p{font-size:.94em}article b{display:block;font-size:21px;font-family:brush,serif;font-weight:400;margin-top:6px}
+.strip{background:repeating-linear-gradient(0deg,#acd8ee0a 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,#acd8ee0a 0 1px,transparent 1px 26px),#10282e}
+.tools{display:flex;flex-wrap:wrap;gap:.42em;margin-top:1em}
+details{margin-top:1.4em;padding:1em 0 .35em;border-top:1px solid #b69d715e}summary{cursor:pointer;color:#d6be93}details p{font-size:.92em;color:#b4c7bd}
+.route{display:grid;grid-template-columns:1fr 1fr;gap:18px;font-size:.92em}strong{color:#efac83}
+@media(max-width:790px){.pair,.cols{display:block}.pair figure{margin:22px 0}.cols article{padding:.7em 0;display:flow-root;border-bottom:none}.cols svg{float:left;width:32%;margin-right:12px}body{font-size:16px}.hero div{top:10%}.hero .n{font-size:13px}.route{grid-template-columns:1fr}header,footer{font-size:14px;letter-spacing:0}.seal{display:inline-block}.hero img{min-height:245px;object-fit:cover;object-position:53% 50%}}
+</style></head>
+<body>
+<header><a href="../../portal/index.html">格物工坊</a><span>第十五章　平静电路与节律图鉴</span><a href="live.html?stage=world">回书斋 ↗</a></header>
+<main>
+<div class="hero"><img src="assets/previews/world.webp" alt="暮色书案，曲木灵凫立在灯下，腹底透出一线暖光"><div><span class="n">器物呼吸</span><h1>候息</h1></div></div>
+<section class="pair">
+<div><span class="n">壹　／　留一段余地</span>
+<h2>手没动，它怎么响了？</h2>
+<p>让手停在五十厘米。袖口一皱，尺子读到四十九。衣料一松，又读到五十一。要是只画一道线，木鸟就一会儿抬头，一会儿缩回去。</p>
+<p>试试画两道线。<em>靠到四十五厘米，稳住 0.3 秒</em>，才算来了。<em>退到六十厘米，等够 2.5 秒</em>，才算走了。中间这十五厘米，照旧就好。这份记性就叫迟滞。</p>
+<div class="tools" id="choices"><button data-cm="34">靠近</button><button data-cm="50">停在界线</button><button data-cm="78">退远</button></div>
+<p id="report" class="ink" aria-live="polite"></p>
+<a href="live.html?stage=lab&amp;cm=50&amp;single=1">上台试试两道线　↗</a></div>
+<figure><canvas width="1600" height="1000" id="plot" aria-label="同一组模拟测距下的单界线和双界线翻转波形"></canvas><figcaption>每次从栖息起算十秒，画面保留后六秒。两条线听同一把尺子。上方浅金线是读数。</figcaption></figure>
+</section>
+<section><span class="n">贰　／　分开说话和出力</span><h2>一根细管，带不动一架水车。</h2>
+<div class="cols strip" id="water"></div>
+<div class="pair">
+<figure><img src="assets/previews/dissolve.webp" alt="舵机外壳切开，露出铜线与齿轮"><figcaption>原理台选“溶解”，从舵机上方开一扇窗。右侧蓝筒是电容。</figcaption></figure>
+<div><h3>起步时，借一口电。</h3><p>小板用 3.3 伏发信号。电机起步的一刹那，5 伏动力支路要使劲。要是两边共用的上游供电太弱，连小板的电压也会掉下去。</p>
+<button id="test" aria-pressed="false">移走蓄水池</button><p id="drop" class="ink" aria-live="polite"></p>
+<p class="small">这里故意给了一个偏弱的电源。两条支路共地。正常供电时，取下电容未必会重启。台上只演示这一种工况。</p>
+<a href="live.html?stage=lab&amp;mode=dissolve">看切口里的齿轮　↗</a></div></div>
+<details><summary>展开看电压和声级怎么算</summary><p>假设起动负载 0.78 A、共用上游等效内阻 2.2 Ω、起动窗 300 μs，原有 22 μF，可另接 470 μF。按 V₅ = 5 − IR(1 − exp(−t/RC)) 取样，逻辑轨取 V₃ = min(3.3, max(0, V₅ − 1))。低于 2.7 V 触发模拟复位。该门槛只用于本例。电池升压、驱动损耗、导线寄生、稳压器瞬态与真实复位配置须在实物上另测。</p><p>取最近一秒所选控制线的翻转次数 n，教学声级取 36 + 10 log₁₀(1 + 0.92n + 100 max(0,n−1))。红线高于 55、青线低于 42 的效果来自演示曲线。没有采集声压，不能据此判断真实分贝或听力风险。</p></details>
+</section>
+<section><span class="n">叁　／　开机留空</span><h2>先认脚，再看走线。</h2>
+<div class="cols strip" id="pin"></div>
+<div class="route">
+<a href="live.html?stage=lab"><img src="assets/previews/game.webp" alt="迟滞与电路实验台全景">看两路供电和信号　↗</a>
+<a href="live.html?stage=lab&amp;mode=xray"><img src="assets/previews/xray.webp" alt="透视图以朱红标出启动脚">看开机时要留空的脚　↗</a></div>
+<details><summary>器件、尺寸和演示边界</summary><p>ESP32-C3 SuperMini 用 6、7 传 SDA、SCL，4 给 LED，5 给舵机。GPIO 2、8、9 是启动配置脚。本例让出这三脚，4 至 7 还与外部调试功能复用。接实物前须按所用板子的原理图核对。图中 MOSFET 负责灯支路的开关，1.0 A 自恢复保险丝在动力支路示意。A6 是振子编号。带保护板的电池、升压和驱动按功能示意，不能照图接线生产。</p>
+<p>前胸六毫米暗窗内侧用 VL53L0X 表示测距。器件资料列 940 nm、Class 1。外罩、光路和整机仍需另评。图上的 2200 K 暖光和 4000 Hz 调光为设计值。4 kHz 高于 IEEE 1789-2015 推荐实践二所列的 3 kHz 参考点，成品频闪仍需实测。GB/T 7247.1—2024、GB 31241—2022 是查阅激光及电池安全的标准索引。本演示没有产品认证。</p></details></section>
+<section><span class="n">肆　／　一日四时</span><h2>点一次头，就安心陪你。</h2>
+<div class="cols strip" id="states"></div>
+<p>初见时点头目标是 13.8°。按每秒 1.8 次、阻尼比 0.78 算出轻轻回正的动作。久伴时，一呼一吸约 5.6 秒。“潮汐”把三道快慢不同的波叠在一起。“云动”让一维梯度噪声在节拍里添些细小变化。</p>
+<p>正午光太足，夜深怕吵人。两段时间都把光收至 6.5%，停下舵机。看桌面那圈青纹，听不到声音也能知道它还在。支持振动的设备在你操作后可以轻叩两下。连晃四次，灯收至 15%，歇足十二秒再回到 4% 余光。</p>
+<div class="tools"><a class="seal" href="live.html?stage=world&amp;hour=12&amp;cm=33&amp;captions=1">正午试微振</a><a class="seal" href="live.html?stage=world&amp;hour=23&amp;cm=33&amp;captions=1">深夜看青纹</a><a class="seal" download="houxi.ino" href="firmware/houxi/houxi.ino">导出 Wokwi 固件 (.ino)</a></div>
+<p class="small">固件用内置距离序列和串口指令，向舵机和灯输出控制脉冲。微振用串口事件表示。包内另附配套接线场景与编译记录。</p></section>
+<footer><span>致虚极，守静笃　《道德经·十六章》</span><a href="live.html">回到案前　↗</a></footer></main>
+<script type="module">
+import {pages} from './atlas.mjs'
+import {initial,step,supply,input} from './physics.mjs'
+import {wave} from './bench.mjs'
+const el=id=>document.getElementById(id)
+;['water','pin','states'].forEach((k,i)=>el(k).innerHTML=pages(i))
+function trace(d){
+ let s=initial('lab');input(s,'distance',d)
+ for(let i=0;i<1200;i++)step(s)
+ wave(el('plot').getContext('2d'),s)
+ el('report').textContent='手在 '+d+' 厘米。红线翻转 '+s.counts[0]+' 次，青线翻转 '+s.counts[1]+' 次。'
+ document.querySelectorAll('button[data-cm]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.cm===d))
+}
+function test(c){
+ let v=supply(c);el('test').setAttribute('aria-pressed',!c)
+ el('test').textContent=c?'移走蓄水池':'装回蓄水池'
+ el('drop').textContent='动力轨 '+v.v5.toFixed(2)+' V，逻辑轨 '+v.v3.toFixed(2)+' V。'+(v.failed?'电压太低，小板重新起动。':'小板仍能稳稳工作。')
+}
+for(let b of document.querySelectorAll('button[data-cm]'))b.onclick=()=>trace(+b.dataset.cm)
+el('test').onclick=()=>test(el('test').getAttribute('aria-pressed')==='true')
+test(true);trace(50);document.fonts.ready.then(()=>trace(50))
+</script></body></html>

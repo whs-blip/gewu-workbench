@@ -1,0 +1,39 @@
+{
+  "caseId": "C-03",
+  "revision": "R1",
+  "type": "preset",
+  "origin": "lab",
+  "options": {
+    "cx": 87,
+    "cy": 26,
+    "cz": -16,
+    "radius": 16.8,
+    "edge": 0.83,
+    "glow": 1.33,
+    "grain": 0.28,
+    "freq": 1.03,
+    "stage": "lab",
+    "mode": "game",
+    "flash": 1,
+    "still": false
+  },
+  "view": [
+    0,
+    0,
+    1,
+    0
+  ],
+  "tick": 0,
+  "events": [
+    {
+      "tick": 0,
+      "key": "distance",
+      "value": 50
+    },
+    {
+      "tick": 0,
+      "key": "single",
+      "value": true
+    }
+  ]
+}

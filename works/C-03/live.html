@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><link rel="icon" href="../../mark.svg"><meta name="viewport" content="width=device-width, initial-scale=1"><script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}</script>
+<title>候息 · 一日四时 ｜ 格物工坊</title>
+<link rel="stylesheet" href="atelier.css">
+<body>
+<div id="load"><div>候息　<span id="pct">0%</span><i><b></b></i><small>窗前一尺光　案上一声息</small></div></div>
+<header class="lab chrome ui"><a href="../../portal/index.html" id="brand">格物工坊</a><span class="wide">候息　／　迟滞与电路</span><button id="desk">回书斋</button><div id="modes"><button data-mode="game">Game</button><button data-mode="dissolve">Dissolve</button><button data-mode="xray">透视 X</button></div><button class="wide" id="guide">图鉴</button><a class="wide" href="explainer.html" target="_blank">原理 ↗</a><button id="inspect">检视</button></header>
+<main id="stage">
+<canvas id="view" aria-label="旋转三维场景，拖动掌印改距离"></canvas>
+<canvas id="grade"></canvas><div id="silhouette" class="world ui"></div>
+<section id="states" class="world ui"><button id="compass" aria-label="打开四态生命律"><b></b></button>
+<button data-state="0">栖息<small>M0</small></button><button data-state="1">初见<small>M1</small></button><button data-state="2">久伴<small>M2</small></button><button data-state="3">自护<small>M3</small></button></section>
+<section id="door" class="world ui">
+<div id="title"><div>候息</div><em>器物呼吸</em><a href="../../portal/index.html">格物工坊</a></div>
+<div id="slips"><button data-visit="0">晨读</button><button data-visit="1">伴读</button><button data-visit="2">午阳·静夜</button><button data-visit="3">急晃自护</button></div>
+</section>
+<div id="sky" class="world ui">
+<button id="period"></button>
+<div id="hours" role="slider" tabindex="0" aria-label="窗外时辰" aria-valuemin="6" aria-valuemax="23"><i></i></div>
+<div id="times"><button data-hour="7.5">晨</button><button data-hour="12">午</button><button data-hour="17.7">暮</button><button data-hour="23">夜</button></div>
+<button id="lab">迟滞原理台 ↗</button></div>
+<section class="world ui" id="touch">
+<div id="hint" aria-live="polite"></div><div id="palm"><button id="approach">近</button><div id="rail" role="slider" aria-label="手掌距离" aria-valuemin="15" aria-valuemax="95" tabindex="0"><i><svg viewBox="0 0 40 40"><path d="M8 23 Q1 10 8 15 L13 20 V7 Q15 3 17 7 V17 L18 4 Q21 0 23 5 V17 L24 6 Q27 3 28 8 V19 L30 11 Q34 8 34 13 L33 26 Q31 36 22 36 Q13 36 8 23Z" fill="currentColor"/></svg></i></div><button id="leave">远</button><output id="away"></output></div>
+<div class="actions"><button id="method">换息法</button><span>·</span><button id="bump">轻晃一下</button></div>
+</section>
+<div class="world ui" id="key"><button id="sound">开声</button><button id="book"><kbd>Tab</kbd> 电路图鉴</button><span><kbd>L</kbd> 原理台　<kbd>H</kbd> 隐显　<kbd>C</kbd> 声音字幕　<kbd>⇧ P</kbd> 4K 留影</span></div>
+<div id="motto">致虚极，守静笃　《道德经·十六章》</div>
+<div id="caption"></div><div id="toast"></div>
+<nav class="lab ui" id="poses"><button data-pose="0">全台</button><button data-pose="1">看波形</button><button data-pose="2">看电路</button><button data-pose="3">俯看</button></nav>
+<div class="lab ui" id="watch"></div><canvas id="gizmo" class="lab ui" width="192" height="192"></canvas>
+</main>
+<aside class="lab ui" id="inspector">
+<div class="cap">Hierarchy　器件</div>
+<nav id="parts"><button data-pose="1">测距与迟滞</button><button data-pose="2">主控与供电</button></nav>
+<div class="cap">Inspector　动手试</div>
+<nav id="tabs"><button data-tab="wave">远近</button><button data-tab="power">电路</button><button data-tab="section">溶解</button></nav>
+<section id="wave">
+<div id="gDistance"></div>
+<div class="choices"><button id="oneLine">单线 50</button><button id="twoLine">双线 45／60</button></div>
+<nav><button data-cm="34">靠近</button><button data-cm="50">停在界线</button><button data-cm="78">退远</button></nav>
+<button id="noise"></button><button id="bumpL">晃一下</button>
+<p id="status"></p><p id="compare"></p><p class="help">拖掌印，看红线来回跳。青线给手留了十五厘米余地。</p>
+</section>
+<section id="power" hidden><p>小水流管开关，粗水管出力。试着拿走舵机旁的蓄水池。</p>
+<button id="cap"></button><button id="surge">试一次起动</button><button id="boot">看启动脚</button><p id="volts"></p><p class="help">弱电源反例只在模型里试。电池保护、退耦和保险各有各的用处。</p></section>
+<section id="section" hidden><div id="knobs"></div><button id="resetCut">回到舵机</button></section>
+<div class="cap">配方与留影</div><nav><button id="preset">存配方</button><button id="replay">存回放</button><button id="read">读入</button><input id="file" hidden type="file" accept=".json"></nav>
+<nav><button id="mute">开声</button><button id="cc">字幕</button><button id="still">Still</button><button id="snap">留影</button></nav>
+<nav><button id="atlas">图鉴</button><a href="explainer.html" target="_blank">原理 ↗</a><button id="full">全屏</button><button id="hide">隐藏 H</button></nav>
+<select id="path" aria-label="渲染路径"><option value="gl">WebGL2 · GLSL</option><option value="gpu">WebGPU · TSL</option><option value="tsl">WebGL2 · TSL</option></select>
+</aside>
+<footer class="lab chrome ui"><nav><button data-foot="Console">Console</button><button data-foot="Timeline">Timeline · 120 Hz</button><button data-foot="Profiler">Profiler</button><button id="demo">演示回放</button></nav>
+<div id="Console" hidden></div><div id="Timeline"><button id="play">Ⅱ</button><button id="step">单步</button><button id="rate">1×</button><div id="scrub"></div></div><div id="Profiler" hidden></div></footer>
+<button class="ui" id="restoreUI" hidden>显</button>
+<dialog id="folio"><div id="scroll">
+<header><b>平静电路与节律图鉴</b><button id="close">合卷 ×</button></header>
+<nav><button id="prev">‹ Q</button><button data-leaf="0">三句看懂电路</button><button data-leaf="1">引脚避坑图</button><button data-leaf="2">四态生命律</button><button id="next">E ›</button></nav>
+<div id="plate"></div>
+<div id="settings"></div>
+<div id="seal"><a href="explainer.html" target="_blank">详读做法 ↗</a><a id="firmware" download="houxi.ino" href="firmware/houxi/houxi.ino">导出 Wokwi 固件 (.ino)</a><button id="resume">回到案前</button></div>
+</div></dialog>
+<script type="module" src="app.mjs"></script></body></html>

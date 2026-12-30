@@ -1,0 +1,64 @@
+{
+  "caseId": "C-03",
+  "revision": "R1",
+  "type": "replay",
+  "origin": "world",
+  "options": {
+    "cx": 87,
+    "cy": 26,
+    "cz": -16,
+    "radius": 16.8,
+    "edge": 0.83,
+    "glow": 1.33,
+    "grain": 0.28,
+    "freq": 1.03,
+    "stage": "world",
+    "mode": "game",
+    "flash": 1,
+    "still": false
+  },
+  "view": [
+    0,
+    0,
+    1,
+    0
+  ],
+  "tick": 0,
+  "events": [
+    {
+      "tick": 60,
+      "key": "distance",
+      "value": 34
+    },
+    {
+      "tick": 990,
+      "key": "clock",
+      "value": 12
+    },
+    {
+      "tick": 1350,
+      "key": "clock",
+      "value": 17.7
+    },
+    {
+      "tick": 1650,
+      "key": "clock",
+      "value": 23
+    },
+    {
+      "tick": 1990,
+      "key": "clock",
+      "value": 7
+    },
+    {
+      "tick": 2050,
+      "key": "rush",
+      "value": 1
+    },
+    {
+      "tick": 3280,
+      "key": "distance",
+      "value": 78
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "board": "esp32:esp32:esp32c3",
+  "command": "arduino-cli compile --fqbn esp32:esp32:esp32c3 firmware/houxi",
+  "arduinoCLI": "1.6.1",
+  "esp32": "3.0.7",
+  "source": "131fb3c2dde795674d697e7ea1b3976ac2d6cdd250d137cf68784364a52eddb5",
+  "binary": {
+    "name": "houxi.ino.bin",
+    "size": 317648,
+    "sha256": "002d5ecb9158aca9f69ba1919784514e7ed86ad8d49a4fb514e45d55fd822844"
+  },
+  "compilerOutput": [
+    "Sketch uses 293536 bytes (22%) of program storage space. Maximum is 1310720 bytes.",
+    "Global variables use 12036 bytes (3%) of dynamic memory, leaving 315644 bytes for local variables. Maximum is 327680 bytes."
+  ],
+  "cloudWokwiRun": false,
+  "onHardware": false
+}
