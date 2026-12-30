@@ -1,0 +1,35 @@
+{
+  "movie": "ASIA-CITY_R2.2_35s.mp4",
+  "sha256": "4c2f235c89dce03a5f496823c1f1488ae2129975949ea2253406d457db916582",
+  "duration_sec": 35,
+  "frame_count": 1050,
+  "resolution": "1920x1080",
+  "fps": 30,
+  "color": "bt709",
+  "codec": "h264",
+  "sound": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "chapters": [
+    "动态视觉入画",
+    "字形展开与海报星环",
+    "骆驼破纸",
+    "叶脉移光",
+    "折页成馆",
+    "穿屏入展"
+  ],
+  "first_450_decoded_yuv_sha256": "c970ce048a7be631f634ef82d55b6f79da63d902636a2f1eb24354c06c59742b",
+  "verified_against_previous_film": true,
+  "analysis_grid": "224x126 grayscale",
+  "minimum_frame_stddev": 32.46391382097895,
+  "equal_neighbor_pairs": 0,
+  "absolute_mean_pixel_changes_15s_and_20s": [
+    11.095131802721088,
+    13.66234410430839
+  ],
+  "maximum_absolute_mean_pixel_change": 38.55615787981859,
+  "maximum_change_second": 14.2,
+  "integrated_LUFS": -18.9,
+  "true_peak_dBTP": -1.5,
+  "stills": 10
+}

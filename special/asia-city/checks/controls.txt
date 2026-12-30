@@ -1,0 +1,4 @@
+OK 27 original image, poster, layer, sound and label files matched byte by byte
+OK simulated DOM and graphics bindings / play, pause, drag, audio, step, cues, viewer, zoom, end, replay, fallback
+OK 12 JS draws incl. geometry validation, not browser frames
+OK 29 deterministic mesh checkpoints in both directions and interactive light
