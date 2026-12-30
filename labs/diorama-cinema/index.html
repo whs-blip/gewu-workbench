@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1"><link rel=icon href=data:,><title>尺度、定格抽帧与声画发条微台 · 格物工坊</title><link rel=stylesheet href=lab.css>
+<body><main><header><div><small>格物工坊　/　午夜喵专列　　·　　10 A — 10 B</small><h1>尺度、定格抽帧与声画发条微台</h1></div><div id="marks">●　●　●　●</div><a href="../../special/cat-express/">步入黄铜景箱剧场 ↗</a></header>
+<section>
+<article><h2><em>壹</em>小火车，还是大茶杯？<small>尺度　/　100 ∶ 1</small></h2>
+<div class="line"><canvas id="one" width=1024 height=576></canvas><div class="buttons"><p>去掉熟悉的物件，<br>还能看出车有多小吗？</p><button id="dof" class="on">移轴浅景深　开</button><button id="ref" class="on">巨物参照　开</button><small id="scale">焦点落在列车长身上</small></div></div></article>
+<article><h2><em>贰</em>哪一列更像手作定格？<small>10 A　/　抽帧与方向</small></h2>
+<div id="duet"><button id="left"><canvas width=850 height=305></canvas><span>甲</span></button><button id="right"><canvas width=850 height=305></canvas><span>乙</span></button></div>
+<div class="row"><span id="guess">点画面盲选，再看帧率</span><button id="again">换序盲比</button></div>
+<div id="axis"><button id="flip">水平翻转入弯镜</button><label>首尾帧对齐 <input type=range id="align" min=0 max=100 value=100></label><output id="error">同向 →</output></div></article>
+<article><h2><em>叁</em>哪一刻，奇旅结束了？<small>10 B　/　发条停摆</small></h2>
+<div class="line"><canvas id="end"></canvas><div class="buttons"><p>听同一个结尾，凭直觉<br>按下结束，记录时间差。</p><div class="row"><button id="A">▷ A</button><button id="B">▷ B</button></div><button id="decide" disabled>奇旅结束了</button><small id="ms">画面停稳记作 0 ms</small></div></div></article>
+<article><h2><em>肆</em>竖屏装得下两只猫吗？<small>重构图　/　视线保护</small></h2>
+<div id="last"><div id="view"><canvas width="960" height="540" id="leftScene"></canvas><b id="box"></b></div><canvas id="tall" width="432" height="768"></canvas></div>
+<div class="row"><button id="middle">居中直切</button><button id="auto" class="on">竖框追焦</button><output id="safe">拖动金框试裁</output></div></article>
+</section><footer><small>第 10 章　·　智能影像与视听创作</small><span>✦</span><small>CAT EXPRESS　　 NO. 02</small></footer></main><script type=module src=main.js></script></body></html>

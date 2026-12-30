@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../../mark.svg">
+<title>白盒解剖卷 · 一杆清台：AI 代码拍片八步分工与导演口令总表</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3efe6;color:#1b2421;font:15.5px/1.78 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+header{background:linear-gradient(108deg,#0c3c26 0%,#122822 62%,#211a16 100%);color:#f7f2e7;border-bottom:2px solid #cfa054;padding:26px 5vw}
+.wrap{max-width:1120px;margin:0 auto}
+.eyebrow{font:600 12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;color:#ecc279;text-transform:uppercase}
+h1{font:700 clamp(26px,3vw,38px)/1.25 "Songti SC","Noto Serif CJK SC",Georgia,serif;margin:10px 0 8px}
+header p{margin:0;color:#d6e3dc;max-width:54em}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;text-decoration:none;font-size:13px;font-weight:600;border:1px solid rgba(236,194,121,.45);color:#fff8ea;background:rgba(255,255,255,.08)}
+.pill.primary{background:#cfa054;color:#15201c;border-color:#cfa054}
+main{padding:32px 5vw 56px}
+h2{font:700 22px/1.35 "Songti SC","Noto Serif CJK SC",Georgia,serif;color:#0e3d28;margin:34px 0 12px;padding-bottom:8px;border-bottom:1px solid #d5ccb9}
+.callout{background:#fffdf8;border-left:4px solid #0f5a38;padding:16px 20px;border-radius:4px;box-shadow:0 2px 10px rgba(20,25,22,.05);margin:18px 0}
+table{width:100%;border-collapse:collapse;background:#fffdf9;border:1px solid #d5ccb9;font-size:14px;margin:16px 0}
+th,td{padding:11px 13px;border-bottom:1px solid #e4ddd0;text-align:left;vertical-align:top}
+th{background:#e9e3d5;color:#183329;font-weight:700}
+.ball{display:inline-grid;place-items:center;width:23px;height:23px;border-radius:50%;color:#fff;font:700 12px/1 ui-monospace,monospace;margin-right:6px;box-shadow:inset -2px -2px 4px rgba(0,0,0,.35)}
+code{background:#ebe5d8;padding:2px 6px;border-radius:3px;font:13px ui-monospace,SFMono-Regular,Menlo,monospace;color:#7c241e}
+.prompt-box{background:#12241d;color:#eef5f0;padding:18px 20px;border-radius:6px;font:13.8px/1.75 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;margin-top:12px}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid #d5ccb9;color:#5c6560;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="eyebrow">GEWU WORKBENCH · CH.04 × CH.10 CODE-TO-VIDEO ANATOMY</div>
+  <h1>这一杆，全是用代码写出来的</h1>
+  <p>为什么 AI 编程助手不会“凭空猜像素变出电影”，却能调度八件各司其职的开源确定性工具，拍出连倒放都分毫不差的三维有声短片？</p>
+  <div class="nav">
+   <a class="pill primary" href="./index.html">← 返回八步剥层三维微台</a>
+   <a class="pill" href="../../works/B-04/live.html">导论第 4 章 · 百窗复廊 ↗</a>
+   <a class="pill" href="../../special/cat-express/index.html">视听第 10 章 · 午夜喵专列 ↗</a>
+   <a class="pill" href="../../portal/index.html">格物工坊总门户 ↗</a>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <div class="callout">
+  <strong>核心创作破局：从“抽盲盒猜画面”到“当导演发工单”</strong><br>
+  纯概率文生视频模型擅长营造朦胧氛围，却最怕“母球连撞两库后精准把黑 8 打进右下底袋、且撞球声随速度自动变亮”这类需要严密物理因果的镜头。<strong>代码拍片（Code-to-Video / Vibe Coding Cinema）</strong>的秘诀，不是让创作者去死记硬背几千行图形学 API，而是认清<strong>下面这 8 颗台球背后的工种边界</strong>——只要你能用一句准确的大白话点出它的职责，智能助手就能替你把整条确定性制片管线搭起来。
+ </div>
+
+ <h2>一、代码生成三维视听短片的八步职责分工与「对 AI 这样说」口令表</h2>
+ <table>
+  <thead>
+   <tr>
+    <th style="width:165px">工序与代表工具</th>
+    <th style="width:170px">它只管哪一件事？</th>
+    <th>艺术生一眼看懂的直觉规律</th>
+    <th style="width:305px">对 AI 这样说（可直接复制的导演口令）</th>
+   </tr>
+  </thead>
+  <tbody>
+   <tr>
+    <td><span class="ball" style="background:#d9a318;color:#1b1a14">1</span><strong>Three.js</strong><br><small>三维世界与光学</small></td>
+    <td>搭几何体、打主光阴影、架相机焦距</td>
+    <td><strong>面越多，球越圆；打上主光，才有体积和影子。</strong><code>85mm</code> 长焦能压出电影特写的克制感，<code>24mm</code> 广角则夸大空间透视。</td>
+    <td><code>“用 Three.js 搭台球桌与 15 颗球场景，球体细分 48 段，加顶置柔光主灯带阴影和 85mm 长焦镜头。”</code></td>
+   </tr>
+   <tr>
+    <td><span class="ball" style="background:#1d56b8">2</span><strong>Anime.js</strong><br><small>动作先后时间线</small></td>
+    <td>编排 53 个零件谁先入场、彼此隔多久</td>
+    <td>所有零件 <code>0 ms</code> 同时砸下像一块死砖；按“桌腿→石板→胶边→袋口→星位→球”依次错开 <code>stagger: 40 ms</code>，画面立刻有了机械组装韵律。</td>
+    <td><code>“用时间线编排球桌部件入场：按桌腿、台面、胶边、袋口、星位、球分组，每件依次错开 40 毫秒。”</code></td>
+   </tr>
+   <tr>
+    <td><span class="ball" style="background:#cf2929">3</span><strong>Tween.js</strong><br><small>缓动曲线与手感</small></td>
+    <td>决定从起点到终点“中途怎么加速减速”</td>
+    <td>在位置—时间图上，<strong>线越平，球跑得越快</strong>。机械匀速（<code>Linear</code>）最显假；电影推镜要选缓入缓出（<code>Cubic.InOut</code>），零件卡位可用微冲回弹（<code>Back.Out</code>）。</td>
+    <td><code>“镜头推进用缓动函数控制，选 Cubic.InOut 缓入缓出，零件落位用 Back.Out 微回弹，不要匀速。”</code></td>
+   </tr>
+   <tr>
+    <td><span class="ball" style="background:#62319e">4</span><strong>Ammo / 刚体核</strong><br><small>固定步长物理寻优</small></td>
+    <td>算真实碰撞、滚动摩擦、库边反弹与试杆</td>
+    <td>每秒固定算 <code>1,920 步</code> 才不会高速穿模。<strong>片头神准的那一杆不是手调假动画，而是让程序批量试打 60 个角度，自动挑出黑八进袋的那一杆！</strong></td>
+    <td><code>“做 1920Hz 固定步长刚体碰撞，设球重 170g、摩擦 0.20、弹性 0.95；批量模拟 60 杆挑出黑八进袋的一杆。”</code></td>
+   </tr>
+   <tr>
+    <td><span class="ball" style="background:#e56b1f">5</span><strong>TSL Textures</strong><br><small>数学公式写材质</small></td>
+    <td>用着色器公式实时算出木纹、绒感与清漆</td>
+    <td>不下载一张外部木纹照片，直接用三角函数年轮叠加湍流噪声算出胡桃木框，改一个数字就能换木材品种，断网永不丢贴图。</td>
+    <td><code>“用 TSL 程序化着色器生成胡桃木纹、台呢绒感与台球双层清漆高光，不要用外部图片贴图。”</code></td>
+   </tr>
+   <tr>
+    <td><span class="ball" style="background:#167c46">6</span><strong>SuperCollider</strong><br><small>物理模态合成音</small></td>
+    <td>用代码即时合成每一次轻重不同的撞球声</td>
+    <td>真实撞球声 = <strong><code>3 ms</code> 瞬态冲击噪声 + 高频球体共振</strong>。把物理引擎算出的碰撞速度直接接到音量与滤波频率上：轻碰闷柔（<code>2.8 kHz</code>），大力清脆（<code>5.2 kHz</code>）。</td>
+    <td><code>“用物理声学代码合成撞球声：短促噪声加球体高频共振，用真实碰撞速度控制音量和滤波明亮度。”</code></td>
+   </tr>
+   <tr>
+    <td><span class="ball" style="background:#7e2226">7</span><strong>Remotion 思想</strong><br><small>按帧号确定性总控</small></td>
+    <td>做总导演：给一个帧号，统合画面声音字幕</td>
+    <td>它只问一件事：<strong>“现在是第几帧？”</strong>只要所有位置和镜头都是帧号 <code>f</code> 的确定性函数，拖到第 <code>318</code> 帧或倒着播放，结果永远分毫不差。</td>
+    <td><code>“按帧号（60fps）做确定性总控：输入任意帧号，同步驱动三维机位、物理姿态、音效触发点与字幕。”</code></td>
+   </tr>
+   <tr>
+    <td><span class="ball" style="background:#16181a">8</span><strong>FFmpeg</strong><br><small>帧间压缩与响度准出</small></td>
+    <td>只存运动变化宏块，统一响度封装成片</td>
+    <td>绿台呢静止不动时不用每帧重存整张图，帧间编码每帧<strong>只存约 <code>4%</code> 的运动球体方块</strong>；配合 <code>-14 LUFS</code> 响度标准化，手机与展厅播放不炸麦。</td>
+    <td><code>“用 FFmpeg 编码 H.264（CRF 18，yuv420p），利用帧间压缩只存变化宏块，音频标准化到 -14 LUFS。”</code></td>
+   </tr>
+  </tbody>
+ </table>
+
+ <h2>二、整套一键复现模板（可直接喂给智能编程助手拍你的毕业短片）</h2>
+ <div class="prompt-box">请用代码生成一部 12 秒 60fps（共 720 帧）的确定性三维视听短片：
+1. 搭空间：用 Three.js 搭三维场景，主体几何细分充足，加带柔和阴影的顶置主光与 85mm 电影长焦机位；
+2. 排入场：把场景构件按结构层级分组，每件依次错峰 40ms 入场（stagger: 40ms）；
+3. 调手感：摄影机推拉一律采用 Cubic.InOut 缓入缓出，构件落位用 Back.Out 微回弹，严禁机械匀速；
+4. 算物理：采用 1920Hz 固定步长刚体求解器计算碰撞与无滑滚动四元数，先批量模拟 60 组初始角度自动挑出命中目标的一组；
+5. 写材质：用 TSL / 程序化着色器公式生成木材年轮纹理与双层清漆高光，零外部图片贴图；
+6. 造声音：用物理声学代码（瞬态噪声 + 模态共振）合成碰撞音效，由实时碰撞速度驱动音量与滤波明亮度；
+7. 做总控：所有动画写为帧号 frame (0..720) 的纯确定性函数，支持任意帧精确跳转与倒放复核；
+8. 出成片：按 H.264 (yuv420p, CRF 18) 与 -14 LUFS 响度标准封装输出。</div>
+
+ <footer>
+  <span>《智能艺术与创新设计》 · 导论第 4 章 × 第二篇第 10 章跨篇数字教具</span>
+  <span>纯本机离线运行 · WebGPU / TSL + 1920Hz 刚体求解 + Web Audio 模态声学</span>
+ </footer>
+</main>
+</body>
+</html>

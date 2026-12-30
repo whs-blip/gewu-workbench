@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh"><head><script>if(location.protocol==='file:')location.replace('../../special/hotel-1999/Hotel-1999-R9.html#lab')</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><link rel="stylesheet" href="lab.css"><title>格物工坊 · 旅馆微台</title></head>
+<body>
+<header><div><small>格 物 工 坊　　 /　　 HÔTEL DE L’AN 2000　　 ·　　 ÉTUDES  01 — 04</small><h1>油画笔触着色、铁艺电梯转场与门缝声场微台</h1></div><a href="../../special/hotel-1999/">步入千禧旅馆 3D 现场　↗</a></header>
+<main>
+<section><h2><b>壹</b> 如何去掉塑料感？<i>MATIÈRE</i></h2>
+<div class="pair"><div class="screen drag" id="compare"><canvas id="a"></canvas><em id="line">↔</em><span>滑动比较 · 移入放大</span><canvas id="zoom" hidden></canvas></div>
+<div class="params"><div class="row" id="modes"><button>光滑</button><button>贴图</button><button class="on">油画</button></div>
+<label>厚涂强度 <output id="strengthV">92%</output><input id="strength" type="range" value="92"></label>
+<label>笔触半径 <output id="radiusV">3 px</output><input id="radius" type="range" min="0" max="6" step=".25" value="3"></label>
+<p>观察灯罩边缘。笔触沿着明暗交界排列，尽量保留轮廓。</p></div></div></section>
+<section><h2><b>贰</b> 一道横梁，四种光色<i>ASCENSEUR</i></h2>
+<div class="pair"><div class="screen"><canvas id="b"></canvas><span id="floor">2F　/　AMBRE</span></div>
+<div class="params"><canvas id="chart"></canvas><label>轿厢高度 <output id="liftV">4.40 m</output><input id="lift" type="range" value="100" max="300"></label>
+<p>缓慢经过楼板，观察铁栅与横梁重叠的瞬间。折线表示冷暖倾向。</p></div></div></section>
+<section><h2><b>叁</b> 门后那张唱片<i>ACOUSTIQUE</i></h2>
+<div class="pair"><div class="screen drag" id="swing"><canvas id="c"></canvas><span>左右拖动门扇</span></div><div class="params"><div class="row"><output id="hz"></output><button id="listen">▷　试听</button></div><canvas id="spectrum"></canvas>
+<label>开门角度 <output id="angleV">42°</output><input id="angle" type="range" max="90" value="42"></label><p id="levels">闭门 380 Hz，完全敞开 14 kHz。</p></div></div></section>
+<section><h2><b>肆</b> 门框里的第二个画框<i>CADRAGE</i></h2>
+<div class="pair"><div class="screen"><canvas id="d"></canvas><span id="lens">35 mm　/　2.39∶1</span></div><div class="params">
+<div class="row" id="glass"><button>24 mm</button><button class="on">35 mm</button><button>50 mm</button></div>
+<label><input type="checkbox" id="wide" checked> 2.39∶1 变形遮幅</label>
+<label><input type="checkbox" id="oval"> 椭圆散景</label>
+<label><input type="checkbox" id="halo" checked> 钨丝灯高光柔晕</label>
+<p>固定机位，换焦距，再切换 16∶9 满幅。留意拱门两侧的裁切。</p></div></div></section>
+</main><footer><div id="status">调配颜料中……</div><div class="chips"></div><small>PARIS　·　31 DÉCEMBRE 1999　　 /　　 35 MM</small></footer>
+<script type="module">if(location.protocol!=='file:')await import('./lab.js')</script></body></html>

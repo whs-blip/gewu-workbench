@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../../mark.svg">
+<title>一杆清台 · 代码拍片八步剥层微台 | 格物工坊</title>
+<script type="importmap">
+{"imports":{"three":"../../vendor/three/three.webgpu.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}
+</script>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body data-theme="baize">
+<header class="topbar">
+  <div class="brand-wrap">
+    <a class="brand-badge" href="../../portal/index.html" title="返回格物工坊总门户">格物<br>工坊</a>
+    <div>
+      <div class="eyebrow">导论第 4 章 × 视听第 10 章　·　CODE-TO-VIDEO 8-STEP WHITE-BOX LAB　·　<span id="backendTag">初始化三维内核…</span></div>
+      <h1>一杆清台 · 代码拍片八步剥层微台</h1>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button type="button" id="btnPlayMode" class="pill-btn accent" title="切换到亲手拖拽球杆击球模式">🎱 亲手瞄准打一杆</button>
+    <button type="button" id="btnSound" class="pill-btn" aria-pressed="false" title="解锁或静音 Web Audio 物理模态合成音效 (快捷键 M)">🔇 声音：默认静音 (M)</button>
+    <a class="pill-btn" href="./explainer.html">白盒解剖与总口令 ↗</a>
+    <a class="pill-btn" href="../../portal/index.html">← 格物门户</a>
+  </div>
+</header>
+
+<nav class="step-rail" id="stepRail" aria-label="代码拍片八步剥层导航">
+  <button type="button" class="step-chip active" data-step="0">
+    <span class="ball-icon b0">★</span>
+    <span><strong>成片总览</strong><small>一杆黑八合拢</small></span>
+  </button>
+  <button type="button" class="step-chip" data-step="1">
+    <span class="ball-icon b1">1</span>
+    <span><strong>Three.js</strong><small>搭三维世界</small></span>
+  </button>
+  <button type="button" class="step-chip" data-step="2">
+    <span class="ball-icon b2">2</span>
+    <span><strong>Anime.js</strong><small>排入场先后</small></span>
+  </button>
+  <button type="button" class="step-chip" data-step="3">
+    <span class="ball-icon b3">3</span>
+    <span><strong>Tween.js</strong><small>调缓动手感</small></span>
+  </button>
+  <button type="button" class="step-chip" data-step="4">
+    <span class="ball-icon b4">4</span>
+    <span><strong>Ammo 刚体</strong><small>碰撞与60杆寻优</small></span>
+  </button>
+  <button type="button" class="step-chip" data-step="5">
+    <span class="ball-icon b5">5</span>
+    <span><strong>TSL 材质</strong><small>公式写木纹</small></span>
+  </button>
+  <button type="button" class="step-chip" data-step="6">
+    <span class="ball-icon b6">6</span>
+    <span><strong>物理合成音</strong><small>噪声+球共振</small></span>
+  </button>
+  <button type="button" class="step-chip" data-step="7">
+    <span class="ball-icon b7">7</span>
+    <span><strong>Remotion 总控</strong><small>按帧号确定性</small></span>
+  </button>
+  <button type="button" class="step-chip" data-step="8">
+    <span class="ball-icon b8">8</span>
+    <span><strong>FFmpeg 交付</strong><small>变化宏块与响度</small></span>
+  </button>
+</nav>
+
+<main class="workspace">
+  <section class="stage-col" aria-label="实时三维台球摄影棚与按帧总控时间轴">
+    <div class="viewport-card" id="viewportWrap">
+      <canvas id="glCanvas"></canvas>
+      <canvas id="hudCanvas"></canvas>
+      <div class="stage-badges">
+        <span class="hud-pill" id="shotBadge">镜头 01 · 53 构件错峰组装</span>
+        <span class="hud-pill" id="telemetryBadge">三角面 -- · 1,920 Hz 确定性物理</span>
+      </div>
+      <div class="play-banner" id="freePlayHint" hidden>
+        在台呢上<strong>按住鼠标向后拉球杆</strong>瞄准与蓄力，松手出杆！
+        <button type="button" id="btnResetRack">重置黑八残局</button>
+        <button type="button" id="btnExitFreePlay">返回成片时间轴</button>
+      </div>
+      <p class="film-caption" id="filmCaption">这一杆，全是用代码写出来的</p>
+      <div class="step-dots" id="stepDots" aria-hidden="true"></div>
+    </div>
+
+    <div class="timeline-card">
+      <div class="transport-bar">
+        <button type="button" id="btnPlayPause" class="t-btn primary" title="播放 / 暂停 (Space)">⏸ 暂停</button>
+        <button type="button" id="btnReverse" class="t-btn" aria-pressed="false" title="倒着播放验证按帧确定性">◀ 倒放验真</button>
+        <button type="button" id="btnPrevFrame" class="t-btn" title="退一帧 (←)">-1帧</button>
+        <button type="button" id="btnNextFrame" class="t-btn" title="进一帧 (→)">+1帧</button>
+        <output class="frame-readout" id="frameReadout">第 000 / 720 帧　(00.00 s · 60 fps)</output>
+        <label class="cam-select-wrap">机位
+          <select id="camMode" aria-label="摄影机机位模式">
+            <option value="director" selected>导演四镜自动剪辑</option>
+            <option value="cue85">85mm 母球长焦特写</option>
+            <option value="pocketMacro">袋口落袋微距</option>
+            <option value="overhead">正交俯视战术台</option>
+            <option value="orbit">鼠标自由环视 (Orbit)</option>
+          </select>
+        </label>
+      </div>
+      <div class="scrubber-wrap">
+        <canvas id="timelineCanvas" width="960" height="86" aria-label="四轨按帧导演时间轴（点击或拖拽任意帧号）"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <aside class="inspector-col" aria-label="当前步骤原理图解、实时旋钮与对AI口令卡">
+    <div class="step-head">
+      <span class="ball-icon big b0" id="panelBall">★</span>
+      <div>
+        <small id="panelSub">全链路 8 工种合拢</small>
+        <h2 id="panelTitle">这一杆，全是用代码写出来的</h2>
+      </div>
+    </div>
+
+    <p class="panel-desc" id="panelDesc"></p>
+
+    <div class="ai-say-card">
+      <div class="ai-say-top">
+        <span>✦ 对 AI 这样说（导演白话口令）</span>
+        <button type="button" id="btnCopyPrompt">复制口令</button>
+      </div>
+      <blockquote id="aiPromptText"></blockquote>
+    </div>
+
+    <div class="diagram-card">
+      <div class="diagram-head">
+        <strong id="diagTitle">八步白盒分工图谱</strong>
+        <span id="diagMeta">实时联动</span>
+      </div>
+      <canvas id="diagCanvas" width="680" height="270"></canvas>
+    </div>
+
+    <div class="knobs-card" id="knobsBox" aria-label="本步实时调参区"></div>
+  </aside>
+</main>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "impastoStrength": [
+    0,
+    100
+  ],
+  "brushRadius": [
+    0,
+    6
+  ],
+  "lensMM": [
+    24,
+    35,
+    50
+  ],
+  "aspect": [
+    2.39,
+    1.7777777777777777
+  ],
+  "lowpassHz": [
+    380,
+    14000
+  ],
+  "labAngle": [
+    0,
+    90
+  ],
+  "siteFullOpenHzAtDegrees": 75
+}
