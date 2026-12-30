@@ -1,0 +1,35 @@
+[
+  {
+    "id": "opening",
+    "frames": 120,
+    "skip": 0
+  },
+  {
+    "id": "lobby",
+    "frames": 306,
+    "skip": 0,
+    "cue": "壹　大厅　·　跑得快，也得停得稳",
+    "length": 100
+  },
+  {
+    "id": "narrow",
+    "frames": 300,
+    "skip": 79,
+    "cue": "贰　窄道　·　手腕往回一收",
+    "length": 89
+  },
+  {
+    "id": "early",
+    "frames": 240,
+    "skip": 210,
+    "cue": "叁　急转角　·　哎，凳子！",
+    "length": 98
+  },
+  {
+    "id": "late",
+    "frames": 474,
+    "skip": 210,
+    "cue": "同一个弯　·　早一拍，接回来",
+    "length": 97
+  }
+]
