@@ -1,0 +1,225 @@
+{
+  "software": true,
+  "errors": [],
+  "warnings": [],
+  "external": [],
+  "result": {
+    "config": {
+      "backend": "WebGL2 · GLSL",
+      "asset": "Blender · Draco / WebP",
+      "metrics": {
+        "calls": 174,
+        "tri": 895834,
+        "renderCalls": null
+      },
+      "size": [
+        480,
+        181
+      ],
+      "backendClass": "WebGLRenderer",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+    },
+    "samples": [
+      {
+        "before": {
+          "geometries": 63,
+          "textures": 41
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "disconnected": true,
+        "contexts": 1,
+        "aborted": true,
+        "closed": true,
+        "channels": 0,
+        "voices": 0,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 63,
+          "textures": 41
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "disconnected": true,
+        "contexts": 1,
+        "aborted": true,
+        "closed": true,
+        "channels": 0,
+        "voices": 0,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 63,
+          "textures": 41
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "disconnected": true,
+        "contexts": 1,
+        "aborted": true,
+        "closed": true,
+        "channels": 0,
+        "voices": 0,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 63,
+          "textures": 41
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "disconnected": true,
+        "contexts": 1,
+        "aborted": true,
+        "closed": true,
+        "channels": 0,
+        "voices": 0,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 63,
+          "textures": 41
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "disconnected": true,
+        "contexts": 1,
+        "aborted": true,
+        "closed": true,
+        "channels": 0,
+        "voices": 0,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 63,
+          "textures": 41
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "disconnected": true,
+        "contexts": 1,
+        "aborted": true,
+        "closed": true,
+        "channels": 0,
+        "voices": 0,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 63,
+          "textures": 41
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "disconnected": true,
+        "contexts": 1,
+        "aborted": true,
+        "closed": true,
+        "channels": 0,
+        "voices": 0,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 63,
+          "textures": 41
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "disconnected": true,
+        "contexts": 1,
+        "aborted": true,
+        "closed": true,
+        "channels": 0,
+        "voices": 0,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 63,
+          "textures": 41
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "disconnected": true,
+        "contexts": 1,
+        "aborted": true,
+        "closed": true,
+        "channels": 0,
+        "voices": 0,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      },
+      {
+        "before": {
+          "geometries": 63,
+          "textures": 41
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "disconnected": true,
+        "contexts": 1,
+        "aborted": true,
+        "closed": true,
+        "channels": 0,
+        "voices": 0,
+        "oldChildren": 0,
+        "oldReady": false,
+        "ready": true,
+        "lost": true
+      }
+    ]
+  }
+}

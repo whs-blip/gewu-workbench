@@ -1,0 +1,262 @@
+{
+  "software": true,
+  "errors": [],
+  "warnings": [
+    "[.WebGL-0x3a7c003b7200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+    "[.WebGL-0x3a7c003b7200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+    "[.WebGL-0x3a7c003b7200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+    "[.WebGL-0x3a7c003b7200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now. (this message will no longer repeat)"
+  ],
+  "external": [],
+  "result": [
+    {
+      "info": {
+        "backend": "WebGPU · TSL",
+        "asset": "Blender · Draco / WebP",
+        "metrics": {
+          "calls": 217,
+          "tri": 1166987,
+          "renderCalls": 52
+        },
+        "size": [
+          480,
+          181
+        ],
+        "backendClass": "WebGPUBackend",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+      },
+      "status": {
+        "frames": [
+          {
+            "mode": "game",
+            "metrics": {
+              "calls": 217,
+              "tri": 1166987,
+              "renderCalls": 57
+            },
+            "dark": 7637,
+            "bright": 583,
+            "energy": 1844854,
+            "grid": null
+          },
+          {
+            "mode": "sphere",
+            "metrics": {
+              "calls": 217,
+              "tri": 1166987,
+              "renderCalls": 62
+            },
+            "dark": 5560,
+            "bright": 1337,
+            "energy": 2344973,
+            "grid": 514
+          },
+          {
+            "mode": "plane",
+            "metrics": {
+              "calls": 217,
+              "tri": 1166987,
+              "renderCalls": 67
+            },
+            "dark": 5691,
+            "bright": 1632,
+            "energy": 2390814,
+            "grid": 308
+          }
+        ],
+        "rail": [
+          [
+            1.4199999999999997,
+            0.01,
+            1.63
+          ],
+          [
+            -0.3493344436752487,
+            0.02089549541157189,
+            5.795881216351696
+          ],
+          [
+            -0.65,
+            -1.0922916666668576,
+            6.1
+          ]
+        ],
+        "blades": 480,
+        "fov": 26,
+        "layerNames": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5"
+        ]
+      }
+    },
+    {
+      "info": {
+        "backend": "WebGL2 · TSL",
+        "asset": "Blender · Draco / WebP",
+        "metrics": {
+          "calls": 217,
+          "tri": 1166987,
+          "renderCalls": 52
+        },
+        "size": [
+          432,
+          153
+        ],
+        "backendClass": "WebGLBackend",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+      },
+      "status": {
+        "frames": [
+          {
+            "mode": "game",
+            "metrics": {
+              "calls": 217,
+              "tri": 1166987,
+              "renderCalls": 57
+            },
+            "dark": 7677,
+            "bright": 553,
+            "energy": 1833144,
+            "grid": null
+          },
+          {
+            "mode": "sphere",
+            "metrics": {
+              "calls": 71,
+              "tri": 321011,
+              "renderCalls": 59
+            },
+            "dark": 5654,
+            "bright": 1350,
+            "energy": 2334813,
+            "grid": 514
+          },
+          {
+            "mode": "plane",
+            "metrics": {
+              "calls": 71,
+              "tri": 321011,
+              "renderCalls": 61
+            },
+            "dark": 5778,
+            "bright": 1655,
+            "energy": 2379896,
+            "grid": 308
+          }
+        ],
+        "rail": [
+          [
+            1.4199999999999997,
+            0.01,
+            1.63
+          ],
+          [
+            -0.3493344436752487,
+            0.02089549541157189,
+            5.795881216351696
+          ],
+          [
+            -0.65,
+            -1.0922916666668576,
+            6.1
+          ]
+        ],
+        "blades": 480,
+        "fov": 26,
+        "layerNames": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5"
+        ]
+      }
+    },
+    {
+      "info": {
+        "backend": "WebGL2 · GLSL",
+        "asset": "程序网格 / WebP",
+        "metrics": {
+          "calls": 174,
+          "tri": 895834,
+          "renderCalls": null
+        },
+        "size": [
+          432,
+          153
+        ],
+        "backendClass": "WebGLRenderer",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+      },
+      "status": {
+        "frames": [
+          {
+            "mode": "game",
+            "metrics": {
+              "calls": 174,
+              "tri": 895834,
+              "renderCalls": null
+            },
+            "dark": 6905,
+            "bright": 440,
+            "energy": 2033068,
+            "grid": null
+          },
+          {
+            "mode": "sphere",
+            "metrics": {
+              "calls": 174,
+              "tri": 895834,
+              "renderCalls": null
+            },
+            "dark": 4785,
+            "bright": 1091,
+            "energy": 2520779,
+            "grid": 514
+          },
+          {
+            "mode": "plane",
+            "metrics": {
+              "calls": 174,
+              "tri": 895834,
+              "renderCalls": null
+            },
+            "dark": 4871,
+            "bright": 1489,
+            "energy": 2583843,
+            "grid": 308
+          }
+        ],
+        "rail": [
+          [
+            1.4199999999999997,
+            0.01,
+            1.63
+          ],
+          [
+            -0.3493344436752487,
+            0.02089549541157189,
+            5.795881216351696
+          ],
+          [
+            -0.65,
+            -1.0922916666668576,
+            6.1
+          ]
+        ],
+        "blades": 480,
+        "fov": 26,
+        "layerNames": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "software": true,
+  "errors": [],
+  "warnings": [],
+  "external": [],
+  "result": {
+    "config": {
+      "backend": "WebGL2 · GLSL",
+      "asset": "Blender · Draco / WebP",
+      "metrics": {
+        "calls": 174,
+        "tri": 895834,
+        "renderCalls": null
+      },
+      "size": [
+        480,
+        181
+      ],
+      "backendClass": "WebGLRenderer",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+    },
+    "frames": [
+      {
+        "tick": 108000,
+        "metrics": {
+          "calls": 174,
+          "tri": 895834,
+          "renderCalls": null
+        },
+        "width": 3840,
+        "height": 2160,
+        "fov": 26,
+        "camera": {
+          "ortho": false,
+          "pos": [
+            7.851843964251934,
+            4.7912555351303885,
+            25.194127860059446
+          ],
+          "target": [
+            -0.9399999999999998,
+            -1.9399999999999997,
+            0
+          ],
+          "zoom": 1
+        },
+        "actualRatio": 0.6515406674144228,
+        "waterLevelMm": 214.84374999978772,
+        "capacity": 1200,
+        "path": "evidence/game.png",
+        "bytes": 9197195,
+        "sha256": "775be608d809eb055b874262e5527a34fd995d15529007788a02b1c2bb923db2",
+        "preview": "assets/previews/game.webp",
+        "webpHash": "0ec98a87b744a4e6a6c5963b629a24e212c4ade9520b5e596f965126bfb1ef74"
+      },
+      {
+        "tick": 108000,
+        "metrics": {
+          "calls": 174,
+          "tri": 895834,
+          "renderCalls": null
+        },
+        "width": 3840,
+        "height": 2160,
+        "fov": 26,
+        "camera": {
+          "ortho": false,
+          "pos": [
+            7.851843964251934,
+            4.7912555351303885,
+            25.194127860059446
+          ],
+          "target": [
+            -0.9399999999999998,
+            -1.9399999999999997,
+            0
+          ],
+          "zoom": 1
+        },
+        "actualRatio": 0.6515406674144228,
+        "waterLevelMm": 214.84374999978772,
+        "capacity": 1200,
+        "path": "evidence/dissolve.png",
+        "bytes": 10435636,
+        "sha256": "aea3ef596de407220bc015aa5f616e48c7e8dd247bb321e183bbf2d7643b4e92",
+        "preview": "assets/previews/dissolve.webp",
+        "webpHash": "2ef26a28242a608de3f4e504462e2e51f89bd7bcbda844241ae884abd68ce3dd"
+      },
+      {
+        "tick": 108000,
+        "metrics": {
+          "calls": 174,
+          "tri": 895834,
+          "renderCalls": null
+        },
+        "width": 3840,
+        "height": 2160,
+        "fov": 26,
+        "camera": {
+          "ortho": false,
+          "pos": [
+            7.851843964251934,
+            4.7912555351303885,
+            25.194127860059446
+          ],
+          "target": [
+            -0.9399999999999998,
+            -1.9399999999999997,
+            0
+          ],
+          "zoom": 1
+        },
+        "actualRatio": 0.6515406674144228,
+        "waterLevelMm": 214.84374999978772,
+        "capacity": 1200,
+        "path": "evidence/xray.png",
+        "bytes": 8117720,
+        "sha256": "6d4286b4bfc48b13393493c5054171f0a136964182ace59eae9f9a6158402ab0",
+        "preview": "assets/previews/xray.webp",
+        "webpHash": "ff467a7e2957d042431cf3e6856d84f2b7206b4e37df6f372b523a88b4250ea1"
+      }
+    ]
+  }
+}
