@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手性晶格与宋瓷冰裂 · 原理实验 · 格物工坊</title>
+<meta name="description" content="B-01 原理实验：从 Science 125 个科学问题出发，用旋光、热失配应力、WCAG 相对亮度与 CIELAB 明度，读懂对称破缺、宋瓷冰裂与低熵留白。">
+<link rel="icon" href="../../mark.svg">
+<style>
+:root{
+  --paper:#f2eee4;--paper2:#e9e2d4;--paper3:#dfd6c5;--ink:#14231f;--ink2:#263b34;--muted:#5b6963;
+  --line:#d2c7b4;--line2:#b7aa94;--celadon:#4c7a70;--celadon2:#7daf9f;--brass:#a87e45;--brass2:#d6b078;
+  --deep:#081413;--deep2:#0d211e;--deep3:#12302b;--cream:#f5efe2;--cream2:#dce8e1;--coral:#b85e4b;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+  --wrap:min(1120px,90vw);--measure:760px;
+  color:var(--ink);background:var(--paper);font:16.5px/1.86 var(--sans);font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink)}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd,fieldset,legend{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.26;text-wrap:balance}
+a{color:var(--celadon);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--ink)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #df9f46;outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{width:var(--wrap);margin-inline:auto}
+.mono{font-family:var(--mono)}
+.cite{font:500 .68em var(--mono);color:var(--brass);text-decoration:none;vertical-align:super;margin-left:2px}
+.cite:hover{color:var(--ink);text-decoration:underline}
+::selection{background:#a8d3c4;color:var(--ink)}
+
+/* masthead */
+.masthead{position:relative;color:var(--cream);background:
+  radial-gradient(1100px 600px at 76% 17%,rgba(114,178,158,.16),transparent 62%),
+  radial-gradient(900px 700px at 9% 80%,rgba(185,135,74,.16),transparent 64%),
+  linear-gradient(140deg,#061210 0%,#0b1c19 46%,#0a1514 100%);overflow:hidden}
+.masthead:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:64px 64px;pointer-events:none;mask-image:linear-gradient(to bottom,black,transparent 88%)}
+.topbar{position:relative;z-index:2;display:flex;align-items:center;gap:26px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.brand{display:flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none;flex-shrink:0}
+.brand img{width:28px;height:28px}
+.brand span{font:500 16px/1 var(--serif);letter-spacing:.14em}
+.toc{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}
+.toc a{color:rgba(245,239,226,.7);text-decoration:none;font-size:13px;letter-spacing:.1em}
+.toc a:hover{color:var(--cream)}
+.back{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border:1px solid rgba(214,176,120,.5);color:var(--cream);text-decoration:none;font-size:13px;letter-spacing:.06em;white-space:nowrap;border-radius:2px}
+.back:hover{border-color:var(--brass2);color:#fff;background:rgba(255,255,255,.04)}
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);align-items:center;gap:clamp(28px,5vw,68px);padding:clamp(46px,7vw,88px) 0 clamp(48px,6vw,76px)}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--brass2);font:500 12px/1.5 var(--mono);letter-spacing:.19em;text-transform:uppercase;margin-bottom:22px}
+.kicker:before{content:"";width:32px;height:1px;background:var(--brass2);display:block}
+h1{font-size:clamp(2.7rem,5.35vw,5.5rem);line-height:1.05;letter-spacing:.04em;color:var(--cream)}
+h1 span{display:block}
+h1 span+span{padding-left:.14em;color:#d7c9b1}
+.lede{max-width:30em;margin-top:28px;color:rgba(235,243,237,.86);font:400 clamp(1rem,1.25vw,1.15rem)/1.85 var(--serif);letter-spacing:.02em}
+.quote-pair{display:grid;grid-template-columns:1fr 1fr;gap:18px 26px;margin-top:34px}
+.quote-pair blockquote{border-left:1px solid rgba(214,176,120,.55);padding-left:16px;color:rgba(245,239,226,.91);font:400 .94rem/1.7 var(--serif)}
+.quote-pair cite{display:block;margin-top:8px;color:rgba(200,218,209,.6);font:400 11px/1.4 var(--mono);letter-spacing:.08em;font-style:normal}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:34px 0 0}
+.chips li{font:400 11px/1.4 var(--mono);letter-spacing:.04em;border:1px solid rgba(255,255,255,.17);border-radius:2px;padding:6px 9px;color:rgba(226,238,232,.76)}
+.hero-visual{position:relative}
+.hero-figure{transform:rotate(.6deg);background:#050b0b;border:1px solid rgba(255,255,255,.2);box-shadow:0 30px 80px rgba(0,0,0,.4);padding:9px}
+.hero-figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:radial-gradient(circle at 50% 40%,#19332f,#07100f 70%)}
+.hero-figure figcaption{display:flex;justify-content:space-between;gap:12px;padding:10px 3px 1px;color:rgba(228,237,231,.64);font:400 11px/1.5 var(--mono);letter-spacing:.02em}
+.hero-figure figcaption a{color:var(--brass2);text-decoration:none;white-space:nowrap}
+.hero-figure.missing img{min-height:330px;opacity:0}
+.hero-figure.missing{background:linear-gradient(145deg,#0c211e,#061210)}
+.hero-figure.missing:after{content:"4K 试片待运行 verify.mjs 生成";position:absolute;inset:45% 0 auto;text-align:center;color:var(--brass2);font:400 12px var(--mono)}
+.hero-note{margin-top:16px;color:rgba(207,225,216,.52);font:400 12px/1.75 var(--mono);letter-spacing:.02em}
+.scroll-cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:rgba(245,239,226,.42);font:400 11px var(--mono);letter-spacing:.18em;text-decoration:none}
+.scroll-cue:after{content:"";display:block;width:1px;height:26px;background:linear-gradient(var(--brass2),transparent);margin:8px auto 0}
+
+/* chapters */
+main{display:block}
+.chapter{padding:clamp(58px,7vw,94px) 0;border-top:1px solid var(--line)}
+.chapter-head{display:grid;grid-template-columns:72px minmax(0,1fr);gap:22px;align-items:start;margin-bottom:34px}
+.chapter-no{font:500 14px/1.3 var(--mono);color:var(--brass);letter-spacing:.06em;padding-top:10px;border-top:1px solid var(--brass)}
+.eyebrow{margin:0 0 8px;color:var(--muted);font:500 11px/1.5 var(--mono);letter-spacing:.15em;text-transform:uppercase}
+h2{font-size:clamp(1.75rem,3.05vw,2.65rem);letter-spacing:.02em;color:var(--ink)}
+.chapter-head p.deck{max-width:44em;margin-top:12px;color:var(--muted);font:400 1rem/1.85 var(--serif)}
+.prose{max-width:var(--measure)}
+.prose p+p{margin-top:1em}
+.prose .lead{font:400 1.13rem/1.95 var(--serif);color:var(--ink2)}
+.prose strong{font-weight:600}
+.prose em{font-style:normal;color:var(--celadon);border-bottom:1px solid rgba(76,122,112,.35)}
+.note{color:var(--muted);font-size:.88rem;line-height:1.8}
+.note a{color:var(--celadon)}
+.subhead{margin-top:2.4em;font:500 1.35rem/1.4 var(--serif)}
+.subhead+.prose{margin-top:.5em}
+.split{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(28px,5vw,62px);align-items:start}
+.split.reverse{grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr)}
+.side{min-width:0}
+.quote-card{margin:0;padding:22px 25px;background:var(--paper2);border-left:3px solid var(--brass);color:var(--ink2);font:400 1.02rem/1.9 var(--serif)}
+.quote-card cite{display:block;margin-top:12px;color:var(--muted);font:400 11px/1.4 var(--mono);font-style:normal;letter-spacing:.06em}
+.callout{margin-top:26px;padding:18px 21px;border:1px solid var(--line);background:rgba(255,255,255,.32);font:400 .95rem/1.82 var(--serif)}
+.callout b{display:block;margin-bottom:5px;font:500 12px/1.4 var(--mono);letter-spacing:.12em;color:var(--brass)}
+.hairline{height:1px;background:var(--line);margin:30px 0}
+
+/* question */
+.question-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,5vw,62px);align-items:start}
+.question-card{position:relative;background:var(--deep);color:var(--cream);padding:34px 34px 30px;border:1px solid #213d38;border-top:3px solid var(--celadon2);box-shadow:10px 12px 0 rgba(20,35,31,.06)}
+.question-card:before{content:"CHEMISTRY 05";display:block;margin-bottom:24px;color:var(--brass2);font:500 11px/1 var(--mono);letter-spacing:.16em}
+.question-card .en{display:block;font:400 clamp(2rem,3.6vw,3.35rem)/1.16 var(--serif);letter-spacing:.01em;text-wrap:balance}
+.question-card .zh{display:block;margin-top:22px;color:rgba(229,240,233,.8);font:400 1.06rem/1.7 var(--serif);letter-spacing:.06em}
+.question-card footer{margin-top:28px;color:rgba(194,216,206,.54);font:400 11px/1.6 var(--mono)}
+.assets{margin-top:38px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.asset{padding:17px 18px 19px;border-left:1px solid var(--line)}
+.asset:first-child{border-left:0}
+.asset .idx{display:block;color:var(--brass);font:500 11px/1.4 var(--mono);letter-spacing:.1em;margin-bottom:6px}
+.asset b{display:block;font:500 1rem/1.4 var(--serif)}
+.asset span{display:block;margin-top:5px;color:var(--muted);font-size:.8rem;line-height:1.6}
+
+/* dark lab */
+.lab{margin-top:30px;background:linear-gradient(145deg,#0a1917,#071210 68%,#0e201d);color:var(--cream);border:1px solid #1c3934;padding:clamp(18px,3vw,30px);box-shadow:0 22px 50px rgba(20,35,31,.13)}
+.lab+.lab{margin-top:18px}
+.lab-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.lab h3{color:var(--cream);font:500 clamp(1.15rem,2vw,1.45rem)/1.3 var(--serif);letter-spacing:.02em}
+.lab h3 small{font:400 11px/1.4 var(--mono);color:rgba(203,224,215,.5);letter-spacing:.06em;margin-left:8px}
+.lab .tag{color:var(--brass2);font:400 11px/1.4 var(--mono);letter-spacing:.08em}
+.plot{display:block;width:100%;height:auto;background:#081413;border:1px solid #1a3531}
+#pol-canvas{aspect-ratio:2.35}
+#pol-curve{aspect-ratio:2.65}
+#stress-canvas{aspect-ratio:2.55}
+#hist-base,#hist-collapse{aspect-ratio:2.1}
+.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 22px;margin-top:20px}
+.control{display:grid;gap:6px;min-width:0}
+.control .row{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.control label{font-size:.82rem;color:rgba(222,236,228,.72);letter-spacing:.02em}
+.control output{font:500 .82rem/1.3 var(--mono);color:var(--brass2);white-space:nowrap}
+input[type=range]{width:100%;accent-color:#8fd5c2;cursor:pointer}
+.lab .note{color:rgba(179,202,192,.59);margin-top:13px;font-size:.8rem;line-height:1.75}
+.lab .note strong{color:rgba(224,236,228,.82);font-weight:500}
+.pol-summary{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:baseline;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.1)}
+.pol-summary .alpha{font:500 clamp(1.45rem,2.6vw,2.1rem)/1.2 var(--mono);color:var(--celadon);letter-spacing:-.02em}
+.pol-summary .caption{color:rgba(200,221,212,.65);font-size:.8rem}
+.step-table{max-height:286px;border:1px solid #1a3532;overflow:auto;margin-top:12px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:.5em .8em;border-bottom:1px solid rgba(255,255,255,.08);text-align:right;font:400 .8rem/1.5 var(--mono)}
+th:first-child,td:first-child{text-align:left}
+th{position:sticky;top:0;background:#0c1d1a;color:rgba(224,235,229,.62);font-weight:500;letter-spacing:.04em;z-index:1}
+tbody tr.current{background:rgba(155,215,200,.12);color:var(--celadon)}
+.table-note{margin-top:8px;color:rgba(180,201,192,.58);font-size:.78rem}
+.inline-select{display:inline-flex;align-items:center;gap:7px;margin-left:14px;color:rgba(203,221,212,.7);font-size:.8rem}
+.inline-select select{background:#122622;color:var(--cream);border:1px solid #2a4a44;border-radius:2px;padding:3px 6px;font:400 .78rem var(--mono)}
+.legend-row{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:11px;color:rgba(191,211,201,.68);font-size:.78rem}
+.legend-row i{display:inline-block;width:23px;height:0;border-top:2px solid var(--celadon);vertical-align:middle;margin-right:7px}
+.legend-row i.brass{border-color:var(--brass2);border-top-style:dashed}
+.legend-row i.coral{border-color:#e08e77}
+
+/* figures */
+figure.diagram{margin:0;border:1px solid var(--line);background:linear-gradient(155deg,#efe8da,#e5dccb);padding:18px}
+figure.diagram svg{display:block;width:100%;height:auto}
+figcaption{color:var(--muted);font-size:.8rem;line-height:1.7;margin-top:10px}
+figure.photo{margin:0}
+figure.photo img{display:block;width:100%;height:auto;border:1px solid var(--line2);background:var(--paper3)}
+figure.photo.missing img{display:none}
+figure.photo.missing{display:none}
+.figure-pair{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start;margin-top:28px}
+.small-caps{font:500 11px/1.4 var(--mono);letter-spacing:.14em;color:var(--brass);text-transform:uppercase}
+.back-link{font:400 .86rem var(--mono);text-decoration:none;color:var(--celadon)}
+
+/* darkroom */
+.triptych{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}
+.triptych figure{margin:0}
+.triptych img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line2);background:#081413}
+.triptych figure.missing{display:none}
+.triptych figcaption{padding-top:8px}
+.triptych figcaption b{display:block;color:var(--ink);font:500 .92rem var(--serif)}
+.triptych figcaption a{font:400 .72rem var(--mono);color:var(--brass);text-decoration:none}
+.triptych figcaption span{display:block;margin-top:4px}
+.metric-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+.metric-card{border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.015);padding:20px 22px 18px}
+.metric-card.collapse{border-color:rgba(224,142,119,.35)}
+.metric-card h4{display:flex;justify-content:space-between;gap:10px;color:var(--cream);font:500 .95rem/1.4 var(--serif);margin-bottom:10px}
+.metric-card h4 span{font:400 11px/1.4 var(--mono);color:rgba(196,216,208,.55)}
+.metric-row{display:flex;justify-content:space-between;gap:14px;border-top:1px solid rgba(255,255,255,.08);padding:7px 0;font:400 .8rem/1.5 var(--mono);color:rgba(185,207,198,.7)}
+.metric-row b{color:var(--celadon);font-weight:500}
+.metric-card.collapse .metric-row b{color:#ef9e88}
+#metrics-meta{margin-top:16px}
+#metrics-stamp{margin-top:5px;font-family:var(--mono);font-size:.74rem;color:rgba(180,201,192,.46);word-break:break-all}
+.hist-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.hist-grid canvas{display:block;width:100%;height:auto;border:1px solid #1a3531;background:#081413}
+.prediction{margin-top:28px;padding:24px 25px;background:var(--paper2);border:1px solid var(--line);border-left:3px solid var(--celadon)}
+.prediction h3{font:500 1.35rem/1.4 var(--serif);margin-bottom:8px}
+.prediction p{max-width:46em;color:var(--muted);font-size:.9rem}
+.prediction form{margin-top:16px}
+.prediction fieldset{border:0;padding:0;min-width:0}
+.prediction legend{padding:0;font:500 .82rem/1.4 var(--mono);letter-spacing:.04em;margin-bottom:8px;color:var(--ink)}
+.prediction .options{display:grid;grid-template-columns:1fr 1fr;gap:7px 16px;margin-bottom:12px}
+.prediction label{display:flex;gap:8px;align-items:flex-start;font-size:.87rem;line-height:1.55;cursor:pointer}
+.prediction input[type=radio]{margin-top:.4em;accent-color:var(--celadon)}
+.prediction button{border:1px solid var(--ink);background:var(--ink);color:var(--paper);padding:8px 18px;border-radius:2px;font:500 .82rem var(--sans);letter-spacing:.04em}
+.prediction button:hover{background:var(--celadon)}
+.prediction button+button{margin-left:8px;background:transparent;color:var(--ink)}
+.prediction button+button:hover{background:rgba(20,35,31,.06);color:var(--ink)}
+#prediction-result{margin-top:14px;font-size:.9rem;min-height:1.6em}
+#prediction-result[data-state=correct]{color:#2e6c5d;font-weight:600}
+#prediction-result[data-state=wrong]{color:#9a4e35;font-weight:600}
+#prediction-result[data-state=hint]{color:var(--muted)}
+.measure-table{margin-top:14px;border:1px solid var(--line)}
+.measure-table th,.measure-table td{color:var(--ink);border-color:var(--line);text-align:right;background:transparent}
+.measure-table th{background:rgba(255,255,255,.4)}
+.measure-table th:first-child,.measure-table td:first-child{text-align:left}
+.lum-lab{margin-top:22px;border:1px solid var(--line);background:rgba(255,255,255,.26);padding:24px 25px}
+.lum-lab h3{font:500 1.35rem/1.4 var(--serif)}
+.lum-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:16px}
+.lum-controls{display:grid;gap:15px}
+.lum-lab .control label{color:var(--ink2)}
+.lum-controls .control output{color:var(--celadon)}
+.swatches{display:grid;grid-template-columns:1fr 1fr;gap:1px;border:1px solid var(--line);margin-top:4px}
+.swatch{min-height:148px;display:flex;flex-direction:column;justify-content:space-between;padding:14px}
+.swatch b{font:500 1.1rem var(--mono)}
+.swatch span{font:400 .74rem var(--mono);letter-spacing:.02em;opacity:.82}
+#lum-values{margin-top:12px;color:var(--ink2);font:400 .82rem/1.65 var(--mono);border-top:1px solid var(--line);padding-top:11px}
+.lum-note{margin-top:9px;color:var(--muted);font-size:.8rem}
+
+/* dark essay */
+.essay-dark{position:relative;background:radial-gradient(900px 500px at 82% 26%,rgba(99,160,144,.16),transparent 66%),linear-gradient(135deg,#071412,#0a1e1b 56%,#0b1715);color:var(--cream);padding:clamp(62px,8vw,104px) 0;border-top:1px solid #1e3833;border-bottom:1px solid #1e3833;overflow:hidden}
+.essay-dark:before{content:"無";position:absolute;right:2vw;top:-8vw;color:rgba(255,255,255,.028);font:500 clamp(20rem,38vw,35rem)/1 var(--serif);pointer-events:none}
+.essay-dark .wrap{position:relative;z-index:1}
+.essay-dark .chapter-head .eyebrow{color:rgba(210,228,219,.55)}
+.essay-dark .chapter-no{color:var(--brass2);border-color:var(--brass2)}
+.essay-dark h2{color:var(--cream)}
+.essay-dark p{color:rgba(233,241,235,.84);font:400 1.08rem/1.95 var(--serif);max-width:43em}
+.essay-dark p+p{margin-top:1.05em}
+.essay-dark strong{color:var(--celadon);font-weight:500}
+.essay-quotes{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:0 0 34px}
+.essay-quotes blockquote{padding-top:18px;border-top:1px solid rgba(214,176,120,.5);font:400 clamp(1.35rem,2.2vw,1.85rem)/1.75 var(--serif);color:var(--cream)}
+.essay-quotes cite{display:block;margin-top:12px;color:rgba(202,220,212,.55);font:400 11px/1.4 var(--mono);letter-spacing:.08em;font-style:normal}
+.essay-dark .callout{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.13);color:rgba(219,234,226,.74);font-family:var(--sans);font-size:.88rem}
+.essay-dark .callout b{color:var(--brass2)}
+
+/* references */
+.refs{counter-reset:ref;list-style:none;padding:0;margin:26px 0 0;max-width:900px}
+.refs li{position:relative;padding:15px 0 17px 48px;border-top:1px solid var(--line);font-size:.9rem;line-height:1.8}
+.refs li:last-child{border-bottom:1px solid var(--line)}
+.refs li:before{counter-increment:ref;content:"[" counter(ref) "]";position:absolute;left:0;top:14px;font:500 .76rem var(--mono);color:var(--brass)}
+.refs b{font-weight:600}
+.ref-url{display:block;margin-top:4px;color:var(--muted);font:400 .76rem/1.6 var(--mono);word-break:break-all}
+.ref-role{display:block;margin-top:4px;color:var(--muted);font-size:.82rem}
+.file-links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:22px}
+.file-links a{font:400 .8rem var(--mono);color:var(--celadon)}
+.boundary{margin-top:26px;padding:18px 21px;border-left:2px solid var(--brass);background:var(--paper2);font-size:.88rem;line-height:1.82;color:var(--ink2)}
+.boundary b{display:block;margin-bottom:4px;font:500 11px var(--mono);letter-spacing:.1em;color:var(--brass)}
+
+footer.site{background:#061210;color:rgba(223,235,228,.65);padding:28px 0;font-size:.8rem;line-height:1.8}
+footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px}
+footer.site a{color:var(--brass2);text-decoration:none}
+footer.site .motto{color:rgba(197,217,208,.48);font-family:var(--serif);letter-spacing:.08em}
+
+@media(max-width:980px){
+  .hero{grid-template-columns:1fr;gap:38px;padding-top:48px}
+  .hero-copy{max-width:720px}
+  .hero-visual{max-width:760px}
+  .toc{display:none}
+  .topbar{gap:12px}
+  .question-grid,.split,.split.reverse,.lum-grid{grid-template-columns:1fr}
+  .figure-pair{gap:18px}
+  .assets{grid-template-columns:1fr 1fr}
+  .asset:nth-child(3){border-left:0}
+  .asset:nth-child(n+3){border-top:1px solid var(--line)}
+  .triptych{gap:10px}
+  .metric-grid{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+  :root{font-size:15.5px}
+  .masthead{background:linear-gradient(155deg,#061210,#0b1e1b)}
+  .topbar{padding:16px 0;flex-wrap:wrap}
+  .back{font-size:0;padding:8px 10px}
+  .back span{font-size:17px;line-height:1}
+  .brand span{font-size:14px}
+  h1{font-size:clamp(2.2rem,12vw,3.4rem)}
+  .quote-pair{grid-template-columns:1fr;gap:15px}
+  .hero-figure{transform:none;padding:6px}
+  .hero-figure figcaption{font-size:10px;flex-direction:column;gap:3px}
+  .scroll-cue{display:none}
+  .chapter{padding:48px 0}
+  .chapter-head{grid-template-columns:48px minmax(0,1fr);gap:12px;margin-bottom:24px}
+  .chapter-no{font-size:11px;padding-top:7px}
+  h2{font-size:1.65rem}
+  .chapter-head p.deck{font-size:.92rem}
+  .question-card{padding:25px 22px}
+  .question-card .en{font-size:2.15rem}
+  .assets{grid-template-columns:1fr 1fr}
+  .asset{padding:13px 12px 15px}
+  .asset b{font-size:.9rem}
+  .asset span{font-size:.72rem}
+  .controls{grid-template-columns:1fr;gap:12px}
+  .lab{padding:16px 12px 18px}
+  .lab h3{font-size:1.12rem}
+  .hist-grid,.triptych,.figure-pair{grid-template-columns:1fr}
+  .triptych figure{display:grid;grid-template-columns:1fr 1.15fr;gap:12px;align-items:start}
+  .triptych figcaption{padding-top:0}
+  .triptych figure.missing{display:none}
+  .prediction{padding:18px 15px}
+  .prediction .options{grid-template-columns:1fr}
+  .lum-lab{padding:18px 15px}
+  .essay-quotes{grid-template-columns:1fr;gap:22px}
+  .essay-dark p{font-size:1rem}
+  .refs li{padding-left:38px}
+  .inline-select{margin-left:0;margin-top:8px;display:flex}
+  .lab-head{gap:6px}
+  footer.site .wrap{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media print{
+  .topbar,.back,.scroll-cue,input,button,.toc{display:none!important}
+  body{background:#fff;font-size:10.5pt}
+  .masthead,.essay-dark,footer.site{background:#fff;color:#14231f}
+  .hero-figure{box-shadow:none}
+  .lab,.question-card{background:#f5f2ea;color:#14231f;box-shadow:none}
+  .lab h3,.lab-head,.lab .tag,.question-card .en{color:#14231f}
+  .chapter{break-inside:auto;padding:24pt 0}
+  .lab,.question-card,.prediction,figure{break-inside:avoid}
+}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+  <nav class="topbar wrap" aria-label="全页导航">
+    <a class="brand" href="../../portal/"><img src="../../mark.svg" alt=""><span data-brand>格物工坊</span></a>
+    <nav class="toc" aria-label="本页章节">
+      <a href="#question">问题</a><a href="#chirality">手性</a><a href="#rotation">旋光</a><a href="#crackle">冰裂</a><a href="#darkroom">暗房</a><a href="#philosophy">留白</a><a href="#sources">文献</a>
+    </nav>
+    <a class="back" href="./live.html">返回 3D 工作台 <span>↗</span></a>
+  </nav>
+  <div class="hero wrap">
+    <div class="hero-copy">
+      <p class="kicker">B-01 · 第 1 章 · 导论篇 / Art × Science × Philosophy</p>
+      <h1><span>手性晶格</span><span>与宋瓷冰裂</span></h1>
+      <p class="lede">生命由单一手性的分子构成。为什么？在一个先从镜像对称出发的物理世界里，结构如何选择一只手，并在此后拒绝另一只？</p>
+      <div class="quote-pair">
+        <blockquote>埏埴以为器，当其无，有器之用。<cite>《道德经·第十一章》</cite></blockquote>
+        <blockquote>瞻彼阕者，虚室生白，吉祥止止。<cite>《庄子·人间世》</cite></blockquote>
+      </div>
+      <ul class="chips" aria-label="作品参数">
+        <li>10<sup>−9</sup> m ⇄ 10<sup>−1</sup> m</li>
+        <li>WebGPU + TSL / WebGL2</li>
+        <li>120 Hz fixed step</li>
+        <li>160 × 90 real pixels</li>
+      </ul>
+      <p class="hero-note">古典原典只提供观看世界的一种哲学尺度；所有光学、热学、色度与统计量，均由可复算的现代公式和真实渲染数据给出。</p>
+    </div>
+    <div class="hero-visual">
+      <figure class="hero-figure">
+        <a href="./evidence/game.png" target="_blank" rel="noopener"><img src="./assets/previews/game.webp" width="1600" height="900" alt="B-01 暗房态：天青色弦纹长颈瓶、左右对映石英簇、黄铜准直与检偏光具座，置于多孔玄武岩台上。" data-soft></a>
+        <figcaption><span>暗房态 · 同一导演机位 · 本包实机</span><a href="./evidence/game.png" target="_blank" rel="noopener">打开 4K 试片 ↗</a></figcaption>
+      </figure>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#question">向下读</a>
+</header>
+
+<main>
+  <section class="chapter" id="question" aria-labelledby="h-question">
+    <div class="wrap">
+      <div class="chapter-head">
+        <div class="chapter-no">00</div>
+        <div>
+          <p class="eyebrow">2021 · Shanghai Jiao Tong University × Science / AAAS</p>
+          <h2 id="h-question">一个仍在被追问的问题</h2>
+          <p class="deck">《125 个科学问题：探索与发现》把“为什么生命需要手性”放入化学领域。问题很短，它背后却站着一个横跨分子、晶体、生命与物质秩序的谜。</p>
+        </div>
+      </div>
+      <div class="question-grid">
+        <blockquote class="question-card">
+          <span class="en" lang="en">Why does life require chirality?</span>
+          <span class="zh">为什么生命需要手性？</span>
+          <footer>Science × SJTU, <i>125 Questions: Exploration and Discovery</i>, 2021<br>Chemistry · Question 5</footer>
+        </blockquote>
+        <div class="prose">
+          <p class="lead">2021 年 4 月 10 日，上海交通大学与《Science》/美国科学促进会联合发布 125 个科学问题。<a class="cite" href="#ref-1">1</a> 化学领域第 5 问是：<em>Why does life require chirality?</em></p>
+          <p>今天的地球生命使用了高度单一的手性：蛋白质中的氨基酸主要是 L-构型，核酸中的糖主要是 D-构型。<a class="cite" href="#ref-3">3</a> 同一个世界的生命，不约而同地选择了“一只手”。这被称为同手性（homochirality）。</p>
+          <p>“为什么”至少有两层。第一层是物理化学的：最初那一点点偏向从哪里来？第二层是统计与动力学的：一旦偏向出现，它如何在一个开放、远非平衡的网络里被放大并维持？2021 年，Laurent、Lacoste 与 Gaspard 在 <i>PNAS</i> 上指出，当手性物种数量增大时，大分子系统可能发生向同手性态的相变；这不是生命起源的定论，而是把问题变成了可以定量研究的自组织与对称破缺问题。<a class="cite" href="#ref-3">3</a></p>
+          <p>本作品不声称回答了这个问题。它把问题拆成可看、可算、可比较的四个对象：一块厚釉、一个对映晶体对、一条偏振光路，以及一张由真实像素读出的明度直方图。</p>
+          <div class="callout"><b>作品的尺度</b>从 10<sup>−9</sup> m 的分子手性，到 10<sup>−1</sup> m 的案上器物。两者之间不是比喻：它们共享同一类对称性语言——镜像、破缺、取向与序。</div>
+        </div>
+      </div>
+      <div class="assets" aria-label="本作品的四个观察对象">
+        <div class="asset"><span class="idx">01 / VESSEL</span><b>天青釉弦纹长颈瓶</b><span>厚釉、清漆层、蝉翼冰裂。程序化再设计，不是馆藏复原。</span></div>
+        <div class="asset"><span class="idx">02 / ENANTIOMORPHS</span><b>左 / 右对映 α-石英簇</b><span>同一习性，镜像排布。以旋光与晶面对称性提示手性。</span></div>
+        <div class="asset"><span class="idx">03 / SAMPLE</span><b>L-(+)-酒石酸晶簇</b><span>1840 年代，Pasteur 正是从酒石酸盐的晶体中看见了分子的两面。</span></div>
+        <div class="asset"><span class="idx">04 / INSTRUMENT</span><b>2400 K 黄铜准直光具座</b><span>发热、起偏、检偏与探测。光源是黑体艺术光源，不是实测用钠灯。</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="chirality" aria-labelledby="h-chirality">
+    <div class="wrap">
+      <div class="chapter-head">
+        <div class="chapter-no">01</div>
+        <div>
+          <p class="eyebrow">Mirror · R / S · Superposition</p>
+          <h2 id="h-chirality">镜像为什么不能重合</h2>
+          <p class="deck">把四个不同的取代基放到一个四面体中心上。镜中的排列看起来只是“翻了个面”，但你永远无法只靠转动把它搬回来。</p>
+        </div>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <p class="lead">手性（chirality）不是“好看的不对称”，而是一个可以写进群论和线性代数的几何条件：一个物体与它的镜像不能通过平移和旋转重合。</p>
+          <p>四面体中心连接 A、B、C、D 四个不同取代基时，两种排列互为对映体（enantiomers）。镜像反射改变手性，行列式为 −1；空间中的刚性转动保持手性，行列式为 +1。两者不是同一个操作，也不是同一类分子。</p>
+          <p>对映体在非手性环境里，许多标量性质相同——熔点、密度、在普通溶剂里的溶解度都可以几乎一样。但面对偏振光，它们让偏振面朝相反方向旋转；面对由手性分子组成的环境，它们也会被区别对待。生命的受体、酶和代谢网络正是这样的手性环境。</p>
+          <p>十九世纪中叶，Pasteur 手工分离酒石酸盐的镜像晶体，发现两种晶体的溶液使偏振光反向旋转；更早时，Herschel 已经注意到左右手石英晶体具有等量、反向的旋光能力。<a class="cite" href="#ref-8">8</a> 化学与矿物学从此分享了同一种“镜子”经验。<a class="cite" href="#ref-9">9</a></p>
+          <div class="callout"><b>作品里的对映体</b>左右两簇 α-石英由同一组晶体参数镜像生成。它们的晶形差别很小；真正让“手性”显形的，是周围的光、偏振与观察方式。作品中的晶簇是程序化视觉模型，不是晶体学指标化或材料实测。</div>
+        </div>
+        <figure class="diagram" aria-labelledby="fig-mirror-cap">
+          <svg viewBox="0 0 860 390" role="img" aria-label="一个连接四个不同取代基的四面体与它的镜像，中间由一条虚线镜面分开。">
+            <defs>
+              <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 Z" fill="#7d6846"/></marker>
+              <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4"/></filter>
+            </defs>
+            <g font-family="ui-monospace, Menlo, monospace" fill="#263b34">
+              <text x="30" y="28" font-size="12" letter-spacing="2" fill="#7b6a50">TETRAHEDRAL CENTRE · FOUR DIFFERENT GROUPS</text>
+              <line x1="430" y1="42" x2="430" y2="350" stroke="#8b7a60" stroke-width="1.2" stroke-dasharray="7 7"/>
+              <text x="430" y="370" text-anchor="middle" font-size="12" fill="#7b6a50">镜面 σ · reflection</text>
+              <!-- left -->
+              <g stroke="#2f443e" stroke-width="2.2" stroke-linecap="round">
+                <line x1="245" y1="202" x2="245" y2="86"/><line x1="245" y1="202" x2="132" y2="250"/>
+                <line x1="245" y1="202" x2="346" y2="268"/><line x1="245" y1="202" x2="230" y2="312"/>
+              </g>
+              <polygon points="245,70 132,250 230,312 346,268" fill="none" stroke="#b9a98f" stroke-width="1" stroke-dasharray="3 6"/>
+              <circle cx="245" cy="202" r="25" fill="#efe7d8" stroke="#2f443e" stroke-width="1.6"/>
+              <text x="245" y="240" text-anchor="middle" font-size="11" fill="#64736c">C</text>
+              <circle cx="245" cy="86" r="22" fill="#6e9d90" stroke="#1f473e" stroke-width="1.6"/><text x="245" y="91" text-anchor="middle" fill="#fff" font-size="16">A</text>
+              <circle cx="132" cy="250" r="22" fill="#b5915c" stroke="#5d4325" stroke-width="1.6"/><text x="132" y="255" text-anchor="middle" fill="#fff" font-size="16">B</text>
+              <circle cx="346" cy="268" r="22" fill="#c27c6c" stroke="#6e3027" stroke-width="1.6"/><text x="346" y="273" text-anchor="middle" fill="#fff" font-size="16">C</text>
+              <circle cx="230" cy="312" r="22" fill="#3c5a55" stroke="#1c3530" stroke-width="1.6"/><text x="230" y="317" text-anchor="middle" fill="#fff" font-size="16">D</text>
+              <!-- right (mirror) -->
+              <g stroke="#2f443e" stroke-width="2.2" stroke-linecap="round">
+                <line x1="615" y1="202" x2="615" y2="86"/><line x1="615" y1="202" x2="728" y2="250"/>
+                <line x1="615" y1="202" x2="514" y2="268"/><line x1="615" y1="202" x2="630" y2="312"/>
+              </g>
+              <polygon points="615,70 728,250 630,312 514,268" fill="none" stroke="#b9a98f" stroke-width="1" stroke-dasharray="3 6"/>
+              <circle cx="615" cy="202" r="25" fill="#efe7d8" stroke="#2f443e" stroke-width="1.6"/>
+              <text x="615" y="240" text-anchor="middle" font-size="11" fill="#64736c">C</text>
+              <circle cx="615" cy="86" r="22" fill="#6e9d90" stroke="#1f473e" stroke-width="1.6"/><text x="615" y="91" text-anchor="middle" fill="#fff" font-size="16">A</text>
+              <circle cx="728" cy="250" r="22" fill="#b5915c" stroke="#5d4325" stroke-width="1.6"/><text x="728" y="255" text-anchor="middle" fill="#fff" font-size="16">B</text>
+              <circle cx="514" cy="268" r="22" fill="#c27c6c" stroke="#6e3027" stroke-width="1.6"/><text x="514" y="273" text-anchor="middle" fill="#fff" font-size="16">C</text>
+              <circle cx="630" cy="312" r="22" fill="#3c5a55" stroke="#1c3530" stroke-width="1.6"/><text x="630" y="317" text-anchor="middle" fill="#fff" font-size="16">D</text>
+              <!-- labels/arrows -->
+              <path d="M366 184 Q430 120 494 184" fill="none" stroke="#7d6846" stroke-width="1.5" marker-end="url(#arr)"/>
+              <text x="430" y="118" text-anchor="middle" font-size="12" fill="#7b6a50">反射 det = −1</text>
+              <path d="M290 334 C260 372 190 372 163 338" fill="none" stroke="#7d6846" stroke-width="1.5" marker-end="url(#arr)"/>
+              <text x="212" y="382" text-anchor="middle" font-size="11" fill="#7b6a50">只允许转动 det = +1</text>
+            </g>
+          </svg>
+          <figcaption id="fig-mirror-cap"><b>图 1</b>　四面体中心与四个不同取代基的镜像。A、B、C、D 用四种颜色区分；右侧是左侧关于镜面的反射，而不是一次转动。数学上，反射与转动的行列式符号相反。<span class="small-caps">schematic · not to scale</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="rotation" aria-labelledby="h-rotation">
+    <div class="wrap">
+      <div class="chapter-head">
+        <div class="chapter-no">02</div>
+        <div>
+          <p class="eyebrow">Polarimetry · Sodium D line · ee</p>
+          <h2 id="h-rotation">把手性变成角度</h2>
+          <p class="deck">当线偏振光穿过手性样品，偏振面会转动。这个转角可以读，可以算，也可以用一套真实的仪器来理解。</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p class="lead">一束自然光经过起偏器后成为线偏振光。穿过手性样品，偏振面转过 α；再经过一只已经转过相应角度的检偏器，光强重新达到消光位置。对溶液，比旋度定义为：</p>
+        <p class="mono" style="margin:14px 0 4px;padding:12px 16px;border-left:2px solid var(--celadon);background:var(--paper2)">[α]<sub>D</sub><sup>20</sup> = α / (l · c)　　α = [α]<sub>D</sub> · l · c · ee</p>
+        <p>其中 l 为光程（dm），c 为质量浓度（g/mL），ee 为对映体过量。理想条件下，等量 L 与 D 的外消旋样品不旋光；纯对映体旋光符号相反、大小相等。L-(+)-酒石酸的比旋度在 20 ℃、钠 D 线（589.3 nm）、20% w/v 水溶液规格下为 +11.5°～+13.5°，本页取 +12.0° 作为代表值。<a class="cite" href="#ref-8">8</a></p>
+      </div>
+      <div class="lab">
+        <div class="lab-head">
+          <h3>互动 01　偏振光路 <small>可拖动 / 可键盘操作</small></h3>
+          <span class="tag">α = [α]D · l · c · ee</span>
+        </div>
+        <canvas id="pol-canvas" class="plot" role="img" aria-label="偏振光路示意：光源、起偏器、酒石酸样品池、探测器，右侧是检偏器的截面刻度盘。"></canvas>
+        <div class="controls">
+          <div class="control">
+            <div class="row"><label for="ee">对映体过量 ee</label><output id="ee-out" for="ee">+0.35</output></div>
+            <input id="ee" type="range" min="-1" max="1" step="0.01" value="0.35">
+          </div>
+          <div class="control">
+            <div class="row"><label for="path">光程 l</label><output id="path-out" for="path">1.0 dm</output></div>
+            <input id="path" type="range" min="0.2" max="2" step="0.1" value="1">
+          </div>
+          <div class="control">
+            <div class="row"><label for="conc">浓度 c</label><output id="conc-out" for="conc">0.20 g/mL</output></div>
+            <input id="conc" type="range" min="0.05" max="0.5" step="0.01" value="0.2">
+          </div>
+        </div>
+        <div class="pol-summary">
+          <span class="alpha" id="alpha-out">+0.84°</span>
+          <span class="caption" id="sample-note">L-(+)-过量：右旋。</span>
+          <span class="caption">观察者朝光源看：+ 为顺时针。模型条件：钠 D 线、20 ℃；ee = (n<sub>L</sub> − n<sub>D</sub>)/(n<sub>L</sub> + n<sub>D</sub>)。</span>
+        </div>
+        <p class="note"><strong>与三维场景的关系：</strong>工作台的「手性对称破缺度」旋钮就是 ee。场景用 <span class="mono">[α]<sub>D</sub> = +12.0°</span>、<span class="mono">l = 1 dm</span>、<span class="mono">c = 0.20 g/mL</span> 计算 α，并让检偏指针指向它；但场景中的 2400 K 准直灯是黑体艺术光源，不是钠灯，因此那是一套<strong>教学计算与指针示意</strong>，不是对该装置的实测旋光值。</p>
+      </div>
+      <div class="lab">
+        <div class="lab-head">
+          <h3>对照曲线与步进采样 <small>同一组 l、c 下，ee 从 −1 走到 +1</small></h3>
+          <span class="tag">L-(+)-tartaric acid / D-(−)-mirror</span>
+        </div>
+        <canvas id="pol-curve" class="plot" role="img" aria-label="旋光角 α 随对映体过量 ee 变化的直线；样品 L 与对映体 D 的曲线关于零轴对称。"></canvas>
+        <div class="legend-row"><span><i></i>样品 α = +[α]D · l · c · ee</span><span><i class="brass"></i>对映体 α* = −α</span></div>
+        <div class="lab-head" style="margin-top:20px;margin-bottom:0">
+          <h3 style="font-size:1.02rem">步进采样 <small>α 的线性响应</small></h3>
+          <label class="inline-select" for="step-size">采样步长 <select id="step-size"><option value="0.5">0.50</option><option value="0.25" selected>0.25</option><option value="0.1">0.10</option></select></label>
+        </div>
+        <div class="step-table">
+          <table aria-label="不同对映体过量下的旋光角步进采样">
+            <thead><tr><th>ee</th><th>样品 α</th><th>对映体 α*</th></tr></thead>
+            <tbody id="sample-body"></tbody>
+          </table>
+        </div>
+        <p class="table-note">当前 ee 附近的采样行以浅青色标记。数据由页面上的公式实时计算；改 l 或 c 时，曲线与表格同步更新。</p>
+      </div>
+      <div class="prose" style="margin-top:26px">
+        <p>因为 α 对 ee 是线性的，曲线是一组直线；但在真实实验里，比旋度会随波长、温度、溶剂和浓度轻微变化。本页把 [α]<sub>D</sub> 固定为代表值，以便读者清楚地看到“手性过量如何变成角度”。这正是一个科学可视化应有的诚实：<em>简化模型必须被标明为简化模型。</em></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="crackle" aria-labelledby="h-crackle">
+    <div class="wrap">
+      <div class="chapter-head">
+        <div class="chapter-no">03</div>
+        <div>
+          <p class="eyebrow">Crackle · Thermal mismatch · Time made visible</p>
+          <h2 id="h-crackle">冰裂：材料把时间写在表面</h2>
+          <p class="deck">汝窑的“美”并非从无瑕中生出。胎与釉的膨胀系数不同，冷却让釉层受拉；细碎的裂纹，是热历史留在器物上的笔迹。</p>
+        </div>
+      </div>
+      <div class="split reverse">
+        <figure class="photo"><img src="./assets/textures/celadon-color.webp" width="2048" height="2048" decoding="async" alt="程序化天青釉 albedo 贴图：淡青色底上有两层不规则冰裂线与少量铁斑。" data-soft><figcaption><b>程序化天青釉色与开片 albedo（局部）。</b> 两层 Voronoi 应力边界、釉面波纹与稀疏铁斑由固定种子生成；这不是馆藏照片或釉料配方实测。<span class="small-caps">设计贴图 · 2048²</span></figcaption></figure>
+        <div class="prose">
+          <p class="lead">故宫博物院对北宋汝窑器的说明写得朴素：“瓷釉开片系因胎、釉膨胀系数不同而在焙烧后冷却时所形成，在瓷器流传过程中如遇冷热变化仍会继续开裂。”<a class="cite" href="#ref-4">4</a> 它原本是缺陷，后来成为被欣赏的纹理。</p>
+          <p>从力学上看，可以把釉层近似为附着在胎体上的薄膜。若忽略蠕变与塑性，冷却产生的双轴热失配应力可写为：</p>
+          <p class="mono" style="margin:14px 0 4px;padding:12px 16px;border-left:2px solid var(--celadon);background:var(--paper2)">σ ≈ E<sub>g</sub> · Δα · ΔT / (1 − ν<sub>g</sub>)</p>
+          <p>其中 E<sub>g</sub> 是釉的弹性模量，ν<sub>g</sub> 是泊松比，Δα 是胎与釉的热膨胀系数差，ΔT 是冷却温差。真实的开片还涉及冷却速率、釉层厚度、缺陷、残余应力与时间；本页的公式只是<strong>教学量级模型</strong>，不是汝窑釉料参数的实测报告。</p>
+          <div class="quote-card" style="margin-top:22px">“汝窑青瓷釉面大都开有层层相叠的‘冰裂纹’，自然天成，耐人回味。”<cite>故宫博物院 · 汝窑淡天青釉弦纹三足樽式炉（故00145444）</cite></div>
+        </div>
+      </div>
+      <div class="lab">
+        <div class="lab-head">
+          <h3>互动 02　热失配应力量级 <small>改变 Δα 与 ΔT，看曲线怎样越过参考阈值</small></h3>
+          <span class="tag">teaching model · not a recipe</span>
+        </div>
+        <canvas id="stress-canvas" class="plot" role="img" aria-label="热失配应力随冷却温差变化的直线，以及一条水平参考阈值线和一个当前工作点。"></canvas>
+        <div class="controls">
+          <div class="control">
+            <div class="row"><label for="delta-alpha">Δα 热膨胀差</label><output id="da-out" for="delta-alpha">1.7 ppm/K</output></div>
+            <input id="delta-alpha" type="range" min="0.5" max="3.5" step="0.1" value="1.7">
+          </div>
+          <div class="control">
+            <div class="row"><label for="delta-t">ΔT 冷却温差</label><output id="dt-out" for="delta-t">650 K</output></div>
+            <input id="delta-t" type="range" min="100" max="800" step="10" value="650">
+          </div>
+          <div class="control">
+            <div class="row"><label for="strength">参考阈值</label><output id="strength-out" for="strength">60 MPa</output></div>
+            <input id="strength" type="range" min="30" max="120" step="5" value="60">
+          </div>
+        </div>
+        <div class="pol-summary">
+          <span class="alpha" id="stress-out">99.2 MPa</span>
+          <span class="caption" id="stress-state">超过参考阈值 ×1.65。示意：开片风险高。</span>
+        </div>
+        <p class="note"><strong>模型参数：</strong>E<sub>g</sub> = 70 GPa，ν<sub>g</sub> = 0.22。它们是 silicate glass 的示例量级，不代表汝窑天青釉的实测值。改变这些示例值会改变绝对数值，但不改变“Δα 与 ΔT 越大，越容易越过开裂阈值”的方向性判断。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="darkroom" aria-labelledby="h-darkroom">
+    <div class="wrap">
+      <div class="chapter-head">
+        <div class="chapter-no">04</div>
+        <div>
+          <p class="eyebrow">Real pixels · 160 × 90 · mean collapse</p>
+          <h2 id="h-darkroom">暗房不是空的：从真实像素读“留白”</h2>
+          <p class="deck">把“留白”从感受变成可复算的量：将 GPU 画布下采样为 160×90，按 WCAG 相对亮度与 CIELAB 转换，逐像素统计。</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p class="lead">工作台每 4 帧（4K 试片时每帧）将当前画布下采样到 160×90，读取真实像素，按 sRGB→线性→相对亮度 Y 计算，再转换为 CIELAB 明度 L*。低明度留白定义为 L* &lt; 22 的像素占比。</p>
+        <p>焦点—底场对比使用工作面请求的分位公式 <span class="mono">C = (Y<sub>p98</sub> + 0.05) / (Y<sub>p15</sub> + 0.05)</span>。它是<strong>基于真实读出的诊断量</strong>，不是对 WCAG 文本可读性的合规判定；CIELAB 的知觉明度差 <span class="mono">ΔL* = L*(Y<sub>p98</sub>) − L*(Y<sub>p15</sub>)</span> 也不是同一个量。</p>
+      </div>
+      <div class="triptych" aria-label="同一观察步与导演机位的三态试片">
+        <figure><a href="./evidence/game.png" target="_blank" rel="noopener"><img src="./assets/previews/game.webp" width="1600" height="900" decoding="async" alt="暗房态：天青釉瓶放在深色玄武岩台上，右侧黄铜光具座承托对映石英簇。" data-soft></a><figcaption><b>暗房态 · 0%</b><span>深底、留白、低明度呼吸区。</span><a href="./evidence/game.png" target="_blank" rel="noopener">4K 试片 ↗</a></figcaption></figure>
+        <figure><a href="./evidence/dissolve.png" target="_blank" rel="noopener"><img src="./assets/previews/dissolve.webp" width="1600" height="900" decoding="async" alt="溶解态：球内保留真实青瓷，球外显现规整结构网格、三维螺旋手性晶格与冰裂拓扑。" data-soft></a><figcaption><b>Dissolve · 微观手性</b><span>球内是器物，球外是科学结构。</span><a href="./evidence/dissolve.png" target="_blank" rel="noopener">4K 试片 ↗</a></figcaption></figure>
+        <figure><a href="./evidence/xray.png" target="_blank" rel="noopener"><img src="./assets/previews/xray.webp" width="1600" height="900" decoding="async" alt="X-Ray 态：暗房上叠加三分线与黄金螺旋，瓶肩处绘出入射、反射和折射向量，并有对映石英与镜面对映面标注。" data-soft></a><figcaption><b>X-Ray · 光学向量</b><span>反射、折射与对映关系的解释层。</span><a href="./evidence/xray.png" target="_blank" rel="noopener">4K 试片 ↗</a></figcaption></figure>
+      </div>
+      <div class="lab">
+        <div class="lab-head">
+          <h3>真实读出 <small>同一机位、同一步，只改变均值坍缩注入</small></h3>
+          <span class="tag">assets/optical-metrics.json</span>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card">
+            <h4>0% · 暗房态 <span>baseline</span></h4>
+            <div class="metric-row"><span>暗部留白 L* &lt; 22</span><b id="base-blank">—</b></div>
+            <div class="metric-row"><span>Y 分位对比</span><b id="base-contrast">—</b></div>
+            <div class="metric-row"><span>直方图重心 L*</span><b id="base-centroid">—</b></div>
+            <div class="metric-row"><span>CIELAB ΔL*</span><b id="base-dl">—</b></div>
+          </article>
+          <article class="metric-card collapse">
+            <h4>90% · 均值坍缩 <span>collapse</span></h4>
+            <div class="metric-row"><span>暗部留白 L* &lt; 22</span><b id="col-blank">—</b></div>
+            <div class="metric-row"><span>Y 分位对比</span><b id="col-contrast">—</b></div>
+            <div class="metric-row"><span>直方图重心 L*</span><b id="col-centroid">—</b></div>
+            <div class="metric-row"><span>CIELAB ΔL*</span><b id="col-dl">—</b></div>
+          </article>
+        </div>
+        <div class="hist-grid">
+          <canvas id="hist-base" class="plot" role="img" aria-label="暗房态的 32 阶 L* 直方图。"></canvas>
+          <canvas id="hist-collapse" class="plot" role="img" aria-label="均值坍缩 90% 的 32 阶 L* 直方图。"></canvas>
+        </div>
+        <p class="note" id="metrics-meta">真实 160×90 下采样 · 32 阶 L* 直方图 · 低明度留白 L* &lt; 22 · 对比 = (Y<sub>p98</sub> + 0.05)/(Y<sub>p15</sub> + 0.05)</p>
+        <p id="metrics-stamp"></p>
+      </div>
+      <div class="prediction">
+        <h3>先预测，再看读数</h3>
+        <p>定义：均值坍缩注入把双侧高饱和紫/青平光、失控环境反射和粗糙度均质化推入暗房。保持相机与观察步不变，把注入从 0% 提高到 90%，你认为下面两项会怎样变化？</p>
+        <form id="prediction-form">
+          <fieldset>
+            <legend>低明度留白（L* &lt; 22）与直方图重心</legend>
+            <div class="options">
+              <label><input type="radio" name="prediction" value="a"> 留白上升，重心左移</label>
+              <label><input type="radio" name="prediction" value="b"> 留白下降，重心右移</label>
+              <label><input type="radio" name="prediction" value="c"> 两者基本不变</label>
+              <label><input type="radio" name="prediction" value="d"> 留白下降，重心左移</label>
+            </div>
+            <button type="submit">提交预测</button>
+          </fieldset>
+        </form>
+        <p id="prediction-result" role="status" aria-live="polite"></p>
+        <div id="prediction-data" hidden></div>
+      </div>
+      <div class="lum-lab">
+        <h3>同一个明度，不同的量</h3>
+        <div class="lum-grid">
+          <div class="lum-controls">
+            <div class="control">
+              <div class="row"><label for="lum-low">暗部知觉明度 L*<sub>1</sub></label><output id="lum-low-out" for="lum-low">5</output></div>
+              <input id="lum-low" type="range" min="0" max="40" step="1" value="5">
+            </div>
+            <div class="control">
+              <div class="row"><label for="lum-high">亮部知觉明度 L*<sub>2</sub></label><output id="lum-high-out" for="lum-high">76</output></div>
+              <input id="lum-high" type="range" min="40" max="100" step="1" value="76">
+            </div>
+            <p class="lum-note">L* 是 CIELAB 的知觉明度；WCAG 2.2 使用相对亮度 Y。两者不是线性关系。<a href="./assets/optical-metrics.json" class="back-link">查看实测 JSON ↗</a></p>
+          </div>
+          <div>
+            <div class="swatches" aria-hidden="true">
+              <div class="swatch" id="lum-swatch-low"><b>L*</b><span>Y</span></div>
+              <div class="swatch" id="lum-swatch-high"><b>L*</b><span>Y</span></div>
+            </div>
+            <p id="lum-values">Y 对比 = —　·　CIELAB ΔL* = —</p>
+            <p class="lum-note">公式：Y = ((L*+16)/116)³（L* &gt; 8）。图中色块是同一 Y 的中性灰；在真实画布上，彩色像素也先按 sRGB 线性化后取相对亮度。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="essay-dark" id="philosophy" aria-labelledby="h-philosophy">
+    <div class="wrap">
+      <div class="chapter-head">
+        <div class="chapter-no">05</div>
+        <div>
+          <p class="eyebrow">Empty · Light · Restraint</p>
+          <h2 id="h-philosophy">留白，不是把东西藏起来</h2>
+        </div>
+      </div>
+      <div class="essay-quotes">
+        <blockquote>埏埴以为器，当其无，有器之用。<cite>《道德经·第十一章》</cite></blockquote>
+        <blockquote>瞻彼阕者，虚室生白，吉祥止止。<cite>《庄子·人间世》</cite></blockquote>
+      </div>
+      <p>老子说的是车轮、陶器与房屋：实体之所以有用，恰恰因为有“无”让它们成为可用之物。庄子说的是那间空出来的屋子——只有先空，光才进得来。两者都不是物理命题，更不是关于手性、旋光或热应力的古代预测；它们提供的是一种<strong>关于尺度、节制与功能</strong>的观看方式。</p>
+      <p>这件作品的画面也依赖同样的结构关系。器物占据视线，暗部让它有呼吸；对称破缺让点阵从“平均”里长出结构，留白则让这结构不被填满。均值坍缩注入的高饱和霓虹不是单纯“丑”，它拆掉的是尺度：当背景、前向补光与高光回馈都推到相近亮度，留白消失，粗糙度阶差被拉平，冰裂不再能被眼睛挑选出来。</p>
+      <p>因此，“东方意境”在这里不是贴上去的纹样，也不是代替方程的玄学。它是一种<strong>对“少”的纪律</strong>：少一层喊叫，多一层可见；少一点平均，多一点被照亮的差异。科学的诚实与审美的克制，在这个意义上并不冲突。</p>
+      <div class="callout"><b>学术边界</b>古典原典只作为哲学观照，不能被援引为现代科学结论的依据；本作品的每一个物理数值、图像统计与交互读数，都必须能回到现代方程、公开文献、原始数据或可复现的代码。</div>
+      <p style="margin-top:30px"><a class="back-link" style="color:var(--brass2)" href="./live.html">回到 3D 工作台，亲手改变 ee、釉面粗糙度、主光与均值坍缩 →</a></p>
+    </div>
+  </section>
+
+  <section class="chapter" id="sources" aria-labelledby="h-sources">
+    <div class="wrap">
+      <div class="chapter-head">
+        <div class="chapter-no">06</div>
+        <div>
+          <p class="eyebrow">References · Data · Rights</p>
+          <h2 id="h-sources">文献、数据与出处</h2>
+          <p class="deck">以下资料均于 2026-12-22 对照核对。页面不加载任何外部资源；所有数值计算在浏览器本地完成。</p>
+        </div>
+      </div>
+      <ol class="refs">
+        <li id="ref-1"><b>上海交通大学国际合作与交流处.</b> 全球125个最受关注的科学问题是哪些？有您感兴趣的吗？今天上海交大携手《科学》共同发布. 2021-04-10.<span class="ref-role">来源页列出 SJTU × Science 125 个科学问题，化学第 5 问为“Why does life require chirality?”。</span><span class="ref-url">https://global.sjtu.edu.cn/news/view/630</span></li>
+        <li id="ref-2"><b>Shanghai Jiao Tong University &amp; Science/AAAS.</b> <i>125 Questions: Exploration and Discovery</i>. 2021 增刊.<span class="ref-role">问题的原始发布语境。具体刊期与页码以出版方记录为准。</span><span class="ref-url">science.org/do/10.1126/resource.2499249</span></li>
+        <li id="ref-3"><b>Laurent, G., Lacoste, D., &amp; Gaspard, P.</b> Emergence of homochirality in large molecular systems. <i>PNAS</i> 118(3): e2012741118, 2021.<span class="ref-role">讨论大分子系统中手性物种增多如何使外消旋态失稳，以及 Frank 型非平衡网络中的对称破缺机制；本文据此建立“开放网络中的手性放大”背景。</span><span class="ref-url">doi:10.1073/pnas.2012741118</span></li>
+        <li id="ref-4"><b>故宫博物院.</b> 汝窑淡天青釉弦纹三足樽式炉（故00145444）.<span class="ref-role">器物尺寸、釉面细碎纹片、“冰裂纹”、胎釉膨胀系数差异导致开片、流传中仍会继续开裂等说明的直接出处。馆藏器形与本作品再设计的“长颈弦纹瓶”不是一一对应。</span><span class="ref-url">https://www.dpm.org.cn/collection/ceramic/226752.html</span></li>
+        <li id="ref-5"><b>W3C.</b> Web Content Accessibility Guidelines (WCAG) 2.2. 2023-10-05.<span class="ref-role">相对亮度与对比度的定义来源；本页百分之位对比只是以该公式计算画布诊断量，不做 WCAG 合规判定。</span><span class="ref-url">https://www.w3.org/TR/WCAG22/</span></li>
+        <li id="ref-6"><b>CIE.</b> CIE 15:2018 <i>Colorimetry</i>, 4th ed. 2018.<span class="ref-role">CIELAB L* 与比色体系的国际标准；本页 L* 转换遵循其标准分段式。</span><span class="ref-url">https://cie.co.at/publications/colorimetry-4th-edition</span></li>
+        <li id="ref-7"><b>Wyman, C., Sloan, P.-P., &amp; Shirley, P.</b> Simple Analytic Approximations to the CIE XYZ Color Matching Functions. <i>Journal of Computer Graphics Techniques</i> 2(2), 2013.<span class="ref-role">工作台将 2400 K 黑体谱转换为 sRGB 色度时使用的解析比色函数近似。</span><span class="ref-url">https://jcgt.org/published/0002/02/01/</span></li>
+        <li id="ref-8"><b>PubChem, CID 444305 (L-Tartaric acid).</b> Experimental Properties · Optical Rotation; EU Commission Regulation (EU) No 231/2012, E 334 L(+)-tartaric acid specification.<span class="ref-role">L-(+)-酒石酸 20% w/v 水溶液 20 ℃ 的 [α]D 规格为 +11.5°～+13.5°；本页取 +12.0° 作代表值。</span><span class="ref-url">https://pubchem.ncbi.nlm.nih.gov/compound/444305　·　https://eur-lex.europa.eu/eli/reg/2012/231/oj</span></li>
+        <li id="ref-9"><b>Eliel, E. L., &amp; Wilen, S. H.</b> <i>Stereochemistry of Organic Compounds</i>. Wiley, 1994. <b>Klein, C., &amp; Dutrow, B.</b> <i>Manual of Mineral Science</i>, 23rd ed. Wiley, 2008.<span class="ref-role">手性、对映体、旋光与石英晶体形态学的通用参考；用于概念边界，不用于声称本数字资产的晶体学指标化。</span></li>
+        <li id="ref-10"><b>传世原典.</b> 《老子》王弼本第十一章；《庄子·人间世》.<span class="ref-role">本页引文只作哲学观照。录文以通行本核对；引文不作现代科学论据。</span></li>
+      </ol>
+      <div class="boundary"><b>数据与证据</b>光学读数由工作台的 160×90 offscreen readback 生成，并由 <span class="mono">verify.mjs</span> 从可运行的 Three.js r187 WebGPU/WebGL 路径重新测量；本页显示的实测数字读取自随包 JSON，不是手工输入的示例值。</div>
+      <div class="file-links"><a href="./assets/optical-metrics.json">optical-metrics.json ↗</a><a href="./evidence/game.png">game.png (4K) ↗</a><a href="./evidence/dissolve.png">dissolve.png (4K) ↗</a><a href="./evidence/xray.png">xray.png (4K) ↗</a><a href="./live.html">3D 工作台 ↗</a><a href="../../portal/">课程门户 ↗</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><span data-brand>格物工坊</span>　·　B-01　·　智能艺术与创新设计</div>
+    <div class="motto">埏埴以为器，当其无，有器之用。</div>
+    <div><a href="#top">回到顶部 ↑</a>　·　<a href="./live.html">3D 工作台</a></div>
+  </div>
+</footer>
+<script type="module" src="./src/explainer.js"></script>
+</body>
+</html>

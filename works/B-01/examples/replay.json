@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "caseId": "B-01",
+  "rate": 0.5,
+  "camera": {
+    "ortho": false,
+    "pos": [
+      0.5153185331203679,
+      0.4624023694995846,
+      1.094011566636831
+    ],
+    "target": [
+      0.022,
+      0.16,
+      -0.014
+    ],
+    "zoom": 1
+  },
+  "timeline": {
+    "version": 1,
+    "initial": {
+      "version": 1,
+      "caseId": "B-01",
+      "seed": 20210410,
+      "units": {
+        "keyElevationDeg": "°",
+        "keyAzimuthDeg": "°",
+        "glazeRoughness": "",
+        "ambientSuppress": "",
+        "chiralityBias": "ee",
+        "meanCollapse": "%",
+        "volume": "%",
+        "radius": "m",
+        "cx": "m",
+        "cy": "m",
+        "cz": "m",
+        "azimuth": "°",
+        "elevation": "°",
+        "noise": "mm",
+        "burn": "mm"
+      },
+      "knobs": {
+        "keyElevationDeg": 30,
+        "keyAzimuthDeg": 142,
+        "glazeRoughness": 0.14,
+        "ambientSuppress": 0.72,
+        "chiralityBias": 0.35,
+        "meanCollapse": 0,
+        "volume": 28,
+        "radius": 0.155,
+        "cx": -0.17,
+        "cy": 0.175,
+        "cz": -0.015,
+        "azimuth": 82,
+        "elevation": 8,
+        "noise": 1,
+        "burn": 0.6
+      }
+    },
+    "events": [
+      {
+        "tick": 24,
+        "seq": 0,
+        "key": "keyAzimuthDeg",
+        "value": 126
+      },
+      {
+        "tick": 24,
+        "seq": 1,
+        "key": "glazeRoughness",
+        "value": 0.1
+      },
+      {
+        "tick": 48,
+        "seq": 2,
+        "key": "chiralityBias",
+        "value": 0.8
+      },
+      {
+        "tick": 96,
+        "seq": 3,
+        "key": "meanCollapse",
+        "value": 88
+      },
+      {
+        "tick": 104,
+        "seq": 4,
+        "key": "ambientSuppress",
+        "value": 0.36
+      },
+      {
+        "tick": 168,
+        "seq": 5,
+        "key": "meanCollapse",
+        "value": 0
+      },
+      {
+        "tick": 176,
+        "seq": 6,
+        "key": "ambientSuppress",
+        "value": 0.72
+      },
+      {
+        "tick": 192,
+        "seq": 7,
+        "key": "chiralityBias",
+        "value": 0.35
+      },
+      {
+        "tick": 192,
+        "seq": 8,
+        "key": "glazeRoughness",
+        "value": 0.14
+      },
+      {
+        "tick": 192,
+        "seq": 9,
+        "key": "keyAzimuthDeg",
+        "value": 142
+      }
+    ],
+    "end": 240
+  }
+}

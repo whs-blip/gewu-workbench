@@ -1,0 +1,430 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "B-01 手性晶格与宋瓷冰裂 · replay.json",
+  "description": "120 Hz 确定性时间轴的输入回放；时间轴从配方初态开始。顺序号 seq 从 0 递增，tick 单调不减。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "caseId",
+    "rate",
+    "camera",
+    "timeline"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "caseId": {
+      "const": "B-01"
+    },
+    "rate": {
+      "enum": [
+        0.1,
+        0.5,
+        1
+      ]
+    },
+    "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pos",
+        "target",
+        "ortho",
+        "zoom"
+      ],
+      "properties": {
+        "pos": {
+          "$ref": "#/$defs/vector"
+        },
+        "target": {
+          "$ref": "#/$defs/vector"
+        },
+        "ortho": {
+          "type": "boolean"
+        },
+        "zoom": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 12
+        }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "initial",
+        "events",
+        "end"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "initial": {
+          "$ref": "preset.schema.json"
+        },
+        "end": {
+          "$ref": "#/$defs/tick"
+        },
+        "events": {
+          "type": "array",
+          "maxItems": 199999,
+          "items": {
+            "$ref": "#/$defs/event"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "vector": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": -200,
+        "exclusiveMaximum": 200
+      }
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4320000
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seq",
+        "tick",
+        "key",
+        "value"
+      ],
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 199998
+        },
+        "tick": {
+          "$ref": "#/$defs/tick"
+        },
+        "key": {
+          "type": "string",
+          "enum": [
+            "keyElevationDeg",
+            "keyAzimuthDeg",
+            "glazeRoughness",
+            "ambientSuppress",
+            "chiralityBias",
+            "meanCollapse",
+            "volume",
+            "radius",
+            "cx",
+            "cy",
+            "cz",
+            "azimuth",
+            "elevation",
+            "noise",
+            "burn"
+          ]
+        },
+        "value": {
+          "type": "number"
+        }
+      },
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "keyElevationDeg"
+            },
+            "value": {
+              "type": "number",
+              "minimum": 10,
+              "maximum": 80,
+              "multipleOf": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "keyAzimuthDeg"
+            },
+            "value": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 360,
+              "multipleOf": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "glazeRoughness"
+            },
+            "value": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 0.85,
+              "multipleOf": 0.01
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "ambientSuppress"
+            },
+            "value": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "multipleOf": 0.01
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "chiralityBias"
+            },
+            "value": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1,
+              "multipleOf": 0.01
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "meanCollapse"
+            },
+            "value": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100,
+              "multipleOf": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "volume"
+            },
+            "value": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100,
+              "multipleOf": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "radius"
+            },
+            "value": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.8,
+              "multipleOf": 0.001
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "cx"
+            },
+            "value": {
+              "type": "number",
+              "minimum": -0.6,
+              "maximum": 0.6,
+              "multipleOf": 0.001
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "cy"
+            },
+            "value": {
+              "type": "number",
+              "minimum": -0.05,
+              "maximum": 0.65,
+              "multipleOf": 0.001
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "cz"
+            },
+            "value": {
+              "type": "number",
+              "minimum": -0.6,
+              "maximum": 0.6,
+              "multipleOf": 0.001
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "azimuth"
+            },
+            "value": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180,
+              "multipleOf": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "elevation"
+            },
+            "value": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90,
+              "multipleOf": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "noise"
+            },
+            "value": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 4,
+              "multipleOf": 0.1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "key",
+            "value"
+          ],
+          "properties": {
+            "key": {
+              "const": "burn"
+            },
+            "value": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1.2,
+              "multipleOf": 0.1
+            }
+          }
+        }
+      ]
+    }
+  }
+}

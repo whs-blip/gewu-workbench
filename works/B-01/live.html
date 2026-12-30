@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手性晶格与宋瓷冰裂 · B-01 · 格物工坊</title>
+<meta name="description" content="B-01 手性晶格与宋瓷冰裂：生命为何需要手性？以汝窑风天青弦纹瓶、对映石英簇与黄铜偏振仪，照见对称破缺与低熵留白。">
+<link rel="icon" href="../../mark.svg">
+<link rel="stylesheet" href="../../shared/engine-shell.css">
+<link rel="stylesheet" href="./src/b01.css">
+<script type="importmap">
+{"imports":{"three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="../../portal/" title="返回课程门户"><img src="../../mark.svg" alt=""><span data-brand>格物工坊</span><span class="brand-case">B-01</span></a>
+  <nav id="modes" aria-label="视口模式">
+    <button data-mode="scene" data-icon="cube">Scene<span> 自由调试</span></button>
+    <button data-mode="game" data-icon="camera">Game<span> 导演机位</span></button>
+    <button data-mode="dissolve" data-icon="split">Dissolve<span> 空间溶解</span></button>
+    <a id="explain" href="./explainer.html" target="_blank" rel="noopener" data-icon="book">原理<span>长文</span></a>
+  </nav>
+  <div class="transport">
+    <button id="play" title="播放" data-icon="play"></button>
+    <button id="pause" title="暂停" data-icon="pause"></button>
+    <button id="step" title="单步 +1/120 s" data-icon="step"></button>
+    <select id="rate" aria-label="播放速度"><option value=".1">0.1×</option><option value=".5">0.5×</option><option value="1" selected>1×</option></select>
+  </div>
+  <div class="headEnd">
+    <button id="audio" title="声音开关" data-icon="muted"></button>
+    <select id="quality" aria-label="画质"><option value="high">高画质</option><option value="medium">中画质</option><option value="low">低画质</option></select>
+    <button id="hide" title="隐藏界面 · H" data-icon="full"></button>
+    <a href="../../portal/" data-icon="grid" title="课程门户" id="home"></a>
+    <button id="dockToggle" data-icon="dock" title="展开或收起面板"></button>
+  </div>
+</header>
+<main>
+  <section class="workspace">
+    <div class="viewbar">
+      <select id="channel" aria-label="材质通道"><option value="pbr">Shaded PBR</option><option value="wire">Wireframe 线框</option><option value="albedo">Albedo 基础色</option><option value="normal">Normal 世界法线</option><option value="roughness">Roughness 粗糙度</option><option value="ao">AO 遮蔽</option></select>
+      <button id="light" data-icon="sun">光照</button>
+      <button id="fog" data-icon="fog">雾效</button>
+      <button id="xray" title="X-Ray · X" data-icon="layers">透视</button>
+      <span class="grow"></span>
+      <button id="resetCamera" data-icon="focus" title="重置机位">归位</button>
+      <select id="backend" aria-label="渲染路径"><option value="auto">自动选择</option><option value="webgpu">WebGPU · TSL</option><option value="webgl">WebGL2 · GLSL</option><option value="nodes">WebGL2 · TSL</option></select>
+    </div>
+    <div id="viewport" tabindex="0" role="region" aria-label="手性晶格与宋瓷冰裂三维视口，空格从零显影，X 打开 X-Ray，H 隐藏界面">
+      <div id="stage"></div>
+      <canvas id="b01-guides" aria-hidden="true"></canvas>
+      <div id="tools" class="hud">
+        <button data-key="q" title="Q 漫游" data-icon="hand"></button><button data-key="w" title="W 移动" data-icon="move"></button><button data-key="e" title="E 旋转" data-icon="rotate"></button><button data-key="r" title="R 缩放" data-icon="scale"></button><button data-key="f" title="F 聚焦" data-icon="focus"></button>
+      </div>
+      <div id="orientation" class="hud"><svg viewBox="-44 -44 88 88" aria-label="点击坐标轴切换机位"></svg><button id="projection" title="透视或正交投影">Persp</button></div>
+      <div id="stats" class="hud"><div class="perf"><b id="fps">—</b> FPS <span id="ms">—</span></div><canvas id="hist" width="284" height="48"></canvas><div>绘制 <b id="calls">—</b>　面数 <b id="tri">—</b></div></div>
+      <div id="b01-meters" class="hud" aria-label="真实像素光学读数">
+        <div class="meter-head"><span>OPTICAL PROBE</span><span>160 × 90</span></div>
+        <div class="meter-grid">
+          <span>暗部留白</span><b id="meter-blank">—</b>
+          <span>Y 分位对比</span><b id="meter-contrast">—</b>
+          <span>ΔL*</span><b id="meter-dl">—</b>
+          <span>直方图重心 L*</span><b id="meter-centroid">—</b>
+        </div>
+        <div class="meter-spin">手性 ee <b id="b01-ee">—</b><span>·</span>检偏 α <b id="b01-alpha">—</b><em>20% w/v · 1 dm</em></div>
+        <small>L* &lt; 22 计为低明度留白；对比 = (Y<sub>p98</sub> + 0.05) / (Y<sub>p15</sub> + 0.05)</small>
+      </div>
+      <div class="actions hud"><button id="strike" data-icon="ring">显影开片 <kbd>Space</kbd></button><button id="reset" title="复位到显影前" data-icon="undo"></button></div>
+      <div id="event" aria-live="polite" class="hud"></div>
+      <div id="loading" role="status">正在装配天青釉、对映石英与偏振光路…</div>
+      <div id="toast" role="status" hidden></div>
+      <div id="b01-caption" aria-hidden="true">
+        <span class="cap-index">格物工坊 · B-01 · 第 1 章</span>
+        <h2>手性晶格与宋瓷冰裂</h2>
+        <p>埏埴以为器，当其无，有器之用。<small>《道德经·第十一章》</small></p>
+        <p>瞻彼阕者，虚室生白，吉祥止止。<small>《庄子·人间世》</small></p>
+        <span class="cap-sub">10⁻⁹ m　⇄　10⁻¹ m　·　对称破缺与低熵留白</span>
+      </div>
+    </div>
+    <section id="drawer">
+      <div class="tabs"><button data-pane="console" data-icon="terminal">控制台 <span>Console</span></button><button data-pane="timeline" data-icon="time">时间轴 <span>Timeline</span></button><button data-pane="profiler" data-icon="chart">分析器 <span>Profiler</span></button><span class="grow"></span><button id="fold" data-icon="up" title="切换抽屉"></button></div>
+      <div class="pane" id="console" hidden><div class="filters"><button data-level="all">全部</button><button data-level="info">信息</button><button data-level="warn">警告</button><button data-level="error">错误</button><button id="clear">清空</button></div><div id="messages"></div></div>
+      <div class="pane" id="timeline" hidden>
+        <div class="filters"><button id="saveSnap">＋ 快照</button><button id="rewind">从头重放</button><button id="saveReplay">导出回放</button><button id="loadReplay">导入回放</button><output id="tick"></output></div>
+        <input type="range" min="0" max="0" value="0" step="1" id="seek" aria-label="回到模拟步">
+        <div id="snaps"></div>
+      </div>
+      <div class="pane" id="profiler" hidden><output id="measure"></output><canvas id="wave"></canvas></div>
+    </section>
+  </section>
+  <aside>
+    <details id="treePanel" open>
+      <summary><i data-icon="tree"></i>层级 <span>Hierarchy</span><small id="nodeCount"></small></summary>
+      <label class="search" data-icon="search"><input id="search" placeholder="搜索场景节点" aria-label="搜索场景节点"></label>
+      <div id="tree"></div>
+    </details>
+    <details id="inspector" open>
+      <summary><i data-icon="sliders"></i>检视器 <span>Inspector</span></summary>
+      <div id="selection" hidden></div>
+      <div id="knobs">
+        <div class="presets"><select id="recipe" aria-label="预置配方"><option value="baseline">标准暗房</option><option value="quiet">低照度 · 静观</option><option value="clean">掠射 · 聚焦</option><option value="cut">微观手性剖面</option><option value="collapse">均值坍缩 · 92%</option><option value="custom" disabled>自定义配方</option></select><button id="copy" data-icon="link" title="复制配方链接"></button><button id="import" data-icon="import" title="导入配方"></button><button id="export" data-icon="export" title="导出配方"></button></div>
+        <h3>暗房光场 · 天青釉</h3><div id="primary"></div>
+        <details id="cutPanel"><summary>空间溶解</summary>
+          <div class="choice"><button id="sphere">球形</button><button id="plane">平面</button><button id="dragCenter" data-icon="move">拖动中心</button></div>
+          <div id="cutKnobs"></div>
+        </details>
+        <details id="soundPanel"><summary>空间声景</summary><div id="sounds"></div></details>
+        <p class="help">拖入 preset.json 或 replay.json 可恢复记录；按 X 查看光学向量，按 H 进入纯净观展。</p>
+      </div>
+    </details>
+  </aside>
+</main>
+<footer><span id="engine">初始化</span><span id="source"></span><span class="grow"></span><span id="hitCount"></span><span id="sim"></span><span id="pixels"></span></footer>
+<input hidden id="file" type="file" accept=".json">
+<script>
+if(location.protocol==='file:')document.getElementById('loading').textContent='请先在《格物工坊》总工程根目录运行 start.command（或 node serve.mjs），再从本机网址打开 B-01。';
+else import('./src/main.js').catch(e=>{console.error(e);const el=document.getElementById('loading');el.hidden=false;el.textContent='启动未完成 · '+e.message+'。请检查控制台，或切换 WebGL2。'});
+</script></body></html>

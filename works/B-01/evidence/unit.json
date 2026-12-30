@@ -1,0 +1,102 @@
+{
+  "when": "2026-12-22T07:54:28.066Z",
+  "caseId": "B-01",
+  "args": [
+    "--unit"
+  ],
+  "node": "v24.21.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "checks": [
+    {
+      "name": "KNOBS、示例与 Schema",
+      "actual": {
+        "keys": 15,
+        "replayEnd": 240,
+        "replayEvents": 10
+      },
+      "status": "通过",
+      "ms": 2
+    },
+    {
+      "name": "科学方程与边界",
+      "actual": {
+        "stressMPa": 99.1667,
+        "fresnelNormalIncidence": 0.045726,
+        "blackbody2400K": "#ffa141"
+      },
+      "status": "通过",
+      "ms": 0
+    },
+    {
+      "name": "SKILL、CREDITS 与重建文档",
+      "actual": {
+        "skillHeadings": [
+          "元数据",
+          "设计原则",
+          "置顶参数表",
+          "禁区红线",
+          "边界验收断言"
+        ],
+        "creditSections": 3
+      },
+      "status": "通过",
+      "ms": 1
+    },
+    {
+      "name": "资产清单、GLB、贴图与遮蔽",
+      "actual": {
+        "triangles": 122722,
+        "primitives": 42,
+        "nodes": 49,
+        "aoMean": 188.97,
+        "aoStd": 74.91,
+        "files": 19
+      },
+      "status": "通过",
+      "ms": 9
+    },
+    {
+      "name": "离线红线、接入路径与页面约定",
+      "actual": {
+        "runtimeFiles": 14
+      },
+      "status": "通过",
+      "ms": 45
+    },
+    {
+      "name": "只读静态服务",
+      "actual": {
+        "live": 200,
+        "glbBytes": 887128
+      },
+      "status": "通过",
+      "ms": 14
+    },
+    {
+      "name": "已生成实测数据与预览（如已运行浏览器验收）",
+      "actual": {
+        "blankBase": 67.51,
+        "blankCollapse": 19.91,
+        "centroidBase": 13.34,
+        "centroidCollapse": 42.04
+      },
+      "status": "通过",
+      "ms": 4
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "skipped": [],
+  "manual": [
+    "出版署名、授权与人工审美裁决",
+    "展厅音量与空间声场的主观听感",
+    "不同实体 GPU / 浏览器的性能体感"
+  ],
+  "ok": true,
+  "generated": {
+    "opticalMetrics": true,
+    "previews": true,
+    "evidence4k": true
+  }
+}

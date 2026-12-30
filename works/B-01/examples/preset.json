@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "caseId": "B-01",
+  "seed": 20210410,
+  "units": {
+    "keyElevationDeg": "°",
+    "keyAzimuthDeg": "°",
+    "glazeRoughness": "",
+    "ambientSuppress": "",
+    "chiralityBias": "ee",
+    "meanCollapse": "%",
+    "volume": "%",
+    "radius": "m",
+    "cx": "m",
+    "cy": "m",
+    "cz": "m",
+    "azimuth": "°",
+    "elevation": "°",
+    "noise": "mm",
+    "burn": "mm"
+  },
+  "knobs": {
+    "keyElevationDeg": 30,
+    "keyAzimuthDeg": 142,
+    "glazeRoughness": 0.14,
+    "ambientSuppress": 0.72,
+    "chiralityBias": 0.35,
+    "meanCollapse": 0,
+    "volume": 28,
+    "radius": 0.155,
+    "cx": -0.17,
+    "cy": 0.175,
+    "cz": -0.015,
+    "azimuth": 82,
+    "elevation": 8,
+    "noise": 1,
+    "burn": 0.6
+  }
+}

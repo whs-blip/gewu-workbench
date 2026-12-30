@@ -1,0 +1,179 @@
+/* B-01 的 UI 增量：不改写底座布局，只给本案的 X-Ray 构图线、实测读数与纯净题签让位。 */
+#viewport {
+  background: radial-gradient(ellipse at 50% 38%, #0b1518 0%, #05090b 58%, #020405 100%);
+}
+.brand-case {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 6px 1px;
+  border: 1px solid rgba(228, 194, 146, .34);
+  border-radius: 3px;
+  color: #d9c49e;
+  font: 500 10px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .08em;
+  vertical-align: 2px;
+}
+#b01-guides {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  pointer-events: none;
+  z-index: 0;
+}
+#b01-meters {
+  position: absolute;
+  left: 58px;
+  top: 16px;
+  z-index: 3;
+  width: 286px;
+  padding: 9px 11px 8px;
+  border: 1px solid rgba(211, 179, 128, .19);
+  border-radius: 6px;
+  background: rgba(8, 13, 16, .72);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .18);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+  color: #cbd4d2;
+  font: 11px/1.45 ui-monospace, SFMono-Regular, Menlo, "PingFang SC", monospace;
+  pointer-events: none;
+}
+#b01-meters .meter-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  color: #cbb994;
+  font-size: 9.5px;
+  letter-spacing: .13em;
+}
+#b01-meters .meter-grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto;
+  column-gap: 7px;
+  align-items: baseline;
+  color: #87949c;
+}
+#b01-meters .meter-grid b {
+  color: #efe0c7;
+  font-weight: 600;
+  letter-spacing: -.01em;
+}
+#b01-meters .meter-spin {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(220, 198, 160, .12);
+  color: #8f9da4;
+  font-size: 9.8px;
+  white-space: nowrap;
+}
+#b01-meters .meter-spin b { color: #e7d5b6; font-weight: 600; }
+#b01-meters .meter-spin span { color: #5d6a70; }
+#b01-meters .meter-spin em { margin-left: auto; color: #73828a; font-style: normal; letter-spacing: .02em; }
+#b01-meters small {
+  display: block;
+  margin-top: 4px;
+  color: #74828b;
+  font-size: 9.5px;
+  line-height: 1.35;
+}
+#b01-meters sub { font-size: .78em; }
+#b01-caption {
+  display: none;
+  position: absolute;
+  left: 4.3vw;
+  bottom: 6.2vh;
+  z-index: 3;
+  width: min(43rem, 62vw);
+  padding-left: 1.25vw;
+  border-left: 1px solid rgba(226, 192, 143, .56);
+  color: #eee5d8;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, .76);
+  pointer-events: none;
+}
+body.clean #b01-caption { display: block; }
+#b01-caption .cap-index {
+  display: block;
+  margin-bottom: .7em;
+  color: #d6bf98;
+  font: 500 clamp(.58rem, .72vw, 1.25rem)/1.3 ui-monospace, SFMono-Regular, Menlo, "PingFang SC", monospace;
+  letter-spacing: .18em;
+}
+#b01-caption h2 {
+  margin: 0 0 .40em;
+  color: #f5eee3;
+  font: 500 clamp(1.52rem, 2.55vw, 5.2rem)/1.12 "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  letter-spacing: .08em;
+}
+#b01-caption p {
+  margin: 0 0 .12em;
+  color: rgba(245, 238, 227, .88);
+  font: 400 clamp(.72rem, .83vw, 1.4rem)/1.5 "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  letter-spacing: .045em;
+}
+#b01-caption p small {
+  margin-left: .75em;
+  color: rgba(215, 192, 154, .72);
+  font: 400 .65em/1.4 ui-monospace, SFMono-Regular, Menlo, "PingFang SC", monospace;
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
+#b01-caption .cap-sub {
+  display: block;
+  margin-top: .95em;
+  padding-top: .68em;
+  border-top: 1px solid rgba(244, 237, 227, .16);
+  color: rgba(196, 218, 213, .82);
+  font: 500 clamp(.58rem, .66vw, 1.15rem)/1.4 ui-monospace, SFMono-Regular, Menlo, "PingFang SC", monospace;
+  letter-spacing: .08em;
+}
+@media (min-width: 2600px) {
+  #b01-caption { width: min(78rem, 70vw); }
+  #b01-caption .cap-index { font-size: 1.02rem; }
+  #b01-caption h2 { font-size: 6.4rem; }
+  #b01-caption p { font-size: 1.25rem; }
+  #b01-caption .cap-sub { font-size: .88rem; }
+}
+@media (max-width: 1090px) {
+  #b01-meters { width: 248px; }
+  #b01-caption { width: 68vw; }
+}
+@media (max-width: 810px) {
+  #b01-meters {
+    left: 47px;
+    top: 8px;
+    width: min(216px, calc(100vw - 132px));
+    padding: 6px 8px 5px;
+    font-size: 10px;
+  }
+  #b01-meters .meter-spin {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(220, 198, 160, .12);
+  color: #8f9da4;
+  font-size: 9.8px;
+  white-space: nowrap;
+}
+#b01-meters .meter-spin b { color: #e7d5b6; font-weight: 600; }
+#b01-meters .meter-spin span { color: #5d6a70; }
+#b01-meters .meter-spin em { margin-left: auto; color: #73828a; font-style: normal; letter-spacing: .02em; }
+#b01-meters small { display: none; }
+  #b01-meters .meter-head { margin-bottom: 2px; font-size: 8.5px; }
+  #b01-caption { left: 6vw; bottom: 5.5vh; width: 82vw; padding-left: 14px; }
+  #b01-caption .cap-index { font-size: .6rem; letter-spacing: .11em; margin-bottom: .55em; }
+  #b01-caption h2 { font-size: clamp(1.35rem, 5.2vw, 2.2rem); margin-bottom: .35em; }
+  #b01-caption p { font-size: clamp(.72rem, 2.8vw, .95rem); }
+  #b01-caption p small { display: block; margin: .15em 0 0; font-size: .62rem; }
+  #b01-caption .cap-sub { margin-top: .6em; font-size: .56rem; }
+}
+@media (max-height: 600px) {
+  #b01-meters { display: none; }
+  #b01-caption { bottom: 3vh; }
+  #b01-caption p:nth-of-type(2) { display: none; }
+}

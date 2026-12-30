@@ -1,0 +1,519 @@
+{
+  "scene": "SpongeCity",
+  "authoring": "Blender 4.3.2",
+  "unit": "m",
+  "up": "Y",
+  "width": 12.6,
+  "depth": 12.2,
+  "layers": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5"
+  ],
+  "triangles": 285060,
+  "vertices": 250402,
+  "ao": {
+    "format": "u8 linear, one value per original vertex",
+    "samples": 12,
+    "radius": 0.36
+  },
+  "draco": true,
+  "meshes": {
+    "RoadBase": {
+      "start": 0,
+      "count": 120,
+      "triangles": 60,
+      "layer": "L1",
+      "material": "RoadBase"
+    },
+    "BasaltPaving": {
+      "start": 120,
+      "count": 2688,
+      "triangles": 1344,
+      "layer": "L1",
+      "material": "BasaltPaving"
+    },
+    "ChiseledKerb": {
+      "start": 2808,
+      "count": 3456,
+      "triangles": 3888,
+      "layer": "L1",
+      "material": "ChiseledKerb"
+    },
+    "RoadBed": {
+      "start": 6264,
+      "count": 96,
+      "triangles": 48,
+      "layer": "L1",
+      "material": "RoadBed"
+    },
+    "RoadPaint": {
+      "start": 6360,
+      "count": 96,
+      "triangles": 48,
+      "layer": "L1",
+      "material": "RoadPaint"
+    },
+    "DoubleYellow": {
+      "start": 6456,
+      "count": 48,
+      "triangles": 24,
+      "layer": "L1",
+      "material": "DoubleYellow"
+    },
+    "IronGrid": {
+      "start": 6504,
+      "count": 1996,
+      "triangles": 1908,
+      "layer": "L1",
+      "material": "IronGrid"
+    },
+    "DrainVoid": {
+      "start": 8500,
+      "count": 48,
+      "triangles": 24,
+      "layer": "L1",
+      "material": "DrainVoid"
+    },
+    "MineralGrain": {
+      "start": 8548,
+      "count": 9228,
+      "triangles": 3076,
+      "layer": "L1",
+      "material": "MineralGrain"
+    },
+    "StationConcrete": {
+      "start": 17776,
+      "count": 576,
+      "triangles": 648,
+      "layer": "L1",
+      "material": "StationConcrete"
+    },
+    "Coping": {
+      "start": 18352,
+      "count": 1216,
+      "triangles": 856,
+      "layer": "L1",
+      "material": "Coping"
+    },
+    "PavilionFrames": {
+      "start": 19568,
+      "count": 2568,
+      "triangles": 2516,
+      "layer": "L1",
+      "material": "PavilionFrames"
+    },
+    "SteelTrim": {
+      "start": 22136,
+      "count": 2107,
+      "triangles": 1856,
+      "layer": "L1",
+      "material": "SteelTrim"
+    },
+    "GaugeBody": {
+      "start": 24243,
+      "count": 928,
+      "triangles": 688,
+      "layer": "L1",
+      "material": "GaugeBody"
+    },
+    "Reveal": {
+      "start": 25171,
+      "count": 3808,
+      "triangles": 2152,
+      "layer": "L1",
+      "material": "Reveal"
+    },
+    "Enamel": {
+      "start": 28979,
+      "count": 168,
+      "triangles": 144,
+      "layer": "L1",
+      "material": "Enamel"
+    },
+    "TipBucket": {
+      "start": 29147,
+      "count": 336,
+      "triangles": 288,
+      "layer": "L1",
+      "material": "TipBucket"
+    },
+    "RainPane": {
+      "start": 29483,
+      "count": 8,
+      "triangles": 4,
+      "layer": "L1",
+      "material": "RainPane"
+    },
+    "GlassBeads": {
+      "start": 29491,
+      "count": 12300,
+      "triangles": 12300,
+      "layer": "L1",
+      "material": "GlassBeads"
+    },
+    "SolarCore": {
+      "start": 41791,
+      "count": 364,
+      "triangles": 324,
+      "layer": "L1",
+      "material": "SolarCore"
+    },
+    "SolarScreen": {
+      "start": 42155,
+      "count": 144,
+      "triangles": 132,
+      "layer": "L1",
+      "material": "SolarScreen"
+    },
+    "RainNeedle": {
+      "start": 42299,
+      "count": 88,
+      "triangles": 52,
+      "layer": "L1",
+      "material": "RainNeedle"
+    },
+    "StormSoil": {
+      "start": 42387,
+      "count": 4071,
+      "triangles": 7596,
+      "layer": "L1",
+      "material": "StormSoil"
+    },
+    "ShorePebbles": {
+      "start": 46458,
+      "count": 43560,
+      "triangles": 14520,
+      "layer": "L1",
+      "material": "ShorePebbles"
+    },
+    "FrontRoots": {
+      "start": 90018,
+      "count": 9744,
+      "triangles": 5568,
+      "layer": "L1",
+      "material": "FrontRoots"
+    },
+    "IrisBlades": {
+      "start": 99762,
+      "count": 11520,
+      "triangles": 13440,
+      "layer": "L1",
+      "material": "IrisBlades"
+    },
+    "Acanthus": {
+      "start": 111282,
+      "count": 10260,
+      "triangles": 11400,
+      "layer": "L1",
+      "material": "Acanthus"
+    },
+    "FlowerStems": {
+      "start": 121542,
+      "count": 20290,
+      "triangles": 12160,
+      "layer": "L1",
+      "material": "FlowerStems"
+    },
+    "BlueIris": {
+      "start": 141832,
+      "count": 2100,
+      "triangles": 2880,
+      "layer": "L1",
+      "material": "BlueIris"
+    },
+    "Anthers": {
+      "start": 143932,
+      "count": 1200,
+      "triangles": 720,
+      "layer": "L1",
+      "material": "Anthers"
+    },
+    "RearPlanter": {
+      "start": 145132,
+      "count": 192,
+      "triangles": 216,
+      "layer": "L1",
+      "material": "RearPlanter"
+    },
+    "PermeableCourse": {
+      "start": 145324,
+      "count": 19724,
+      "triangles": 37916,
+      "layer": "L2",
+      "material": "pale"
+    },
+    "BedCore": {
+      "start": 165048,
+      "count": 24,
+      "triangles": 12,
+      "layer": "L3",
+      "material": "BedShadow"
+    },
+    "GradedStones": {
+      "start": 165072,
+      "count": 46704,
+      "triangles": 88960,
+      "layer": "L3",
+      "material": "gravel"
+    },
+    "CompactedClay": {
+      "start": 211776,
+      "count": 1800,
+      "triangles": 600,
+      "layer": "L4",
+      "material": "clay"
+    },
+    "CastBarrel": {
+      "start": 213576,
+      "count": 2580,
+      "triangles": 2560,
+      "layer": "L4",
+      "material": "CastIron"
+    },
+    "CulvertFlange": {
+      "start": 216156,
+      "count": 2064,
+      "triangles": 2048,
+      "layer": "L4",
+      "material": "Oxide"
+    },
+    "FlangeRings": {
+      "start": 218220,
+      "count": 5006,
+      "triangles": 4864,
+      "layer": "L4",
+      "material": "WornIron"
+    },
+    "Bolts": {
+      "start": 223226,
+      "count": 1568,
+      "triangles": 1344,
+      "layer": "L4",
+      "material": "BoltSteel"
+    },
+    "SocketRecess": {
+      "start": 224794,
+      "count": 448,
+      "triangles": 384,
+      "layer": "L4",
+      "material": "DeepCast"
+    },
+    "WaterConduit": {
+      "start": 225242,
+      "count": 1254,
+      "triangles": 1232,
+      "layer": "L4",
+      "material": "WaterPaint"
+    },
+    "WaterSeal": {
+      "start": 226496,
+      "count": 342,
+      "triangles": 336,
+      "layer": "L4",
+      "material": "WaterGasket"
+    },
+    "PowerConduit": {
+      "start": 226838,
+      "count": 1254,
+      "triangles": 1232,
+      "layer": "L4",
+      "material": "PowerPaint"
+    },
+    "PowerSeal": {
+      "start": 228092,
+      "count": 342,
+      "triangles": 336,
+      "layer": "L4",
+      "material": "PowerGasket"
+    },
+    "FracturedShale": {
+      "start": 228434,
+      "count": 21968,
+      "triangles": 42356,
+      "layer": "L5",
+      "material": "shale"
+    }
+  },
+  "tiles": [
+    "asphalt",
+    "clay",
+    "concrete",
+    "glass",
+    "gravel",
+    "iron",
+    "leaf",
+    "pumice",
+    "shale",
+    "wetSoil"
+  ],
+  "files": [
+    {
+      "path": "sponge_city.blend",
+      "bytes": 17069275,
+      "sha256": "8085b42ba9e525cc2ec1acfab1b76c61e3b6453c7c25ad54cbd0fdfbb5811b07"
+    },
+    {
+      "path": "sponge_city.glb",
+      "bytes": 9869816,
+      "sha256": "f7f5f404e4083b90972e42227a7508411bd7ba8733eb91d051cb1fabbdb0dc41"
+    },
+    {
+      "path": "vertex-ao.bin",
+      "bytes": 250402,
+      "sha256": "e7ad84b0daab9f3645cd235ef6dcc7d256283dfbe331755c18e19c92d4f6be82"
+    },
+    {
+      "path": "textures/asphalt-color.webp",
+      "bytes": 499502,
+      "sha256": "b23871193d407156aace38682659634da4e5ec5ca9e1dbbeb7eb43324dd66966"
+    },
+    {
+      "path": "textures/asphalt-normal.webp",
+      "bytes": 386672,
+      "sha256": "3d08b9865819c2dce3055a2a30b43f625bcf5138e1f1ea81944af1cbe282a907"
+    },
+    {
+      "path": "textures/asphalt-surface.webp",
+      "bytes": 151958,
+      "sha256": "0703ccb5298a19198e819c35c8ad7108f674be0d3b5b255cf03f1f406b58e7ef"
+    },
+    {
+      "path": "textures/clay-color.webp",
+      "bytes": 390154,
+      "sha256": "1c80af04f939174d5705e1e62b2a9163d07c296b3571602413b2207e1479bde5"
+    },
+    {
+      "path": "textures/clay-normal.webp",
+      "bytes": 570698,
+      "sha256": "0b7aad262da250c1456a808fb737807090ffe0642fb2ebf64aac81003a2abb5b"
+    },
+    {
+      "path": "textures/clay-surface.webp",
+      "bytes": 27530,
+      "sha256": "6c66b4ea469ed5d493686c59ddc3304018c8f2a6523707b7534c8afa3602a9c1"
+    },
+    {
+      "path": "textures/concrete-color.webp",
+      "bytes": 350746,
+      "sha256": "b8545e9adf329e9be255621967044ea364184b3c6576b083d891813554140c32"
+    },
+    {
+      "path": "textures/concrete-normal.webp",
+      "bytes": 433646,
+      "sha256": "0f801d37daa6cc0565765ebbb1ebf0d12b1d8e88c9e3e95da4abe73956b2f833"
+    },
+    {
+      "path": "textures/concrete-surface.webp",
+      "bytes": 268866,
+      "sha256": "c1a8c54af4ad4cfbb9ae47b595dfeed336d5689eb5cbd229889f3e30621764a9"
+    },
+    {
+      "path": "textures/glass-color.webp",
+      "bytes": 8102,
+      "sha256": "06645d59ce6dceaa63461d2290f9bd32940026fb60c6fb731dcc6a6c8e452cbc"
+    },
+    {
+      "path": "textures/glass-normal.webp",
+      "bytes": 39482,
+      "sha256": "47ce1c4251f754d3442a7c9463d35caac943cea1af961b963fa72f485223fed3"
+    },
+    {
+      "path": "textures/glass-surface.webp",
+      "bytes": 12358,
+      "sha256": "4ec7f81eb1b7a45a05034058f15983530686688e0f8f847bd3b8a61d549de261"
+    },
+    {
+      "path": "textures/gravel-color.webp",
+      "bytes": 102324,
+      "sha256": "9a4041956e8d110ce0cd56790d1a5ce166e52e1f754f29f2538d498b106b646e"
+    },
+    {
+      "path": "textures/gravel-normal.webp",
+      "bytes": 124464,
+      "sha256": "1e111d80a1c55dca192fc7d8ca7243de7c735d2f5f61498194fdb4e43894ac07"
+    },
+    {
+      "path": "textures/gravel-surface.webp",
+      "bytes": 62560,
+      "sha256": "41b582a4eb345bd95dfaec135f993aa63197ead7ab7536ce53d3639dcda45be7"
+    },
+    {
+      "path": "textures/iron-color.webp",
+      "bytes": 100238,
+      "sha256": "235ef51c37e23b098b9fd09edf0567a6362345d4056750635811ab29a75a14dc"
+    },
+    {
+      "path": "textures/iron-normal.webp",
+      "bytes": 94416,
+      "sha256": "e82cd1da89a4dc3f90468da393218fd8a98e57fc42ec3cdad38e8373a10f1706"
+    },
+    {
+      "path": "textures/iron-surface.webp",
+      "bytes": 76830,
+      "sha256": "d5a7eddca850da1373b10b774f3dfa2d640f7dfc9a8b903b278fa78f7fa40f7d"
+    },
+    {
+      "path": "textures/leaf-color.webp",
+      "bytes": 47954,
+      "sha256": "1b16e209b303f4fe43faf54d22256e16df21e95d203d9669f8dc8de0361a6a98"
+    },
+    {
+      "path": "textures/leaf-normal.webp",
+      "bytes": 1604,
+      "sha256": "b01be13c3cc6a03ed7d2c8073180e3b9abfc1eea70ea32f00b033bb75b90f731"
+    },
+    {
+      "path": "textures/leaf-surface.webp",
+      "bytes": 7454,
+      "sha256": "8abde2d62ea4d852262bec0724bfa4e90f436327455708a7dec4b976a9787382"
+    },
+    {
+      "path": "textures/pumice-color.webp",
+      "bytes": 466110,
+      "sha256": "4eaa6a7c824907f501eb37508378eed74d45374f4214eb9e52c63df348a7956f"
+    },
+    {
+      "path": "textures/pumice-normal.webp",
+      "bytes": 600984,
+      "sha256": "8258e9874749304ebf72c0bfb4155914418c86bbfe49b55c867806163998fd08"
+    },
+    {
+      "path": "textures/pumice-surface.webp",
+      "bytes": 335874,
+      "sha256": "0ae118a90e874162de0d222a00b9386b0a6fecb057bce52f3e47c44286d454d9"
+    },
+    {
+      "path": "textures/shale-color.webp",
+      "bytes": 421616,
+      "sha256": "1ab02ce6eb123282ea885a2d51395b5a1464d0344bb22552d05dfa17274691ac"
+    },
+    {
+      "path": "textures/shale-normal.webp",
+      "bytes": 545568,
+      "sha256": "f3599f79e0cb7e7f07597eda02791c32bce7101199b3d2b732acb8254032635d"
+    },
+    {
+      "path": "textures/shale-surface.webp",
+      "bytes": 44266,
+      "sha256": "65e31a6d69e47e5f9cf234b8d2032a6e2557e9236786d3a4f494bab104559f46"
+    },
+    {
+      "path": "textures/wetSoil-color.webp",
+      "bytes": 90648,
+      "sha256": "3f9e97b6d44e5e923e325901d63231fb269e4f63eeee37d968019d7183210491"
+    },
+    {
+      "path": "textures/wetSoil-normal.webp",
+      "bytes": 159478,
+      "sha256": "9a995a7661fba340b85cfec7fae88965afd76716630b6789f371a9d74342684f"
+    },
+    {
+      "path": "textures/wetSoil-surface.webp",
+      "bytes": 29476,
+      "sha256": "a6aa9da6c469d7ec7a44e7314e56954d2188b324d505670ab674e1ae0d232bd5"
+    }
+  ]
+}

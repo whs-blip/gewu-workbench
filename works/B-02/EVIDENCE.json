@@ -1,0 +1,1151 @@
+{
+  "caseId": "B-02",
+  "revision": "R1",
+  "reviewed": false,
+  "spec": {
+    "hydro": {
+      "hz": 120,
+      "area": 153.72,
+      "storage": 8.854272,
+      "fullFlowLps": 5.89832712567697,
+      "rain15m3": 7.685999999990304,
+      "depthMm": {
+        "low15": 13.85146415153086,
+        "high15": 0.12499999974283246,
+        "high30": 13.036854348347397
+      },
+      "maxResidualM3": 5.0096815584765864e-11,
+      "stormWarningTick": 5339,
+      "highBedFullTick": 130965,
+      "highWarningTick": 136453,
+      "slotEvents": 900,
+      "exampleTicks": 1920,
+      "replayRoundtrip": true,
+      "parameterCount": 16
+    },
+    "wind": {
+      "clumps": 30,
+      "bladesPerClump": 16,
+      "blades": 480,
+      "nodesPerBlade": 8,
+      "states": 21,
+      "segmentsChecked": 70560,
+      "maxRootDriftM": 0,
+      "maxRelativeLengthError": 0.000011647011770365978,
+      "maxDisplacementM": 0.39415932493137196,
+      "replayExact": true,
+      "needleTravelM": 0.43,
+      "bucketStrokeRad": 0.508
+    },
+    "rays": [
+      {
+        "deg": -35,
+        "segments": 24000,
+        "through": 0,
+        "withoutMask": 1758
+      },
+      {
+        "deg": 0,
+        "segments": 24000,
+        "through": 0,
+        "withoutMask": 1758
+      },
+      {
+        "deg": 35,
+        "segments": 24000,
+        "through": 0,
+        "withoutMask": 1758
+      }
+    ],
+    "assets": {
+      "layers": [
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5"
+      ],
+      "sourceVertices": 250402,
+      "triangles": 285060,
+      "dracoMeshes": 45,
+      "webp": 30,
+      "hashes": 33,
+      "three": "187"
+    }
+  },
+  "capture": {
+    "software": true,
+    "errors": [],
+    "warnings": [],
+    "external": [],
+    "result": {
+      "config": {
+        "backend": "WebGL2 · GLSL",
+        "asset": "Blender · Draco / WebP",
+        "metrics": {
+          "calls": 174,
+          "tri": 895834,
+          "renderCalls": null
+        },
+        "size": [
+          480,
+          181
+        ],
+        "backendClass": "WebGLRenderer",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+      },
+      "frames": [
+        {
+          "tick": 108000,
+          "metrics": {
+            "calls": 174,
+            "tri": 895834,
+            "renderCalls": null
+          },
+          "width": 3840,
+          "height": 2160,
+          "fov": 26,
+          "camera": {
+            "ortho": false,
+            "pos": [
+              7.851843964251934,
+              4.7912555351303885,
+              25.194127860059446
+            ],
+            "target": [
+              -0.9399999999999998,
+              -1.9399999999999997,
+              0
+            ],
+            "zoom": 1
+          },
+          "actualRatio": 0.6515406674144228,
+          "waterLevelMm": 214.84374999978772,
+          "capacity": 1200,
+          "path": "evidence/game.png",
+          "bytes": 9197195,
+          "sha256": "775be608d809eb055b874262e5527a34fd995d15529007788a02b1c2bb923db2",
+          "preview": "assets/previews/game.webp",
+          "webpHash": "0ec98a87b744a4e6a6c5963b629a24e212c4ade9520b5e596f965126bfb1ef74"
+        },
+        {
+          "tick": 108000,
+          "metrics": {
+            "calls": 174,
+            "tri": 895834,
+            "renderCalls": null
+          },
+          "width": 3840,
+          "height": 2160,
+          "fov": 26,
+          "camera": {
+            "ortho": false,
+            "pos": [
+              7.851843964251934,
+              4.7912555351303885,
+              25.194127860059446
+            ],
+            "target": [
+              -0.9399999999999998,
+              -1.9399999999999997,
+              0
+            ],
+            "zoom": 1
+          },
+          "actualRatio": 0.6515406674144228,
+          "waterLevelMm": 214.84374999978772,
+          "capacity": 1200,
+          "path": "evidence/dissolve.png",
+          "bytes": 10435636,
+          "sha256": "aea3ef596de407220bc015aa5f616e48c7e8dd247bb321e183bbf2d7643b4e92",
+          "preview": "assets/previews/dissolve.webp",
+          "webpHash": "2ef26a28242a608de3f4e504462e2e51f89bd7bcbda844241ae884abd68ce3dd"
+        },
+        {
+          "tick": 108000,
+          "metrics": {
+            "calls": 174,
+            "tri": 895834,
+            "renderCalls": null
+          },
+          "width": 3840,
+          "height": 2160,
+          "fov": 26,
+          "camera": {
+            "ortho": false,
+            "pos": [
+              7.851843964251934,
+              4.7912555351303885,
+              25.194127860059446
+            ],
+            "target": [
+              -0.9399999999999998,
+              -1.9399999999999997,
+              0
+            ],
+            "zoom": 1
+          },
+          "actualRatio": 0.6515406674144228,
+          "waterLevelMm": 214.84374999978772,
+          "capacity": 1200,
+          "path": "evidence/xray.png",
+          "bytes": 8117720,
+          "sha256": "6d4286b4bfc48b13393493c5054171f0a136964182ace59eae9f9a6158402ab0",
+          "preview": "assets/previews/xray.webp",
+          "webpHash": "ff467a7e2957d042431cf3e6856d84f2b7206b4e37df6f372b523a88b4250ea1"
+        }
+      ]
+    }
+  },
+  "probes": {
+    "software": true,
+    "errors": [],
+    "warnings": [],
+    "external": [],
+    "result": {
+      "config": {
+        "backend": "WebGL2 · GLSL",
+        "asset": "Blender · Draco / WebP",
+        "metrics": {
+          "calls": 174,
+          "tri": 895834,
+          "renderCalls": null
+        },
+        "size": [
+          480,
+          181
+        ],
+        "backendClass": "WebGLRenderer",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+      },
+      "P1": {
+        "baseline": {
+          "darkShare": 0.6596408420138888,
+          "contrast": 87.036,
+          "mean": 67.21859748677255,
+          "pixels": 1512
+        },
+        "overexposed": {
+          "darkShare": 0,
+          "contrast": 0,
+          "mean": 254.99999999999997,
+          "pixels": 1512
+        }
+      },
+      "P2": {
+        "base": [
+          {
+            "name": "L1",
+            "span": [
+              -0.5,
+              0.00006942451000213623
+            ],
+            "err": 0.00006942451000213623
+          },
+          {
+            "name": "L2",
+            "span": [
+              -0.8600000143051147,
+              -0.5000903010368347
+            ],
+            "err": 0.0000903010368347168
+          },
+          {
+            "name": "L3",
+            "span": [
+              -1.309999942779541,
+              -0.8599138259887695
+            ],
+            "err": 0.00008617401123045543
+          },
+          {
+            "name": "L4",
+            "span": [
+              -3.299999952316284,
+              -1.3100707530975342
+            ],
+            "err": 0.0000707530975341264
+          },
+          {
+            "name": "L5",
+            "span": [
+              -4.199999809265137,
+              -3.2999138832092285
+            ],
+            "err": 0.00008611679077130674
+          }
+        ],
+        "broken": [
+          {
+            "name": "L2",
+            "span": [
+              -0.9460000157356263,
+              -0.5500993311405182
+            ],
+            "err": 0.08600001573562632
+          }
+        ],
+        "restored": [
+          {
+            "name": "L1",
+            "span": [
+              -0.5,
+              0.00006942451000213623
+            ],
+            "err": 0.00006942451000213623
+          },
+          {
+            "name": "L2",
+            "span": [
+              -0.8600000143051147,
+              -0.5000903010368347
+            ],
+            "err": 0.0000903010368347168
+          },
+          {
+            "name": "L3",
+            "span": [
+              -1.309999942779541,
+              -0.8599138259887695
+            ],
+            "err": 0.00008617401123045543
+          },
+          {
+            "name": "L4",
+            "span": [
+              -3.299999952316284,
+              -1.3100707530975342
+            ],
+            "err": 0.0000707530975341264
+          },
+          {
+            "name": "L5",
+            "span": [
+              -4.199999809265137,
+              -3.2999138832092285
+            ],
+            "err": 0.00008611679077130674
+          }
+        ],
+        "assets": true,
+        "leaves": 480,
+        "delta": 2,
+        "capacity": 6000
+      },
+      "P3": {
+        "rays": [
+          {
+            "deg": -35,
+            "segments": 24000,
+            "through": 0,
+            "withoutMask": 1758
+          },
+          {
+            "deg": 0,
+            "segments": 24000,
+            "through": 0,
+            "withoutMask": 1758
+          },
+          {
+            "deg": 35,
+            "segments": 24000,
+            "through": 0,
+            "withoutMask": 1758
+          }
+        ],
+        "lit": {
+          "metrics": {
+            "calls": 174,
+            "tri": 895834,
+            "renderCalls": null
+          },
+          "frame": [
+            704,
+            396
+          ],
+          "mirror": [
+            704,
+            396
+          ],
+          "sample": {
+            "darkShare": 0.6596408420138888,
+            "contrast": 87.036,
+            "mean": 67.21859748677255,
+            "pixels": 1512
+          },
+          "flat": {
+            "darkShare": 0,
+            "contrast": 0,
+            "mean": 254.99999999999997,
+            "pixels": 1512
+          }
+        },
+        "off": {
+          "metrics": {
+            "calls": 168,
+            "tri": 895822,
+            "renderCalls": null
+          },
+          "frame": [
+            704,
+            396
+          ],
+          "mirror": [
+            704,
+            396
+          ],
+          "sample": {
+            "darkShare": 0.6983371310763888,
+            "contrast": 23.647,
+            "mean": 37.05057605820095,
+            "pixels": 1512
+          },
+          "flat": {
+            "darkShare": 0,
+            "contrast": 0,
+            "mean": 254.99999999999997,
+            "pixels": 1512
+          }
+        },
+        "frozenRejected": true
+      },
+      "P4": {
+        "byUI": [
+          "rainRateMmHr",
+          "permeability",
+          "culvertCapacity",
+          "windAngleDeg",
+          "poolCap",
+          "contractMode",
+          "lamp",
+          "volume",
+          "radius",
+          "cx",
+          "cy",
+          "cz",
+          "azimuth",
+          "elevation",
+          "noise",
+          "burn"
+        ],
+        "warning": 6320,
+        "baseVolume": 0.770308000000105,
+        "independent": true,
+        "uiIntervalsMs": [
+          100,
+          99.1,
+          99.5,
+          101.9,
+          100.7,
+          97.9,
+          100.4,
+          100.6,
+          99.1,
+          101.8
+        ],
+        "B": {
+          "active": 6000,
+          "capacity": 6000,
+          "used": 6000,
+          "reused": 1200,
+          "updates": 2,
+          "allocated": 0,
+          "retired": 0,
+          "unpooled": 0,
+          "bytes": 288000,
+          "stage": 0,
+          "scale": 1,
+          "key": 14283007,
+          "calls": 168,
+          "geometries": 63,
+          "volumes": [
+            0.30985157021126053,
+            0.31071636361166527,
+            0.7892158678269732
+          ],
+          "level": -1.308042534722222
+        },
+        "reference": {
+          "active": 1200,
+          "capacity": 6000,
+          "used": 6000,
+          "reused": 1200,
+          "updates": 2,
+          "allocated": 0,
+          "retired": 0,
+          "unpooled": 0,
+          "bytes": 288000,
+          "stage": 0,
+          "scale": 1,
+          "key": 14283007,
+          "calls": 168,
+          "geometries": 63,
+          "volumes": [
+            0.30985157021126053,
+            0.31071636361166527,
+            0.7892158678269732
+          ],
+          "level": -1.308042534722222
+        },
+        "tint": {
+          "active": 1200,
+          "capacity": 6000,
+          "used": 6000,
+          "reused": 1200,
+          "updates": 2,
+          "allocated": 0,
+          "retired": 0,
+          "unpooled": 0,
+          "bytes": 288000,
+          "stage": 1,
+          "scale": 1,
+          "key": 15416317,
+          "calls": 168,
+          "geometries": 63,
+          "volumes": [
+            0.30985157021126053,
+            0.31071636361166527,
+            0.7892158678269732
+          ],
+          "level": -1.308042534722222
+        },
+        "size": {
+          "active": 1200,
+          "capacity": 6000,
+          "used": 6000,
+          "reused": 2400,
+          "updates": 3,
+          "allocated": 0,
+          "retired": 0,
+          "unpooled": 0,
+          "bytes": 288000,
+          "stage": 2,
+          "scale": 1.18,
+          "key": 15416317,
+          "calls": 168,
+          "geometries": 63,
+          "volumes": [
+            0.30985157021126053,
+            0.31071636361166527,
+            0.7892158678269732
+          ],
+          "level": -1.3079947916666665
+        },
+        "separate": {
+          "active": 1200,
+          "capacity": 6000,
+          "used": 6000,
+          "reused": 2400,
+          "updates": 3,
+          "allocated": 1200,
+          "retired": 0,
+          "unpooled": 1200,
+          "bytes": 345600,
+          "stage": 3,
+          "scale": 1.18,
+          "key": 15416317,
+          "calls": 2566,
+          "geometries": 1263,
+          "volumes": [
+            0.30985157021126053,
+            0.31071636361166527,
+            0.7892158678269732
+          ],
+          "level": -1.3079470486111109
+        },
+        "recovered": {
+          "active": 1200,
+          "capacity": 6000,
+          "used": 6000,
+          "reused": 2400,
+          "updates": 3,
+          "allocated": 1200,
+          "retired": 1200,
+          "unpooled": 0,
+          "bytes": 288000,
+          "stage": 0,
+          "scale": 1,
+          "key": 14283007,
+          "calls": 168,
+          "geometries": 63,
+          "volumes": [
+            0.30985157021126053,
+            0.31071636361166527,
+            0.7892158678269732
+          ],
+          "level": -1.3079470486111109
+        }
+      },
+      "P5": {
+        "ok": true,
+        "label": "管流警戒 100.0%　积水 2.46 mm",
+        "fontPx": 12,
+        "filter": "brightness(0.25)",
+        "width": 390,
+        "rect": {
+          "x": 60,
+          "y": 157.796875,
+          "width": 189.078125,
+          "height": 16.796875,
+          "top": 157.796875,
+          "right": 249.078125,
+          "bottom": 174.59375,
+          "left": 60
+        },
+        "clipRejected": true,
+        "sample": {
+          "p05": 6.2218,
+          "p98": 55.7582
+        }
+      },
+      "P6": {
+        "end": 1920,
+        "events": 8,
+        "replay": true,
+        "metrics": {
+          "calls": 174,
+          "tri": 895834,
+          "renderCalls": null
+        },
+        "fallback": {
+          "backend": "WebGL2 · GLSL",
+          "asset": "GLB 降级 · 程序网格 / WebP",
+          "metrics": {
+            "calls": 174,
+            "tri": 895834,
+            "renderCalls": null
+          },
+          "size": [
+            480,
+            181
+          ],
+          "backendClass": "WebGLRenderer",
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+        }
+      }
+    }
+  },
+  "cycles": {
+    "software": true,
+    "errors": [],
+    "warnings": [],
+    "external": [],
+    "result": {
+      "config": {
+        "backend": "WebGL2 · GLSL",
+        "asset": "Blender · Draco / WebP",
+        "metrics": {
+          "calls": 174,
+          "tri": 895834,
+          "renderCalls": null
+        },
+        "size": [
+          480,
+          181
+        ],
+        "backendClass": "WebGLRenderer",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+      },
+      "samples": [
+        {
+          "before": {
+            "geometries": 63,
+            "textures": 41
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "disconnected": true,
+          "contexts": 1,
+          "aborted": true,
+          "closed": true,
+          "channels": 0,
+          "voices": 0,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 63,
+            "textures": 41
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "disconnected": true,
+          "contexts": 1,
+          "aborted": true,
+          "closed": true,
+          "channels": 0,
+          "voices": 0,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 63,
+            "textures": 41
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "disconnected": true,
+          "contexts": 1,
+          "aborted": true,
+          "closed": true,
+          "channels": 0,
+          "voices": 0,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 63,
+            "textures": 41
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "disconnected": true,
+          "contexts": 1,
+          "aborted": true,
+          "closed": true,
+          "channels": 0,
+          "voices": 0,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 63,
+            "textures": 41
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "disconnected": true,
+          "contexts": 1,
+          "aborted": true,
+          "closed": true,
+          "channels": 0,
+          "voices": 0,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 63,
+            "textures": 41
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "disconnected": true,
+          "contexts": 1,
+          "aborted": true,
+          "closed": true,
+          "channels": 0,
+          "voices": 0,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 63,
+            "textures": 41
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "disconnected": true,
+          "contexts": 1,
+          "aborted": true,
+          "closed": true,
+          "channels": 0,
+          "voices": 0,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 63,
+            "textures": 41
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "disconnected": true,
+          "contexts": 1,
+          "aborted": true,
+          "closed": true,
+          "channels": 0,
+          "voices": 0,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 63,
+            "textures": 41
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "disconnected": true,
+          "contexts": 1,
+          "aborted": true,
+          "closed": true,
+          "channels": 0,
+          "voices": 0,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        },
+        {
+          "before": {
+            "geometries": 63,
+            "textures": 41
+          },
+          "after": {
+            "geometries": 0,
+            "textures": 0
+          },
+          "disconnected": true,
+          "contexts": 1,
+          "aborted": true,
+          "closed": true,
+          "channels": 0,
+          "voices": 0,
+          "oldChildren": 0,
+          "oldReady": false,
+          "ready": true,
+          "lost": true
+        }
+      ]
+    }
+  },
+  "backends": {
+    "software": true,
+    "errors": [],
+    "warnings": [
+      "[.WebGL-0x3a7c003b7200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+      "[.WebGL-0x3a7c003b7200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+      "[.WebGL-0x3a7c003b7200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now.",
+      "[.WebGL-0x3a7c003b7200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now. (this message will no longer repeat)"
+    ],
+    "external": [],
+    "result": [
+      {
+        "info": {
+          "backend": "WebGPU · TSL",
+          "asset": "Blender · Draco / WebP",
+          "metrics": {
+            "calls": 217,
+            "tri": 1166987,
+            "renderCalls": 52
+          },
+          "size": [
+            480,
+            181
+          ],
+          "backendClass": "WebGPUBackend",
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+        },
+        "status": {
+          "frames": [
+            {
+              "mode": "game",
+              "metrics": {
+                "calls": 217,
+                "tri": 1166987,
+                "renderCalls": 57
+              },
+              "dark": 7637,
+              "bright": 583,
+              "energy": 1844854,
+              "grid": null
+            },
+            {
+              "mode": "sphere",
+              "metrics": {
+                "calls": 217,
+                "tri": 1166987,
+                "renderCalls": 62
+              },
+              "dark": 5560,
+              "bright": 1337,
+              "energy": 2344973,
+              "grid": 514
+            },
+            {
+              "mode": "plane",
+              "metrics": {
+                "calls": 217,
+                "tri": 1166987,
+                "renderCalls": 67
+              },
+              "dark": 5691,
+              "bright": 1632,
+              "energy": 2390814,
+              "grid": 308
+            }
+          ],
+          "rail": [
+            [
+              1.4199999999999997,
+              0.01,
+              1.63
+            ],
+            [
+              -0.3493344436752487,
+              0.02089549541157189,
+              5.795881216351696
+            ],
+            [
+              -0.65,
+              -1.0922916666668576,
+              6.1
+            ]
+          ],
+          "blades": 480,
+          "fov": 26,
+          "layerNames": [
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
+          ]
+        }
+      },
+      {
+        "info": {
+          "backend": "WebGL2 · TSL",
+          "asset": "Blender · Draco / WebP",
+          "metrics": {
+            "calls": 217,
+            "tri": 1166987,
+            "renderCalls": 52
+          },
+          "size": [
+            432,
+            153
+          ],
+          "backendClass": "WebGLBackend",
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+        },
+        "status": {
+          "frames": [
+            {
+              "mode": "game",
+              "metrics": {
+                "calls": 217,
+                "tri": 1166987,
+                "renderCalls": 57
+              },
+              "dark": 7677,
+              "bright": 553,
+              "energy": 1833144,
+              "grid": null
+            },
+            {
+              "mode": "sphere",
+              "metrics": {
+                "calls": 71,
+                "tri": 321011,
+                "renderCalls": 59
+              },
+              "dark": 5654,
+              "bright": 1350,
+              "energy": 2334813,
+              "grid": 514
+            },
+            {
+              "mode": "plane",
+              "metrics": {
+                "calls": 71,
+                "tri": 321011,
+                "renderCalls": 61
+              },
+              "dark": 5778,
+              "bright": 1655,
+              "energy": 2379896,
+              "grid": 308
+            }
+          ],
+          "rail": [
+            [
+              1.4199999999999997,
+              0.01,
+              1.63
+            ],
+            [
+              -0.3493344436752487,
+              0.02089549541157189,
+              5.795881216351696
+            ],
+            [
+              -0.65,
+              -1.0922916666668576,
+              6.1
+            ]
+          ],
+          "blades": 480,
+          "fov": 26,
+          "layerNames": [
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
+          ]
+        }
+      },
+      {
+        "info": {
+          "backend": "WebGL2 · GLSL",
+          "asset": "程序网格 / WebP",
+          "metrics": {
+            "calls": 174,
+            "tri": 895834,
+            "renderCalls": null
+          },
+          "size": [
+            432,
+            153
+          ],
+          "backendClass": "WebGLRenderer",
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+        },
+        "status": {
+          "frames": [
+            {
+              "mode": "game",
+              "metrics": {
+                "calls": 174,
+                "tri": 895834,
+                "renderCalls": null
+              },
+              "dark": 6905,
+              "bright": 440,
+              "energy": 2033068,
+              "grid": null
+            },
+            {
+              "mode": "sphere",
+              "metrics": {
+                "calls": 174,
+                "tri": 895834,
+                "renderCalls": null
+              },
+              "dark": 4785,
+              "bright": 1091,
+              "energy": 2520779,
+              "grid": 514
+            },
+            {
+              "mode": "plane",
+              "metrics": {
+                "calls": 174,
+                "tri": 895834,
+                "renderCalls": null
+              },
+              "dark": 4871,
+              "bright": 1489,
+              "energy": 2583843,
+              "grid": 308
+            }
+          ],
+          "rail": [
+            [
+              1.4199999999999997,
+              0.01,
+              1.63
+            ],
+            [
+              -0.3493344436752487,
+              0.02089549541157189,
+              5.795881216351696
+            ],
+            [
+              -0.65,
+              -1.0922916666668576,
+              6.1
+            ]
+          ],
+          "blades": 480,
+          "fov": 26,
+          "layerNames": [
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5"
+          ]
+        }
+      }
+    ]
+  },
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "linux",
+    "architecture": "x64"
+  },
+  "gltfReport": "evidence/gltf-validation.json",
+  "lowLightSHA256": "bf91156fba26ab10b166c1d7b4915dfa644a5ebb971323545ec4e951cb18ee1c",
+  "sources": {
+    "src/diagram.js": "fdd838b4b94f67dbf125350f45fc6005a6d37482c92da9c624b52332b48c23d3",
+    "src/follow.js": "8a8db50e34e034915b380d5a837831945319deced988a6c5d942893b01ac92dc",
+    "src/hydro.js": "567aaac0f2f27ad1ddc9d8938bcf759f243cf50a588ce531365b84e2d1c3e6ae",
+    "src/main.js": "50bc9db730860355ed95971a574f9ecc0a1d68b3b276870cf5353ddaeda5d65e",
+    "src/materials.js": "872def32a0118003ea2f18f0e5cda8054d04d889a7bc4d95df17303e6e28e22e",
+    "src/orbit.js": "d695a4b856895f9f5b1d41fa73a185d9dfedeaa8a433794d22337b04b8719183",
+    "src/procedural-assets.js": "75119d9dd7145dac8ee2a93e0ded1808c7a9545a8c02a3d90d9c0d1f1f5395cd",
+    "src/rain.js": "6cf69a458ba5ea9999dcb523d2dd3163a5a654f8d30f01163682175578f77699",
+    "src/reed.js": "f26e9f2b7b59d6e9ea20261a4d7025bfc5e8e32503dce233c7623c752efc7733",
+    "src/scan-water.js": "a7cdddbd08860cc7bfd12aa4fb69709ca8a3bcfe08b6b2b6c6cea41e5812852e",
+    "src/site.css": "efcd2c86e2bdf75de6568aded5c833457b2f3c06ef2a92478e06e85e965f4dc2",
+    "src/sound.js": "db911ff1ce6f3223cbfa1e0b384e0d1c9d76635cd4c8fd24b20109d3f82e7003",
+    "src/strata.js": "4fa371658113e700a1a2b8fd494e562e2fc0988ba05a69d0a3a6f40b750ffb7c",
+    "src/structure.js": "78a1ee50dc06d09f0b41237f30ef61866d06fc257d725933974a7495e6920dcd",
+    "src/studio.js": "87c8ba80613d442b4b181fbf2b7c41095981fbc7eed8919eae634dba29492253",
+    "src/study.css": "8edd27c36f05f3ff901b3b210c173317cee207d7f04ab4332c07501406a68c60",
+    "src/study.js": "e74f7159040dfbfca17562eaff129a1ad40f50aa4139bb5534f965ae683fd07d",
+    "src/surface.js": "03ad927aad9c7103c694381104d8f021ad00c175dca5ebfac47e43bdc385aa55",
+    "src/water.js": "cb17b022a39d410bbe2f3f6b8d8e8066abd88af8bec5e6b7c0f5125c0813a927",
+    "schemas/preset.schema.json": "aaa3a3e3b4f192e7e6e90785e027a1bea5eb783e0e709a22d7731da097d6b0f6",
+    "schemas/replay.schema.json": "b2c9a163e3b5d22f8aa11ca92a07ed1a9bb1ff1130da84f499d36438605e0074",
+    "examples/preset.json": "cfaf1e3890c5965e5118530ba80d51d23489952acbcbb5a03ce0e831bd4a007d",
+    "examples/replay.json": "f3fbca0da27255fbbe78ad0983ac8e24c7d70074dac85daf104adccd70cff9ce",
+    "live.html": "736da92aaaedb1f3197e8a0b340bde27240d8f41c1da63a1ffb316a24a803796",
+    "explainer.html": "4186472ef1dc521ffe21f95dc727fc7fde10ab9a6b5fcfc9fe37d704dd3d3195",
+    "KNOBS.json": "6219840ccc2af4c4100eef6534054ba16f75c05e3331572b8e0bc7e2ed741c40",
+    "assets/asset-manifest.json": "0fde6a0016e86ca51ea56fd518c23f8ad682ef67bf3ebf31f9e8d553eed3e6c0"
+  }
+}

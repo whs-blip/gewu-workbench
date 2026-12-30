@@ -1,0 +1,18 @@
+{
+  "rainRateMmHr":{"label":"降雨强度","min":5,"max":220,"step":1,"default":200,"unit":"mm/h"},
+  "permeability":{"label":"透水分流","min":0.05,"max":0.95,"step":0.01,"default":0.55,"unit":""},
+  "culvertCapacity":{"label":"暗渠能力","min":0.3,"max":1.8,"step":0.05,"default":1,"unit":"×"},
+  "windAngleDeg":{"label":"斜雨风角","min":-35,"max":35,"step":1,"default":8,"unit":"°"},
+  "poolCap":{"label":"雨丝槽位","min":600,"max":6000,"step":1,"default":1200,"unit":"个"},
+  "contractMode":{"label":"漂移对照","min":0,"max":1,"step":1,"default":0,"unit":""},
+  "lamp":{"label":"观测亭灯","min":0,"max":1,"step":1,"default":1,"unit":""},
+  "volume":{"label":"音量","min":0,"max":100,"step":1,"default":65,"unit":"%"},
+  "radius":{"label":"溶解半径","min":0,"max":20,"step":0.01,"default":5.6,"unit":"m"},
+  "cx":{"label":"球心 X","min":-8,"max":8,"step":0.001,"default":0,"unit":"m"},
+  "cy":{"label":"球心 Y","min":-6,"max":6,"step":0.001,"default":-0.45,"unit":"m"},
+  "cz":{"label":"球心 Z","min":-8,"max":8,"step":0.001,"default":2,"unit":"m"},
+  "azimuth":{"label":"法线方位","min":-180,"max":180,"step":1,"default":0,"unit":"°"},
+  "elevation":{"label":"法线仰角","min":-90,"max":90,"step":1,"default":0,"unit":"°"},
+  "noise":{"label":"边缘噪声","min":0,"max":180,"step":0.1,"default":46,"unit":"mm"},
+  "burn":{"label":"法向置换","min":0,"max":20,"step":0.1,"default":4,"unit":"mm"}
+}

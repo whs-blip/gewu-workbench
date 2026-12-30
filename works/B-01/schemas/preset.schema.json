@@ -1,0 +1,236 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "B-01 手性晶格与宋瓷冰裂 · preset.json",
+  "description": "B-01 的完整配方；每项均有单位、上下界与步长。数值容差由 src/preset.js 的 validate() 检查。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "caseId",
+    "seed",
+    "units",
+    "knobs"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "caseId": {
+      "const": "B-01"
+    },
+    "seed": {
+      "const": 20210410
+    },
+    "units": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "keyElevationDeg",
+        "keyAzimuthDeg",
+        "glazeRoughness",
+        "ambientSuppress",
+        "chiralityBias",
+        "meanCollapse",
+        "volume",
+        "radius",
+        "cx",
+        "cy",
+        "cz",
+        "azimuth",
+        "elevation",
+        "noise",
+        "burn"
+      ],
+      "properties": {
+        "keyElevationDeg": {
+          "const": "°"
+        },
+        "keyAzimuthDeg": {
+          "const": "°"
+        },
+        "glazeRoughness": {
+          "const": ""
+        },
+        "ambientSuppress": {
+          "const": ""
+        },
+        "chiralityBias": {
+          "const": "ee"
+        },
+        "meanCollapse": {
+          "const": "%"
+        },
+        "volume": {
+          "const": "%"
+        },
+        "radius": {
+          "const": "m"
+        },
+        "cx": {
+          "const": "m"
+        },
+        "cy": {
+          "const": "m"
+        },
+        "cz": {
+          "const": "m"
+        },
+        "azimuth": {
+          "const": "°"
+        },
+        "elevation": {
+          "const": "°"
+        },
+        "noise": {
+          "const": "mm"
+        },
+        "burn": {
+          "const": "mm"
+        }
+      }
+    },
+    "knobs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "keyElevationDeg",
+        "keyAzimuthDeg",
+        "glazeRoughness",
+        "ambientSuppress",
+        "chiralityBias",
+        "meanCollapse",
+        "volume",
+        "radius",
+        "cx",
+        "cy",
+        "cz",
+        "azimuth",
+        "elevation",
+        "noise",
+        "burn"
+      ],
+      "properties": {
+        "keyElevationDeg": {
+          "type": "number",
+          "minimum": 10,
+          "maximum": 80,
+          "multipleOf": 1,
+          "default": 30,
+          "description": "主光仰角"
+        },
+        "keyAzimuthDeg": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 360,
+          "multipleOf": 1,
+          "default": 142,
+          "description": "主光方位"
+        },
+        "glazeRoughness": {
+          "type": "number",
+          "minimum": 0.05,
+          "maximum": 0.85,
+          "multipleOf": 0.01,
+          "default": 0.14,
+          "description": "釉面粗糙度"
+        },
+        "ambientSuppress": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 0.01,
+          "default": 0.72,
+          "description": "环境平光抑制"
+        },
+        "chiralityBias": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1,
+          "multipleOf": 0.01,
+          "default": 0.35,
+          "description": "手性对称破缺度"
+        },
+        "meanCollapse": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "multipleOf": 1,
+          "default": 0,
+          "description": "均值坍缩注入"
+        },
+        "volume": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "multipleOf": 1,
+          "default": 28,
+          "description": "音量"
+        },
+        "radius": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.8,
+          "multipleOf": 0.001,
+          "default": 0.155,
+          "description": "溶解半径"
+        },
+        "cx": {
+          "type": "number",
+          "minimum": -0.6,
+          "maximum": 0.6,
+          "multipleOf": 0.001,
+          "default": -0.17,
+          "description": "球心 X"
+        },
+        "cy": {
+          "type": "number",
+          "minimum": -0.05,
+          "maximum": 0.65,
+          "multipleOf": 0.001,
+          "default": 0.175,
+          "description": "球心 Y"
+        },
+        "cz": {
+          "type": "number",
+          "minimum": -0.6,
+          "maximum": 0.6,
+          "multipleOf": 0.001,
+          "default": -0.015,
+          "description": "球心 Z"
+        },
+        "azimuth": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180,
+          "multipleOf": 1,
+          "default": 82,
+          "description": "法线方位"
+        },
+        "elevation": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90,
+          "multipleOf": 1,
+          "default": 8,
+          "description": "法线仰角"
+        },
+        "noise": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 4,
+          "multipleOf": 0.1,
+          "default": 1,
+          "description": "边缘噪声"
+        },
+        "burn": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.2,
+          "multipleOf": 0.1,
+          "default": 0.6,
+          "description": "法向置换"
+        }
+      }
+    }
+  }
+}
