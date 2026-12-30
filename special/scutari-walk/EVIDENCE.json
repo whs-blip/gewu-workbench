@@ -1,0 +1,1323 @@
+{
+  "branch": "M-III",
+  "title": "1855 长廊 · 1854.04—1856.03",
+  "release": "R1",
+  "date": "2026-12-26T10:59:08.669721+00:00",
+  "pass": true,
+  "scope": "独立双目录兼容版，实际软件渲染与本地验机。总工程、物理显卡及展厅帧率未验。",
+  "hostCheck": null,
+  "physicalGpu": null,
+  "targetFPS": 30,
+  "dataSource": {
+    "directM03Access": false,
+    "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/HistData/Nightingale.csv",
+    "canonical": "JSON.stringify(rows) + UTF-8",
+    "matchesSpecifiedDigest": true
+  },
+  "method": {
+    "frameTimes": "同步截图验机使用提交后等待完成。采用 CPU 墙钟耗时，单位 ms。零样本属于未计时截图。光学清零时仅核对提交，zero 中的帧时统计字段继承前一段采样。入口截图沿用上一轮剖面的采样，不能当作入口帧率。",
+    "shots": "真实 Chromium 截图，CSS 与缓冲同为 3840×2160，DPR 1。帧计时受测试负载影响。",
+    "mount": "WebGL2 low，记录 Three.js 内存计数、旧画布连接与事件终止状态。未测量浏览器私有堆。",
+    "asset": "Blender 4.3.2, Draco, 8-ray BVH vertex AO, WebP PBR",
+    "clock": "交互帧最大 0.05 秒，验机驱动 120 Hz"
+  },
+  "runTimes": {
+    "test": "2026-12-26T10:55:36.453Z",
+    "integrity": "2026-12-26T10:55:31.959Z",
+    "engine": "2026-12-26T10:57:19.450Z",
+    "shots": "2026-12-26T10:51:58.852Z",
+    "lab": "2026-12-26T10:49:26.308Z",
+    "mount": "2026-12-26T10:46:12.760Z"
+  },
+  "warnings": {
+    "test": [
+      "[.WebGL-0x19e4003d6800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x19e4003cd400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    "integrity": [],
+    "engine": [
+      "[.WebGL-0x1ffc003b9600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x1ffc003b9600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ],
+    "shots": [
+      "[.WebGL-0x1d24003cea00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x1d24003cea00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ],
+    "lab": [],
+    "mount": [
+      "[.WebGL-0x11ec003b7200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x11ec0176b000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x11ec0176b000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ]
+  },
+  "standaloneChecks": [
+    "M-III local asset check 37 files, 218046 vertices, 33 Draco groups\n24 个月、两个数据副本、五组材质与三张原生 4K 试片已核对。",
+    "unit {\n  count: 221,\n  passed: true,\n  months: 24,\n  rates: 72,\n  hash: '2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f',\n  linearLF: 2.777777777777778\n}",
+    "unit {\n  count: 221,\n  passed: true,\n  months: 24,\n  rates: 72,\n  hash: '2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f',\n  linearLF: 2.777777777777778\n}"
+  ],
+  "visualReview": {
+    "entrance": "第 09 拱预览。左侧铜签、年月及入口口径完整。",
+    "game": "第 10 拱。月牌、三扇面、纸面数值无遮挡。",
+    "dissolve": "同一月的错误外沿超过拱券。采用较宽的上仰机位，让虚影边沿入镜。",
+    "xray": "第 15 拱。实际月率和基准对照，实测主场与缓冲数值同屏。",
+    "portrait": "竖屏加宽视角，两侧铭牌和扇瓣同框。小屏细读请翻台账。",
+    "lab": "1280×720，检查面积、投影、截断和表印均在一屏。"
+  },
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "threads": 9,
+  "node": "v24.24.0",
+  "os": "linux 6.18.64",
+  "browser": "158.0.8127.0",
+  "software": true,
+  "units": {
+    "count": 221,
+    "passed": true,
+    "months": 24,
+    "rates": 72,
+    "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+    "linearLF": 2.777777777777778
+  },
+  "errors": [],
+  "takeover": {
+    "before": {
+      "menu": false,
+      "mode": "watch",
+      "still": false,
+      "xray": false,
+      "i": 0,
+      "t": 5.000000000000038,
+      "walk": 0.7298176091043014,
+      "yaw": 0.03294416922295185,
+      "pitch": 0.14697986620589973,
+      "x": 0,
+      "bob": 0,
+      "ghost": false,
+      "caption": "四月，八千五百七十一名士兵。先看每千人的标尺。",
+      "opened": false,
+      "halt": false,
+      "options": {
+        "volume": 0.68,
+        "bloom": 0.29,
+        "dust": 0.53,
+        "vignette": 0.43
+      },
+      "tier": "low"
+    },
+    "after": {
+      "menu": false,
+      "mode": "play",
+      "still": false,
+      "xray": false,
+      "i": 0,
+      "t": 5.000000000000038,
+      "walk": 0.7298176091043014,
+      "yaw": 0.03294416922295185,
+      "pitch": 0.14697986620589973,
+      "x": 0,
+      "bob": 0,
+      "ghost": false,
+      "nextDemo": null,
+      "caption": "",
+      "opened": false,
+      "halt": false,
+      "options": {
+        "volume": 0.68,
+        "bloom": 0.29,
+        "dust": 0.53,
+        "vignette": 0.43
+      },
+      "tier": "low"
+    },
+    "stats": {
+      "drawCalls": 160,
+      "triangles": 567428,
+      "activeOpticsPasses": 0,
+      "dust": 0,
+      "backend": "WebGL2 / GLSL",
+      "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "assets": "Draco + AO",
+      "samples": 0,
+      "fps": 0,
+      "p50": 0,
+      "p95": 0,
+      "tier": "low",
+      "scale": 0.7197916666666667,
+      "css": [
+        960,
+        540
+      ],
+      "buffer": [
+        691,
+        388
+      ],
+      "input": "拖动",
+      "takeovers": 1,
+      "blocked": 1,
+      "ledger": "verified",
+      "month": "1854-04",
+      "mode": "play",
+      "arch": 1,
+      "ghost": false,
+      "xray": false
+    }
+  },
+  "still": {
+    "menu": false,
+    "mode": "play",
+    "still": true,
+    "xray": false,
+    "i": 15,
+    "t": 18.999999999999563,
+    "walk": 75,
+    "yaw": 0,
+    "pitch": 0.136,
+    "x": 0,
+    "bob": 0,
+    "ghost": false,
+    "nextDemo": null,
+    "caption": "",
+    "opened": false,
+    "halt": false,
+    "options": {
+      "volume": 0.68,
+      "bloom": 0.29,
+      "dust": 0.53,
+      "vignette": 0.43
+    },
+    "tier": "low"
+  },
+  "ledgerProof": {
+    "book": {
+      "start": {
+        "menu": false,
+        "mode": "watch",
+        "still": false,
+        "xray": false,
+        "i": 0,
+        "t": 26.99999999999911,
+        "walk": 4.683908049267625,
+        "yaw": -0.02708197687170833,
+        "pitch": 0.14340673651130625,
+        "x": 0,
+        "bob": 0,
+        "ghost": false,
+        "nextDemo": null,
+        "caption": "",
+        "opened": true,
+        "halt": false,
+        "options": {
+          "volume": 0.68,
+          "bloom": 0.29,
+          "dust": 0.53,
+          "vignette": 0.43
+        },
+        "tier": "low"
+      },
+      "end": {
+        "menu": false,
+        "mode": "watch",
+        "still": false,
+        "xray": false,
+        "i": 0,
+        "t": 26.99999999999911,
+        "walk": 4.683908049267625,
+        "yaw": -0.02708197687170833,
+        "pitch": 0.14340673651130625,
+        "x": 0,
+        "bob": 0,
+        "ghost": false,
+        "nextDemo": null,
+        "caption": "",
+        "opened": true,
+        "halt": false,
+        "options": {
+          "volume": 0.68,
+          "bloom": 0.29,
+          "dust": 0.53,
+          "vignette": 0.43
+        },
+        "tier": "low"
+      }
+    },
+    "blocked": {
+      "bad": {
+        "ok": false,
+        "status": "blocked",
+        "hash": "e03d0857312a4dbb704f82bce45d63a23ea08d8067bd9197cdb9d6fbeaf1e4b9",
+        "raw": "e03d0857312a4dbb704f82bce45d63a23ea08d8067bd9197cdb9d6fbeaf1e4b9",
+        "expected": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "project": false
+      },
+      "view": {
+        "menu": false,
+        "mode": "watch",
+        "still": false,
+        "xray": false,
+        "i": 0,
+        "t": 26.99999999999911,
+        "walk": 4.683908049267625,
+        "yaw": -0.02708197687170833,
+        "pitch": 0.14340673651130625,
+        "x": 0,
+        "bob": 0,
+        "ghost": false,
+        "nextDemo": null,
+        "caption": "",
+        "opened": true,
+        "halt": false,
+        "options": {
+          "volume": 0.68,
+          "bloom": 0.29,
+          "dust": 0.53,
+          "vignette": 0.43
+        },
+        "tier": "low"
+      },
+      "hidden": "hidden"
+    },
+    "restored": {
+      "ok": true,
+      "status": "verified",
+      "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+      "raw": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+      "expected": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+      "project": false
+    }
+  },
+  "resize": [
+    {
+      "drawCalls": 181,
+      "triangles": 674406,
+      "activeOpticsPasses": 0,
+      "dust": 0,
+      "backend": "WebGL2 / GLSL",
+      "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "assets": "Draco + AO",
+      "samples": 0,
+      "fps": 0,
+      "p50": 0,
+      "p95": 0,
+      "tier": "low",
+      "scale": 0.717948717948718,
+      "css": [
+        390,
+        844
+      ],
+      "buffer": [
+        280,
+        607
+      ],
+      "input": "键盘",
+      "takeovers": 3,
+      "blocked": 3,
+      "ledger": "verified"
+    },
+    {
+      "drawCalls": 181,
+      "triangles": 674406,
+      "activeOpticsPasses": 0,
+      "dust": 0,
+      "backend": "WebGL2 / GLSL",
+      "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "assets": "Draco + AO",
+      "samples": 0,
+      "fps": 0,
+      "p50": 0,
+      "p95": 0,
+      "tier": "low",
+      "scale": 0.7194444444444444,
+      "css": [
+        1440,
+        700
+      ],
+      "buffer": [
+        1036,
+        504
+      ],
+      "input": "键盘",
+      "takeovers": 3,
+      "blocked": 3,
+      "ledger": "verified"
+    },
+    {
+      "drawCalls": 181,
+      "triangles": 674406,
+      "activeOpticsPasses": 0,
+      "dust": 0,
+      "backend": "WebGL2 / GLSL",
+      "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "assets": "Draco + AO",
+      "samples": 0,
+      "fps": 0,
+      "p50": 0,
+      "p95": 0,
+      "tier": "low",
+      "scale": 0.71953125,
+      "css": [
+        1280,
+        720
+      ],
+      "buffer": [
+        921,
+        518
+      ],
+      "input": "键盘",
+      "takeovers": 3,
+      "blocked": 3,
+      "ledger": "verified"
+    }
+  ],
+  "optics": [
+    [
+      3,
+      708
+    ],
+    [
+      2,
+      708
+    ],
+    [
+      1,
+      708
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "postcard": {
+    "name": "长廊_1855-01.png",
+    "bytes": 17550393,
+    "hash": "23840a354e74870b5c307d824633c7df54759b4da95b962d2115e3117220b7af",
+    "pixels": [
+      3840,
+      2160
+    ]
+  },
+  "procedural": {
+    "drawCalls": 174,
+    "triangles": 651646,
+    "activeOpticsPasses": 0,
+    "dust": 0,
+    "backend": "WebGL2 / GLSL",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "assets": "procedural",
+    "samples": 0,
+    "fps": 0,
+    "p50": 0,
+    "p95": 0,
+    "tier": "low",
+    "scale": 0.7183098591549296,
+    "css": [
+      568,
+      320
+    ],
+    "buffer": [
+      408,
+      230
+    ],
+    "input": "拖动",
+    "takeovers": 0,
+    "blocked": 0,
+    "ledger": "verified",
+    "month": "1855-11",
+    "mode": "play",
+    "arch": 20,
+    "ghost": false,
+    "xray": false
+  },
+  "integrity": {
+    "byteOffset": 1152,
+    "first": {
+      "ok": false,
+      "status": "blocked",
+      "hash": "e03d0857312a4dbb704f82bce45d63a23ea08d8067bd9197cdb9d6fbeaf1e4b9",
+      "raw": "e03d0857312a4dbb704f82bce45d63a23ea08d8067bd9197cdb9d6fbeaf1e4b9",
+      "expected": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+      "project": false
+    },
+    "second": {
+      "ok": true,
+      "status": "verified",
+      "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+      "raw": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+      "expected": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+      "project": false
+    }
+  },
+  "WebGL2": {
+    "medium": {
+      "drawCalls": 278,
+      "triangles": 1012692,
+      "activeOpticsPasses": 3,
+      "dust": 1002,
+      "backend": "WebGL2 / GLSL",
+      "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "assets": "Draco + AO",
+      "samples": 6,
+      "fps": 0.5585344057193972,
+      "p50": 1695.2000000001863,
+      "p95": 2362.2000000001863,
+      "tier": "med",
+      "scale": 0.9,
+      "css": [
+        800,
+        450
+      ],
+      "buffer": [
+        720,
+        405
+      ],
+      "input": "拖动",
+      "takeovers": 0,
+      "blocked": 0,
+      "ledger": "verified"
+    },
+    "zero": {
+      "drawCalls": 277,
+      "triangles": 1012692,
+      "activeOpticsPasses": 0,
+      "dust": 0,
+      "backend": "WebGL2 / GLSL",
+      "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "assets": "Draco + AO",
+      "samples": 6,
+      "fps": 0.5585344057193972,
+      "p50": 1695.2000000001863,
+      "p95": 2362.2000000001863,
+      "tier": "med",
+      "scale": 0.9,
+      "css": [
+        800,
+        450
+      ],
+      "buffer": [
+        720,
+        405
+      ],
+      "input": "拖动",
+      "takeovers": 0,
+      "blocked": 0,
+      "ledger": "verified"
+    },
+    "low": {
+      "drawCalls": 181,
+      "triangles": 674406,
+      "activeOpticsPasses": 0,
+      "dust": 0,
+      "backend": "WebGL2 / GLSL",
+      "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "assets": "Draco + AO",
+      "samples": 5,
+      "fps": 0.794912559618442,
+      "p50": 1057.7999999998137,
+      "p95": 2056.7000000001863,
+      "tier": "low",
+      "scale": 0.72,
+      "css": [
+        800,
+        450
+      ],
+      "buffer": [
+        576,
+        324
+      ],
+      "input": "拖动",
+      "takeovers": 0,
+      "blocked": 0,
+      "ledger": "verified"
+    }
+  },
+  "WebGPU": {
+    "medium": {
+      "drawCalls": 278,
+      "triangles": 1012692,
+      "activeOpticsPasses": 3,
+      "dust": 1002,
+      "backend": "WebGPU / TSL",
+      "device": "google swiftshader ",
+      "assets": "Draco + AO",
+      "samples": 6,
+      "fps": 0.3724464142721208,
+      "p50": 2809.8000000002794,
+      "p95": 3386.3000000002794,
+      "tier": "med",
+      "scale": 0.9,
+      "css": [
+        800,
+        450
+      ],
+      "buffer": [
+        720,
+        405
+      ],
+      "input": "拖动",
+      "takeovers": 0,
+      "blocked": 0,
+      "ledger": "verified"
+    },
+    "zero": {
+      "drawCalls": 277,
+      "triangles": 1012692,
+      "activeOpticsPasses": 0,
+      "dust": 0,
+      "backend": "WebGPU / TSL",
+      "device": "google swiftshader ",
+      "assets": "Draco + AO",
+      "samples": 6,
+      "fps": 0.3724464142721208,
+      "p50": 2809.8000000002794,
+      "p95": 3386.3000000002794,
+      "tier": "med",
+      "scale": 0.9,
+      "css": [
+        800,
+        450
+      ],
+      "buffer": [
+        720,
+        405
+      ],
+      "input": "拖动",
+      "takeovers": 0,
+      "blocked": 0,
+      "ledger": "verified"
+    },
+    "low": {
+      "drawCalls": 181,
+      "triangles": 674406,
+      "activeOpticsPasses": 0,
+      "dust": 0,
+      "backend": "WebGPU / TSL",
+      "device": "google swiftshader ",
+      "assets": "Draco + AO",
+      "samples": 5,
+      "fps": 0.8528057308545791,
+      "p50": 1220.3999999999069,
+      "p95": 1447.1999999997206,
+      "tier": "low",
+      "scale": 0.72,
+      "css": [
+        800,
+        450
+      ],
+      "buffer": [
+        576,
+        324
+      ],
+      "input": "拖动",
+      "takeovers": 0,
+      "blocked": 0,
+      "ledger": "verified"
+    }
+  },
+  "game": {
+    "drawCalls": 445,
+    "triangles": 1581212,
+    "activeOpticsPasses": 3,
+    "dust": 1540,
+    "backend": "WebGL2 / GLSL",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "assets": "Draco + AO",
+    "samples": 0,
+    "fps": 0,
+    "p50": 0,
+    "p95": 0,
+    "tier": "high",
+    "scale": 1,
+    "css": [
+      3840,
+      2160
+    ],
+    "buffer": [
+      3840,
+      2160
+    ],
+    "input": "拖动",
+    "takeovers": 0,
+    "blocked": 0,
+    "ledger": "verified",
+    "month": "1855-01",
+    "mode": "play",
+    "arch": 10,
+    "ghost": false,
+    "xray": false,
+    "sha256": "d31745c30aa741a5fec66a3af73ba1f891e5bb5583786da8c55aafe4ce9704de",
+    "bytes": 12878900
+  },
+  "dissolve": {
+    "drawCalls": 565,
+    "triangles": 1647772,
+    "activeOpticsPasses": 3,
+    "dust": 1540,
+    "backend": "WebGL2 / GLSL",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "assets": "Draco + AO",
+    "samples": 0,
+    "fps": 0,
+    "p50": 0,
+    "p95": 0,
+    "tier": "high",
+    "scale": 1,
+    "css": [
+      3840,
+      2160
+    ],
+    "buffer": [
+      3840,
+      2160
+    ],
+    "input": "拖动",
+    "takeovers": 0,
+    "blocked": 0,
+    "ledger": "verified",
+    "month": "1855-01",
+    "mode": "play",
+    "arch": 10,
+    "ghost": true,
+    "xray": false,
+    "sha256": "38b5c95664e7e56866f5853c5e4c4e51550f05c01c86491e8d944f12a1f35d24",
+    "bytes": 12692187
+  },
+  "xray": {
+    "drawCalls": 336,
+    "triangles": 1234888,
+    "activeOpticsPasses": 3,
+    "dust": 1002,
+    "backend": "WebGL2 / GLSL",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "assets": "Draco + AO",
+    "samples": 4,
+    "fps": 0.044642807318295355,
+    "p50": 23960.200000000186,
+    "p95": 24573.600000000093,
+    "tier": "high",
+    "scale": 1,
+    "css": [
+      3840,
+      2160
+    ],
+    "buffer": [
+      3840,
+      2160
+    ],
+    "input": "拖动",
+    "takeovers": 0,
+    "blocked": 0,
+    "ledger": "verified",
+    "month": "1855-06",
+    "mode": "play",
+    "arch": 15,
+    "ghost": false,
+    "xray": true,
+    "sha256": "5f8f6e58e647de3304851a48605586c322cc311d2c0db1dad5146b7ab47ec38a",
+    "bytes": 11538830
+  },
+  "entrance": {
+    "drawCalls": 446,
+    "triangles": 1582004,
+    "activeOpticsPasses": 3,
+    "dust": 1313,
+    "backend": "WebGL2 / GLSL",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "assets": "Draco + AO",
+    "samples": 4,
+    "fps": 0.044642807318295355,
+    "p50": 23960.200000000186,
+    "p95": 24573.600000000093,
+    "tier": "high",
+    "scale": 1,
+    "css": [
+      3840,
+      2160
+    ],
+    "buffer": [
+      3840,
+      2160
+    ],
+    "input": "拖动",
+    "takeovers": 0,
+    "blocked": 0,
+    "ledger": "verified",
+    "month": "1854-12",
+    "mode": "home",
+    "arch": 9,
+    "ghost": false,
+    "xray": false,
+    "sha256": "0580e4ffb7c205e2921a6d10e3add4ff89fcaed00d03c05a19f2e253004c60ca",
+    "bytes": 10595307
+  },
+  "lab": {
+    "screen": [
+      1280,
+      708,
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial": {
+      "mode": "classic",
+      "pair": [
+        "1854-12",
+        "1855-01"
+      ],
+      "ledgerStatus": {
+        "ok": true,
+        "status": "verified",
+        "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "raw": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "expected": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "project": false
+      },
+      "values": [
+        9,
+        16
+      ],
+      "truth": {
+        "r": [
+          3,
+          4
+        ],
+        "areas": [
+          2.356194490192345,
+          4.1887902047863905
+        ],
+        "ratio": 1.7777777777777777,
+        "lf": 1
+      },
+      "linear": {
+        "r": [
+          9,
+          16
+        ],
+        "areas": [
+          21.205750411731103,
+          67.02064327658225
+        ],
+        "ratio": 3.1604938271604937,
+        "lf": 2.777777777777778
+      },
+      "truncate": 0.35,
+      "truncated": {
+        "baseline": 221.02499999999998,
+        "ratio": 1.9532858273950908,
+        "lf": 1.5384615384615383,
+        "heights": [
+          410.475,
+          801.775
+        ]
+      },
+      "perspective": {
+        "endpoints": [
+          [
+            [
+              -0.15100999193100909,
+              -0.23127656353353482
+            ],
+            [
+              -0.16916503246663847,
+              0.07123142253339375
+            ]
+          ],
+          [
+            [
+              0.10338023994222538,
+              -0.04353099127847562
+            ],
+            [
+              0.11157803764513018,
+              0.17088528237370293
+            ]
+          ]
+        ],
+        "heights": [
+          0.3025079860669286,
+          0.21441627365217855
+        ],
+        "ratio": 1.4108443399107407,
+        "error": 41.084433991074064,
+        "lf": null,
+        "pixels": [
+          86.67653480616977,
+          61.435930495105865
+        ],
+        "pitch": 20,
+        "distance": 6
+      },
+      "annual": [
+        631.5018762012264,
+        1022.8135708332047
+      ],
+      "tasks": [
+        false,
+        false,
+        false
+      ]
+    },
+    "changed": {
+      "mode": "months",
+      "pair": [
+        "1855-05",
+        "1855-06"
+      ],
+      "ledgerStatus": {
+        "ok": true,
+        "status": "verified",
+        "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "raw": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "expected": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "project": false
+      },
+      "values": [
+        171.8,
+        247.6
+      ],
+      "truth": {
+        "r": [
+          13.107249902248757,
+          15.735310610216755
+        ],
+        "areas": [
+          44.977134823893884,
+          64.8215284190694
+        ],
+        "ratio": 1.4412107101280554,
+        "lf": 0.999999999999999
+      },
+      "linear": {
+        "r": [
+          171.8,
+          247.6
+        ],
+        "areas": [
+          7727.071762744968,
+          16049.810436561582
+        ],
+        "ratio": 2.077088310987815,
+        "lf": 2.441210710128056
+      },
+      "truncate": 0.65,
+      "truncated": {
+        "baseline": 111.67000000000002,
+        "ratio": 2.2606020289373023,
+        "lf": 2.857142857142857,
+        "heights": [
+          60.129999999999995,
+          135.92999999999998
+        ]
+      },
+      "perspective": {
+        "endpoints": [
+          [
+            [
+              -0.15039888440986504,
+              -0.2333769331123144
+            ],
+            [
+              -0.16936737584747705,
+              0.06574630464910247
+            ]
+          ],
+          [
+            [
+              0.10330481642984485,
+              -0.04010164235426666
+            ],
+            [
+              0.11191403092178431,
+              0.17365922234892311
+            ]
+          ]
+        ],
+        "heights": [
+          0.29912323776141686,
+          0.21376086470318978
+        ],
+        "ratio": 1.3993358334171881,
+        "error": 39.933583341718816,
+        "lf": null,
+        "pixels": [
+          84.68036616597438,
+          60.51468428360354
+        ],
+        "pitch": 21,
+        "distance": 6
+      },
+      "annual": [
+        171.84901192456235,
+        247.63914262923603
+      ],
+      "tasks": [
+        true,
+        true,
+        false
+      ]
+    },
+    "bad": {
+      "mode": "months",
+      "pair": [
+        "1855-05",
+        "1855-06"
+      ],
+      "ledgerStatus": {
+        "ok": false,
+        "status": "blocked",
+        "hash": "e03d0857312a4dbb704f82bce45d63a23ea08d8067bd9197cdb9d6fbeaf1e4b9",
+        "raw": "e03d0857312a4dbb704f82bce45d63a23ea08d8067bd9197cdb9d6fbeaf1e4b9",
+        "expected": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "project": false
+      },
+      "tasks": [
+        true,
+        true,
+        false
+      ]
+    },
+    "valid": {
+      "mode": "months",
+      "pair": [
+        "1855-05",
+        "1855-06"
+      ],
+      "ledgerStatus": {
+        "ok": true,
+        "status": "verified",
+        "hash": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "raw": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "expected": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+        "project": false
+      },
+      "values": [
+        171.8,
+        247.6
+      ],
+      "truth": {
+        "r": [
+          13.107249902248757,
+          15.735310610216755
+        ],
+        "areas": [
+          44.977134823893884,
+          64.8215284190694
+        ],
+        "ratio": 1.4412107101280554,
+        "lf": 0.999999999999999
+      },
+      "linear": {
+        "r": [
+          171.8,
+          247.6
+        ],
+        "areas": [
+          7727.071762744968,
+          16049.810436561582
+        ],
+        "ratio": 2.077088310987815,
+        "lf": 2.441210710128056
+      },
+      "truncate": 0.65,
+      "truncated": {
+        "baseline": 111.67000000000002,
+        "ratio": 2.2606020289373023,
+        "lf": 2.857142857142857,
+        "heights": [
+          60.129999999999995,
+          135.92999999999998
+        ]
+      },
+      "perspective": {
+        "endpoints": [
+          [
+            [
+              -0.15039888440986504,
+              -0.2333769331123144
+            ],
+            [
+              -0.16936737584747705,
+              0.06574630464910247
+            ]
+          ],
+          [
+            [
+              0.10330481642984485,
+              -0.04010164235426666
+            ],
+            [
+              0.11191403092178431,
+              0.17365922234892311
+            ]
+          ]
+        ],
+        "heights": [
+          0.29912323776141686,
+          0.21376086470318978
+        ],
+        "ratio": 1.3993358334171881,
+        "error": 39.933583341718816,
+        "lf": null,
+        "pixels": [
+          84.68036616597438,
+          60.51468428360354
+        ],
+        "pitch": 21,
+        "distance": 6
+      },
+      "annual": [
+        171.84901192456235,
+        247.63914262923603
+      ],
+      "tasks": [
+        true,
+        true,
+        true
+      ]
+    },
+    "pairs": [
+      "1854-04",
+      "1854-05",
+      "1854-06",
+      "1854-07",
+      "1854-08",
+      "1854-09",
+      "1854-10",
+      "1854-11",
+      "1854-12",
+      "1855-01",
+      "1855-02",
+      "1855-03",
+      "1855-04",
+      "1855-05",
+      "1855-06",
+      "1855-07",
+      "1855-08",
+      "1855-09",
+      "1855-10",
+      "1855-11",
+      "1855-12",
+      "1856-01",
+      "1856-02",
+      "1856-03"
+    ]
+  },
+  "cycles": [
+    {
+      "i": 1,
+      "calls": 160,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "aborted": true,
+      "stopped": true
+    },
+    {
+      "i": 2,
+      "calls": 160,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "aborted": true,
+      "stopped": true
+    },
+    {
+      "i": 3,
+      "calls": 160,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "aborted": true,
+      "stopped": true
+    },
+    {
+      "i": 4,
+      "calls": 160,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "aborted": true,
+      "stopped": true
+    },
+    {
+      "i": 5,
+      "calls": 160,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "aborted": true,
+      "stopped": true
+    },
+    {
+      "i": 6,
+      "calls": 160,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "aborted": true,
+      "stopped": true
+    },
+    {
+      "i": 7,
+      "calls": 160,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "aborted": true,
+      "stopped": true
+    },
+    {
+      "i": 8,
+      "calls": 160,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "aborted": true,
+      "stopped": true
+    },
+    {
+      "i": 9,
+      "calls": 160,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "aborted": true,
+      "stopped": true
+    },
+    {
+      "i": 10,
+      "calls": 160,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "aborted": true,
+      "stopped": true
+    }
+  ],
+  "sha256ByPath": {
+    "labs/lie-factor/CREDITS.md": "41cf1dc37aaf5928500c7a760e5efcaeb70811134281e939aa0742b8dc471308",
+    "labs/lie-factor/diagrams.js": "e299e57fef3dcc050609b8b133b11cbad0e73cedf00182bf52451edb36607529",
+    "labs/lie-factor/index.html": "6bf6571858e6df111844db9a062875d31613e85cdf5917458bee053a9dd23c66",
+    "labs/lie-factor/lab.css": "7cab8c416aa61fceb2d3461a691811d95615a09d837f23e8c21bc8c69e68c39f",
+    "labs/lie-factor/ledger.js": "aea273f2d1d6fbc94833946cc7f86aaa9fe877a7dc3441945e6e723148737c73",
+    "labs/lie-factor/main.js": "fc945add92bbba661bb3b4cbbe0aaa094bde9d9c2cd624c755960bd7ad84553c",
+    "labs/lie-factor/math.js": "e0ac1d54035db012021b99f8baf36a5229eac251dcfbe1e101347f56647e5c99",
+    "labs/lie-factor/nightingale-1858.json": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+    "labs/lie-factor/package.json": "89c47db7851f89caec72da4f215ebc21cf1e294aeef3b45d2583562d846ab035",
+    "labs/lie-factor/preview.webp": "2c34c7f6ccec2b1b2e843e7b950eb120da7a8f1b73037132785bc71812f8102e",
+    "labs/lie-factor/recovery.dat": "2fc4f58252175d97cf3f4d6018e3fdbcccaebd8481b1615d77ac3bd63d24d14f",
+    "special/scutari-walk/CREDITS.md": "9e2102c17ed4bbdca499b9b9581b84b80b476efe859da92cc69871b2a7c4cd64",
+    "special/scutari-walk/KNOBS.json": "e5407220703cd4c35626a92cebca29d1b5f00c54adfba42dfdcd7e01f7e6b476",
+    "special/scutari-walk/README.md": "01986c35919526d2ccd9f226427ac4212b4e7c8d25836aff4b7b517e15d89686",
+    "special/scutari-walk/SKILL.md": "8b6295d557b89747588cba24b1275514c7cebe7b6f6600effe2587c0d8d4a277",
+    "special/scutari-walk/assets/Corridor.blend": "5d3267eb38b7f4d334bb725c9729f06bd19ef37b143da7c03f8f9c21401b9381",
+    "special/scutari-walk/assets/REBUILD.md": "d0ae894702aeee72a21bb514585c8cd09f91314bb1995593158f95eac30b40a3",
+    "special/scutari-walk/assets/ao-index.json": "dd26fe359b559a5a996dfacb592a6b3ae28a0500368f4790e627be96e7cd2109",
+    "special/scutari-walk/assets/asset-manifest.json": "cbcaceab4726afce6a05392b3776d8b4913cc9ae752c68cf7650d8655045268b",
+    "special/scutari-walk/assets/build_assets.py": "7ee9fc2a92c247ff0e6d7d94a9b846e22095656732a1d74b08747286f308508c",
+    "special/scutari-walk/assets/compress.mjs": "7ae50b4fce062ea9af830f795dcd0ec4eb32d562742610c9f7aadd90f5abad86",
+    "special/scutari-walk/assets/patterns.json": "67540557ae7f48ce223e8c529a439eac5e57188bc6cbdf206e0aee024a3a6b48",
+    "special/scutari-walk/assets/pbr/brass-albedo.webp": "0c3f78567693996e9f7d05b3567ddb65f473f5feab2426405a398728b82a8398",
+    "special/scutari-walk/assets/pbr/brass-metallic.webp": "5390c1dc1e4192b28f247037302087f8376e588479017dcadc26e6ea7c896ba6",
+    "special/scutari-walk/assets/pbr/brass-normal.webp": "7ee15254837a70b1137ded1426688c568abb6ac55ddcb3d47c3e5b1383a4dbbe",
+    "special/scutari-walk/assets/pbr/brass-patina-weather.webp": "07127288bbb3ce9a01999841db73085a80158fba061c743ecc8d1d5f3ce79761",
+    "special/scutari-walk/assets/pbr/brass-roughness.webp": "a6f926472b7909b61ae6b9aadc8c87404a6f9caebbf786afa85f4047947ec50c",
+    "special/scutari-walk/assets/pbr/brick-albedo.webp": "5d77eb72ba48bc472fb357b42997ddedc507d48e48601689eeb50125918d0c2b",
+    "special/scutari-walk/assets/pbr/brick-metallic.webp": "48fbfa13199826021551f9cc513afe999657aceff0a91cf94fbb9b3336a4e8c8",
+    "special/scutari-walk/assets/pbr/brick-normal.webp": "ba34eee3180414637aafe9436596896d575085384f5f95f1fe37748a691cefd2",
+    "special/scutari-walk/assets/pbr/brick-patina-weather.webp": "b5167bcdc23d9f48b0da88d8eae9ba6a20cb8fb09284fc530c58ab6b2a6a49ee",
+    "special/scutari-walk/assets/pbr/brick-roughness.webp": "fbf6ef77a0c0d3f60506ebd35bbfda92b9ed9e58ba9408c72ecf76444866f1d6",
+    "special/scutari-walk/assets/pbr/glass-albedo.webp": "d7d880b4d150ca38694e1b0f401029e2448eb33056949e2a12ecec3b7af6cf77",
+    "special/scutari-walk/assets/pbr/glass-metallic.webp": "dfba14077a73f8fa7dd7a847481d701e39a9315744312ee7e145ec18c2821cd3",
+    "special/scutari-walk/assets/pbr/glass-normal.webp": "4dacea7d739314b8e4f3eff1a94b890de1b5040fa6e7802e751c84affd97721c",
+    "special/scutari-walk/assets/pbr/glass-patina-weather.webp": "d14bb7aca1c2a724c197ea6e50004fc985f1b96d2f526219e89119cb8fae0434",
+    "special/scutari-walk/assets/pbr/glass-roughness.webp": "211017994afd401bd0419d90ad130255f0fb7e917fce2f823826f4dd5dffe004",
+    "special/scutari-walk/assets/pbr/iron-albedo.webp": "0db8a1338770006033240b1c66d11f9db56749d572b9a8ea98a7cea2155aa204",
+    "special/scutari-walk/assets/pbr/iron-metallic.webp": "7f7d08148986c2fbb6cf5403d9def54cc367c02c9ca4bcc5a924d19503064c4e",
+    "special/scutari-walk/assets/pbr/iron-normal.webp": "7438fa8a5ff20a85b9e949d942664a1adc10ccd4463ee1e94ddc961193dc3092",
+    "special/scutari-walk/assets/pbr/iron-patina-weather.webp": "752df35fee6ae5c695188a87f0fa0e75a8b56c9bb7b51bb3486ec9327f06f909",
+    "special/scutari-walk/assets/pbr/iron-roughness.webp": "7c6fc1c7550fe018e6d2263baf065e7467052054d2b528be2c8e49b65a44bbc4",
+    "special/scutari-walk/assets/pbr/stone-albedo.webp": "a3414afcde4990883344db740f79056496125a6bdfb01b18c2d31d5ab45885d2",
+    "special/scutari-walk/assets/pbr/stone-metallic.webp": "48fbfa13199826021551f9cc513afe999657aceff0a91cf94fbb9b3336a4e8c8",
+    "special/scutari-walk/assets/pbr/stone-normal.webp": "9f80905ab53d995e96a2aeb6816d82153f563fa240156ceb7e3ca8a66e1c7a7b",
+    "special/scutari-walk/assets/pbr/stone-patina-weather.webp": "37f60225e99a088ddde1acd3fa67edc0098c8ae28ab449c9aa73a949fae9a83b",
+    "special/scutari-walk/assets/pbr/stone-roughness.webp": "5b9cd91968974f91759776ae2c9fa5944d3aa0d0eeb52b04a8471598e63a6ee6",
+    "special/scutari-walk/assets/previews/dissolve.webp": "d62df8f6ca5c40784295e4ce13d3721799e4465037eba99b15140b842661746d",
+    "special/scutari-walk/assets/previews/game.webp": "7023679d3cdafe4770ee8909e851a5e4529a147d6ec273e8c56fc65ea486efb4",
+    "special/scutari-walk/assets/previews/xray.webp": "8e2ae5ffd70803122e85c8540db9300889a385c5800da25f50a7a074248cb67b",
+    "special/scutari-walk/assets/textures.py": "73d98e993155cbd027031fa34fd309e54c8fc0eacfebd9aeaa2288726968f0e9",
+    "special/scutari-walk/assets/vault.glb": "a273cd661122b0b3b8bd128b98ec04055aaf3f04cb4c4deab616f1b036ec0a30",
+    "special/scutari-walk/assets/vertex-ao.bin": "f8475347f7c841aae92596b771b90bfd014407ef199db8b76ac2832c8fddd705",
+    "special/scutari-walk/evidence/dissolve.png": "38b5c95664e7e56866f5853c5e4c4e51550f05c01c86491e8d944f12a1f35d24",
+    "special/scutari-walk/evidence/entrance.png": "0580e4ffb7c205e2921a6d10e3add4ff89fcaed00d03c05a19f2e253004c60ca",
+    "special/scutari-walk/evidence/game.png": "d31745c30aa741a5fec66a3af73ba1f891e5bb5583786da8c55aafe4ce9704de",
+    "special/scutari-walk/evidence/lab-blocked.png": "9a7753e7efedf759f9cb385c147b5c1433d5d3d36fa571439cf69dccfebdd6cd",
+    "special/scutari-walk/evidence/lab-month.png": "e8c092765c41af18e7bbd4ef5f78e97812c9d23e11c3a31c85ed1c2f4f19f9f3",
+    "special/scutari-walk/evidence/lab.png": "edd6995b17e635d288741ccb2aa513507e214e7fc0ede447ce63d3c258e406de",
+    "special/scutari-walk/evidence/ledger.png": "cdf076df7a4616f2c540cc79cae26d7320dd7dda8aa5cfd9da3faef04189a2c6",
+    "special/scutari-walk/evidence/portrait.png": "2468b587b31308953bcbdf98956cf2d4bdbc1e768305b8a1780dedbe205faab0",
+    "special/scutari-walk/evidence/procedural.png": "86d176b3031582eae7ccccc66bff60d8efb3746d697c55696e59faa75530c067",
+    "special/scutari-walk/evidence/webgl2.png": "32f369579a5ec9a8c6a0f4d61dd921509dd51ca76c7bfa42473e73b52731f0d3",
+    "special/scutari-walk/evidence/webgpu.png": "a074917a7c367d43e51fb67da41317f9538b44cefde985504544e8508bd75fbb",
+    "special/scutari-walk/evidence/xray.png": "5f8f6e58e647de3304851a48605586c322cc311d2c0db1dad5146b7ab47ec38a",
+    "special/scutari-walk/examples/preset.json": "4d9f0b913f21509d91729279d2dcc4cd54c1faca881745f7dad630eeef7db401",
+    "special/scutari-walk/examples/replay.json": "b76ba3dbf7adc5d803c7374a3f7a2a89e59c8a518baccc7f2234ffe58c51ad08",
+    "special/scutari-walk/explainer.html": "116f8765f92a643061a1698817c80236ef2e259be72c20004f3ed7e77ffcc4b3",
+    "special/scutari-walk/index.html": "1bdba72fae200848edf824e7f084514e259908c99a1eef3e683bc301a76e5bc0",
+    "special/scutari-walk/live.html": "151bf0c2bc4fa8c33fbb7d85f4f98afaf7aa0c67b829177ae4dbe5a620f9a149",
+    "special/scutari-walk/package.json": "89c47db7851f89caec72da4f215ebc21cf1e294aeef3b45d2583562d846ab035",
+    "special/scutari-walk/runtime/portal/brand.js": "9a3d6df640846f2dea3aaa50d4b49c6ace993ae0a3d11b764b86d1beebaa4e5c",
+    "special/scutari-walk/runtime/portal/manifest.mjs": "d2921901a013c3e5a9fe1a05a1111648f7cff07828c3a711466a0f0c42cf922b",
+    "special/scutari-walk/runtime/shared/ext/device-tier.js": "22c569494c0717e4ab03d46f20eeb031d7d86e072df1e85bf9fce4696c483200",
+    "special/scutari-walk/runtime/shared/ext/input-resilience.js": "6e8aed1292f5ccbee7a345ebb81909203bf188ea49b9e5990bbeca407627e4e9",
+    "special/scutari-walk/runtime/shared/ext/watch-takeover.js": "4123df62fd596ae63ec5edcd485d9beb81464f3e347e1ff8cb87cf89a516f619",
+    "special/scutari-walk/runtime/vendor/sha256/sha256.js": "1e16da025f5d0db2236b95e07dae8e04a516deb477d95561a552876807df3d02",
+    "special/scutari-walk/runtime/vendor/three/LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "special/scutari-walk/runtime/vendor/three/build/three.core.js": "9802c2314f06e6b2d21450e42065cda2c5d2a6a078bccbfa3deaebbab62e65b0",
+    "special/scutari-walk/runtime/vendor/three/build/three.module.js": "7a56449a119bf4062a141628e04a30f4842d212b7119f8375803f5060f122bc5",
+    "special/scutari-walk/runtime/vendor/three/build/three.tsl.js": "0989b6593ee4906f30394a5516f6997772ba777330c05784f3ec72547a2b10d5",
+    "special/scutari-walk/runtime/vendor/three/build/three.webgpu.js": "d5df6227af07ece22525da04d8f67271f6ab35e910780ac3be0eb118c5eb6c9f",
+    "special/scutari-walk/runtime/vendor/three/examples/jsm/libs/draco/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "special/scutari-walk/runtime/vendor/three/examples/jsm/libs/draco/gltf/draco_decoder.wasm": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac",
+    "special/scutari-walk/runtime/vendor/three/examples/jsm/libs/draco/gltf/draco_wasm_wrapper.js": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+    "special/scutari-walk/runtime/vendor/three/examples/jsm/loaders/DRACOLoader.js": "a50001bfb719c2bb3b3db5e6e537b16a2bc5162c437ebd568fa6bf6fef5d4c14",
+    "special/scutari-walk/runtime/vendor/three/examples/jsm/loaders/GLTFLoader.js": "2310aea77c9b02b862a56c7044491d066ae777feb7e026b38a02332c44de4cfa",
+    "special/scutari-walk/runtime/vendor/three/examples/jsm/utils/BufferGeometryUtils.js": "cad1ed8eb5ae4e48ca1cdc0291ba59cd1f3b551ba645d2494a72247ecfb7a51f",
+    "special/scutari-walk/runtime/vendor/three/examples/jsm/utils/SkeletonUtils.js": "b74a53e241d9c4850359456426e0697a9da0d64555171a7e13ca88218b8a100c",
+    "special/scutari-walk/serve.mjs": "bb2bd7fdc258529e64063220da8ad70a0f0e5b1772ac11bc70c70c9b2c7a65e5",
+    "special/scutari-walk/src/assets.js": "1260a712604ea4337ae772e399724fecb27ff91eeafca8b58460866ec4a89edc",
+    "special/scutari-walk/src/bootstrap.js": "c95040c78c2405653e083120b4a5ce7e6d5e54640435b2e6eb5f831cfb3674fb",
+    "special/scutari-walk/src/bridge.js": "66fb3b5409c3a30a636b97a4fbca8253ef22819cd0bcfd1f6335fef3c065cece",
+    "special/scutari-walk/src/lens.js": "20206bd8d564bc31bdf2784c984ab6944858bb7441d9c03b229a7d240830af1f",
+    "special/scutari-walk/src/main.js": "04a0634810b384e65a506b33393973ed6689d735d139af8a0e98ebb0ee1347b1",
+    "special/scutari-walk/src/print.js": "e891d4623fcf5bbc676fcded21eb2f6f56ce4888ab2f231d056edc3c13471243",
+    "special/scutari-walk/src/sound.js": "6825ff0750f355027fea896bea655897070bcdf58f664db8cb3a2b4917ff0b72",
+    "special/scutari-walk/src/tour.js": "d2b0ae8d31f8546eab1135c64baf8e1ea603dd26da8c4bc7eb2f4687ca5d7485",
+    "special/scutari-walk/src/world.js": "6e598a80f902c75b210cf932fe433d8d16e6e32d387a637257f76124a4e60b6a",
+    "special/scutari-walk/style.css": "75fa5c368d5da677abf25e1825fc208dc988745e0caeae02bcf97bf1251e7855",
+    "special/scutari-walk/tests/unit.mjs": "ec2f56eb07d74031f0b56f741b5b28562577d3a6448ab5ae2a84cba6898104e4",
+    "special/scutari-walk/verify.mjs": "28c046ce80912d32ab6195990fe5c93f1c570164de022c4df53401883b070a09"
+  }
+}

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>点彩成岛 · 细彩版</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage">
+<canvas id="glCanvas" aria-label="立体点彩画，拖动旋转，滚轮或双指缩放"></canvas>
+<div id="loading" role="status">正在铺开彩点…</div>
+<header class="chrome">
+ <button id="brand" title="关于点彩成岛与操作说明" aria-label="点彩成岛，打开操作说明">
+  <svg viewBox="0 0 48 48" id="mark" aria-hidden="true"></svg>
+  <span>点彩成岛<small>POINTILLIST ISLANDS</small></span>
+ </button>
+ <nav id="modeRail" aria-label="展示模式">
+  <button data-view="cloud" aria-pressed="true" data-icon="dots">点彩</button>
+  <button data-view="solid" data-icon="stack">浮雕</button>
+  <button data-view="crystal" data-icon="cube">水晶</button>
+  <button data-view="roam" data-icon="walk" title="进入画中漫游 (R)">漫游</button>
+ </nav>
+ <div class="actions">
+  <button class="icon" id="btnSound" aria-pressed="false" title="声音 (M)" aria-label="声音" data-icon="mute"></button>
+  <button class="icon" id="btnCleanView" title="净屏欣赏 (H)" aria-label="净屏欣赏" data-icon="expand"></button>
+  <span class="divider"></span>
+  <button id="controls" title="调整画面与微雕" data-icon="sliders" aria-expanded="false"><span>调节</span></button>
+  <button id="save" class="border" data-icon="save" title="导出图片和模型" aria-expanded="false"><span>导出</span></button>
+ </div>
+</header>
+
+<section class="rail chrome" aria-label="视角">
+ <button class="icon" id="auto" title="自动环绕" aria-label="自动环绕" aria-pressed="false" data-icon="orbit"></button>
+ <button class="icon" id="plus" title="放大" aria-label="放大" data-icon="plus"></button>
+ <button class="icon" id="minus" title="缩小" aria-label="缩小" data-icon="minus"></button>
+ <button class="icon" id="reset" title="恢复初始视角 (0)" aria-label="恢复初始视角" data-icon="target"></button>
+</section>
+<footer class="chrome">
+ <div class="caption">
+  <div class="serial"><span id="serial">01</span><i></i><span id="author">乔治·修拉　1886</span></div>
+  <h1 id="zhTitleLabel">大碗岛的星期天下午</h1>
+  <em id="enTitleLabel" lang="en">A Sunday on La Grande Jatte</em>
+ </div>
+ <div class="gallery" aria-label="切换画作">
+  <button class="icon" id="prev" title="上一幅 (←)" aria-label="上一幅" data-icon="left"></button>
+  <div id="presetStrip"></div>
+  <button id="upload" class="tile" title="导入本地图片" aria-label="导入本地图片" data-icon="plus"><span>导入</span></button>
+  <input type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif,image/bmp" id="fileUpload" hidden>
+  <button class="icon" id="next" title="下一幅 (→)" aria-label="下一幅" data-icon="right"></button>
+ </div>
+ <div class="transport">
+  <button id="btnReplayPrint" class="gold" data-icon="play"><span id="playLabel">点云打印</span></button>
+  <div id="timeline" hidden><input aria-label="点云打印进度" id="rngPrint" type="range" min="0" max="1000" value="1000"><output id="outPrint">100%</output><button class="icon" id="finish" title="直接看成品" aria-label="直接看成品" data-icon="skip"></button></div>
+ </div>
+</footer>
+
+<div id="roamHud" class="chrome" hidden>
+  <span class="roamtip">W A S D 行走　·　拖动环顾　·　空格跳跃</span>
+  <div class="pad"><button data-move="forward" data-icon="up" aria-label="前进"></button><button data-move="left" data-icon="left" aria-label="左移"></button><button data-move="back" data-icon="down" aria-label="后退"></button><button data-move="right" data-icon="right" aria-label="右移"></button></div>
+  <button id="btnExitRoam" class="gold" data-icon="back">退出漫游</button>
+</div>
+<aside id="drawer" class="chrome" hidden>
+ <button id="close" class="icon" aria-label="关闭面板" title="关闭 (Esc)" data-icon="close"></button>
+ <section id="adjust" hidden>
+   <h2>画面调节</h2>
+   <p id="statsBadge"></p>
+   <div class="row"><span>展厅</span><div class="switch"><button data-theme="night">夜幕</button><button data-theme="day">白昼</button></div></div>
+   <div class="row"><span>轮廓</span><div class="switch"><button data-shape="organic">自然岸线</button><button data-shape="square">方形</button></div></div>
+   <div class="row"><span>颗粒</span><div class="switch"><button data-glyph="fine">细彩</button><button data-glyph="sphere">圆珠</button><button data-glyph="voxel">方块</button></div></div>
+   <hr>
+   <label>笔触大小 <output id="outSize"></output><input type="range" id="rngSize" min="12" max="150" value="32"></label>
+   <label>点彩分色 <output id="outDiv"></output><input type="range" id="rngDiv" min="0" max="100" value="45"></label>
+   <label>地形高差 <output id="outRelief"></output><input type="range" id="rngRelief" min="35" max="185" value="100"></label>
+   <label>粒子化 <output id="outMorph"></output><input type="range" id="rngMorph" min="0" max="100" value="100"></label>
+   <div class="row"><button id="btnInvertDepth" class="border">反转高低</button><button id="btnSculptToggle" class="border" data-icon="brush">局部微雕</button></div>
+   <hr>
+   <div class="row"><button id="defaults">重置参数</button><button id="help" data-icon="help">操作说明</button></div>
+ </section>
+ <section id="exports" hidden>
+   <h2>导出作品</h2>
+   <p>图片保留当前视角。模型使用完整成品，与打印动画进度无关。</p>
+   <button class="format" id="btnExportPNG"><b>PNG</b><span>高清画面<small>长边 2560 px，无界面</small></span></button>
+   <button class="format" id="btnExportPLY"><b>PLY</b><span>全彩点云<small>带 RGB 的空间坐标，含悬空彩点</small></span></button>
+   <button class="format" id="btnExportSTL"><b>STL</b><span>闭合浮雕<small>100 × 100 mm 方底，单色表面</small></span></button>
+   <button class="format" id="btnExportSVG"><b>SVG</b><span>五层叠片<small>分层圆点、定位孔和 50 mm 标尺</small></span></button>
+   <p>加工前请在目标软件里检查尺寸、厚度和支撑。水晶模式为视觉示意。</p>
+ </section>
+ <section id="intro" hidden>
+   <h2>点彩成岛</h2>
+   <p>格物工坊　·　互动点彩展</p>
+   <h3>从一颗彩点看起</h3>
+   <p>拖动绕岛，滚轮或双指缩放。双击画面可恢复初始视角。点「点云打印」看彩点落下，拖进度条可以停在任意一刻。</p>
+   <h3>走进画里</h3>
+   <p>按 R 进出漫游。拖动画面环顾，用方向键或屏幕按钮行走，空格跳跃。用 M 开关声音，H 隐藏界面，按 Esc 或轻点画面可恢复。</p>
+   <h3>把照片变成立体浮雕</h3>
+   <p>直接拖入照片，或点下方「导入」。照片居中裁方，只在本机处理。程序根据亮度、饱和度和边缘估计起伏。四幅内置作品另有专门绘制的立体景物。</p>
+   <p>在「调节」里切换形状、改变粒径、抬高或压低地面。切换作品会清除当前的手工修改，请先导出需要的版本。</p>
+   <hr>
+   <p>内置场景为程序化演绎。云端落点的交互灵感来自 Simon_阿文 的《点云打印，把点彩画打出来》。</p>
+ </section>
+</aside>
+<div class="chrome" id="sculptBanner" hidden><span>涂抹地形</span><button id="raise">抬高</button><button id="lower">压低</button><button id="btnResetSculpt">重置</button><button id="done">完成</button></div>
+<div id="brush" hidden></div>
+<div id="dropOverlay" hidden>松手导入画作</div>
+<div id="toast" role="status" hidden></div>
+</main>
+<script type="module" src="./main.js"></script>
+</body>
+</html>

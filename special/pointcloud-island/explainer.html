@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>点彩与制造讲义 · 格物工坊</title>
+<style>
+body{margin:auto;max-width:850px;padding:6vw;background:#0b1726;color:#d4dce3;font:16px/1.9 system-ui,sans-serif}a,h2,b,small{color:#edce8f}h1,h2{font-family:serif;font-weight:500;line-height:1.4}h1{font-size:clamp(28px,5vw,45px);color:#fff3dc}h2{margin-top:2em}article{padding:1.4em;background:#ffffff08;border-left:2px solid #d6b475}a{text-decoration:none}table{border-collapse:collapse}td,th{padding:.85em;border-bottom:1px solid #ffffff26;text-align:left}th{white-space:nowrap}@media print{body,h1,h2,b{background:white;color:black}a{display:none}}
+</style>
+<a href="./index.html">← 回到点彩成岛</a>　·　<a href="../../portal/index.html">格物工坊总门户 ↗</a>
+<h1>同一幅画，可以有多少种深度？</h1>
+<small>格物工坊　/　视觉生成、空间媒介与增材制造</small>
+<h2>从单颗颜料到整片树荫</h2>
+<p>在《大碗岛的星期天下午》里放大树冠。你会看到黄绿的叶丛里夹着蓝紫色点。缩小后，相邻颜色在视觉上混合，原本分散的色点连成了阴影。在「调节」里把点彩分色从零拉到最大，观察同一片树荫的暖色和冷色怎样变化。</p>
+<article>试一试。将打印进度停在一半，绕岛观察空白处的网格。彩点各自有目标坐标与到达时间。回拖进度条时，落点保持不变，可以对照物体由哪些部分组成。</article>
+<h2>照片的深度从哪里来</h2>
+<p>一张照片只记录一个方向。程序以明暗、冷暖、饱和度和画面位置估计高度，再让相近颜色的邻居互相平滑。物体较暗时，反转高低可能更接近预期。用微雕把主体抬高，再从侧面检查轮廓。</p>
+<p>内置作品多了一步。树冠、星星和光束单独布置在空间中，所以旋转时能看到枝干与天空间的空隙。单一高度场在每个平面位置只能记录一个高度，会把这些间隙合并。切到《星夜》的浮雕模式，观察这一变化。</p>
+<h2>选择输出格式</h2>
+<table>
+<tr><th>格式</th><th>保留的数据</th><th>验证方法</th></tr>
+<tr><th>PLY</th><td>三维坐标与 RGB 颜色，含悬空点</td><td>在点云软件中核对朝向、数量、单位。点集没有封闭表面。</td></tr>
+<tr><th>STL</th><td>方底、连续高差、顶部小凸点</td><td>检查网格是否闭合，再查看切片预览、最薄处和加工尺度。</td></tr>
+<tr><th>SVG</th><td>按高度分组的五张色点稿</td><td>按实际大小输出，核对 50 mm 校准线，检查四角定位孔及图层。</td></tr>
+</table>
+<p>若只想留下一张画面，直接选 PNG。图片可以保存光线、视角和打印进度。浮雕、点云及叠片则按完整场景导出。</p>
+<a href="./index.html?preset=starry&amp;view=roam">进入《星夜》漫游 →</a></html>

@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "units": "m",
+  "three": "0.187.0",
+  "glb": "vault.glb",
+  "codec": "KHR_draco_mesh_compression",
+  "parts": 33,
+  "vertices": 218046,
+  "ao": {
+    "file": "vertex-ao.bin",
+    "encoding": "UNORM8",
+    "samples": 8,
+    "index": "ao-index.json"
+  },
+  "fallback": "patterns.json",
+  "files": [
+    {
+      "file": "Corridor.blend",
+      "bytes": 2230672,
+      "sha256": "5d3267eb38b7f4d334bb725c9729f06bd19ef37b143da7c03f8f9c21401b9381"
+    },
+    {
+      "file": "REBUILD.md",
+      "bytes": 2129,
+      "sha256": "d0ae894702aeee72a21bb514585c8cd09f91314bb1995593158f95eac30b40a3"
+    },
+    {
+      "file": "ao-index.json",
+      "bytes": 885,
+      "sha256": "dd26fe359b559a5a996dfacb592a6b3ae28a0500368f4790e627be96e7cd2109"
+    },
+    {
+      "file": "build_assets.py",
+      "bytes": 15388,
+      "sha256": "7ee9fc2a92c247ff0e6d7d94a9b846e22095656732a1d74b08747286f308508c"
+    },
+    {
+      "file": "compress.mjs",
+      "bytes": 1398,
+      "sha256": "7ae50b4fce062ea9af830f795dcd0ec4eb32d562742610c9f7aadd90f5abad86"
+    },
+    {
+      "file": "patterns.json",
+      "bytes": 583454,
+      "sha256": "67540557ae7f48ce223e8c529a439eac5e57188bc6cbdf206e0aee024a3a6b48"
+    },
+    {
+      "file": "pbr/brass-albedo.webp",
+      "bytes": 572912,
+      "sha256": "0c3f78567693996e9f7d05b3567ddb65f473f5feab2426405a398728b82a8398"
+    },
+    {
+      "file": "pbr/brass-metallic.webp",
+      "bytes": 254826,
+      "sha256": "5390c1dc1e4192b28f247037302087f8376e588479017dcadc26e6ea7c896ba6"
+    },
+    {
+      "file": "pbr/brass-normal.webp",
+      "bytes": 379670,
+      "sha256": "7ee15254837a70b1137ded1426688c568abb6ac55ddcb3d47c3e5b1383a4dbbe"
+    },
+    {
+      "file": "pbr/brass-patina-weather.webp",
+      "bytes": 492986,
+      "sha256": "07127288bbb3ce9a01999841db73085a80158fba061c743ecc8d1d5f3ce79761"
+    },
+    {
+      "file": "pbr/brass-roughness.webp",
+      "bytes": 392606,
+      "sha256": "a6f926472b7909b61ae6b9aadc8c87404a6f9caebbf786afa85f4047947ec50c"
+    },
+    {
+      "file": "pbr/brick-albedo.webp",
+      "bytes": 459604,
+      "sha256": "5d77eb72ba48bc472fb357b42997ddedc507d48e48601689eeb50125918d0c2b"
+    },
+    {
+      "file": "pbr/brick-metallic.webp",
+      "bytes": 1924,
+      "sha256": "48fbfa13199826021551f9cc513afe999657aceff0a91cf94fbb9b3336a4e8c8"
+    },
+    {
+      "file": "pbr/brick-normal.webp",
+      "bytes": 669414,
+      "sha256": "ba34eee3180414637aafe9436596896d575085384f5f95f1fe37748a691cefd2"
+    },
+    {
+      "file": "pbr/brick-patina-weather.webp",
+      "bytes": 454208,
+      "sha256": "b5167bcdc23d9f48b0da88d8eae9ba6a20cb8fb09284fc530c58ab6b2a6a49ee"
+    },
+    {
+      "file": "pbr/brick-roughness.webp",
+      "bytes": 390418,
+      "sha256": "fbf6ef77a0c0d3f60506ebd35bbfda92b9ed9e58ba9408c72ecf76444866f1d6"
+    },
+    {
+      "file": "pbr/glass-albedo.webp",
+      "bytes": 89430,
+      "sha256": "d7d880b4d150ca38694e1b0f401029e2448eb33056949e2a12ecec3b7af6cf77"
+    },
+    {
+      "file": "pbr/glass-metallic.webp",
+      "bytes": 4406,
+      "sha256": "dfba14077a73f8fa7dd7a847481d701e39a9315744312ee7e145ec18c2821cd3"
+    },
+    {
+      "file": "pbr/glass-normal.webp",
+      "bytes": 178910,
+      "sha256": "4dacea7d739314b8e4f3eff1a94b890de1b5040fa6e7802e751c84affd97721c"
+    },
+    {
+      "file": "pbr/glass-patina-weather.webp",
+      "bytes": 326802,
+      "sha256": "d14bb7aca1c2a724c197ea6e50004fc985f1b96d2f526219e89119cb8fae0434"
+    },
+    {
+      "file": "pbr/glass-roughness.webp",
+      "bytes": 149976,
+      "sha256": "211017994afd401bd0419d90ad130255f0fb7e917fce2f823826f4dd5dffe004"
+    },
+    {
+      "file": "pbr/iron-albedo.webp",
+      "bytes": 281322,
+      "sha256": "0db8a1338770006033240b1c66d11f9db56749d572b9a8ea98a7cea2155aa204"
+    },
+    {
+      "file": "pbr/iron-metallic.webp",
+      "bytes": 217662,
+      "sha256": "7f7d08148986c2fbb6cf5403d9def54cc367c02c9ca4bcc5a924d19503064c4e"
+    },
+    {
+      "file": "pbr/iron-normal.webp",
+      "bytes": 373948,
+      "sha256": "7438fa8a5ff20a85b9e949d942664a1adc10ccd4463ee1e94ddc961193dc3092"
+    },
+    {
+      "file": "pbr/iron-patina-weather.webp",
+      "bytes": 474914,
+      "sha256": "752df35fee6ae5c695188a87f0fa0e75a8b56c9bb7b51bb3486ec9327f06f909"
+    },
+    {
+      "file": "pbr/iron-roughness.webp",
+      "bytes": 394040,
+      "sha256": "7c6fc1c7550fe018e6d2263baf065e7467052054d2b528be2c8e49b65a44bbc4"
+    },
+    {
+      "file": "pbr/stone-albedo.webp",
+      "bytes": 408982,
+      "sha256": "a3414afcde4990883344db740f79056496125a6bdfb01b18c2d31d5ab45885d2"
+    },
+    {
+      "file": "pbr/stone-metallic.webp",
+      "bytes": 1924,
+      "sha256": "48fbfa13199826021551f9cc513afe999657aceff0a91cf94fbb9b3336a4e8c8"
+    },
+    {
+      "file": "pbr/stone-normal.webp",
+      "bytes": 516648,
+      "sha256": "9f80905ab53d995e96a2aeb6816d82153f563fa240156ceb7e3ca8a66e1c7a7b"
+    },
+    {
+      "file": "pbr/stone-patina-weather.webp",
+      "bytes": 435482,
+      "sha256": "37f60225e99a088ddde1acd3fa67edc0098c8ae28ab449c9aa73a949fae9a83b"
+    },
+    {
+      "file": "pbr/stone-roughness.webp",
+      "bytes": 388072,
+      "sha256": "5b9cd91968974f91759776ae2c9fa5944d3aa0d0eeb52b04a8471598e63a6ee6"
+    },
+    {
+      "file": "previews/dissolve.webp",
+      "bytes": 670956,
+      "sha256": "d62df8f6ca5c40784295e4ce13d3721799e4465037eba99b15140b842661746d"
+    },
+    {
+      "file": "previews/game.webp",
+      "bytes": 675066,
+      "sha256": "7023679d3cdafe4770ee8909e851a5e4529a147d6ec273e8c56fc65ea486efb4"
+    },
+    {
+      "file": "previews/xray.webp",
+      "bytes": 589370,
+      "sha256": "8e2ae5ffd70803122e85c8540db9300889a385c5800da25f50a7a074248cb67b"
+    },
+    {
+      "file": "textures.py",
+      "bytes": 2068,
+      "sha256": "73d98e993155cbd027031fa34fd309e54c8fc0eacfebd9aeaa2288726968f0e9"
+    },
+    {
+      "file": "vault.glb",
+      "bytes": 1030168,
+      "sha256": "a273cd661122b0b3b8bd128b98ec04055aaf3f04cb4c4deab616f1b036ec0a30"
+    },
+    {
+      "file": "vertex-ao.bin",
+      "bytes": 218046,
+      "sha256": "f8475347f7c841aae92596b771b90bfd014407ef199db8b76ac2832c8fddd705"
+    }
+  ]
+}
