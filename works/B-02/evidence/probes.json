@@ -1,0 +1,428 @@
+{
+  "software": true,
+  "errors": [],
+  "warnings": [],
+  "external": [],
+  "result": {
+    "config": {
+      "backend": "WebGL2 · GLSL",
+      "asset": "Blender · Draco / WebP",
+      "metrics": {
+        "calls": 174,
+        "tri": 895834,
+        "renderCalls": null
+      },
+      "size": [
+        480,
+        181
+      ],
+      "backendClass": "WebGLRenderer",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+    },
+    "P1": {
+      "baseline": {
+        "darkShare": 0.6596408420138888,
+        "contrast": 87.036,
+        "mean": 67.21859748677255,
+        "pixels": 1512
+      },
+      "overexposed": {
+        "darkShare": 0,
+        "contrast": 0,
+        "mean": 254.99999999999997,
+        "pixels": 1512
+      }
+    },
+    "P2": {
+      "base": [
+        {
+          "name": "L1",
+          "span": [
+            -0.5,
+            0.00006942451000213623
+          ],
+          "err": 0.00006942451000213623
+        },
+        {
+          "name": "L2",
+          "span": [
+            -0.8600000143051147,
+            -0.5000903010368347
+          ],
+          "err": 0.0000903010368347168
+        },
+        {
+          "name": "L3",
+          "span": [
+            -1.309999942779541,
+            -0.8599138259887695
+          ],
+          "err": 0.00008617401123045543
+        },
+        {
+          "name": "L4",
+          "span": [
+            -3.299999952316284,
+            -1.3100707530975342
+          ],
+          "err": 0.0000707530975341264
+        },
+        {
+          "name": "L5",
+          "span": [
+            -4.199999809265137,
+            -3.2999138832092285
+          ],
+          "err": 0.00008611679077130674
+        }
+      ],
+      "broken": [
+        {
+          "name": "L2",
+          "span": [
+            -0.9460000157356263,
+            -0.5500993311405182
+          ],
+          "err": 0.08600001573562632
+        }
+      ],
+      "restored": [
+        {
+          "name": "L1",
+          "span": [
+            -0.5,
+            0.00006942451000213623
+          ],
+          "err": 0.00006942451000213623
+        },
+        {
+          "name": "L2",
+          "span": [
+            -0.8600000143051147,
+            -0.5000903010368347
+          ],
+          "err": 0.0000903010368347168
+        },
+        {
+          "name": "L3",
+          "span": [
+            -1.309999942779541,
+            -0.8599138259887695
+          ],
+          "err": 0.00008617401123045543
+        },
+        {
+          "name": "L4",
+          "span": [
+            -3.299999952316284,
+            -1.3100707530975342
+          ],
+          "err": 0.0000707530975341264
+        },
+        {
+          "name": "L5",
+          "span": [
+            -4.199999809265137,
+            -3.2999138832092285
+          ],
+          "err": 0.00008611679077130674
+        }
+      ],
+      "assets": true,
+      "leaves": 480,
+      "delta": 2,
+      "capacity": 6000
+    },
+    "P3": {
+      "rays": [
+        {
+          "deg": -35,
+          "segments": 24000,
+          "through": 0,
+          "withoutMask": 1758
+        },
+        {
+          "deg": 0,
+          "segments": 24000,
+          "through": 0,
+          "withoutMask": 1758
+        },
+        {
+          "deg": 35,
+          "segments": 24000,
+          "through": 0,
+          "withoutMask": 1758
+        }
+      ],
+      "lit": {
+        "metrics": {
+          "calls": 174,
+          "tri": 895834,
+          "renderCalls": null
+        },
+        "frame": [
+          704,
+          396
+        ],
+        "mirror": [
+          704,
+          396
+        ],
+        "sample": {
+          "darkShare": 0.6596408420138888,
+          "contrast": 87.036,
+          "mean": 67.21859748677255,
+          "pixels": 1512
+        },
+        "flat": {
+          "darkShare": 0,
+          "contrast": 0,
+          "mean": 254.99999999999997,
+          "pixels": 1512
+        }
+      },
+      "off": {
+        "metrics": {
+          "calls": 168,
+          "tri": 895822,
+          "renderCalls": null
+        },
+        "frame": [
+          704,
+          396
+        ],
+        "mirror": [
+          704,
+          396
+        ],
+        "sample": {
+          "darkShare": 0.6983371310763888,
+          "contrast": 23.647,
+          "mean": 37.05057605820095,
+          "pixels": 1512
+        },
+        "flat": {
+          "darkShare": 0,
+          "contrast": 0,
+          "mean": 254.99999999999997,
+          "pixels": 1512
+        }
+      },
+      "frozenRejected": true
+    },
+    "P4": {
+      "byUI": [
+        "rainRateMmHr",
+        "permeability",
+        "culvertCapacity",
+        "windAngleDeg",
+        "poolCap",
+        "contractMode",
+        "lamp",
+        "volume",
+        "radius",
+        "cx",
+        "cy",
+        "cz",
+        "azimuth",
+        "elevation",
+        "noise",
+        "burn"
+      ],
+      "warning": 6320,
+      "baseVolume": 0.770308000000105,
+      "independent": true,
+      "uiIntervalsMs": [
+        100,
+        99.1,
+        99.5,
+        101.9,
+        100.7,
+        97.9,
+        100.4,
+        100.6,
+        99.1,
+        101.8
+      ],
+      "B": {
+        "active": 6000,
+        "capacity": 6000,
+        "used": 6000,
+        "reused": 1200,
+        "updates": 2,
+        "allocated": 0,
+        "retired": 0,
+        "unpooled": 0,
+        "bytes": 288000,
+        "stage": 0,
+        "scale": 1,
+        "key": 14283007,
+        "calls": 168,
+        "geometries": 63,
+        "volumes": [
+          0.30985157021126053,
+          0.31071636361166527,
+          0.7892158678269732
+        ],
+        "level": -1.308042534722222
+      },
+      "reference": {
+        "active": 1200,
+        "capacity": 6000,
+        "used": 6000,
+        "reused": 1200,
+        "updates": 2,
+        "allocated": 0,
+        "retired": 0,
+        "unpooled": 0,
+        "bytes": 288000,
+        "stage": 0,
+        "scale": 1,
+        "key": 14283007,
+        "calls": 168,
+        "geometries": 63,
+        "volumes": [
+          0.30985157021126053,
+          0.31071636361166527,
+          0.7892158678269732
+        ],
+        "level": -1.308042534722222
+      },
+      "tint": {
+        "active": 1200,
+        "capacity": 6000,
+        "used": 6000,
+        "reused": 1200,
+        "updates": 2,
+        "allocated": 0,
+        "retired": 0,
+        "unpooled": 0,
+        "bytes": 288000,
+        "stage": 1,
+        "scale": 1,
+        "key": 15416317,
+        "calls": 168,
+        "geometries": 63,
+        "volumes": [
+          0.30985157021126053,
+          0.31071636361166527,
+          0.7892158678269732
+        ],
+        "level": -1.308042534722222
+      },
+      "size": {
+        "active": 1200,
+        "capacity": 6000,
+        "used": 6000,
+        "reused": 2400,
+        "updates": 3,
+        "allocated": 0,
+        "retired": 0,
+        "unpooled": 0,
+        "bytes": 288000,
+        "stage": 2,
+        "scale": 1.18,
+        "key": 15416317,
+        "calls": 168,
+        "geometries": 63,
+        "volumes": [
+          0.30985157021126053,
+          0.31071636361166527,
+          0.7892158678269732
+        ],
+        "level": -1.3079947916666665
+      },
+      "separate": {
+        "active": 1200,
+        "capacity": 6000,
+        "used": 6000,
+        "reused": 2400,
+        "updates": 3,
+        "allocated": 1200,
+        "retired": 0,
+        "unpooled": 1200,
+        "bytes": 345600,
+        "stage": 3,
+        "scale": 1.18,
+        "key": 15416317,
+        "calls": 2566,
+        "geometries": 1263,
+        "volumes": [
+          0.30985157021126053,
+          0.31071636361166527,
+          0.7892158678269732
+        ],
+        "level": -1.3079470486111109
+      },
+      "recovered": {
+        "active": 1200,
+        "capacity": 6000,
+        "used": 6000,
+        "reused": 2400,
+        "updates": 3,
+        "allocated": 1200,
+        "retired": 1200,
+        "unpooled": 0,
+        "bytes": 288000,
+        "stage": 0,
+        "scale": 1,
+        "key": 14283007,
+        "calls": 168,
+        "geometries": 63,
+        "volumes": [
+          0.30985157021126053,
+          0.31071636361166527,
+          0.7892158678269732
+        ],
+        "level": -1.3079470486111109
+      }
+    },
+    "P5": {
+      "ok": true,
+      "label": "管流警戒 100.0%　积水 2.46 mm",
+      "fontPx": 12,
+      "filter": "brightness(0.25)",
+      "width": 390,
+      "rect": {
+        "x": 60,
+        "y": 157.796875,
+        "width": 189.078125,
+        "height": 16.796875,
+        "top": 157.796875,
+        "right": 249.078125,
+        "bottom": 174.59375,
+        "left": 60
+      },
+      "clipRejected": true,
+      "sample": {
+        "p05": 6.2218,
+        "p98": 55.7582
+      }
+    },
+    "P6": {
+      "end": 1920,
+      "events": 8,
+      "replay": true,
+      "metrics": {
+        "calls": 174,
+        "tri": 895834,
+        "renderCalls": null
+      },
+      "fallback": {
+        "backend": "WebGL2 · GLSL",
+        "asset": "GLB 降级 · 程序网格 / WebP",
+        "metrics": {
+          "calls": 174,
+          "tri": 895834,
+          "renderCalls": null
+        },
+        "size": [
+          480,
+          181
+        ],
+        "backendClass": "WebGLRenderer",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+      }
+    }
+  }
+}
