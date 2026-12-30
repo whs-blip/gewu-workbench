@@ -1,0 +1,102 @@
+{
+  "durationSeconds": 90,
+  "fourStopSeconds": 60,
+  "videoFps": 24,
+  "landingLabels": [
+    "0F",
+    "SS",
+    "1F",
+    "2F",
+    "3F",
+    "4F",
+    "5F"
+  ],
+  "elevations": [
+    0,
+    -4.4,
+    4.4,
+    8.8,
+    13.2,
+    17.6,
+    22
+  ],
+  "beatsSeconds": [
+    0,
+    10.7,
+    23,
+    35.48,
+    48,
+    61.48,
+    73.88,
+    90
+  ],
+  "doors": {
+    "nearClosedHz": 380,
+    "fullyOpenHz": 14000,
+    "fullSoundDegrees": 75,
+    "labScaleDegrees": 90
+  },
+  "roomResponsesSeconds": [
+    2.79,
+    0.66
+  ],
+  "shaderMode": [
+    "oil",
+    "texture",
+    "clay"
+  ],
+  "trialBackend": "?backend=gpu",
+  "defaultBackend": "WebGL2",
+  "evidenceSize": [
+    3840,
+    2160
+  ],
+  "pointillism": {
+    "secondsDefault": 24,
+    "range": [
+      8,
+      50
+    ],
+    "dotSizePercent": [
+      55,
+      185
+    ],
+    "models": [
+      343615,
+      249650
+    ],
+    "data": "PLY little endian, float32 x y z, uint8 r g b, Y up",
+    "transitionSeconds": 3.65,
+    "motionSampling": [
+      1,
+      2,
+      4,
+      8,
+      12
+    ],
+    "exportSampling": 1
+  },
+  "passage": {
+    "stops": [
+      "SS",
+      "501",
+      "102",
+      "204",
+      "308",
+      "406",
+      "0"
+    ],
+    "key": "P",
+    "walkKey": "E",
+    "reverseKey": "R",
+    "radiusScale": [
+      0.74,
+      1.27
+    ],
+    "fovBaseDegrees": 92.8,
+    "stepMps": 1.32,
+    "manualMps": 1.79,
+    "fpsCompensation": "cap dt at 72 ms, steps <= 10 ms",
+    "source": "runtime/film/traverse.mjs"
+  }
+}
