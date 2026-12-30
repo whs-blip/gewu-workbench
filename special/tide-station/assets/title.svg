@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 158 370" role="img" aria-label="观澜">
+<defs>
+<filter id="metal" color-interpolation-filters="sRGB" x="-15%" y="-10%" width="130%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency=".09 .20" numOctaves="4" seed="47" result="grit"/>
+<feColorMatrix in="grit" values="1.1 0 .2 0 .12  0 1.06 .1 0 .15  .24 0 1 0 .02 0 0 0 1 .1" result="rough"/>
+<feComposite in="rough" in2="SourceGraphic" operator="in" result="mask"/>
+<feBlend in="SourceGraphic" in2="mask" mode="multiply" result="patina"/>
+<feDisplacementMap in="patina" in2="grit" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<linearGradient id="ore" x2=".39" y2="1">
+<stop stop-color="#62361e"/><stop offset=".13" stop-color="#d89948"/><stop offset=".21" stop-color="#f9da98"/><stop offset=".28" stop-color="#6ad5bd"/><stop offset=".36" stop-color="#c19757"/><stop offset=".47" stop-color="#ffd996"/><stop offset=".54" stop-color="#a36131"/><stop offset=".62" stop-color="#dfb26f"/><stop offset=".72" stop-color="#ffecb6"/><stop offset=".79" stop-color="#72cfb4"/><stop offset=".90" stop-color="#d08949"/><stop offset="1" stop-color="#7e5027"/>
+</linearGradient>
+<path id="carve" d="M12 15H43Q58 15 58 31V52Q58 111 10 158M13 49Q21 67 34 83Q56 111 57 144M79 117V24Q79 12 92 12H131Q143 12 143 25V116M111 40V84Q111 138 70 161M124 121V145Q124 162 145 159
+M10 209Q26 215 29 235M10 252Q25 259 29 277M11 349Q26 337 30 303M50 204Q59 209 63 218M51 237V353M81 208H133Q145 208 145 222V337Q145 352 130 352H122
+M71 240H126M70 266Q70 259 78 259H119Q127 259 127 267V282Q127 291 119 291H78Q70 291 70 282ZM98 226V344M85 304Q81 322 66 333M111 303Q116 320 130 331"/>
+</defs>
+<g filter="url(#metal)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<use href="#carve" stroke="#26160e" stroke-width="13" transform="translate(1 3)"/>
+<use href="#carve" stroke="#b18b50" stroke-width="11.5"/>
+<use href="#carve" stroke="url(#ore)" stroke-width="10.4"/>
+<use href="#carve" stroke="#ffefc3" stroke-width="1.2" opacity=".52" transform="translate(-2 -2)"/>
+<use href="#carve" stroke="#53341f" stroke-width="3.1" opacity=".72" transform="translate(.63 .49)"/>
+<use href="#carve" stroke="#d1ffdb" stroke-width="1.18" opacity=".55"/>
+</g></svg>
