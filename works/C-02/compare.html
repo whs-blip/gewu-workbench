@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>灵凫　·　对着原器看</title><link rel="icon" href="../../mark.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3efe5;color:#30291e;font:16px/1.8 "Noto Serif CJK SC","Songti SC",SimSun,serif}
+main{margin:auto;max-width:1520px;padding:0 4.6% 2rem}header,nav,footer,.tray,.mix{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:1.4rem 0;border-bottom:1px solid #b2a790;letter-spacing:.2em;font-size:14px}
+a{color:#755735;text-decoration:none;border-bottom:1px solid #b29b74}
+h1{margin:0;font-size:clamp(28px,3.4vw,56px);font-weight:500;letter-spacing:.05em;line-height:1.4}
+.wrap{display:grid;grid-template-columns:1.9fr 1fr;gap:5%;align-items:center;padding:2rem 0}
+figure{margin:0;min-width:0}#glass{width:100%;aspect-ratio:4/3;overflow:hidden;position:relative;cursor:ew-resize;touch-action:none;outline-offset:4px;background:#545451;user-select:none}
+#glass img{position:absolute;display:block;width:100%;max-width:none;height:100%;pointer-events:none;transform-origin:0 0}
+#edge{position:absolute;top:0;bottom:0;width:1.5px;background:#ffedc1;left:50%;box-shadow:0 0 8px #452c0e66}
+#edge:after{content:"‹　›";position:absolute;top:50%;left:50%;width:42px;height:42px;line-height:37px;transform:translate(-50%,-50%);text-align:center;font:22px/37px serif;color:#fff1c7;border:1px solid #f9d68b;border-radius:50%;background:#301b0bcc;white-space:nowrap}
+nav{gap:14px;justify-content:start;margin:1.3rem 0}
+nav button{border-bottom:2px solid transparent}
+button{font:inherit;color:inherit;cursor:pointer;background:none;padding:.18em .1em;border:none}
+button:hover{color:#893725}button[aria-pressed=true]{border-color:#9e3925;color:#9e3925;font-weight:bold}
+label,footer,.tray{font-size:14px;color:#706450}.tray{margin-top:.5rem}
+input{accent-color:#883927;flex:1;min-width:60px;width:100%}
+footer{border-top:1px solid #b2a790;padding-top:1rem;line-height:1.7;align-items:start}
+.tray button{color:#8f3629}#label{font-size:15px;color:#5f4836}
+#note{border-left:3px solid #a98855;padding:0 0 0 1.1em;font-size:17px;min-height:6em}
+hr{border:none;border-top:1px solid #cfc5b4;margin:1.5em 0}
+.fine{color:#756758;font-size:14px}
+@media(max-width:860px){.wrap{grid-template-columns:1fr;gap:1rem;padding:1rem 0}header{font-size:12px;letter-spacing:.08em;padding:.8rem 0}nav{margin:.75rem 0;gap:12px}#note{min-height:0}hr{margin:.7rem 0}#glass{max-width:520px;margin:auto}.tray{font-size:12px}.fine{margin-top:0}}
+</style>
+<main>
+<header><span>格物工坊　／　灵凫　·　造型对读</span><a href="live.html">回到书桌 ↗</a></header>
+<section class="wrap">
+<figure><div id="glass" role="slider" tabindex="0" aria-label="左右拖动看原器与模型" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+<img id="orig" alt="台北故宫馆藏侧照" src="assets/original.png"><img id="copy" alt="同角度模型" src="assets/previews/bronze.webp"><div id="edge"></div></div>
+<div class="tray"><span id="label">左为原器　右为铜色模型</span><button id="reset">回到全器</button></div>
+<div class="mix"><label for="slide">原器</label><input id="slide" type="range" value="50" min="0" max="100" step=".25"><label id="finish" for="slide">铜色</label></div></figure>
+<div>
+<h1>对着原器看</h1>
+<nav id="mat"><button aria-pressed="true">铜色</button><button>胡桃木</button></nav>
+<nav id="mode"><button aria-pressed="true">左右对照</button><button>透明叠合</button></nav>
+<p class="fine">在图上左右拖动，或按方向键微调。按住空格只看原器，松开就能比较轮廓。</p>
+<hr><nav id="focus"><button aria-pressed="true">全器</button><button>喙颈</button><button>提梁</button><button>翼纹</button><button>蹼足</button></nav>
+<p id="note"></p>
+</div></section>
+<footer><span>宋《错金银凫尊》　国立故宫博物院（台北）　中銅001540N000000000<br>原器长、宽、高 34.5 × 15.0 × 29.3 厘米　　模型 132 × 58 × 112 毫米</span>
+<span>原图 600 × 450 像素，放大后细节有限。<br>按单幅侧照配准，背面和局部深度为推定。</span></footer>
+</main>
+<script>
+const $=s=>document.getElementById(s),ref=$('orig'),repro=$('copy'),zone=$('glass'),input=$('slide')
+const details=[[1,0,0,'先对齐提梁顶部和两只脚，再看喙尖、胸口与尾羽。木作和铜色共用一套形体。'],[3.05,197,185,'喙端留着开口，向下过眼，再收成短短一段弯颈。颈根与器口之间只留一线空隙。'],[3,318,141,'提梁两头有小兽形耳座。看梁顶圆角和口沿的位置，再看器颈怎样过渡到肩部。'],[3,343,287,'大卷纹贴着圆腹，细金银线向尾端收。原图难以分清的细纹，沿可见走向简化。'],[4.15,305,367,'两足一前一后露出，趾间有蹼。近足下缘有标签遮挡，模型在此处作了补形。']]
+let finish=0,mix=0,part=0,hold=false
+const names=['铜色','胡桃木'],pictures=['assets/previews/bronze.webp','assets/previews/walnut.webp']
+function draw(){
+ const v=hold?0:+input.value
+ const [k,x,y,text]=details[part]
+ const cx=k===1?0:Math.max(0,Math.min(k-1,k*x/600-.5)),cy=k===1?0:Math.max(0,Math.min(k-1,k*y/450-.5))
+ for(let img of [ref,repro])img.style.transform='translate('+(-100*cx)+'%,'+(-100*cy)+'%) scale('+k+')'
+ repro.style.clipPath=mix?'none':'inset(0 0 0 '+((100-v+100*cx)/k)+'%)'
+ repro.style.opacity=hold?0:mix?v/100:1
+ $('edge').style.left=(100-v)+'%';$('edge').hidden=mix||v===0||v===100
+ $('label').textContent=hold?'原器侧照':mix?names[finish]+'模型　'+Math.round(v)+'%':'左为原器　右为'+names[finish]+'模型'
+ $('finish').textContent=names[finish];$('note').textContent=text
+ zone.setAttribute('aria-valuenow',v)
+}
+for(let id of ['mat','mode','focus']){
+ const buttons=Array.from($(id).children)
+ buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach((o,n)=>o.setAttribute('aria-pressed',i===n))
+ if(id==='mat'){finish=i;repro.src=pictures[i]}else if(id==='mode'){mix=i;input.value=50}else part=i
+ draw()})
+}
+$('reset').onclick=()=>{input.value=50;$('focus').firstElementChild.click()}
+function move(e){const b=zone.getBoundingClientRect(),x=(e.clientX-b.left)/b.width;input.value=100*(mix?x:1-x);draw()}
+zone.onpointerdown=e=>{zone.setPointerCapture(e.pointerId);move(e)}
+zone.onpointermove=e=>{if(zone.hasPointerCapture(e.pointerId))move(e)}
+zone.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();input.value=+input.value+(e.key==='ArrowRight'?1:-1)*(mix?1:-1);draw()}}
+input.oninput=draw
+onkeydown=e=>{if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();hold=true;draw()}}
+onkeyup=e=>{if(e.code==='Space'){hold=false;draw()}}
+onblur=()=>{hold=false;draw()};draw()
+</script></html>
