@@ -1,0 +1,70 @@
+[
+  {
+    "id": "B-01",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "B-02",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "B-03",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "B-04",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "G-01",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "G-02",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "G-03",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "G-04",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "M-01",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "M-02",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "M-03",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "M-04",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "C-01",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "C-02",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "C-03",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "C-04",
+    "source": "../book_truth.json#/cases"
+  },
+  {
+    "id": "X-01",
+    "source": "../book_truth.json#/cases"
+  }
+]

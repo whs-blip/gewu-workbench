@@ -1,0 +1,452 @@
+{
+  "schemaVersion": "1.0",
+  "repository": "gewu-workbench",
+  "bookTitle": "《智能艺术与创新设计》随书实时交互引擎 · 格物工坊",
+  "counts": {
+    "totalUnits": 42,
+    "l0Base": 1,
+    "l1CoreWorks": 17,
+    "l2PrincipleLabs": 9,
+    "l3PlayableSpecials": 15
+  },
+  "domains": {
+    "B": {
+      "code": "B",
+      "name": "导论篇 · 智能艺术基础与白盒工具链",
+      "chapters": "第 1–4 章"
+    },
+    "G": {
+      "code": "G",
+      "name": "第一篇 · 创新游戏设计",
+      "chapters": "第 5–8 章"
+    },
+    "M": {
+      "code": "M",
+      "name": "第二篇 · 智能媒体与空间视听",
+      "chapters": "第 9–12 章"
+    },
+    "C": {
+      "code": "C",
+      "name": "第三篇 · 智能文创与增材智造",
+      "chapters": "第 13–16 章"
+    },
+    "X": {
+      "code": "X",
+      "name": "第四篇 · 跨媒介联展与商业引擎资产",
+      "chapters": "第 17 章"
+    }
+  },
+  "units": {
+    "l0Base": {
+      "id": "Pack-00",
+      "layer": "L0",
+      "domain": "B",
+      "title": "听瓷 · 青釉悬钟共享 WebGPU/TSL 调试工作台与门户底座",
+      "entry": "live.html",
+      "portalEntry": "portal/index.html",
+      "explainer": "explainer.html"
+    },
+    "l1Works": [
+      {
+        "id": "B-01",
+        "layer": "L1",
+        "domain": "B",
+        "chapter": 1,
+        "title": "手性晶格与宋瓷冰裂",
+        "entry": "works/B-01/live.html",
+        "explainer": "works/B-01/explainer.html"
+      },
+      {
+        "id": "B-02",
+        "layer": "L1",
+        "domain": "B",
+        "chapter": 2,
+        "title": "海绵城市",
+        "entry": "works/B-02/live.html",
+        "explainer": "works/B-02/explainer.html"
+      },
+      {
+        "id": "B-03",
+        "layer": "L1",
+        "domain": "B",
+        "chapter": 3,
+        "title": "寒江涡雪 · 流体与孤舟调音台",
+        "entry": "works/B-03/live.html",
+        "explainer": "works/B-03/explainer.html"
+      },
+      {
+        "id": "B-04",
+        "layer": "L1",
+        "domain": "B",
+        "chapter": 4,
+        "title": "百窗复廊 · 建筑构件实例化与跨工具审校工坊",
+        "entry": "works/B-04/live.html",
+        "explainer": "works/B-04/explainer.html"
+      },
+      {
+        "id": "G-01",
+        "layer": "L1",
+        "domain": "G",
+        "chapter": 5,
+        "title": "日晷石苑 · 晴昼五律机关台",
+        "entry": "works/G-01/live.html",
+        "explainer": "works/G-01/explainer.html"
+      },
+      {
+        "id": "G-02",
+        "layer": "L1",
+        "domain": "G",
+        "chapter": 6,
+        "title": "沉眠圣所 · 白垩石膏与枯木遗迹垂直高塔",
+        "entry": "works/G-02/live.html",
+        "explainer": "works/G-02/explainer.html"
+      },
+      {
+        "id": "G-03",
+        "layer": "L1",
+        "domain": "G",
+        "chapter": 7,
+        "title": "天一阁 · 暗阁守藏人",
+        "entry": "works/G-03/live.html",
+        "explainer": "works/G-03/explainer.html"
+      },
+      {
+        "id": "G-04",
+        "layer": "L1",
+        "domain": "G",
+        "chapter": 8,
+        "title": "熄灯以北",
+        "entry": "works/G-04/live.html",
+        "explainer": "works/G-04/explainer.html"
+      },
+      {
+        "id": "M-01",
+        "layer": "L1",
+        "domain": "M",
+        "chapter": 9,
+        "title": "飞檐与字骨 · 斗拱与动态字形令牌",
+        "entry": "works/M-01/live.html",
+        "explainer": "works/M-01/explainer.html"
+      },
+      {
+        "id": "M-02",
+        "layer": "L1",
+        "domain": "M",
+        "chapter": 10,
+        "title": "典籍循证策展 · 宣纸善本玻璃灯箱光桌",
+        "entry": "works/M-02/live.html",
+        "explainer": "works/M-02/explainer.html"
+      },
+      {
+        "id": "M-03",
+        "layer": "L1",
+        "domain": "M",
+        "chapter": 11,
+        "title": "玫瑰与手术刀 · 红砖营房×光学亚克力玫瑰仪",
+        "entry": "works/M-03/live.html",
+        "explainer": "works/M-03/explainer.html"
+      },
+      {
+        "id": "M-04",
+        "layer": "L1",
+        "domain": "M",
+        "chapter": 12,
+        "title": "清水美术馆 · 安藤风狭缝光与具身工效舱",
+        "entry": "works/M-04/live.html",
+        "explainer": "works/M-04/explainer.html"
+      },
+      {
+        "id": "C-01",
+        "layer": "L1",
+        "domain": "C",
+        "chapter": 13,
+        "title": "活态文创五器 · 混光腔原理台 ⇄ 黄昏书房长案",
+        "entry": "works/C-01/live.html",
+        "explainer": "works/C-01/explainer.html"
+      },
+      {
+        "id": "C-02",
+        "layer": "L1",
+        "domain": "C",
+        "chapter": 14,
+        "title": "《灵凫》宋错金银凫尊 · 捕捉连杆台 ⇄ 午后窗边书桌",
+        "entry": "works/C-02/live.html",
+        "explainer": "works/C-02/explainer.html"
+      },
+      {
+        "id": "C-03",
+        "layer": "L1",
+        "domain": "C",
+        "chapter": 15,
+        "title": "器物呼吸与平静电路 · 迟滞原理台 ⇄ 书斋一日四时",
+        "entry": "works/C-03/live.html",
+        "explainer": "works/C-03/explainer.html"
+      },
+      {
+        "id": "C-04",
+        "layer": "L1",
+        "domain": "C",
+        "chapter": 16,
+        "title": "不倒翁手感与真机开料 · 重心试梳台 ⇄ 桌面拨推与 1:1 刀模",
+        "entry": "works/C-04/live.html",
+        "explainer": "works/C-04/explainer.html"
+      },
+      {
+        "id": "X-01",
+        "layer": "L1",
+        "domain": "X",
+        "chapter": 17,
+        "title": "格物美术馆联展 · 同源信号剖面台 ⇄ 第一人称推门看展",
+        "entry": "works/X-01/live.html",
+        "explainer": "works/X-01/explainer.html"
+      }
+    ],
+    "l2Labs": [
+      {
+        "id": "LAB-action-to-hardware",
+        "slug": "action-to-hardware",
+        "layer": "L2",
+        "domain": "C",
+        "title": "格物工坊 · 动作到硬件选型微台",
+        "dir": "labs/action-to-hardware",
+        "entry": "labs/action-to-hardware/index.html"
+      },
+      {
+        "id": "LAB-code2video-pool",
+        "slug": "code2video-pool",
+        "layer": "L2",
+        "domain": "B",
+        "title": "一杆清台 · 代码拍片八步剥层微台 | 格物工坊",
+        "dir": "labs/code2video-pool",
+        "entry": "labs/code2video-pool/index.html"
+      },
+      {
+        "id": "LAB-diorama-cinema",
+        "slug": "diorama-cinema",
+        "layer": "L2",
+        "domain": "M",
+        "title": "尺度、定格抽帧与声画发条微台 · 格物工坊",
+        "dir": "labs/diorama-cinema",
+        "entry": "labs/diorama-cinema/index.html"
+      },
+      {
+        "id": "LAB-impasto-hotel",
+        "slug": "impasto-hotel",
+        "layer": "L2",
+        "domain": "M",
+        "title": "格物工坊 · 旅馆微台",
+        "dir": "labs/impasto-hotel",
+        "entry": "labs/impasto-hotel/index.html"
+      },
+      {
+        "id": "LAB-lie-factor",
+        "slug": "lie-factor",
+        "layer": "L2",
+        "domain": "M",
+        "title": "一秒戳穿数据谎言台 · 格物工坊",
+        "dir": "labs/lie-factor",
+        "entry": "labs/lie-factor/index.html"
+      },
+      {
+        "id": "LAB-paper-fold",
+        "slug": "paper-fold",
+        "layer": "L2",
+        "domain": "C",
+        "title": "折纸机关与闭合微台 · 格物工坊",
+        "dir": "labs/paper-fold",
+        "entry": "labs/paper-fold/index.html"
+      },
+      {
+        "id": "LAB-recoil-risk",
+        "slug": "recoil-risk",
+        "layer": "L2",
+        "domain": "G",
+        "title": "倍率与回弹临界台 · 格物工坊",
+        "dir": "labs/recoil-risk",
+        "entry": "labs/recoil-risk/index.html"
+      },
+      {
+        "id": "LAB-tray-inertia",
+        "slug": "tray-inertia",
+        "layer": "L2",
+        "domain": "G",
+        "title": "滑行、容错与惯性微台 · 格物工坊",
+        "dir": "labs/tray-inertia",
+        "entry": "labs/tray-inertia/index.html"
+      },
+      {
+        "id": "LAB-wing-pcb-fit",
+        "slug": "wing-pcb-fit",
+        "layer": "L2",
+        "domain": "C",
+        "title": "翼下显隐、接口追踪与光色微台 · 格物工坊",
+        "dir": "labs/wing-pcb-fit",
+        "entry": "labs/wing-pcb-fit/index.html"
+      }
+    ],
+    "l3Specials": [
+      {
+        "id": "SPEC-aftermath-diorama",
+        "slug": "aftermath-diorama",
+        "layer": "L3",
+        "domain": "G",
+        "title": "流动沙盘 · Aftermath Living Diorama IV",
+        "dir": "special/aftermath-diorama",
+        "entry": "special/aftermath-diorama/index.html",
+        "explainer": "special/aftermath-diorama/explainer.html"
+      },
+      {
+        "id": "SPEC-asia-city",
+        "slug": "asia-city",
+        "layer": "L3",
+        "domain": "M",
+        "title": "ASIA CITY · 亚洲城市文化国际海报展 · 穿屏入展 R2.2",
+        "dir": "special/asia-city",
+        "entry": "special/asia-city/index.html",
+        "explainer": null
+      },
+      {
+        "id": "SPEC-bamboo-atlas",
+        "slug": "bamboo-atlas",
+        "layer": "L3",
+        "domain": "M",
+        "title": "竹境 · 世界竹林漫游与竹境纲目",
+        "dir": "special/bamboo-atlas",
+        "entry": "special/bamboo-atlas/index.html",
+        "explainer": "special/bamboo-atlas/explainer.html"
+      },
+      {
+        "id": "SPEC-banquet-popup",
+        "slug": "banquet-popup",
+        "layer": "L3",
+        "domain": "C",
+        "title": "一拉就开席 · 格物工坊",
+        "dir": "special/banquet-popup",
+        "entry": "special/banquet-popup/index.html",
+        "explainer": "special/banquet-popup/explainer.html"
+      },
+      {
+        "id": "SPEC-blueprint-brief",
+        "slug": "blueprint-brief",
+        "layer": "L3",
+        "domain": "C",
+        "title": "格物工坊 · 檐兽蓝图立项台",
+        "dir": "special/blueprint-brief",
+        "entry": "special/blueprint-brief/index.html",
+        "explainer": "special/blueprint-brief/explainer.html"
+      },
+      {
+        "id": "SPEC-cat-express",
+        "slug": "cat-express",
+        "layer": "L3",
+        "domain": "M",
+        "title": "午夜喵专列 · 格物工坊 M2-02",
+        "dir": "special/cat-express",
+        "entry": "special/cat-express/index.html",
+        "explainer": "special/cat-express/explainer.html"
+      },
+      {
+        "id": "SPEC-hotel-1999",
+        "slug": "hotel-1999",
+        "layer": "L3",
+        "domain": "M",
+        "title": "千禧旅馆 1999 · Hôtel de l’An 2000",
+        "dir": "special/hotel-1999",
+        "entry": "special/hotel-1999/index.html",
+        "explainer": "special/hotel-1999/explainer.html"
+      },
+      {
+        "id": "SPEC-lingfu-pcb",
+        "slug": "lingfu-pcb",
+        "layer": "L3",
+        "domain": "C",
+        "title": "灵凫 · 翼下藏光｜自绘羽脉 PCB 与入壳装配工坊",
+        "dir": "special/lingfu-pcb",
+        "entry": "special/lingfu-pcb/index.html",
+        "explainer": "special/lingfu-pcb/explainer.html"
+      },
+      {
+        "id": "SPEC-mistport-v8",
+        "slug": "mistport-v8",
+        "layer": "L3",
+        "domain": "G",
+        "title": "雾港夜航 · MISTPORT",
+        "dir": "special/mistport-v8",
+        "entry": "special/mistport-v8/index.html",
+        "explainer": "special/mistport-v8/explainer.html"
+      },
+      {
+        "id": "SPEC-phoenix-crown",
+        "slug": "phoenix-crown",
+        "layer": "L3",
+        "domain": "B",
+        "title": "凤衔珠 · 第九只凤 ／ 格物工坊 B-00",
+        "dir": "special/phoenix-crown",
+        "entry": "special/phoenix-crown/index.html",
+        "explainer": "special/phoenix-crown/explainer.html"
+      },
+      {
+        "id": "SPEC-pointcloud-island",
+        "slug": "pointcloud-island",
+        "layer": "L3",
+        "domain": "C",
+        "title": "点彩成岛 · 细彩版",
+        "dir": "special/pointcloud-island",
+        "entry": "special/pointcloud-island/index.html",
+        "explainer": "special/pointcloud-island/explainer.html"
+      },
+      {
+        "id": "SPEC-scutari-walk",
+        "slug": "scutari-walk",
+        "layer": "L3",
+        "domain": "M",
+        "title": "1855 长廊 · 1854.04—1856.03 | 格物工坊",
+        "dir": "special/scutari-walk",
+        "entry": "special/scutari-walk/index.html",
+        "explainer": "special/scutari-walk/explainer.html"
+      },
+      {
+        "id": "SPEC-steady-tray",
+        "slug": "steady-tray",
+        "layer": "L3",
+        "domain": "G",
+        "title": "端稳了！ · 小满饭庄｜格物工坊",
+        "dir": "special/steady-tray",
+        "entry": "special/steady-tray/index.html",
+        "explainer": "special/steady-tray/explainer.html"
+      },
+      {
+        "id": "SPEC-tide-station",
+        "slug": "tide-station",
+        "layer": "L3",
+        "domain": "G",
+        "title": "子夜水闸 · 观澜守夜 | 格物工坊",
+        "dir": "special/tide-station",
+        "entry": "special/tide-station/index.html",
+        "explainer": "special/tide-station/explainer.html"
+      },
+      {
+        "id": "SPEC-yanshou-r2-unity",
+        "slug": "yanshou-r2-unity",
+        "layer": "L3",
+        "domain": "X",
+        "title": "檐兽 · R2 五块青釉雕塑工业资产包（Blender + Unity）",
+        "dir": "special/yanshou-r2-unity",
+        "entry": "special/yanshou-r2-unity/index.html",
+        "explainer": null
+      }
+    ]
+  },
+  "largeFilesOver50MiB": [
+    {
+      "path": "special/asia-city/film/ASIA-CITY_R2.2_35s.mp4",
+      "sizeBytes": 161194564,
+      "sizeMiB": 153.73
+    },
+    {
+      "path": "special/hotel-1999/hotel_1999_director_cut.mp4",
+      "sizeBytes": 142077147,
+      "sizeMiB": 135.5
+    }
+  ]
+}

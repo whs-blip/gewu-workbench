@@ -1,0 +1,22 @@
+# 文本文件统一行尾规范
+* text=auto eol=lf
+*.bat text eol=crlf
+
+# 二进制三维、点云、图像、音频与影片资产禁止行尾转换（>100 MiB 无损成片托管于 GitHub Release v3.2）
+*.mp4 binary
+*.mov binary
+*.webm binary
+*.blend binary
+*.fbx binary
+*.glb binary
+*.ply binary
+*.stl binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.woff2 binary

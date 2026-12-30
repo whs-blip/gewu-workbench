@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "caseId": "Pack-00",
+  "seed": 8603,
+  "units": {
+    "angle": "°",
+    "damping": "s⁻¹",
+    "roughness": "",
+    "volume": "%",
+    "radius": "m",
+    "cx": "m",
+    "cy": "m",
+    "cz": "m",
+    "azimuth": "°",
+    "elevation": "°",
+    "noise": "mm",
+    "burn": "mm"
+  },
+  "knobs": {
+    "angle": 8,
+    "damping": 0,
+    "roughness": 0.22,
+    "volume": 65,
+    "radius": 0.18,
+    "cx": 0,
+    "cy": 0.24,
+    "cz": 0,
+    "azimuth": 0,
+    "elevation": 0,
+    "noise": 6,
+    "burn": 1.5
+  }
+}

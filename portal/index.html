@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>格物工坊 · 智能艺术与创新设计</title>
+<link rel="stylesheet" href="./portal.css">
+<link rel="icon" href="../mark.svg">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+<header>
+ <div class="bar wrap">
+  <a class="brand" href="#works">
+   <span class="brand-mark"><svg viewBox="0 0 42 42" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 6h30v30H6zM21 6v6m-5 5c2-5 8-5 10 0l3 9H13zl3-9m-6 13h22"/><circle cx="21" cy="30" r="1.8" fill="currentColor"/></svg></span>
+   <span class="brand-text"><strong data-brand>格物工坊</strong><small>智能艺术与创新设计 · 实时数字展馆</small></span>
+  </a>
+  <nav aria-label="门户工具">
+   <a href="#works">作品展馆</a><a href="#gate">发布核验</a><a href="#composer">技能组合</a><a href="#contract">契约评测</a>
+  </nav>
+  <div class="head-actions">
+   <span class="live-pill" id="liveBadge" title="已实装并核验通过的章节作品数"><i aria-hidden="true"></i><span>0 / 17</span></span>
+   <a class="button jump" href="../live.html">校准台 <span>↗</span></a>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <p class="notice" id="offline" role="alert">请运行根目录的 start.command 或 start.bat，再通过本机服务打开本页。当前未核验。</p>
+ <section id="works" hidden>
+  <div class="hero">
+   <div class="hero-copy">
+    <div class="eyebrow"><span class="spark"></span> PACK-00　/　共享 WebGPU 调试底座</div>
+    <h1>听瓷<span>青釉悬钟</span></h1>
+    <p class="hero-lead">松开木槌，定格钟声响起的那一帧。<br>剖开釉面，观察木槌与钟唇相接的物理边界。</p>
+    <p class="hero-verse">大音希声，音声相和　·　《道德经》</p>
+    <div class="hero-specs" aria-label="校准台基准尺寸">
+     <span><small>钟唇口径</small><b id="specDiameter">Ø 320 mm</b></span>
+     <span><small>悬臂摆长</small><b id="specArm">L 180 mm</b></span>
+     <span><small>溶解球径</small><b id="specRadius">r 0.18 m</b></span>
+     <span><small>固定步长</small><b>120 Hz</b></span>
+    </div>
+    <div class="tools">
+     <a class="button primary" href="../live.html">进入校准工作台　↗</a>
+     <a class="button gold-btn" href="../special/phoenix-crown/index.html">序曲 B-00 · 凤衔珠（九龙九凤冠 R2）　↗</a>
+     <a class="button gold-btn" href="../special/hotel-1999/index.html">千禧旅馆 1999 R9　↗</a>
+     <a class="button gold-btn" href="../special/pointcloud-island/index.html">点彩成岛 3D 打印　↗</a>
+    </div>
+   </div>
+   <div class="drawing">
+    <div class="drawing-frame">
+     <span class="drawing-tag">CALIBRATION RIG · WEBGPU + TSL</span>
+     <svg viewBox="0 0 540 290" role="img" aria-label="青瓷钟和木槌的正视结构示意，非实机图">
+      <defs>
+       <linearGradient id="jade"><stop stop-color="#183839"/><stop offset=".27" stop-color="#b4dbd0"/><stop offset=".43" stop-color="#69a599"/><stop offset=".92" stop-color="#194241"/><stop offset="1" stop-color="#487d75"/></linearGradient>
+       <linearGradient id="gold"><stop stop-color="#7c502e"/><stop offset=".3" stop-color="#f0c896"/><stop offset="1" stop-color="#7e6144"/></linearGradient>
+       <pattern id="mesh" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 22V0H22" stroke="#c7e3da" opacity=".11" fill="none"/></pattern>
+       <clipPath id="field"><circle r="100" cx="201" cy="152"/></clipPath>
+       <path id="shell" d="M246 89Q199 94 196 143Q194 182 165 199V212Q246 231 327 212V199Q298 182 296 143Q293 94 246 89Z"/>
+      </defs>
+      <rect x="0" width="540" height="290" fill="url(#mesh)"/>
+      <g fill="none" stroke="#628881" stroke-width=".9">
+       <path d="M55 243H475 M246 20V274M246 88H420M246 216H420" stroke-dasharray="4 5"/>
+       <path d="M83 255H418L409 244H92Z" fill="#233434"/>
+       <path d="M111 245V59H387V245M93 59H405" stroke="url(#gold)" stroke-width="7"/>
+       <path d="M112 99Q120 68 152 60M347 60Q376 68 386 99M246 60V78" stroke="#c8a072" stroke-width="3"/>
+       <circle cx="246" cy="84" r="7" stroke="#cea26c" stroke-width="3"/>
+       <use href="#shell" fill="#132122" stroke="#8cbdb6"/>
+       <g id="ribs"></g>
+       <g clip-path="url(#field)">
+        <use href="#shell" fill="url(#jade)" stroke="#c5ead9"/>
+        <path d="M196 133Q246 143 296 133M196 137Q246 147 296 137M165 200Q246 221 327 200M165 205Q246 226 327 205" stroke="#25514b" stroke-width="2"/>
+        <path d="M196 134Q246 144 296 134M165 202Q246 223 327 202" stroke="#def0d4"/>
+       </g>
+       <circle class="scan-ring" r="100" cx="201" cy="152" stroke="#8ce0c9" stroke-dasharray="3 5" opacity=".72"/>
+       <path d="M279 89A100 100 0 0 1 278 216" stroke="#f5cfa0" stroke-width="2.4"/>
+       <path d="M342 60V103L356 202" stroke="#d4a269" stroke-width="4"/>
+       <circle cx="342" cy="103" r="5" fill="#eab97f" stroke="#644c38"/>
+       <circle cx="356" cy="202" r="10" fill="#b77246" stroke="#f4c791" stroke-width="1.8"/>
+       <path d="M342 109V205M331 200Q350 213 374 197" stroke="#eab977" stroke-dasharray="3 3"/>
+       <path d="M357 176L416 151H498M155 158H46M165 217V234M327 217V234M165 230H215M277 230H327" stroke="#a7c4be"/>
+      </g>
+      <g font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#c7ddd7"><text x="222" y="235" id="diameter"></text><text x="419" y="143" id="arm"></text><text x="49" y="150" id="radius"></text></g>
+     </svg>
+    </div>
+   </div>
+  </div>
+
+  <div id="playableWrap" class="playable-wrap">
+   <div class="section-head">
+    <div>
+     <div class="eyebrow"><span class="spark"></span> PLAYABLE WORLDS &amp; CAPTURE LABS　/　破箱入境 · 完整实玩与空间特展</div>
+     <h2>小原理台 ⇄ 完整可玩现场</h2>
+     <p class="meta">学完单点原理后，直接撤掉小方盒边界：既可在全书序曲《凤衔珠 R2》轻推明代九龙九凤冠回眸寻找背面低头衔珠的第九只凤并对比 120Hz 悬珠余摆与贴牢差异、步入 1999 巴黎跨年夜七层法式油画旅馆体验 90 秒一镜到底与空间光圈连穿七境、上传任意画作/照片升维成点彩粒子立体块并导出真机 3D 打印、进微实验台核对代码拍片八步剥层、128 点燕鸥振翅、二阶阻尼、汤碗惯性、12fps 定格抽帧、数据谎言因子、羽脉 PCB 留白、折纸闭合与动作选型盲测，也能步入雨夜江城、开放港城、子夜蓄洪闸站、小满饭庄晚市、穿屏拱顶亚洲海报展廊、黄铜微缩定格景箱、1855 红砖长廊、白昼硬件实验桌、阳光亚麻立体书、檐兽蓝图立项台与五块青釉商业引擎资产、全球 23 处三维竹海与 12.2 米无限流式剖面沙盘亲手体验。</p>
+    </div>
+    <span class="meta showcase-note">17 座完整实玩、空间特展与引擎资产 · 纯离线即玩</span>
+   </div>
+   <div class="playable-grid">
+    <article class="exhibit-card playable-card" data-mode="craft">
+     <div class="exhibit-stage">
+      <img src="../special/phoenix-crown/preview.webp" alt="《凤衔珠 · 第九只凤》明孝端皇后九龙九凤冠 R2 新版花丝金龙与点翠珠翠正面实机" loading="lazy">
+      <img class="layer-hover" src="../special/phoenix-crown/preview-back.webp" alt="《凤衔珠 · 第九只凤》回眸冠后局部：第九只翠凤低头衔东珠与红蓝宝滴珠微距" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">全书序曲 B-00 · 明九龙九凤冠数字演绎与悬珠余摆（R2 实机）</span>
+       <span class="stage-chip">悬停看冠后低头衔珠的第九只凤</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>花丝点翠 R2 重构 · 120Hz 喙下悬珠余摆 vs 贴牢 · 冠胎透视拆解</span>
+       <span>回眸寻九凤</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>凤衔珠 · 第九只凤<span>明孝端皇后九龙九凤冠数字演绎与悬珠余摆 · R2</span></h3>
+      <p class="exhibit-focus">“八只凤在额前，第九只藏在哪里？”——点击 <strong>「回眸 ⟶」</strong> 转至凤冠背面，看见最后一只低头俯视的翠凤：冠身已停，喙下金环所衔珠滴仍在双层珍珠梅花连弧间轻颤。支持 <code>赏冠 / 冠胎透视 / 0–100% 结构拆解 / 三幅工艺图版</code>，并可在 <code>?lab=pearl</code> 一键对比「自由悬挂 vs 刚性贴牢」及调校摆长与阻尼。</p>
+      <p class="exhibit-verse">动静相生，余韵不绝　·　前言物性切口序曲 × 第三篇馆藏器物数字演绎标杆</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/phoenix-crown/index.html">赏冠与回眸寻九凤 ↗</a>
+       <a class="button gold-btn sm" href="../special/phoenix-crown/index.html?lab=pearl">近看悬珠余摆微台 ↗</a>
+       <a class="button ghost sm" href="../special/phoenix-crown/explainer.html">R1→R2 考据与图版</a>
+      </div>
+     </div>
+    </article>
+    <article class="exhibit-card playable-card" data-mode="media">
+     <div class="exhibit-stage">
+      <img src="../special/hotel-1999/assets/previews/game.webp" alt="《千禧旅馆 1999 · Hôtel de l’An 2000》0F 雨夜翡翠大理石总台、1999 弯屏 CRT 与新艺术铸铁笼式电梯实机" loading="lazy">
+      <img class="layer-hover" src="../labs/impasto-hotel/catalog/passage.webp" alt="《千禧旅馆 1999 · R9 穿门漫游》SS 地下爵士吧金色空间光圈直通 501 午夜月海露台实机" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">第二篇 S-05 · 七层法式油画三维电影与穿门合订版（R9 实机）</span>
+       <span class="stage-chip">悬停看实时空间传送门连穿七境</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>90s 七层长镜 · 实时双相机穿门 · 34.3万点《云上点彩》</span>
+       <span>含 MP4 ＆ 11幅 4K 图版</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>千禧旅馆 1999<span>七层法式厚涂油画三维长镜、空间穿门与云上点彩 · R9</span></h3>
+      <p class="exhibit-focus">1999 年跨年夜最后两分钟的巴黎旅馆：既可放映或随时接管贯通 <code>SS→0F→1F→2F→3F→4F→5F</code> 七层异质空间的 <code>90 秒</code> 一镜到底三维油画电影（按 <code>B</code> 剥开白模与沿边油画笔触、按 <code>X</code> 看七层电梯纵剖与 <code>380Hz→14kHz</code> 门缝声圈），也能切入 R9 <strong>「穿门漫游」</strong>连穿七境或按 <code>Q</code> 亲手掷门，并在合订目录直达四项视听微台与 <code>34.3 万</code> 粒子《云上点彩》印画室。</p>
+      <p class="exhibit-verse">户枢不蠹，光影相生　·　第 10 章三维油画电影 × 第 12 章实时空间传送门双冠旗舰</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/hotel-1999/index.html">步入千禧旅馆主片 ↗</a>
+       <a class="button gold-btn sm" href="../special/hotel-1999/passage.html">连穿七境传送门 ↗</a>
+       <a class="button ghost sm" href="../labs/impasto-hotel/00-START.html">R9 合订总目录·微台·点彩</a>
+      </div>
+     </div>
+    </article>
+    <article class="exhibit-card playable-card" data-mode="craft">
+     <div class="exhibit-stage">
+      <img src="../special/pointcloud-island/preview.webp" alt="《点彩成岛 · 细彩版》修拉《大碗岛的星期天下午》0.32× 哑光细彩 92,545 颗三维点彩浮岛实机" loading="lazy">
+      <img class="layer-hover" src="../special/pointcloud-island/preview-roam.webp" alt="《点彩成岛 · 细彩版》按 R 步入梵高《星夜》72,699 颗细彩旋流夜村第一人称漫游实机" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">空间 CH 09/12 × 智造 CH 16 · 细彩点云与 3D 打印（Fine Edition）</span>
+       <span class="stage-chip">悬停看 1:100 破箱入画第一人称漫游</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>0.32× 哑光细彩/圆珠/方块 · 最高 9.25 万彩点 · PNG/PLY/STL/SVG</span>
+       <span>单页离线 · 可打印</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>点彩成岛 · 细彩版<span>画作立体块、0.32× 哑光细彩粒子化、微缩漫游与 3D 打印工坊</span></h3>
+      <p class="exhibit-focus">全新升级 <code>0.32×</code> 哑光细彩笔触（可细至 <code>0.12×</code>，随时切换细彩 / 圆珠 / 方块）：拖入任意画作或老照片（内置修拉《大碗岛》<code>92,545</code> 点、《星夜》<code>72,699</code> 点、《千里江山》《翁弗勒尔灯塔》），观看彩点从云层落向线框成形，支持局部地形抬高/压低微雕、水晶预览、按 <code>R</code> 步入画中散步漫游，并一键直出 <code>2560px</code> 无界面 <code>.PNG</code>、全彩 <code>.PLY</code>、<code>114,240</code> 面水密 <code>.STL</code> 与五层 <code>.SVG</code>。</p>
+      <p class="exhibit-verse">散则成气，聚则成形　·　第 9/12 章点彩空间解构 × 第 16 章增材制造闭环旗舰</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/pointcloud-island/index.html">进入细彩点云工坊 ↗</a>
+       <a class="button gold-btn sm" href="../special/pointcloud-island/index.html?preset=starry&amp;view=roam">步入《星夜》画中漫游 ↗</a>
+       <a class="button ghost sm" href="../special/pointcloud-island/explainer.html">点彩与制造讲义</a>
+      </div>
+     </div>
+    </article>
+    <article class="exhibit-card playable-card" data-mode="media">
+     <div class="exhibit-stage">
+      <img src="../labs/code2video-pool/preview.webp" alt="《一杆清台 · 代码拍片八步剥层微台》WebGPU/TSL 程序化胡桃木台球桌与黑八进袋实机" loading="lazy">
+      <img class="layer-hover" src="../labs/code2video-pool/preview-diagram.webp" alt="《一杆清台》60 杆自动试打寻优扇面图与对 AI 这样说导演口令卡" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">导论 CH 04 × 视听 CH 10 · 白盒拍片母机</span>
+       <span class="stage-chip">悬停看 60 杆物理寻优与导演口令</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>WebGPU TSL · 1920 Hz 刚体 · 模态合成音</span>
+       <span>八球逐层剥开</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>一杆清台<span>代码拍片（Code-to-Video）八步剥层微台</span></h3>
+      <p class="exhibit-focus">“这一杆，全是用代码写出来的”：点开 1～8 号彩球逐层剥开 <code>Three.js</code> 网格细分、53 构件错峰入场、缓动曲线、<code>1,920 Hz</code> 批量试打 60 杆挑进袋杆、<code>TSL</code> 零贴图木纹、<code>噪声+球共振</code>合成音、<code>720 帧</code>倒放零误差总控与 <code>FFmpeg</code> 变化宏块，每步附一句可直接复制的「对 AI 这样说」口令，并可亲手拉杆击球。</p>
+      <p class="exhibit-verse">执古之道，以御今之有　·　《道德经》 · 导论工具桥接 × 第 10 章程序化视听桥梁</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../labs/code2video-pool/index.html">进入八步剥层微台 ↗</a>
+       <a class="button gold-btn sm" href="../labs/code2video-pool/index.html?mode=play">亲手瞄准打一杆 ↗</a>
+       <a class="button ghost sm" href="../labs/code2video-pool/explainer.html">八步口令总表</a>
+      </div>
+     </div>
+    </article>
+    <article class="exhibit-card playable-card" data-mode="game">
+     <div class="exhibit-stage">
+      <img src="../works/G-04/assets/previews/game.webp" alt="《熄灯以北》雨夜江城三分钟骑行实机" loading="lazy">
+      <img class="layer-hover" src="../works/G-04/lab/wing/desktop.png" alt="《熄灯以北》燕鸥 128 点振翅捕捉实验台" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">CH 08 · G-04 破箱标杆</span>
+       <span class="stage-chip">悬停看 128 点振翅捕捉台</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>120 Hz 骑行 · 30 Hz 燕鸥群飞</span>
+       <span>三阶穿透示范</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>熄灯以北<span>雨夜江城三分钟完整骑行</span></h3>
+      <p class="exhibit-focus">先在独立 <code>/lab/wing/</code> 核对燕鸥 128 个表面控制点的振翅姿态，再撤去暗棚外框握住车把骑行过江、替六扇窗落帘，在两夜对照里亲历“只换一扇亮着的窗，归途为何截然不同”。</p>
+      <p class="exhibit-verse">五色令人目盲；知止不殆　·　《道德经》</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../works/G-04/live.html">开始三分钟骑行实玩 ↗</a>
+       <a class="button gold-btn sm" href="../works/G-04/lab/wing/index.html">128 点振翅捕捉台 ↗</a>
+       <a class="button ghost sm" href="../works/G-04/explainer.html">原理长文</a>
+      </div>
+     </div>
+    </article>
+
+    <article class="exhibit-card playable-card" data-mode="game">
+     <div class="exhibit-stage">
+      <img src="../special/mistport-v8/preview.webp" alt="《雾港夜航 V8》雨夜海港开放街区实机" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">第一篇 G-III · 开放街区（P0 升级）</span>
+       <span class="stage-chip">X 剖面 · 三档降级 · 防重播</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>WebGL2 · 本地状态锁 + 60 段语音</span>
+       <span>纯离线即玩</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>雾港夜航 V8<span>雨夜海港开放街区</span></h3>
+      <p class="exhibit-focus">把骨骼步态、踩水泼溅、飞车停靠与角色记忆放进一座完整港城：按 <code>F</code> 交谈、按 <code>X</code> 打开教学剖面实时查看帧时/分档/接管防重播与角色记忆状态锁，零外网即玩。</p>
+      <p class="exhibit-verse">游目骋怀，和而不同　·　第一篇综合开放世界实玩参照（P0 既有升级）</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/mistport-v8/index.html">进入雨夜港城 ↗</a>
+       <a class="button gold-btn sm" href="../special/mistport-v8/index.html?xray=1">带 X 剖面体验 ↗</a>
+       <a class="button ghost sm" href="../special/mistport-v8/explainer.html">解剖长文</a>
+      </div>
+     </div>
+    </article>
+
+    <article class="exhibit-card playable-card" data-mode="game">
+     <div class="exhibit-stage">
+      <img src="../special/tide-station/assets/previews/game.webp" alt="《子夜水闸 · 观澜守夜》R2 第一人称雨夜蓄洪闸站实机" loading="lazy">
+      <img class="layer-hover" src="../labs/recoil-risk/preview.webp" alt="《倍率与回弹临界台》二阶阻尼与止盈拐点微实验台" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">第一篇 G-I · 风险街机（R2 实机）</span>
+       <span class="stage-chip">悬停看倍率与回弹临界台</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>Blender 159 部件 · 镜面水 · 观摩接管</span>
+       <span>单闸→三闸</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>子夜水闸 · 观澜守夜<span>雨夜蓄洪闸站第一人称街机</span></h3>
+      <p class="exhibit-focus">先在微台完成「一道闸，第一次存分」，再步入 1:1 青石三拱闸站：6 秒安全缓冲与免锁转向、手握多部件黄铜稳控仪从首轮单闸渐进至三闸联防（含导流标、×2 光圈与保充能 <code>B</code> 键存分）、观摩接管与逐项归零光学。</p>
+      <p class="exhibit-verse">观水有术，必观其澜　·　《孟子·尽心上》 · 第一篇 G-I 风险止盈旗舰</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/tide-station/index.html">进入子夜水闸 ↗</a>
+       <a class="button gold-btn sm" href="../labs/recoil-risk/index.html">倍率与回弹微台 ↗</a>
+       <a class="button ghost sm" href="../special/tide-station/explainer.html">解剖长文</a>
+      </div>
+     </div>
+    </article>
+
+    <article class="exhibit-card playable-card" data-mode="media">
+     <div class="exhibit-stage">
+      <img src="../special/asia-city/stills/ASIA-CITY-01.png" alt="《ASIA CITY · 海报突破纸面》首幕平面海报与暖白展壁实机" loading="lazy">
+      <img class="layer-hover" src="../special/asia-city/stills/ASIA-CITY-09.png" alt="《ASIA CITY · 海报突破纸面》第五幕穿屏拱顶双壁展廊正向海报实机" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">第二篇 M2-01/M2-04 · 双章穿屏展廊（R2.2.1 实机）</span>
+       <span class="stage-chip">悬停看第五幕拱顶双壁展廊</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>16 张亚洲海报 · 六幕 35s 连续运镜 · 网页/展厅同源双态</span>
+       <span>穿屏入展</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>ASIA CITY · 海报突破纸面<span>从平面视觉基因到拱顶三维展廊的六幕空间叙事</span></h3>
+      <p class="exhibit-focus">贯通第 9 章视觉基因不变量（第 1–3 幕破纸成形、星环变阵与版面克制）与第 12 章穿屏空间叙事（第 4–6 幕穿屏降落、拱顶双壁展廊与收束回望）：横向拖曳检视任意一帧，按 <code>H</code> 隐藏控制栏，或切至 <code>35 s</code> 1080p 立体声展厅影片核验网页 WebGL2 与大屏展映同源双态。</p>
+      <p class="exhibit-verse">由平入立，以简驭繁　·　第 9 章 × 第 12 章当代视觉与空间媒体双章旗舰</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/asia-city/index.html">步入六幕交互展线 ↗</a>
+       <a class="button gold-btn sm" href="../special/asia-city/index.html?t=28.533&amp;clean=1">直达拱顶展廊 ↗</a>
+       <a class="button ghost sm" href="../special/asia-city/index.html?film">35s 离线展厅影片</a>
+      </div>
+     </div>
+    </article>
+
+    <article class="exhibit-card playable-card" data-mode="media">
+     <div class="exhibit-stage">
+      <img src="../special/cat-express/assets/previews/game.webp" alt="《午夜喵专列》黄铜织锦窥视景箱与毛毡橘猫微缩电车实机" loading="lazy">
+      <img class="layer-hover" src="../labs/diorama-cinema/preview.webp" alt="《尺度、定格抽帧与声画发条微台》100:1 移轴浅景深、12fps 定格盲比与发条停摆余韵微台" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">第二篇 M2-02 · 微缩定格景箱（R1 实机）</span>
+       <span class="stage-chip">悬停看定格抽帧与声画发条微台</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>100:1 尺度奇旅 · 12fps 偶人律动 · 四轨拟音</span>
+       <span>黄铜窥视匣</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>午夜喵专列<span>黄铜景箱微缩定格短片与多层摄影台</span></h3>
+      <p class="exhibit-focus">先在微台亲手验证移轴浅景深、<code>12fps</code> 定格抽帧 vs <code>60fps</code> 滑腻插帧与发条停摆 <code>1.5 s</code> 余韵，再拧动织锦黄铜框右侧的蝴蝶发条穿梭四幕奇旅：对比硬切 vs 耳机弧依形转场，按 <code>X</code> 侧转 32° 拉开四层实体景片并检视 <code>9:16</code> 竖版重装铜框。</p>
+      <p class="exhibit-verse">致广大而尽精微　·　《中庸》 · 第 10 章高表现力智能影像主案</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/cat-express/index.html">步入黄铜景箱剧场 ↗</a>
+       <a class="button gold-btn sm" href="../labs/diorama-cinema/index.html">定格与发条微台 ↗</a>
+       <a class="button ghost sm" href="../special/cat-express/plates.html">4K 出版图版卷</a>
+      </div>
+     </div>
+    </article>
+
+    <article class="exhibit-card playable-card" data-mode="game">
+     <div class="exhibit-stage">
+      <img src="../special/scutari-walk/assets/previews/game.webp" alt="《1855 长廊》24 拱红砖数据长廊与黄铜玫瑰仪实机" loading="lazy">
+      <img class="layer-hover" src="../labs/lie-factor/preview.webp" alt="《一秒戳穿数据谎言台》开方半径、投影误差与原档 SHA-256 复算台" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">第二篇 M-III · 空间数据长廊（R1 实机）</span>
+       <span class="stage-chip">悬停看一秒戳穿数据谎言台</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>24 拱红砖长廊 · 1858 原档 SHA-256</span>
+       <span>一拱一月</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>1855 长廊<span>1854.04—1856.03 数据漫游与原档验真</span></h3>
+      <p class="exhibit-focus">先在微台亲手复算开方半径（<code>LF=1.000</code>）vs 线性半径（<code>LF=2.778</code>）、等高柱透视投影误差与原档篡改拦截，再步入 120 米 24 拱红砖长廊：按 <code>L</code> 看错误线性虚影刺破穹顶，按 <code>Tab</code> 翻开 1858 原始台账验真。</p>
+      <p class="exhibit-verse">信言不美，美言不信　·　《道德经》 · 第二篇 M-III 诚实数据叙事旗舰</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/scutari-walk/index.html">步入 1855 长廊 ↗</a>
+       <a class="button gold-btn sm" href="../labs/lie-factor/index.html">一秒戳穿谎言微台 ↗</a>
+       <a class="button ghost sm" href="../special/scutari-walk/explainer.html">考据与算式</a>
+      </div>
+     </div>
+    </article>
+
+    <article class="exhibit-card playable-card" data-mode="game">
+     <div class="exhibit-stage">
+      <img src="../special/steady-tray/assets/previews/game.webp" alt="《端稳了！》小满饭庄暖阳跑堂物理街机实机" loading="lazy">
+      <img class="layer-hover" src="../labs/tray-inertia/preview.webp" alt="《滑行、容错与惯性微台》松手滑行、90 ms 宽容窗与盲测微实验台" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">第一篇 S-01 · 跑堂物理街机（R2.3 实机）</span>
+       <span class="stage-chip">悬停看滑行与惯性微台</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>120 Hz 汤面摆 · 三关实玩 · 3×慢放影片</span>
+       <span>一碗险汤</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>端稳了！<span>小满饭庄暖阳手绘跑堂街机</span></h3>
+      <p class="exhibit-focus">先在微台亲手试「松手滑行、90 ms 宽容窗边界（83.3 vs 91.7 ms）与去分静音盲测」，再端起青花馄饨汤穿梭大厅、窄道与急转角：按 <code>X</code> 透视脚底碰撞框与汤面倾角波形，按 <code>U / I</code> 复演只差 1 物理步的救碗瞬间。</p>
+      <p class="exhibit-verse">持而盈之，不如其已　·　《道德经》 · 第 5–8 章一案贯通示范</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/steady-tray/index.html">端起第一碗 ↗</a>
+       <a class="button gold-btn sm" href="../labs/tray-inertia/index.html">滑行与惯性微台 ↗</a>
+       <a class="button ghost sm" href="../special/steady-tray/explainer.html">解剖与三片放映</a>
+      </div>
+     </div>
+    </article>
+
+    <article class="exhibit-card playable-card" data-mode="craft">
+     <div class="exhibit-stage">
+      <img src="../special/lingfu-pcb/assets/previews/game.webp" alt="《灵凫 · 翼下藏光》5200K 白昼硬件实验室开翼露出深青沉金羽脉 PCB" loading="lazy">
+      <img class="layer-hover" src="../labs/wing-pcb-fit/preview.webp" alt="《翼下显隐、接口追踪与光色微台》A/B/C 三态、丝印留白 DRC 与四步追踪" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">第三篇 S-03 · 自绘羽脉 PCB（R1 实机）</span>
+       <span class="stage-chip">悬停看显隐与接口追踪微台</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>5200K 白昼实验桌 · Rev.A/B 对照 · 1:1 导出</span>
+       <span>翼下藏光</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>灵凫 · 翼下藏光<span>自绘羽脉 PCB 与入壳装配工坊</span></h3>
+      <p class="exhibit-focus">先在 5200K 切割垫微台核对 A/B/C 显隐三态、羽脉防压字 DRC 与图 15-4 接口四步追踪，再进三维白昼工作台翻开胡桃木翼：对比 <code>Rev.A</code> 撞杆漏光 vs <code>Rev.B</code>（净距 <code>+4.12 mm</code>），一键导出 1:1 试装 SVG 与 KiCad 工程。</p>
+      <p class="exhibit-verse">致虚极，守静笃 · 器以载道　·　第 14–16 章文创硬件美学巅峰专题</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/lingfu-pcb/index.html">进入白昼硬件工坊 ↗</a>
+       <a class="button gold-btn sm" href="../labs/wing-pcb-fit/index.html">显隐与接口微台 ↗</a>
+       <a class="button ghost sm" href="../special/lingfu-pcb/explainer.html">制板与 4K 图版</a>
+      </div>
+     </div>
+    </article>
+
+    <article class="exhibit-card playable-card" data-mode="craft">
+     <div class="exhibit-stage">
+      <img src="../special/banquet-popup/assets/previews/game.webp" alt="《一拉就开席》三跨页无电家宴立体书实机" loading="lazy">
+      <img class="layer-hover" src="../labs/paper-fold/preview.webp" alt="《折纸机关与闭合微台》起折刚度、三机关闭合、首读停留与纸厚槽余量微台" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">第三篇 S-04 · 无电纸艺立体书（R2 高定彩样版）</span>
+       <span class="stage-chip">悬停看折纸机关与闭合微台</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>12s 巡演 · 席间近看读菜序 · 2×A3 彩样 PDF + 9×A3 刀模</span>
+       <span>纸上家宴</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>一拉就开席<span>无电纸艺家宴三跨页立体书 · R2</span></h3>
+      <p class="exhibit-focus">先在微台亲手验证起折刚度、三机关循环开合与首次试阅 CSV，再翻开阳光亚麻桌上的三跨页家宴立体书：拉红纸签入座、抽上菜条、拨团圆盘点菜盘读菜序，支持 <code>T</code> 键 12 秒巡演、<code>V</code> 键席间近看、<code>X</code> 印前套准与 <code>Tab</code> 导出 2×A3 彩样 PDF 及 9×A3 刀模 SVG。</p>
+      <p class="exhibit-verse">天工开物，因材施巧　·　第 13–16 章无电纸艺双主案 #2</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/banquet-popup/index.html">翻开家宴立体书 ↗</a>
+       <a class="button gold-btn sm" href="../labs/paper-fold/index.html">折纸与闭合微台 ↗</a>
+       <a class="button ghost sm" href="../special/banquet-popup/explainer.html">工艺与刀模长文</a>
+      </div>
+     </div>
+    </article>
+
+    <article class="exhibit-card playable-card" data-mode="craft">
+     <div class="exhibit-stage">
+      <img src="../special/blueprint-brief/assets/previews/game.webp" alt="《檐兽蓝图立项台 · R1》三轨对照与蓝图交互立项台实机" loading="lazy">
+      <img class="layer-hover" src="../special/blueprint-brief/assets/previews/xray.webp" alt="《檐兽蓝图立项台 · R1》76×64×52 mm 端侧硬件内部占位与三轨 BOM 透视实机" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">第三篇 C2-01（ST-08 R1）· 蓝图立项与三轨选型</span>
+       <span class="stage-chip">悬停看端侧硬件内部占位透视</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>¥32 / ¥105 / ¥168 三轨对照 · 去皮盲测 · IID 三环</span>
+       <span>蓝图立项台</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>檐兽蓝图立项台 · R1<span>三轨形态对照、垂脊骨线提取与端侧伴侣教学蓝图</span></h3>
+      <p class="exhibit-focus">先在动作选型微台验证“去掉纹样后动作是否成立”，再入蓝图台横向比较无电纸艺（<code>¥32</code>）、曲木艺术电路（<code>¥105</code>）与端侧 AI 伴侣（<code>¥168</code>）三轨方案，完成垂脊三骨线提取、去皮盲测与 <code>76×64×52 mm</code> 教学占位示意（注：仅作课堂蓝图推演，非量产结构/PCB）。</p>
+      <p class="exhibit-verse">先立其大，而后器成　·　第 13 / 16 章 ST-08 当代硬件生态延展（R1）</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/blueprint-brief/index.html">打开蓝图立项台 ↗</a>
+       <a class="button gold-btn sm" href="../labs/action-to-hardware/index.html">动作选型微台 ↗</a>
+       <a class="button ghost sm" href="../special/blueprint-brief/plates.html">4K 实机图版卷</a>
+      </div>
+     </div>
+    </article>
+
+    <article class="exhibit-card playable-card" data-mode="craft">
+     <div class="exhibit-stage">
+      <img src="../special/yanshou-r2-unity/Assembly.png" alt="《檐兽 · 五块斜缝青釉雕塑（R2）》四道斜缝五分件青釉露胎三维总装与拆解图版" loading="lazy">
+      <img class="layer-hover" src="../special/blueprint-brief/assets/previews/dissolve.webp" alt="《檐兽》形态骨线与拆解视角对照预览" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">第三篇 C2-01（ST-08 R2）· Blender 4.3 + Unity 工业资产</span>
+       <span class="stage-chip">悬停看骨线拆解对照</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>123.7 mm · 5 块斜缝网格 · 493k 面 · Built-in/URP/HDRP</span>
+       <span>商业引擎交接</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>檐兽 · 五块斜缝青釉雕塑（R2）<span>青釉露胎分件建模与 Blender → Unity 规范资产包</span></h3>
+      <p class="exhibit-focus">与 R1 概念蓝图并行演进的雕塑分件工程支线：<code>123.67 × 90.80 × 33.51 mm</code> 整兽以四道斜缝切为 <code>YS01–YS05</code> 五块独立网格（<code>493,620</code> 三角面、共用 4K PBR 与 RGBA 打包贴图），含原生 Blender <code>pull_mm / spread_mm</code> 驱动及 Unity 一键管线识别与四轴心吸附回拼 C# 脚本。</p>
+      <p class="exhibit-verse">器分五合，毫厘归位　·　第 14 / 16 章三维分件造型与商业引擎交接示范（R2）</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/yanshou-r2-unity/index.html">查看五分件与 Unity 规范 ↗</a>
+       <a class="button gold-btn sm" href="../special/blueprint-brief/index.html?plate=xray-layout">对照 R1 内部占位 ↗</a>
+       <a class="button ghost sm" href="../special/blueprint-brief/explainer.html">考据与立项说明</a>
+      </div>
+     </div>
+    </article>
+
+    <article class="exhibit-card playable-card" data-mode="media">
+     <div class="exhibit-stage">
+      <img src="../special/bamboo-atlas/views/0.webp" alt="《竹境 · Bamboo Atlas》安吉大竹海实时三维竹林与晨昏光影实机" loading="lazy">
+      <img class="layer-hover" src="../special/bamboo-atlas/folio/silk/moso.webp" alt="《竹境纲目》宋院体金绢风格毛竹图谱与《本草纲目》对读" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">跨篇特展 M-S5 · 数字人文与国际展赛范本</span>
+       <span class="stage-chip">悬停看《竹境纲目》金绢图谱</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>6 洲 23 处竹林 · 14,438 条标本 · 14 段原声</span>
+       <span>SIGGRAPH 范本</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>竹境 · Bamboo Atlas<span>世界竹林漫游、本草对读与 SIGGRAPH 展陈范本</span></h3>
+      <p class="exhibit-focus">在 6 大洲 23 处实时三维竹林间漫游静观（安吉观笋出箨、卧龙遇大熊猫、拉努马法纳看雨林侧芽），按 <code>B</code> 翻开五卷金绢双语《竹境纲目》对读《本草纲目》与原声，按 <code>M</code> 查阅全球 <code>14,438</code> 条木本竹标本；附 <code>2×2 m</code> 单屏展陈与投展申报范本。</p>
+      <p class="exhibit-verse">仰观宇宙之大，俯察品类之盛　·　《兰亭集序》 · 第二篇 × 第 17 章国际展赛转化范本</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/bamboo-atlas/index.html?lang=zh">步入 23 处三维竹林 ↗</a>
+       <a class="button gold-btn sm" href="../special/bamboo-atlas/index.html?lang=zh#book/p0">翻开《竹境纲目》 ↗</a>
+       <a class="button ghost sm" href="../special/bamboo-atlas/explainer.html">SIGGRAPH 展陈卷</a>
+      </div>
+     </div>
+    </article>
+
+    <article class="exhibit-card playable-card" data-mode="game">
+     <div class="exhibit-stage">
+      <img src="../special/aftermath-diorama/docs/preview.webp" alt="《流动沙盘 · 12.2 米无限路》暴雨夜旧城与地下五层地质管线剖面实机" loading="lazy">
+      <img class="layer-hover" src="../special/aftermath-diorama/docs/bridge.webp" alt="《流动沙盘》风雪天气钢拱桥模块与双平面流式裁剪对照" loading="lazy">
+      <div class="stage-top">
+       <span class="stage-id">第一篇 × 导论 G-S2 · 流式沙盘与跨端管线</span>
+       <span class="stage-chip">悬停看风雪钢拱桥模块</span>
+      </div>
+      <div class="stage-bottom">
+       <span><i class="dot"></i>12.2 m 双段流式剖面 · 68 行 TSL 压草 · 959 KB 轻量版</span>
+       <span>默认静音</span>
+      </div>
+     </div>
+     <div class="exhibit-body">
+      <h3>流动沙盘 · 12.2 米无限路<span>流式地质剖面、TSL 压草物理与跨端管线</span></h3>
+      <p class="exhibit-focus">为什么 <code>12.2 米</code> 的路永远开不到头，按 <code>S</code> 倒车退回上一条街，刚才压弯的野草、车辙和每颗碎石却分毫不差留在原地？切换 5 种天气与「履带微距」直击 <code>68 行</code> WebGPU TSL 实时压草回弹、下探地下五层管线剖面，并同台对比 <code>959 KB</code> 移动端 WebGL 2 瘦身包（注：含闪电与声效，默认静音）。</p>
+      <p class="exhibit-verse">尺幅千里，循环往复　·　第 6 章流式空间生成 × 第 4 章无头 Blender 跨端打包范本</p>
+      <div class="exhibit-actions">
+       <a class="button primary sm" href="../special/aftermath-diorama/index.html">进入 WebGPU 沙盘 ↗</a>
+       <a class="button gold-btn sm" href="../special/aftermath-diorama/minitool/index.html">959KB 轻量版对照 ↗</a>
+       <a class="button ghost sm" href="../special/aftermath-diorama/explainer.html">白盒与管线解剖</a>
+      </div>
+     </div>
+    </article>
+   </div>
+  </div>
+
+  <div id="atlasWrap" class="atlas-wrap" hidden>
+   <div class="section-head">
+    <div>
+     <div class="eyebrow"><span class="spark"></span> ECOSYSTEM TREE · V3.2　/　三大方向 · 十二支线 · 十二母题</div>
+     <h2>格物进阶生命树与母题矩阵</h2>
+     <p class="meta" id="atlasNote">稳守 17 章核心主干，按三大方向十二条支线逐级延展基础微台（含 L3 短任务）与前沿特展；未交付条目仅标示阶段计划，不放空入口。</p>
+    </div>
+    <div class="view-switch atlas-tabs" role="tablist" aria-label="生态树视图切换">
+     <button type="button" id="tabTree" role="tab" aria-selected="true" aria-pressed="true">生命树 12 支线</button>
+     <button type="button" id="tabMotifs" role="tab" aria-selected="false" aria-pressed="false">附录 A 12 母题</button>
+     <button type="button" id="tabExt" role="tab" aria-selected="false" aria-pressed="false">L0 共享扩展</button>
+    </div>
+   </div>
+   <div id="atlasStats" class="atlas-stats"></div>
+   <div id="paneTree" class="atlas-pane">
+    <div class="filters" id="treeFilters" aria-label="按学科方向筛选"></div>
+    <div id="treeGrid" class="tree-grid"></div>
+   </div>
+   <div id="paneMotifs" class="atlas-pane" hidden>
+    <p class="meta atlas-subnote">附录 A 十二张创作母题卡独立编号，与三方向十二条支线呈多对多映射，供课程立项与第 17 章一源三态推演自由组合。</p>
+    <div id="motifGrid" class="motif-grid"></div>
+   </div>
+   <div id="paneExt" class="atlas-pane" hidden>
+    <div id="extGrid" class="ext-grid"></div>
+   </div>
+  </div>
+
+  <div id="showcaseWrap" class="showcase-wrap" hidden>
+   <div class="section-head">
+    <div>
+     <div class="eyebrow"><span class="spark"></span> CURATED GALLERY　/　已实装三维展台</div>
+     <h2>实机馆藏画廊</h2>
+     <p class="meta">悬停预览球形空间溶解，点击右上角标签可在「实景 · 溶解 · 透视」三态实拍图间即时切换。</p>
+    </div>
+    <span class="meta showcase-note" id="showcaseMeta"></span>
+   </div>
+   <div id="showcase" class="showcase-grid"></div>
+  </div>
+
+  <div class="catalog-head">
+   <div class="linehead">
+    <div>
+     <div class="eyebrow">CURRICULUM INDEX　/　四篇十七章</div>
+     <h2>全书章节展位</h2>
+     <p class="meta" id="mounts"></p>
+    </div>
+    <div class="catalog-controls">
+     <label class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" aria-label="搜索章节、编号或主题" placeholder="搜索编号、作品或主题"></label>
+     <div class="view-switch" role="group" aria-label="视图切换">
+      <button type="button" id="viewCards" aria-pressed="true" title="画廊卡片视图">画廊</button>
+      <button type="button" id="viewList" aria-pressed="false" title="目录清单视图">清单</button>
+     </div>
+    </div>
+   </div>
+   <div class="filters" id="filters" aria-label="按篇筛选"></div>
+  </div>
+
+  <div class="matrix matrix--cards" id="matrix">
+   <div class="record heading"><span>编号</span><span>作品</span><span>观察重点</span><span>挂载状态</span><span>详情</span></div>
+   <div id="cases"></div>
+  </div>
+ </section>
+
+ <section id="gate" hidden>
+  <div class="eyebrow"><span class="spark"></span> RELEASE　/　01</div>
+  <h1>发布核验</h1>
+  <p class="intro">逐文件比对原始字节，检查缺件、改动、疑似凭据和运行时外链。全部 SHA-256 运算只在当前浏览器本地完成。</p>
+  <div class="split">
+   <aside class="panel">
+    <h3>核验基准</h3>
+    <select id="reference" aria-label="选择基准"><option value="built">随包发布清单</option><option value="local">独立清单文件</option><option value="none">不指定，仅生成草稿</option></select>
+    <label class="file" id="baseFile" hidden>选择基准 JSON<input type="file" id="baseline" accept=".json"></label>
+    <p id="refStatus" class="meta" aria-live="polite"></p>
+    <h3>检查范围</h3>
+    <p class="meta">请选择项目根目录。包含源文件、依赖和二进制资源。根部发布清单、开发依赖、版本库、运行证据与系统缓存不计入比对。</p>
+    <p class="meta">随包清单仅用于比对，不能证明作者身份。外部发布请另行保存可信基准。</p>
+   </aside>
+   <div>
+    <div id="drop" class="drop">
+     <svg width="48" height="42" viewBox="0 0 50 42" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12V6h15l4 4h21v6M4 13h42l-4 23H8Z"/><path d="M25 18v12m-5-5 5 5 5-5"/></svg>
+     <h3>拖入完整文件夹</h3>
+     <p class="meta" id="progress" role="status">等待选择本地目录</p>
+     <label class="file">选择目录<input type="file" id="folder" webkitdirectory multiple></label>
+     <button type="button" id="cancel" hidden>取消核验</button>
+    </div>
+    <div id="report" class="panel" hidden>
+      <div class="linehead"><h3 id="verdict"></h3><button id="reportDownload">导出报告</button></div>
+      <p id="summary" class="meta"></p><div id="issues"></div>
+      <details><summary>完整文件摘要</summary><pre id="digests"></pre></details>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="composer" hidden>
+  <div class="eyebrow"><span class="spark"></span> COMPOSE　/　02</div>
+  <h1>技能组合</h1>
+  <p class="intro">勾选已实装章节技能并合并参数契约。相同定义自动去重，冲突字段需改名后放行，一键导出完整项目启动说明。</p>
+  <div class="split">
+   <aside class="panel">
+    <h3>可选技能</h3><div id="choices"></div>
+    <label class="file">导入技能目录<input type="file" id="skillFolder" webkitdirectory multiple></label>
+    <p class="meta">每个技能目录包含同级的 SKILL.md 与 KNOBS.json。导入的正文只作为文本读取。</p>
+    <p role="alert" id="skillError"></p>
+   </aside>
+   <div class="panel preview">
+    <div class="linehead"><h3>合并预览</h3><button class="primary" id="composeDownload" disabled>导出 Markdown</button></div>
+    <p role="status" id="composeStatus" class="meta"></p>
+    <div id="conflicts"></div>
+    <pre id="bootstrap" tabindex="0"></pre>
+   </div>
+  </div>
+ </section>
+
+ <section id="contract" hidden>
+  <div class="eyebrow"><span class="spark"></span> REPRODUCE　/　03</div>
+  <h1>可复现契约评测</h1>
+  <p class="intro">为一次明确的实机试验留存参数条件、硬件环境与原始读数。没有实测记录时可保存空白模板或方案草稿。</p>
+  <form id="recordForm">
+   <div class="formGrid">
+    <fieldset><legend>01　实验设计</legend>
+     <label>任务<input name="task" required placeholder="只改变一个条件，观察一次事件"></label>
+     <label>输入与版本<textarea name="inputs" required placeholder="程序版本、种子、配方、机位"></textarea></label>
+     <label>判据与容差<textarea name="criteria" required placeholder="预期、允许偏差及判定方法"></textarea></label>
+    </fieldset>
+    <fieldset><legend>02　实测环境</legend>
+     <label>设备与浏览器<input name="machine" placeholder="设备型号、系统和浏览器版本"></label>
+     <label>实际渲染后端<input name="backend" placeholder="从运行日志中读取"></label>
+     <label>原始读数及单位<textarea name="observations" placeholder="保留采样条件、原始数值和单位"></textarea></label>
+     <label>证据位置<input name="evidence" placeholder="报告或录制文件的相对路径"></label>
+    </fieldset>
+    <fieldset><legend>03　复核意见</legend>
+     <label>填写者结论<select name="result"><option value="">未运行，保存草稿</option><option>通过</option><option>失败</option><option>待人工复核</option></select></label>
+     <label>人工备注<textarea name="notes" rows="5" placeholder="异常情况、未覆盖项、复核人"></textarea></label>
+     <p class="meta">导出时会检查记录是否齐备。填写者结论仍需独立复核。</p>
+    </fieldset>
+   </div>
+   <div class="tools"><button class="primary" type="submit">导出评测记录</button><button type="button" id="blank">下载空白模板</button><span role="status" id="formStatus"></span></div>
+  </form>
+ </section>
+</main>
+<footer class="wrap">
+ <span><strong data-brand></strong>　/　智能艺术与创新设计 · 新形态数字展馆</span>
+ <span>纯本机离线运行　·　WebGPU / TSL　·　PACK-00 底座</span>
+</footer>
+<script type="module" src="./portal.js"></script>
+</body>
+</html>

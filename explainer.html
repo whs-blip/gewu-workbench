@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>听瓷 · 从一声钟响读懂模拟时间</title>
+<link rel="icon" href="./mark.svg">
+<style>
+:root{--ink:#0d302f;--muted:#486661;--pale:#b4d9cc;--rim:#cfdcd6;--tea:#126857;--gold:#e3c592;--copper:#995329;color:var(--ink);background:#fafbf8;font:16px/1.85 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,dl,dd,fieldset{margin:0}
+a{color:var(--tea);text-decoration-thickness:1px;text-underline-offset:4px}
+button,select,input{accent-color:var(--tea);font:inherit;cursor:pointer}
+button,select,.back{padding:.38em 1em;border:1px solid #91b1a9;border-radius:5px;color:inherit;background:transparent;text-decoration:none}
+button{background:var(--tea);color:white;border-color:var(--tea);font-weight:600}
+button:hover{background:var(--ink)}
+:focus-visible{outline:3px solid #e59e4b;outline-offset:4px}
+[hidden]{display:none!important}
+header,footer{background:var(--ink);color:#fff}
+.wrap{width:min(1100px,90%);margin-inline:auto}
+.top,.bottom,.bar,.choices,.legend{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.top,.bottom{padding:18px 0;font-size:14px}
+.top{border-bottom:1px solid #ffffff26}
+.brand{color:inherit;text-decoration:none;display:flex;align-items:center;gap:12px}
+.back{border-color:#aad3c76e;color:#e7f7ef}
+.back:hover{background:#ffffff16}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:32px;padding:50px 0 46px}
+.hero p{max-width:28em;color:#d3e7e1;margin-top:20px}
+.tag,.number{font:600 13px/1.6 ui-monospace,monospace;letter-spacing:.13em;color:var(--copper)}
+.tag{color:var(--gold)}
+h1,h2{font-family:"Songti SC","Noto Serif CJK SC",serif;line-height:1.38;font-weight:600;text-wrap:balance}
+h1{font-size:clamp(24px,3.15vw,40px)}
+h1 span{display:block;font-size:clamp(50px,6vw,76px);letter-spacing:.12em;margin:.14em 0 .08em}
+h2{font-size:clamp(24px,2.6vw,31px);margin:.25em 0 .7em}
+h3{font-size:18px;margin:1.25em 0 .22em}
+svg{width:100%;display:block}
+figcaption,.note{font-size:14px;color:var(--muted);line-height:1.7}
+header figcaption{text-align:center;color:var(--pale);margin-top:9px}
+.strip{background:#e7efea}
+dl{display:grid;grid-template-columns:1.35fr repeat(6,1fr);padding:24px 0;gap:10px}
+dl div+div{border-left:1px solid #c0d3ca;padding-left:18px}
+dt{font-size:13px;color:var(--muted)}
+dd{font-size:18px;font-weight:600;line-height:1.55}
+#status{color:var(--tea)}
+#warning{padding:10px 0;color:#7f301a}
+article{max-width:800px;margin-inline:auto}
+section{padding:52px 0;border-bottom:1px solid var(--rim)}
+section p+p{margin-top:.9em}
+fieldset{border:0;padding:0;min-width:0}
+legend{font-size:17px;font-weight:600;padding:0;margin:0 0 .8em}
+.lab{background:white;border:1px solid var(--rim);border-top:3px solid var(--tea);padding:24px 27px}
+.choices,.legend{justify-content:flex-start;gap:12px 24px}
+.choices label{cursor:pointer;display:flex;align-items:center;gap:.45em}
+input[type=radio]{margin:0;width:1.05em;height:1.05em}
+.bar{border-top:1px solid var(--rim);padding-top:18px;margin-top:20px}
+select{font-size:15px;max-width:100%}
+#answer{margin:21px 0 8px;color:var(--tea);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:.58em .18em;border-bottom:1px solid var(--rim);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-size:14px}
+.experiment{margin:26px 0 12px}
+.legend{font-size:14px}
+.legend span:before{content:"";display:inline-block;vertical-align:middle;width:22px;border-top:3px solid var(--tea);margin-right:7px}
+.legend span+span:before{border-color:var(--copper);border-top-style:dashed}
+#chart{background:#f5f8f4;margin:10px 0}
+input[type=range]{display:block;width:100%;margin:1.2em 0 .5em}
+.formula{padding:.9em 1.2em;border-left:3px solid var(--tea);background:#eaf2ed;font:16px/1.85 ui-monospace,monospace;overflow-wrap:anywhere}
+ol,ul{padding-left:1.45em;margin:.45em 0 0}
+li+li{margin-top:.55em}
+details{padding:1em 0 0}
+summary{cursor:pointer;font-weight:600;color:var(--tea)}
+details p{padding-top:.6em}
+kbd,code{font: .93em ui-monospace,monospace;overflow-wrap:anywhere}
+kbd{border:1px solid #c0cdc5;padding:.12em .36em;background:#fff;border-radius:4px}
+.sources{display:flex;flex-wrap:wrap;gap:.45em 1.6em;font-size:15px;margin-top:12px}
+.bottom{padding:30px 0}
+@media(max-width:850px){
+ .hero{grid-template-columns:1fr 1fr;gap:10px;padding:36px 0}
+ dl{grid-template-columns:repeat(3,1fr)}
+ dl div:first-child{grid-column:1/-1;display:flex;align-items:baseline;gap:1em}
+ dl div:nth-child(3n + 2){border:0;padding:0}
+}
+@media(max-width:680px){
+ .hero{grid-template-columns:1fr;gap:24px;padding:30px 0}
+ .hero figure{width:min(92%,415px);margin:auto}
+ .hero p{margin-top:12px}
+ .brand{gap:5px}
+ .top,.bottom{font-size:13px;gap:8px}
+ section{padding:36px 0}
+ .lab{padding:18px 14px}
+ .choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ .bar>*{width:100%}
+ th,td{font-size:12px}
+ dl div+div{padding-left:10px}
+ dd{font-size:16px}
+ .legend{gap:12px;font-size:13px}
+}
+@media print{.back,.bar,input,.top{display:none}body{font-size:12pt}header,footer,.hero p,header figcaption{background:white;color:#142e2a}.hero figure{background:#103332;print-color-adjust:exact}section{padding:20px 0}figure,table,.lab{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav class="top" aria-label="课程导航">
+      <a class="brand" href="./portal/"><img src="./mark.svg" width="30" height="30" alt="">智能艺术与创新设计</a>
+      <a class="back" href="./live.html">返回工作台 ↗</a>
+    </nav>
+    <div class="hero">
+      <div>
+        <div class="tag">PACK–00　/　随书实验</div>
+        <h1><span>听瓷</span>从一声钟响读懂模拟时间</h1>
+        <p>提起木槌，松手。钟唇上那一点接触，给眼睛、耳朵和计时器留下了同一个记号。我们用它来读一段动作的时间。</p>
+      </div>
+      <figure>
+        <svg viewBox="0 0 510 308" role="img" aria-labelledby="diagram">
+          <title id="diagram">青瓷钟正面原理图。虚线指向木槌静止位置，实线为外拉后的初始位置。</title>
+          <defs>
+            <linearGradient id="glaze"><stop stop-color="#416f67"/><stop offset=".23" stop-color="#9bbfb2"/><stop offset=".44" stop-color="#cfe4d3"/><stop offset=".68" stop-color="#96bbaa"/><stop offset="1" stop-color="#365f58"/></linearGradient>
+            <linearGradient id="wood"><stop stop-color="#945830"/><stop offset=".52" stop-color="#efc586"/><stop offset="1" stop-color="#784623"/></linearGradient>
+            <pattern id="lines" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H16" stroke="#b3d8ca" stroke-opacity=".14" fill="none"/></pattern>
+          </defs>
+          <rect x="6" y="8" width="496" height="288" fill="url(#lines)"/>
+          <g fill="none" stroke="#acd5c1" stroke-width="1.2">
+            <path d="M200 6V302 M10 238H483" stroke-dasharray="5 5" opacity=".48"/>
+            <path d="M25 36H448M25 43H448M200 39V61M390 40V58" stroke="#e3c592"/>
+            <circle cx="200" cy="64" r="13" stroke="#dabb83" stroke-width="6"/>
+            <path d="M40 233C54 209 91 200 93 138C95 70 160 76 182 70Q200 66 218 70C240 76 305 70 307 138C309 200 346 209 360 233V248H40Z" fill="url(#glaze)"/>
+            <g stroke="#376d62">
+              <path d="M95 126Q201 137 305 126M94 131Q200 142 306 131M93 142Q200 154 307 142M80 195Q200 207 320 195M74 202Q200 214 326 202"/>
+              <path d="M40 233Q200 244 360 233M40 238Q200 249 360 238" stroke-width="1.7"/>
+              <path d="M43 228Q200 239 357 228M93 138Q197 149 307 138M80 193Q200 205 320 193" stroke="#e4cd98" stroke-width="2"/>
+              <path d="M94 155Q144 165 166 151Q197 171 234 151Q255 165 306 155M90 172Q146 183 165 170Q202 191 235 170Q258 183 310 172" opacity=".52"/>
+            </g>
+            <path d="M40 253V287M360 253V287M40 278H360" stroke="#b8d7c9"/>
+            <path d="M37 281l6-6M357 281l6-6" stroke="#fff"/>
+            <path d="M390 58V238" stroke-dasharray="4 4"/>
+            <circle cx="390" cy="238" r="18" stroke-dasharray="3 3"/>
+            <g id="hammer" stroke="#f0c791">
+              <path d="M390 58V238" stroke="#b37b42" stroke-width="7"/>
+              <path d="M388 58V238"/>
+              <circle cx="390" cy="238" r="18" fill="url(#wood)"/>
+              <circle cx="390" cy="58" r="8" fill="#977143"/><circle cx="390" cy="58" r="3" fill="#f3d7a2"/>
+            </g>
+            <path d="M390 58H480M455 238H480M470 58V238M467 61l6-6M467 241l6-6"/>
+          </g>
+          <g fill="#e8d0aa" font-size="16" text-anchor="middle">
+            <rect x="153" y="265" width="94" height="24" fill="#0d302f"/>
+            <text x="200" y="283">Ø 320 mm</text>
+            <text x="490" y="149" transform="rotate(90 490 149)">180 mm</text>
+            <text id="diagramAngle" x="406" y="287"></text>
+          </g>
+        </svg>
+        <figcaption>图 01　虚线圆标出槌头的静止位置。</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+<div class="strip">
+  <div class="wrap">
+    <p id="warning" role="alert" hidden></p>
+    <dl id="knobs"><div><dt>参数来源</dt><dd id="status">载入中</dd></div></dl>
+  </div>
+</div>
+<main class="wrap">
+  <article>
+    <section>
+      <div class="number">01　/　对照实验</div>
+      <h2>把播放速度调慢，第一次敲击会提前吗？</h2>
+      <p>先选一个预测，再运行两组对照。两次都从静止释放，只把倍率从 1× 改为 0.5×。如果配方里的角度太小，可以再用外拉 8°、阻尼为零的校准条件试一次。</p>
+      <form class="lab" id="lab" style="margin-top:1.4em">
+        <fieldset id="controls" disabled>
+          <legend>你预测第二次的首次接触会怎样？</legend>
+          <div class="choices">
+            <label><input name="guess" type="radio" value="early" required>步号更早</label>
+            <label><input name="guess" type="radio" value="late">步号更晚</label>
+            <label><input name="guess" type="radio" value="same">步号相同</label>
+            <label><input name="guess" type="radio" value="silent">都没碰到</label>
+          </div>
+          <div class="bar">
+            <select id="condition" aria-label="固定的初始条件">
+              <option value="current">本页配方</option>
+              <option value="8">校准组 · 8° 无阻尼</option>
+              <option value="2">轻摆组 · 2° 无阻尼</option>
+            </select>
+            <button>运行两组对照 →</button>
+          </div>
+        </fieldset>
+        <div id="results" hidden>
+          <p id="answer" role="status"></p>
+          <table aria-label="首次接触记录">
+            <thead><tr><th>倍率</th><th>接触步</th><th>模拟时间</th><th>墙钟采样</th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+          <figure class="experiment">
+            <div class="legend"><span>1× 播放</span><span>0.5× 播放</span><small id="axis"></small></div>
+            <svg id="chart" viewBox="0 0 660 190" role="img" aria-label="同一次释放在两种倍率下的摆角和墙钟采样时间曲线"></svg>
+            <label for="scrub" class="note">拖动以比较同一墙钟时刻，或用方向键逐个采样点查看</label>
+            <input id="scrub" type="range" min="0" max="240" value="0">
+            <output id="point" for="scrub"></output>
+          </figure>
+          <p class="note">两条曲线都调用工作台的模拟器。横轴采用理想的 120 Hz 离线时钟，每次采样间隔约 8.33 ms。实心圆标出首次接触。表中最后一列记录检测到首次接触的采样时刻，模拟时间则细分到子步内。实际设备的帧率和声音延迟需要另测。</p>
+        </div>
+      </form>
+    </section>
+    <section>
+      <div class="number">02　/　几何</div>
+      <h2>找出钟声的起点</h2>
+      <p>从钟心向右量，钟唇外沿在 160 mm 处，木槌的铰点在 190 mm 处。槌头半径为 18 mm。木槌自然下垂时，两者之间还隔着 <strong>12 mm</strong>。让槌头中心向内移动这段距离，就能找到第一次接触的位置。</p>
+      <p class="formula">间隙 = 190 − 160 − 18 = 12 mm<br>接触角 = arcsin(12 / 180) ≈ <span id="angle"></span><br>接触高度 = 370 − 180 cos(接触角) ≈ <span id="height"></span></p>
+      <p>这里把钟唇锁定，槌头按刚性球处理，向钟体摆动为正角。外拉 8° 对应初始角 −8°。无阻尼时，外拉 2° 的最大向内位移约 <span id="reach2"></span>，8° 则约 <span id="reach8"></span>。前者够不到钟唇，后者会越过接触位置。阻尼会消耗摆动能量，接近临界角时尤其值得再试。</p>
+      <h3>为什么要在两步之间找接触？</h3>
+      <p>木槌可能在相邻两次采样之间跨过钟唇。程序先检查角度是否从小到大越过接触角，再用二分法缩小时间区间。它把接触时间、步号、位置和法向速度写进同一条事件，反弹后积分这一子步剩下的时间。槌头离开前，触发器保持锁定，避免一次擦碰连响。</p>
+    </section>
+    <section>
+      <div class="number">03　/　计时</div>
+      <h2>一张画面里可能走过好几步</h2>
+      <p>墙钟记录现实经过的时间，模拟时钟决定木槌走到哪里，采集帧号只给画面排序。每次刷新，工作台把经过的时间限制在 50 ms 以内，再乘以播放倍率，放进累加器。每攒满 1/120 秒，模拟器就向前走一步。</p>
+      <p class="formula">θ″ = −(g / L) sin θ − k θ′<br>L = 0.180 m　g = 9.81 m/s²<br>θ 为弧度，k 为摆动阻尼</p>
+      <p>倍率改变累加器收集时间的速度。固定起点、阻尼和输入顺序后，每一步解的仍是上面的摆动方程。于是同一接触会落在同一个模拟步，慢放时要等更久才看见它。若设备卡顿，限幅会舍去超出的部分，拿手机计时未必恰好相差一倍。</p>
+      <p>例如从空累加器开始，帧间隔为 80 ms，实际计入 50 ms。1× 走 <strong id="fastSteps"></strong> 步，0.5× 走 <strong id="slowSteps"></strong> 步。暂停后仍可转镜，按一次单步固定走两个子步，即 1/60 秒。</p>
+    </section>
+    <section>
+      <div class="number">04　/　观察</div>
+      <h2>同一声钟响，换三个视角</h2>
+      <ol>
+        <li><strong>作品态。</strong>在 Game 里选好机位，按 <kbd>Space</kbd> 释放木槌。声音默认关闭。用声音开关解锁后，程序根据碰撞速度合成木槌的短促起音和瓷钟的余响。静音时也能查看事件。</li>
+        <li><strong>溶解态。</strong>暂停并切到 Dissolve，把球心移过钟唇。球内保留釉面，球外显出带 20 mm 参照格的结构。居中时把半径从 0 改为 0.42 m，观察整件装配从结构到成品的变化。</li>
+        <li><strong>接触透视。</strong>在视口按 <kbd>X</kbd> 打开透视，核对摆轴、接触法线和事件编号。用时间轴回到同一步，再对照 Profiler 上的摆角。切换材质和相机不应生成一次新的碰撞。</li>
+      </ol>
+      <h3>发光边界为什么没有推开槌头？</h3>
+      <p>设表面点为 p，球心为 c，半径为 r。正半径下，程序计算有符号距离 <code>d = |p − c| − r + A·n(p,t)</code>。负值落在球内。A 是噪声幅度，n 是取值在 −1 到 1 之间的三维 Simplex 噪声。改成平面时，距离项换成点到切面的有向投影。</p>
+      <p>两侧各 8 mm 内叠加青白和琥珀色高光。顶点沿法线最多移动 1.5 mm，只影响屏幕上的外观。物理计算一直使用同一组钟唇和槌头尺寸。将噪声与位移归零，能更清楚地观察切面位置。</p>
+      <p>在 Scene 里，<kbd>Q</kbd> 漫游，<kbd>W</kbd> 移动，<kbd>E</kbd> 旋转，<kbd>R</kbd> 缩放，<kbd>F</kbd> 聚焦选中节点，<kbd>H</kbd> 隐藏或恢复界面。要辨认真实三角边，请单独选择 Wireframe。AO 则显示烘焙到顶点的遮蔽信息。</p>
+    </section>
+    <section>
+      <div class="number">05　/　复现</div>
+      <h2>把一次观察交给下一位同学</h2>
+      <p>用 <code>preset.json</code> 保存配方，再用 <code>replay.json</code> 留下操作过程。写清释放条件、倍率、事件步号、机位、画质和实际后端。比较两张截图之前，先核对是不是同一件钟、同一次接触。</p>
+      <p>同一套场景提供 WebGPU 的 TSL 着色器和独立 WebGL2 的 GLSL 着色器。两者共享噪声体和米制坐标。换后端时先核对钟唇内外的分类与碰撞记录，最后再看高光和轮廓。TSL 的 WebGL2 测试模式仍使用节点材质，需要与独立 GLSL 路径分开记录。</p>
+      <p>交接整个目录时，在<a href="./portal/index.html#gate">发布核验</a>中检查文件、内容摘要、凭据特征和运行时外链。摘要要和认可的基准逐项对照，才能定位内容变化的文件。仅凭摘要无法判断修改者身份。缺少基准时只保留核对草稿，缺案例或署名也要如实登记。</p>
+      <details>
+        <summary>迁移题　把帧间隔改成 40 ms，再以 0.5× 播放，前两帧各走几步？</summary>
+        <p>从已经对时、余量为零的累加器开始。第一帧计入 20 ms，执行 2 步，剩下约 3.33 ms。第二帧总额约 23.33 ms，也只够 2 步。再来一帧就够 3 步。判断依据是余量会结转，不能对每一帧单独四舍五入。</p>
+      </details>
+    </section>
+    <section>
+      <div class="number">06　/　依据</div>
+      <h2>从读数回到代码</h2>
+      <p>《听瓷》是一件原创课堂校准件。尺寸、材料和合成音色均为本作设计设定。接触角与接触高度由几何关系推导，实验表格由本页计算，未采用馆藏测绘数据或实物录音。</p>
+      <div class="sources">
+        <a href="./KNOBS.json">参数与量纲</a>
+        <a href="./src/bell-motion.js">几何与碰撞</a>
+        <a href="./shared/clock.js">模拟时钟</a>
+        <a href="./shared/dissolve-shader.js">TSL 材质</a>
+        <a href="./shared/dissolve-glsl.js">GLSL 材质</a>
+        <a href="./shared/audio-engine.js">合成声源</a>
+        <a href="./portal/gate.js">准出检查</a>
+      </div>
+    </section>
+  </article>
+</main>
+<footer>
+  <div class="wrap bottom"><span>听瓷　/　随书实验</span><a class="back" href="./live.html">返回工作台 ↗</a></div>
+</footer>
+<script type="module">
+const el = id => document.getElementById(id);
+function warning(message) {
+  el('warning').textContent = message;
+  el('warning').hidden = false;
+}
+
+async function start() {
+  const [{Clock,H}, motion, recipe, defs] = await Promise.all([
+    import('./shared/clock.js'), import('./src/bell-motion.js'), import('./shared/preset.js'),
+    fetch('./KNOBS.json').then(r => {
+      if (!r.ok) throw Error('参数表读取失败');
+      return r.json();
+    })
+  ]);
+  const {released,advance,contact,contactPoint} = motion;
+  const degrees = rad => rad * 180 / Math.PI;
+  const ms = seconds => (seconds * 1000).toFixed(2) + ' ms';
+  let knobs = recipe.defaults(defs);
+  el('status').textContent = '标准配方';
+  if (location.hash) {
+    try {
+      knobs = recipe.validate(recipe.parseHash(location.hash), defs);
+      el('status').textContent = '工作台链接';
+      for (const link of document.querySelectorAll('.back')) link.hash = location.hash;
+    } catch (e) {
+      warning('链接配方未通过校验，已整份拒收。本页改用标准配方。');
+    }
+  }
+  for (const key of ['angle','damping','roughness','radius','noise','burn']) {
+    const item = document.createElement('div');
+    const def = defs[key];
+    item.innerHTML = '<dt></dt><dd></dd>';
+    item.firstChild.textContent = def.label;
+    item.lastChild.textContent = knobs[key] + (def.unit === '°' ? '' : ' ') + def.unit;
+    el('knobs').append(item);
+  }
+  el('hammer').setAttribute('transform','rotate(' + -knobs.angle + ' 390 58)');
+  el('diagramAngle').textContent = knobs.angle + '°';
+  el('angle').textContent = degrees(contact).toFixed(5) + '°';
+  el('height').textContent = (contactPoint[1] * 1000).toFixed(3) + ' mm';
+
+  for (const angle of [2,8]) {
+    const reach = motion.DESIGN.length * Math.sin(motion.radians(angle));
+    el('reach'+angle).textContent = (1000 * reach).toFixed(2) + ' mm';
+  }
+
+  function advanceFrame(rate) {
+    const clock = new Clock();
+    clock.rate = rate;
+    let steps = 0;
+    clock.frame(0,()=>steps++);
+    clock.frame(80,()=>steps++);
+    return steps;
+  }
+  el('fastSteps').textContent = advanceFrame(1);
+  el('slowSteps').textContent = advanceFrame(.5);
+
+  // A fixed wall-clock input makes the comparison independent of the display.
+  const samples = Math.round(2 / H);
+  el('scrub').max = samples;
+  function trace(initial, rate) {
+    const clock = new Clock(), state = released(initial.angle);
+    const points = [];
+    let first = null;
+    clock.rate = rate;
+    for (let i = 0; i <= samples; i++) {
+      clock.frame(1000 * i * H, h => {
+        const hit = advance(state, initial.damping, h);
+        if (hit && !first) first = {...hit, sample:i};
+      });
+      points.push({tick:state.tick,theta:degrees(state.theta)});
+    }
+    return {rate, first, points};
+  }
+
+  function graph(runs, initial) {
+    el('axis').textContent = '摆角 ±'+Math.max(5,initial.angle)+'°';
+    const x = i => 15 + 630*i/samples;
+    const y = deg => 78 - 64*deg/Math.max(5,initial.angle);
+    const colors = ['#126857','#995329'];
+    const paths = runs.map(({points,first}, index) => {
+      const coords = points.map((p,i) => x(i).toFixed(2)+','+y(p.theta).toFixed(2)).join(' ');
+      const marker = first ? `<circle cx="${x(first.sample)}" cy="${y(degrees(contact))}" r="5" fill="${colors[index]}"/>` : '';
+      return `<polyline points="${coords}" fill="none" stroke="${colors[index]}" stroke-width="2.7"
+        stroke-dasharray="${index?'9 6':'none'}"/>` + marker;
+    });
+    el('chart').innerHTML = `
+      <path d="M15 78H645M15 154H645M330 5V154" stroke="#b7c8c3" fill="none"/>
+      <g font-size="18" fill="#486661"><text x="15" y="180">0 s</text>
+        <text x="330" y="180" text-anchor="middle">1 s</text><text x="645" y="180" text-anchor="end">2 s</text></g>
+      ${paths.join('')}<path id="cursor" d="M0 6V154" stroke="#0d302f" stroke-width="1.4"/>`;
+    const slider = el('scrub');
+    slider.value = runs[0].first?.sample ?? Math.round(.4/H);
+    function inspect() {
+      const i = Number(slider.value);
+      el('cursor').setAttribute('transform','translate('+x(i)+' 0)');
+      const readings = runs.map(r => r.rate+'× 第 '+r.points[i].tick+' 步，'+r.points[i].theta.toFixed(2)+'°');
+      el('point').textContent = '墙钟 '+ms(i*H)+'　'+readings.join('　/　');
+      slider.setAttribute('aria-valuetext',el('point').textContent);
+    }
+    slider.oninput = inspect;
+    inspect();
+  }
+
+  el('controls').disabled = false;
+  el('lab').onchange = event => {
+    if (event.target.id === 'scrub') return;
+    el('results').hidden = true;
+    if (event.target.id === 'condition') {
+      for (const radio of document.querySelectorAll('[name=guess]')) radio.checked = false;
+    }
+  };
+  el('lab').onsubmit = event => {
+    event.preventDefault();
+    const fixed = el('condition').value;
+    const initial = fixed === 'current' ? knobs : {angle:Number(fixed),damping:0};
+    const runs = [trace(initial,1),trace(initial,.5)];
+    const [a,b] = runs.map(r => r.first);
+    const outcome = !a && !b ? 'silent' : !a || !b ? 'one'
+      : a.tick === b.tick ? 'same' : b.tick > a.tick ? 'late' : 'early';
+    const explanation = {
+      silent:'采样窗口内两组都没有碰到钟唇。看看外拉角和阻尼，再试校准组。',
+      one:'只有一组在采样窗口内发生接触，无法对比步号。',
+      early:'慢放组更早接触。请核对两组初始条件。',
+      late:'慢放组更晚接触。请核对两组初始条件。',
+      same:'两次都在第 '+a?.tick+' 步碰到钟唇。比较最后一列，慢放组等了更久。'
+    };
+    const guess = new FormData(el('lab')).get('guess');
+    el('answer').textContent = (guess === outcome ? '预测吻合。' : '看看记录。') + explanation[outcome];
+    el('rows').replaceChildren();
+    for (const {rate,first} of runs) {
+      const row = el('rows').insertRow();
+      const cells = first ? [first.tick,ms(first.time),ms(first.sample*H)] : ['未触碰','—','—'];
+      for (const v of [rate+'×',...cells]) row.insertCell().textContent = v;
+    }
+    graph(runs,initial);
+    el('results').hidden = false;
+  };
+}
+if (location.protocol === 'file:') {
+  el('status').textContent = '未载入';
+  warning('请运行 start.command 或 start.bat，再通过本机服务打开原理长文。');
+} else start().catch(error => {
+  el('status').textContent = '未载入';
+  warning('无法载入实验组件。'+error.message);
+});
+</script>
+</body>
+</html>

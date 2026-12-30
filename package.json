@@ -1,0 +1,7 @@
+{
+  "name":"tingci-pack-00", "version":"2.0.0","type":"module", "private":true,
+  "description":"《智能艺术与创新设计》共享调试工作台 · 听瓷",
+  "engines":{"node":">=20"},
+  "scripts":{"start":"node serve.mjs --open","sync":"node scripts/sync-catalog.mjs","fetch:films":"node scripts/fetch-films.mjs","test":"node verify.mjs --unit","verify":"node verify.mjs","check":"node portal/manifest.mjs --check"},
+  "devDependencies":{"playwright":"1.62.1","three":"0.187.0"}
+}

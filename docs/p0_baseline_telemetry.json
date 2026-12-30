@@ -1,0 +1,318 @@
+{
+  "schemaVersion": "3.2-p0",
+  "recordedAt": "2026-12-26T02:49:14.937Z",
+  "machine": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpus": "Apple M5 Pro",
+    "cpuCores": 18,
+    "memoryGb": 24,
+    "node": "v24.18.0",
+    "browser": "156.0.8078.4"
+  },
+  "acceptanceNote": "30 fps 为核显验收目标；以下仅为当前运行设备的真实实测留数，不代表其他实体显卡结论。",
+  "entriesCheck": [
+    {
+      "id": "Pack-00",
+      "path": "live.html",
+      "status": 200,
+      "bytes": 7101
+    },
+    {
+      "id": "B-01",
+      "path": "works/B-01/live.html",
+      "status": 200,
+      "bytes": 8504
+    },
+    {
+      "id": "B-02",
+      "path": "works/B-02/live.html",
+      "status": 200,
+      "bytes": 8456
+    },
+    {
+      "id": "B-03",
+      "path": "works/B-03/live.html",
+      "status": 200,
+      "bytes": 10026
+    },
+    {
+      "id": "B-04",
+      "path": "works/B-04/live.html",
+      "status": 200,
+      "bytes": 11396
+    },
+    {
+      "id": "G-01",
+      "path": "works/G-01/live.html",
+      "status": 200,
+      "bytes": 9829
+    },
+    {
+      "id": "G-02",
+      "path": "works/G-02/live.html",
+      "status": 200,
+      "bytes": 9945
+    },
+    {
+      "id": "G-03",
+      "path": "works/G-03/live.html",
+      "status": 200,
+      "bytes": 2316
+    },
+    {
+      "id": "G-04",
+      "path": "works/G-04/live.html",
+      "status": 200,
+      "bytes": 8675
+    },
+    {
+      "id": "M-01",
+      "path": "works/M-01/live.html",
+      "status": 200,
+      "bytes": 4156
+    },
+    {
+      "id": "M-02",
+      "path": "works/M-02/live.html",
+      "status": 200,
+      "bytes": 3662
+    },
+    {
+      "id": "M-03",
+      "path": "works/M-03/live.html",
+      "status": 200,
+      "bytes": 3711
+    },
+    {
+      "id": "M-04",
+      "path": "works/M-04/live.html",
+      "status": 200,
+      "bytes": 3697
+    },
+    {
+      "id": "C-01",
+      "path": "works/C-01/live.html",
+      "status": 200,
+      "bytes": 5131
+    },
+    {
+      "id": "C-02",
+      "path": "works/C-02/live.html",
+      "status": 200,
+      "bytes": 5236
+    },
+    {
+      "id": "C-03",
+      "path": "works/C-03/live.html",
+      "status": 200,
+      "bytes": 6134
+    },
+    {
+      "id": "C-04",
+      "path": "works/C-04/live.html",
+      "status": 200,
+      "bytes": 5371
+    },
+    {
+      "id": "X-01",
+      "path": "works/X-01/live.html",
+      "status": 200,
+      "bytes": 7376
+    },
+    {
+      "id": "G-EX-mistport",
+      "path": "special/mistport-v8/index.html",
+      "status": 200,
+      "bytes": 8323
+    },
+    {
+      "id": "G-EX-mistport-explainer",
+      "path": "special/mistport-v8/explainer.html",
+      "status": 200,
+      "bytes": 6754
+    }
+  ],
+  "benchmarks": {
+    "B-04": {
+      "scene": "works/B-04/live.html?backend=webgl",
+      "highTier": {
+        "knobs": {
+          "tileDensity": 1,
+          "bambooLeaves": 24000,
+          "quality": "high"
+        },
+        "instances": 38352,
+        "draws": 71,
+        "triangles": null,
+        "samples": 12,
+        "meanMs": 2222.13,
+        "p50Ms": 2216.6,
+        "p95Ms": 2233.3,
+        "fpsMean": 0.5,
+        "fpsP95Low": 0.4,
+        "cssWidth": 1280,
+        "cssHeight": 720,
+        "bufferWidth": 970,
+        "bufferHeight": 571,
+        "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "lowTier": {
+        "knobs": {
+          "tileDensity": 0.5,
+          "bambooLeaves": 4000,
+          "quality": "low"
+        },
+        "instances": 11876,
+        "draws": 71,
+        "triangles": null,
+        "samples": 12,
+        "meanMs": 826.35,
+        "p50Ms": 833.2,
+        "p95Ms": 833.4,
+        "fpsMean": 1.2,
+        "fpsP95Low": 1.2,
+        "cssWidth": 1280,
+        "cssHeight": 720,
+        "bufferWidth": 543,
+        "bufferHeight": 319,
+        "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "consoleErrors": []
+    },
+    "G-04": {
+      "scene": "works/G-04/live.html?backend=webgl",
+      "finding": "实测源码实际鸟群为 22 只（1 只近景主鸟 + 21 只远景实例化），非文档旧称 300 只。",
+      "actualBirdsTotal": 22,
+      "distantInstancedCount": 21,
+      "highTier": {
+        "quality": "high",
+        "draws": 93,
+        "triangles": null,
+        "samples": 12,
+        "meanMs": 120.83,
+        "p50Ms": 116.7,
+        "p95Ms": 133.3,
+        "fpsMean": 8.3,
+        "fpsP95Low": 7.5,
+        "cssWidth": 1280,
+        "cssHeight": 720,
+        "bufferWidth": 1280,
+        "bufferHeight": 720,
+        "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "lowTier": {
+        "quality": "low",
+        "draws": 93,
+        "triangles": null,
+        "samples": 12,
+        "meanMs": 62.5,
+        "p50Ms": 66.6,
+        "p95Ms": 66.7,
+        "fpsMean": 16,
+        "fpsP95Low": 15,
+        "cssWidth": 1280,
+        "cssHeight": 720,
+        "bufferWidth": 716,
+        "bufferHeight": 403,
+        "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "consoleErrors": []
+    },
+    "X-01": {
+      "scene": "works/X-01/live.html?stage=world&path=gl",
+      "worldTier": {
+        "samples": 12,
+        "meanMs": 431.93,
+        "p50Ms": 433.3,
+        "p95Ms": 433.4,
+        "fpsMean": 2.3,
+        "fpsP95Low": 2.3,
+        "cssWidth": 1280,
+        "cssHeight": 720,
+        "bufferWidth": 1280,
+        "bufferHeight": 720,
+        "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "consoleErrors": []
+    }
+  },
+  "mistportAudit": {
+    "initialUi": {
+      "modeButtonText": "本地对话",
+      "cloudNoteHidden": true,
+      "xrayVisible": true
+    },
+    "tiers": {
+      "high": {
+        "samples": 12,
+        "meanMs": 613.87,
+        "p50Ms": 616.5,
+        "p95Ms": 650,
+        "fpsMean": 1.6,
+        "fpsP95Low": 1.5,
+        "cssWidth": 1280,
+        "cssHeight": 720,
+        "bufferWidth": 1280,
+        "bufferHeight": 720,
+        "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "draws": 74,
+        "triangles": 736202,
+        "scale": 1,
+        "notes": "rainSegments=4000,mirror=true,optics=true"
+      },
+      "med": {
+        "samples": 12,
+        "meanMs": 598.59,
+        "p50Ms": 599.9,
+        "p95Ms": 633.3,
+        "fpsMean": 1.7,
+        "fpsP95Low": 1.6,
+        "cssWidth": 1280,
+        "cssHeight": 720,
+        "bufferWidth": 1178,
+        "bufferHeight": 662,
+        "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "draws": 74,
+        "triangles": 735974,
+        "scale": 0.92,
+        "notes": "rainSegments=2200,mirror=true,optics=true"
+      },
+      "low": {
+        "samples": 12,
+        "meanMs": 341.65,
+        "p50Ms": 349.9,
+        "p95Ms": 350,
+        "fpsMean": 2.9,
+        "fpsP95Low": 2.9,
+        "cssWidth": 1280,
+        "cssHeight": 720,
+        "bufferWidth": 1050,
+        "bufferHeight": 590,
+        "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "draws": 74,
+        "triangles": 735942,
+        "scale": 0.82,
+        "notes": "rainSegments=1120,mirror=false,optics=false"
+      }
+    },
+    "takeoverCheck": {
+      "autoWalkEngaged": true,
+      "autoWalkStoppedOnManualW": true,
+      "takeoverCount": 1,
+      "spuriousVoiceCount": 0,
+      "spuriousEventCount": 0,
+      "xrayHotkeyToggleOk": true
+    },
+    "consoleErrors": []
+  },
+  "errors": [],
+  "portalTreeAudit": {
+    "branches": 12,
+    "plannedCardsWithDeadLinks": 0,
+    "motifs": 12,
+    "extCards": 6,
+    "coreMounted": 17,
+    "consoleErrors": []
+  }
+}

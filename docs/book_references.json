@@ -1,0 +1,976 @@
+{
+  "schema_version": "2026.12.22-final-implicit-dao",
+  "editorial_vision": "原计划稳健主线 × 含而不露的中国古典自然哲学气韵（无、静、顺势、无为自化、知止、格物）× WebGPU/TSL + Blender PBR 硬核工程实证（不硬蹭外在热点标签，让东方诗意与现代物理计算浑然一体）",
+  "brand_config": {
+    "BRAND_NAME": "格物工坊",
+    "BRAND_EN": "Gewu Studio",
+    "ACTIVE_ARTIFACT_ID": "npm_song_fuzun"
+  },
+  "verified_museum_artifacts": {
+    "npm_song_fuzun": {
+      "id": "npm_song_fuzun",
+      "recommended": true,
+      "name_cn": "宋 错金银凫尊",
+      "museum": "台北故宫博物院",
+      "catalog_id": "中銅001540N000000000",
+      "dynasty": "宋代（960—1279，承北宋仿古金石学传统）",
+      "textual_lineage": "北宋王黼等编《重修宣和博古图》卷七〈周凫尊〉",
+      "license": "国立故宫博物院开放资料专区（Open Data · CC BY 4.0）",
+      "dimensions_cm": {
+        "length": 34.5,
+        "width": 15,
+        "height": 29.3
+      },
+      "height_to_length_ratio": 0.8493,
+      "ratio_label": "1 : 0.85（通高 29.3 cm / 通长 34.5 cm）",
+      "scale_model": {
+        "name": "《灵凫》桌面曲木机巧器物",
+        "length_mm": 132,
+        "height_mm": 112,
+        "width_mm": 58,
+        "scale_factor": 0.3826
+      }
+    },
+    "hb_mancheng_zhuque": {
+      "id": "hb_mancheng_zhuque",
+      "name_cn": "西汉 铜朱雀灯",
+      "museum": "河北博物院",
+      "catalog_id": "满城汉墓2号墓（窦绾墓）出土",
+      "dynasty": "西汉（1968 年河北满城陵山出土）",
+      "textual_lineage": "《满城汉墓发掘报告》（文物出版社，1980）",
+      "license": "公开馆藏考古测绘记录",
+      "dimensions_cm": {
+        "height": 30,
+        "pan_diameter": 19
+      }
+    },
+    "hb_mancheng_yangzun": {
+      "id": "hb_mancheng_yangzun",
+      "name_cn": "西汉 铜羊尊灯",
+      "museum": "河北博物院",
+      "catalog_id": "满城汉墓1号墓（刘胜墓）出土",
+      "dynasty": "西汉（1968 年河北满城陵山出土）",
+      "textual_lineage": "《满城汉墓发掘报告》（文物出版社，1980）",
+      "license": "公开馆藏考古测绘记录",
+      "dimensions_cm": {
+        "height": 18.6,
+        "length": 23
+      }
+    },
+    "nmc_xizun": {
+      "id": "nmc_xizun",
+      "name_cn": "西汉 错金银云纹青铜犀尊",
+      "museum": "中国国家博物馆",
+      "catalog_id": "1963 年陕西兴平豆马村出土",
+      "dynasty": "西汉",
+      "textual_lineage": "中国国家博物馆公开馆藏目录",
+      "license": "公开馆藏记录",
+      "dimensions_cm": {
+        "height": 34.1,
+        "length": 58.1,
+        "weight_kg": 13.3
+      }
+    }
+  },
+  "part3_mechanics_electronics_bom": {
+    "mechanism_name": "平面四连杆主传动加头颈副连杆的复合多连杆机构（6 构件 7 转动副，自由度 F = 1）",
+    "crank_l1_mm": 14,
+    "coupler_l2_mm": 42,
+    "rocker_l3_mm": 36,
+    "ground_l4_mm": 45,
+    "grashof_margin_mm": 19,
+    "sluggish_threshold_l1_mm": 18,
+    "grashof_limit_l1_mm": 33,
+    "gamma_min_deg": 46.04,
+    "gamma_acute_max_deg": 82,
+    "gamma_obtuse_peak_deg": 98,
+    "wing_total_sweep_deg": 48.27,
+    "wing_half_sweep_deg": 24.13,
+    "head_nod_sweep_deg": 13.8,
+    "min_rib_width_general_mm": 2,
+    "min_rib_width_edu_mm": 2.6,
+    "living_hinge_surface_type": "单曲可展柱面（Single-Curvature Developable Cylinder）",
+    "living_hinge_slots": 27,
+    "living_hinge_min_radius_mm": 28,
+    "wood_thickness_mm": 3,
+    "basswood_density_g_cm3": 0.44,
+    "walnut_density_g_cm3": 0.64,
+    "laser_kerf_total_mm": 0.15,
+    "slot_compensated_width_mm": 2.85,
+    "press_fit_force_range_n": "18～24 N",
+    "safety_fillet_min_mm": 2,
+    "counterweight_material": "镀镍碳钢圆饼配重块",
+    "counterweight_mass_g": 42,
+    "total_mass_g": 168,
+    "cg_height_mm": 21.6,
+    "base_curvature_radius_mm": 52,
+    "static_tip_limit_deg": 41.8,
+    "dynamic_push_recovery_target_deg": 25,
+    "min_internal_clearance_mm": 3.6,
+    "clearance_threshold_mm": 2.5,
+    "mcu": "ESP32-C3（USB 5V 供电经板载 LDO 稳压，核心与 GPIO 严格为 3.3V 逻辑电平）",
+    "strapping_pins_avoid": [
+      "GPIO 2",
+      "GPIO 8",
+      "GPIO 9"
+    ],
+    "pin_map": {
+      "I2C_SDA": "GPIO 6",
+      "I2C_SCL": "GPIO 7",
+      "SERVO_PWM": "GPIO 5",
+      "LED_MOSFET_PWM": "GPIO 4"
+    },
+    "tof_sensor": "VL53L0X 带稳压与电平转换模块（芯片核心 2.8V，940 nm Class 1 不可见激光，符合 GB/T 7247.1—2024）",
+    "hysteresis_wake_cm": 45,
+    "hysteresis_sleep_cm": 60,
+    "wake_confirm_delay_s": 0.3,
+    "sleep_confirm_delay_s": 2.5,
+    "servo_spec": "MG90S 金属齿微舵机（独立 5V 轨 + 470 μF 电解退耦电容 + 1.0 A 自恢复保险丝，堵转峰值电流 750 mA）",
+    "acoustic_target_dba": "≤ 42 dB(A)（加硅胶减振垫与 S 曲线限速，距器物 50 cm 设计目标值）",
+    "led_color_temp_k": 2200,
+    "led_pwm_freq_hz": 4000,
+    "breath_period_s": 5.6,
+    "breath_freq_hz": 0.179,
+    "memory_states": [
+      "M0 静默栖息态",
+      "M1 初次试探态",
+      "M2 长久静伴态",
+      "M3 频密拨弄自护态（10 秒内往返 ≥ 4 次自动收翼静默 12 秒）"
+    ],
+    "battery_spec": "3.7V 500 mAh 带 PCM 保护板锂离子电池（符合 GB 31241—2022，配 TP4056 充电与电源路径隔离）",
+    "diy_bom_items": [
+      {
+        "item": "ESP32-C3 SuperMini 开发板（3.3V IO）",
+        "cost_rmb": 9.5
+      },
+      {
+        "item": "VL53L0X Class 1 ToF 测距模块（带电平转换）",
+        "cost_rmb": 6.5
+      },
+      {
+        "item": "MG90S 微舵机与硅胶减振垫套件",
+        "cost_rmb": 8.5
+      },
+      {
+        "item": "免焊扩展定制板（含 TP4056、470μF 电容、1A 保险丝、MOSFET、2200K LED）",
+        "cost_rmb": 11
+      },
+      {
+        "item": "3.7V 500mAh 合规带保护板锂电池（GB 31241—2022）",
+        "cost_rmb": 14
+      },
+      {
+        "item": "A3 3.0mm 硬椴木与黑胡桃木底座板材",
+        "cost_rmb": 18.5
+      },
+      {
+        "item": "42.0g 镀镍碳钢配重圆饼与黄铜子母铆钉五金",
+        "cost_rmb": 9.5
+      },
+      {
+        "item": "环保牛皮纸平装防震刀卡包装盒",
+        "cost_rmb": 9
+      }
+    ],
+    "diy_bom_total_rmb": 86.5,
+    "factory_overhead_items": [
+      {
+        "item": "激光切割机时与 8% 板材试错损耗摊销",
+        "cost_rmb": 16
+      },
+      {
+        "item": "人工分拣、销轴预检与包装工时",
+        "cost_rmb": 12
+      },
+      {
+        "item": "安规抽检（GB 6675 / GB 31241）与仓储物流摊销",
+        "cost_rmb": 14.5
+      }
+    ],
+    "factory_unit_cost_rmb": 129,
+    "retail_estimate_range_rmb": "¥328～¥458（含文博 IP 授权分成与渠道倍率 2.5～3.5×）"
+  },
+  "motifs_planA_m01_m12": [
+    {
+      "id": "M01",
+      "name": "手性晶格·冰裂破缺",
+      "domain": "化学×材料×宋瓷",
+      "science_ref": "生命为何偏好单一手性",
+      "materiality": "微米手性晶体与汝窑厚釉冰裂",
+      "core_action": "受控对称破缺与低熵留白",
+      "context": "微观电镜与暗房静物跨尺度对照"
+    },
+    {
+      "id": "M02",
+      "name": "博古灵凫·仿生翼振",
+      "domain": "仿生力学×文博",
+      "science_ref": "低能耗生物运动机构",
+      "materiality": "台北故宫宋《错金银凫尊》与激光曲木黄铜销轴",
+      "core_action": "单自由度多连杆临水微倾",
+      "context": "书案平静陪伴与博物馆机械解剖"
+    },
+    {
+      "id": "M03",
+      "name": "海绵地层·暴雨吞吐",
+      "domain": "地球生态×城市土木",
+      "science_ref": "极端灾难性天气预测与韧性",
+      "materiality": "五层透水铺装、碎石滤层与雨洪暗渠",
+      "core_action": "峰值雨洪削峰与滞蓄排泄",
+      "context": "百年暴雨极限压力剖面观测"
+    },
+    {
+      "id": "M04",
+      "name": "卡门涡街·时间之箭",
+      "domain": "数学流体×物理",
+      "science_ref": "纳维–斯托克斯方程与时间单向性",
+      "materiality": "高雷诺数层流与周期脱落涡旋粒子",
+      "core_action": "流体绕柱耗散与不可逆演化",
+      "context": "实时数值风洞与单帧步进定格"
+    },
+    {
+      "id": "M05",
+      "name": "临界鸟群·无核涌现",
+      "domain": "人工智能×生态学",
+      "science_ref": "群体智能是如何涌现的",
+      "materiality": "五万只个体局部邻域对齐与排斥向量",
+      "core_action": "零中心指挥下的宏观相变编队",
+      "context": "黄昏海天大尺度群智实时巡检"
+    },
+    {
+      "id": "M06",
+      "name": "深海热泉·暗域化能",
+      "domain": "极端生命×地球物理",
+      "science_ref": "深海生物圈的极限与生命起源",
+      "materiality": "4000米深海热液黑烟囱与生物荧光",
+      "core_action": "热梯度采收、声呐潜行与生物脉冲共振",
+      "context": "无阳光深渊中的规则生态箱庭"
+    },
+    {
+      "id": "M07",
+      "name": "熔岩穹顶·异星筑居",
+      "domain": "天文学×空间建筑",
+      "science_ref": "人类能否在另一星球长期居住",
+      "materiality": "火星玄武岩熔岩管与充气水培温室",
+      "core_action": "无路标天井光引导与气压单向捷径",
+      "context": "地外生存空间连通性灰盒验证"
+    },
+    {
+      "id": "M08",
+      "name": "木卫冰核·记忆封存",
+      "domain": "AI 伦理×神经记忆",
+      "science_ref": "能否造出有感知力的机器人与记忆机制",
+      "materiality": "冰芯样本管、失真声呐磁带与加密日志",
+      "core_action": "物理物证驱动的确定性信任解锁",
+      "context": "深空科考站红队越界防护剧场"
+    },
+    {
+      "id": "M09",
+      "name": "磁镜聚变·无碳星火",
+      "domain": "能源科学×视觉系统",
+      "science_ref": "我们能生活在无化石燃料的世界吗",
+      "materiality": "托卡马克超导磁体环与等离子体约束带",
+      "core_action": "OKLCH 全局设计令牌五端同步换肤",
+      "context": "科学期刊、爆炸模型与展厅环幕"
+    },
+    {
+      "id": "M10",
+      "name": "白质星河·意识脉冲",
+      "domain": "神经科学×空间展陈",
+      "science_ref": "意识存在于何处",
+      "materiality": "三维大脑白质纤维束连接组与同步放电",
+      "core_action": "步进滚动叙事与具身视距疲劳护栏",
+      "context": "暗场美术馆宽幕与 4K 无人展映"
+    },
+    {
+      "id": "M11",
+      "name": "玫瑰温升·双轨求真",
+      "domain": "医学史×气候科学",
+      "science_ref": "阻止全球气候变化与公共卫生循证",
+      "materiality": "1858 南丁格尔原典与 NASA 145 年全球气温账本",
+      "core_action": "等面积几何编码与数据可听化",
+      "context": "可核验公共科普与防篡改数据新闻"
+    },
+    {
+      "id": "M12",
+      "name": "营造斗拱·圭表日影",
+      "domain": "东方天工×结构天文",
+      "science_ref": "抗震力学、节气日影与可持续人居",
+      "materiality": "宋式斗拱榫卯、二十四节气折光与古琴减字",
+      "core_action": "力学卸力与天文节律的当代转译",
+      "context": "东方科学文化遗产的跨媒介活态传承"
+    }
+  ],
+  "verified_bibliography": [
+    {
+      "id": 1,
+      "cite": "[1] 阿恩海姆. 艺术与视知觉：视觉艺术心理学[M]. 滕守尧, 译. 50 周年纪念版. 成都: 四川人民出版社, 2019.",
+      "chapters": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "cite": "[2] 赫伊津哈. 游戏的人：文化中游戏成分的研究[M]. 何道宽, 译. 广州: 花城出版社, 2007.",
+      "chapters": [
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "id": 3,
+      "cite": "[3] 凯卢瓦. 游戏与人[M]. 余轶, 译. 北京: 北京联合出版公司, 2023.",
+      "chapters": [
+        5
+      ]
+    },
+    {
+      "id": 4,
+      "cite": "[4] 林奇. 城市意象[M]. 方益萍, 何晓军, 译. 校订版. 北京: 华夏出版社, 2017.",
+      "chapters": [
+        6
+      ]
+    },
+    {
+      "id": 5,
+      "cite": "[5] 米勒-布罗克曼. 平面设计中的网格系统[M]. 徐宸熹, 张鹏宇, 译. 上海: 上海人民美术出版社, 2016.",
+      "chapters": [
+        9
+      ]
+    },
+    {
+      "id": 6,
+      "cite": "[6] 诺曼. 设计心理学 1：日常的设计[M]. 增订版. 小柯, 译. 北京: 中信出版社, 2015.",
+      "chapters": [
+        2,
+        10,
+        13
+      ]
+    },
+    {
+      "id": 7,
+      "cite": "[7] HALL E T. The Hidden Dimension[M]. Garden City, NY: Doubleday, 1966.",
+      "chapters": [
+        12
+      ]
+    },
+    {
+      "id": 8,
+      "cite": "[8] 李诫. 营造法式注释[M]. 梁思成, 注. 北京: 生活·读书·新知三联书店, 2013.",
+      "chapters": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": 9,
+      "cite": "[9] 李诫. 营造法式: 卷五[M]. 陶湘, 校刊. 武进: 陶氏喜咏轩影宋钞本, 1925.",
+      "chapters": [
+        10
+      ]
+    },
+    {
+      "id": 10,
+      "cite": "[10] 计成. 园冶注释[M]. 陈植, 注释. 2 版. 北京: 中国建筑工业出版社, 1988.",
+      "chapters": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": 11,
+      "cite": "[11] 国立故宫博物院. 故宫文物资料开放平台：宋错金银凫尊（典藏统一编号：中銅001540N000000000）[EB/OL]. [2026-12-01]. https://theme.npm.edu.tw/opendata/.",
+      "chapters": [
+        4,
+        13,
+        14,
+        16,
+        17
+      ]
+    },
+    {
+      "id": 12,
+      "cite": "[12] 王黼, 等. 重修宣和博古图: 卷七[M]. 宋宣和殿本影印本. 北京: 中华书局, 2018.",
+      "chapters": [
+        13,
+        14
+      ]
+    },
+    {
+      "id": 13,
+      "cite": "[13] 故宫博物院. 故宫博物院藏文物珍品大系：两宋瓷器（上）[M]. 上海: 上海科学技术出版社, 1996.",
+      "chapters": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": 14,
+      "cite": "[14] 中国社会科学院考古研究所, 河北省文物管理处. 满城汉墓发掘报告[M]. 北京: 文物出版社, 1980.",
+      "chapters": [
+        13,
+        15
+      ]
+    },
+    {
+      "id": 15,
+      "cite": "[15] 孙桓, 葛文杰. 机械原理[M]. 9 版. 北京: 高等教育出版社, 2021.",
+      "chapters": [
+        4,
+        14,
+        16
+      ]
+    },
+    {
+      "id": 16,
+      "cite": "[16] 国家互联网信息办公室, 工业和信息化部, 公安部, 等. 人工智能生成合成内容标识办法: 国信办通字〔2025〕2号[EB/OL]. (2025-03-07)[2026-12-01]. https://www.cac.gov.cn/.",
+      "chapters": [
+        4,
+        8,
+        12,
+        17
+      ]
+    },
+    {
+      "id": 17,
+      "cite": "[17] 国家市场监督管理总局, 国家标准化管理委员会. 网络安全技术 人工智能生成合成内容标识方法: GB 45438—2025[S]. 北京: 中国标准出版社, 2025.",
+      "chapters": [
+        4,
+        8,
+        12,
+        17
+      ]
+    },
+    {
+      "id": 18,
+      "cite": "[18] 工业和信息化部. 便携式电子产品用锂离子电池和电池组安全技术规范: GB 31241—2022[S]. 北京: 中国标准出版社, 2022.",
+      "chapters": [
+        13,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": 19,
+      "cite": "[19] 中华人民共和国国家质量监督检验检疫总局, 中国国家标准化管理委员会. 玩具安全 第1部分：基本规范: GB 6675.1—2014[S]. 北京: 中国标准出版社, 2014.",
+      "chapters": [
+        14,
+        16,
+        17
+      ]
+    },
+    {
+      "id": 20,
+      "cite": "[20] 国家市场监督管理总局, 国家标准化管理委员会. 激光产品的安全 第1部分：设备分类和要求: GB/T 7247.1—2024[S]. 北京: 中国标准出版社, 2024.",
+      "chapters": [
+        1,
+        13,
+        15,
+        16
+      ]
+    },
+    {
+      "id": 21,
+      "cite": "[21] 国家文物局. 博物馆馆藏资源著作权、商标权和品牌授权操作指引（试行）: 文物博发〔2019〕14号[Z]. 2019.",
+      "chapters": [
+        9,
+        13,
+        16,
+        17
+      ]
+    },
+    {
+      "id": 22,
+      "cite": "[22] 中国音像与数字出版协会. 网络游戏适龄提示: T/CADPA 1—2021[S]. 北京, 2021.",
+      "chapters": [
+        8
+      ]
+    },
+    {
+      "id": 23,
+      "cite": "[23] 中华人民共和国全国人民代表大会常务委员会. 中华人民共和国个人信息保护法[Z]. 2021-08-20.",
+      "chapters": [
+        4,
+        7,
+        8,
+        10,
+        12,
+        17
+      ]
+    },
+    {
+      "id": 24,
+      "cite": "[24] 中华人民共和国国家质量监督检验检疫总局, 中国国家标准化管理委员会. 标点符号用法: GB/T 15834—2011[S]. 北京: 中国标准出版社, 2012.",
+      "chapters": [
+        4
+      ]
+    },
+    {
+      "id": 25,
+      "cite": "[25] 中华人民共和国国家质量监督检验检疫总局, 中国国家标准化管理委员会. 信息与文献 参考文献著录规则: GB/T 7714—2015[S]. 北京: 中国标准出版社, 2015.",
+      "chapters": [
+        4,
+        17
+      ]
+    },
+    {
+      "id": 26,
+      "cite": "[26] ARNHEIM R. Visual Thinking[M]. Berkeley: University of California Press, 1969.",
+      "chapters": [
+        1
+      ]
+    },
+    {
+      "id": 27,
+      "cite": "[27] MOLNÁR V. Toward Aesthetic Guidelines for Paintings with the Aid of a Computer[J]. Leonardo, 1975, 8(3): 185-189.",
+      "chapters": [
+        1
+      ]
+    },
+    {
+      "id": 28,
+      "cite": "[28] ELIOT T S. Hamlet and His Problems[M]//The Sacred Wood: Essays on Poetry and Criticism. London: Methuen, 1920: 95-103.",
+      "chapters": [
+        1
+      ]
+    },
+    {
+      "id": 29,
+      "cite": "[29] FISCHER G, GIACCARDI E. Meta-Design: A Framework for the Future of End-User Development[M]//LIEBERMAN H, PATERNÒ F, WULF V, eds. End User Development. Dordrecht: Springer, 2006: 427-457.",
+      "chapters": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": 30,
+      "cite": "[30] POPPER K. The Logic of Scientific Discovery[M]. London: Routledge, 2002.",
+      "chapters": [
+        2
+      ]
+    },
+    {
+      "id": 31,
+      "cite": "[31] MEYER B. Applying \"Design by Contract\"[J]. Computer, 1992, 25(10): 40-51.",
+      "chapters": [
+        2
+      ]
+    },
+    {
+      "id": 32,
+      "cite": "[32] VICTOR B. Inventing on Principle[EB/OL]. (2012-01-20)[2026-12-01]. http://worrydream.com/.",
+      "chapters": [
+        3
+      ]
+    },
+    {
+      "id": 33,
+      "cite": "[33] HUNICKE R, LEBLANC M, ZUBEK R. MDA: A Formal Approach to Game Design and Game Research[C]//Proceedings of the AAAI Workshop on Challenges in Game AI: Technical Report WS-04-04. San Jose, CA: AAAI Press, 2004: 1-5.",
+      "chapters": [
+        5
+      ]
+    },
+    {
+      "id": 34,
+      "cite": "[34] SALEN K, ZIMMERMAN E. Rules of Play: Game Design Fundamentals[M]. Cambridge, MA: MIT Press, 2003.",
+      "chapters": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": 35,
+      "cite": "[35] GARDNER M. Mathematical Games: The Fantastic Combinations of John Conway's New Solitaire Game \"Life\"[J]. Scientific American, 1970, 223(4): 120-123.",
+      "chapters": [
+        5
+      ]
+    },
+    {
+      "id": 36,
+      "cite": "[36] SWINK S. Game Feel: A Game Designer's Guide to Virtual Sensation[M]. Burlington, MA: Morgan Kaufmann, 2008.",
+      "chapters": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "id": 37,
+      "cite": "[37] APPLETON J. The Experience of Landscape[M]. Rev. ed. Chichester: John Wiley & Sons, 1996.",
+      "chapters": [
+        6
+      ]
+    },
+    {
+      "id": 38,
+      "cite": "[38] LI J, FANG K, CHAN W K V. Parallel Dance: A Multiplayer Embodied Interactive Game for Campus Public Space[C]//2022 IEEE Conference on Games (CoG). Piscataway, NJ: IEEE, 2022: 586-587.",
+      "chapters": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": 39,
+      "cite": "[39] JENKINS H. Game Design as Narrative Architecture[M]//WARDRIP-FRUIN N, HARRIGAN P, eds. First Person: New Media as Story, Performance, and Game. Cambridge, MA: MIT Press, 2004: 118-130.",
+      "chapters": [
+        7
+      ]
+    },
+    {
+      "id": 40,
+      "cite": "[40] JENKINS H. Convergence Culture: Where Old and New Media Collide[M]. New York: New York University Press, 2006.",
+      "chapters": [
+        17
+      ]
+    },
+    {
+      "id": 41,
+      "cite": "[41] MCLUHAN M. Understanding Media: The Extensions of Man[M]. New York: McGraw-Hill, 1964.",
+      "chapters": [
+        9
+      ]
+    },
+    {
+      "id": 42,
+      "cite": "[42] BRIDSON R. Fast Poisson Disk Sampling in Arbitrary Dimensions[C]//ACM SIGGRAPH 2007 Sketches. New York: ACM, 2007: Article 22.",
+      "chapters": [
+        9
+      ]
+    },
+    {
+      "id": 43,
+      "cite": "[43] SHNEIDERMAN B. Direct Manipulation: A Step Beyond Programming Languages[J]. Computer, 1983, 16(8): 57-69.",
+      "chapters": [
+        10
+      ]
+    },
+    {
+      "id": 44,
+      "cite": "[44] SHNEIDERMAN B. Human-Centered AI[M]. Oxford: Oxford University Press, 2022.",
+      "chapters": [
+        10
+      ]
+    },
+    {
+      "id": 45,
+      "cite": "[45] NIELSEN J. Usability Engineering[M]. Boston, MA: Academic Press, 1993.",
+      "chapters": [
+        10
+      ]
+    },
+    {
+      "id": 46,
+      "cite": "[46] AMERSHI S, WELD D, VORVOREANU M, et al. Guidelines for Human-AI Interaction[C]//Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems. New York: ACM, 2019: Paper 3, 1-13.",
+      "chapters": [
+        10
+      ]
+    },
+    {
+      "id": 47,
+      "cite": "[47] TUFTE E R. The Visual Display of Quantitative Information[M]. 2nd ed. Cheshire, CT: Graphics Press, 2001.",
+      "chapters": [
+        11
+      ]
+    },
+    {
+      "id": 48,
+      "cite": "[48] NIGHTINGALE F. Notes on Matters Affecting the Health, Efficiency, and Hospital Administration of the British Army: Founded Chiefly on the Experience of the Late War[M]. London: Harrison and Sons, 1858.",
+      "chapters": [
+        11
+      ]
+    },
+    {
+      "id": 49,
+      "cite": "[49] SMALL H. Florence Nightingale: Avenging Angel[M]. London: Constable, 1998.",
+      "chapters": [
+        11
+      ]
+    },
+    {
+      "id": 50,
+      "cite": "[50] CLEVELAND W S, MCGILL R. Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods[J]. Journal of the American Statistical Association, 1984, 79(387): 531-554.",
+      "chapters": [
+        11
+      ]
+    },
+    {
+      "id": 51,
+      "cite": "[51] HINCAPIÉ-RAMOS J D, GUO X, MOGHADASIAN P, et al. Consumed Endurance: A Metric to Quantify Arm Fatigue of Mid-Air Interactions[C]//Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. New York: ACM, 2014: 1063-1072.",
+      "chapters": [
+        12,
+        17
+      ]
+    },
+    {
+      "id": 52,
+      "cite": "[52] WEISER M, BROWN J S. The Coming Age of Calm Technology[M]//DENNING P J, METCALFE R M, eds. Beyond Calculation: The Next Fifty Years of Computing. New York: Springer, 1997: 75-85.",
+      "chapters": [
+        13,
+        15
+      ]
+    },
+    {
+      "id": 53,
+      "cite": "[53] ISHII H, ULLMER B. Tangible Bits: Towards Seamless Interfaces between People, Bits and Atoms[C]//Proceedings of the ACM SIGCHI Conference on Human Factors in Computing Systems. New York: ACM, 1997: 234-241.",
+      "chapters": [
+        13,
+        15
+      ]
+    },
+    {
+      "id": 54,
+      "cite": "[54] PERLIN K. Improving Noise[J]. ACM Transactions on Graphics, 2002, 21(3): 681-682.",
+      "chapters": [
+        1,
+        15
+      ]
+    },
+    {
+      "id": 55,
+      "cite": "[55] IEEE Power Electronics Society. IEEE Recommended Practices for Modulating Current in High-Brightness LEDs for Mitigating Health Risks to Viewers: IEEE Std 1789—2015[S]. New York: IEEE, 2015.",
+      "chapters": [
+        15
+      ]
+    },
+    {
+      "id": 56,
+      "cite": "[56] W3C. Web Content Accessibility Guidelines (WCAG) 2.2[S/OL]. (2023-10-05)[2026-12-01]. https://www.w3.org/TR/WCAG22/.",
+      "chapters": [
+        1,
+        2,
+        4,
+        8,
+        9,
+        10,
+        12
+      ]
+    },
+    {
+      "id": "REF-57",
+      "citation": "Shanghai Jiao Tong University & Science/AAAS. 125 Questions: Exploration and Discovery. Science Special Commemorative Supplement, April 2021."
+    },
+    {
+      "id": "REF-58",
+      "citation": "NASA Goddard Institute for Space Studies (GISS). GISS Surface Temperature Analysis (GISTEMP), Version 4. Public Domain Dataset, 1880–2024."
+    }
+  ],
+  "philosophy_academic_boundary": "美学与学术原则：古典哲学以“含而不露、化境于形”的方式融入空间留白、运动阻尼、声音余韵与伦理权衡，避免口号式贴标签与廉价国风装饰；凡引古籍皆核权威原典并注章次，所有物理与统计计算 100% 遵循现代科学方程。",
+  "featured_showcase_archives": [
+    {
+      "id": "SHOWCASE-XIDENGYIBEI",
+      "title": "熄灯以北（原 G-04 完整交互工程与三分钟导演放映合辑）",
+      "archive_dir": "../格物工坊_特展与放映归档/G-04_熄灯以北_导演放映合辑/",
+      "standalone_html": "../格物工坊_特展与放映归档/G-04_熄灯以北_导演放映合辑/G-04/熄灯以北.html",
+      "director_mp4": "../格物工坊_特展与放映归档/G-04_熄灯以北_导演放映合辑/熄灯以北_导演放映.mp4",
+      "mp4_sha256": "abffa7ecad207f53090ef39f856a23a306279e58b188dece84cf437c61d21e5a",
+      "wing_lab_path": "/lab/wing/",
+      "motif_link": "M11 城市暗夜生态与候鸟迁徙（光污染与人类归途双夜伦理抉择）",
+      "archiving_policy": "依《放映说明.txt》独立归档，不覆盖方案 A 新版 works/G-04 目录；可随时作为全书特展代表作或按作者决定升级纳入正式章节。"
+    }
+  ],
+  "final_case_matrix": [
+    {
+      "caseId": "Pack-00",
+      "chapter": 0,
+      "status": "delivered_verified",
+      "score": 95,
+      "title": "听瓷（青釉悬钟）",
+      "philosophy_implicit": "大音希声、音声相和（《道德经·二/四十一章》）——以虚空钟腔与一次精准触击定全书克制基调"
+    },
+    {
+      "caseId": "B-01",
+      "chapter": 1,
+      "status": "delivered_in_works",
+      "score": 94,
+      "title": "手性晶格与宋瓷冰裂",
+      "philosophy_implicit": "当其无，有器之用；虚室生白（《道德经·十一章》《庄子·人间世》）——以低熵留白与对称破缺破除均值定式"
+    },
+    {
+      "caseId": "B-02",
+      "chapter": 2,
+      "status": "delivered_in_works",
+      "score": 98,
+      "title": "海绵城市 · 暴雨五层剖面",
+      "philosophy_implicit": "上善若水，利万物而不争；图难于其易（《道德经·八/六十三章》）——顺水势渗蓄，先立契约于未乱",
+      "revision": "R1"
+    },
+    {
+      "caseId": "B-03",
+      "chapter": 3,
+      "status": "delivered_in_works",
+      "title": "寒江涡雪 · 流体与孤舟调音台",
+      "philosophy_implicit": "逝者如斯，远曰反（《论语·子罕》《道德经·二十五章》）——在寒江孤舟墨韵涡街中定格时间步长与周期回返",
+      "revision": "R1",
+      "score": 99,
+      "entry": "works/B-03/live.html"
+    },
+    {
+      "caseId": "B-04",
+      "chapter": 4,
+      "status": "delivered_in_works",
+      "title": "百窗复廊 · 建筑构件实例化与跨工具审校工坊",
+      "philosophy_implicit": "道常无为而无不为；易简而天下之理得矣（《道德经·三十七章》《周易·系辞上》）——三万八千枚黛瓦、砖雕与竹叶由八类母体构件化生而成",
+      "revision": "R2",
+      "score": 100,
+      "entry": "works/B-04/live.html",
+      "priorArchive": "格物工坊_特展与放映归档/B-04_暮江群鸟_R1_特展留存"
+    },
+    {
+      "caseId": "G-01",
+      "chapter": 5,
+      "status": "delivered_in_works",
+      "title": "日晷石苑 · 晴昼五律机关台",
+      "philosophy_implicit": "万物负阴而抱阳，冲气以为和（《道德经·四十二章》）——极简底层规则在潮汐石殿明暗动静中涌现五种玩法",
+      "revision": "R1",
+      "score": 100,
+      "entry": "works/G-01/live.html"
+    },
+    {
+      "caseId": "G-02",
+      "chapter": 6,
+      "status": "delivered_in_works",
+      "title": "沉眠圣所 · 白垩石膏与枯木遗迹垂直高塔",
+      "philosophy_implicit": "凿户牖以为室，当其无，有室之用（《道德经·十一章》）——不靠路标文字，全凭光柱、高差与留空引导行走",
+      "revision": "R1",
+      "score": 100,
+      "entry": "works/G-02/live.html"
+    },
+    {
+      "caseId": "G-03",
+      "chapter": 7,
+      "status": "delivered_in_works",
+      "title": "天一阁 · 暗阁守藏人",
+      "philosophy_implicit": "自知者明；知之为知之（《道德经·三十三章》《论语·为政》）——记忆有锁、言行知止，方生可信的深沉人格",
+      "revision": "R2",
+      "score": 100,
+      "entry": "works/G-03/live.html",
+      "priorArchive": "格物工坊_特展与放映归档/G-03_天一阁暗阁守藏人_R1_留存"
+    },
+    {
+      "caseId": "G-04",
+      "chapter": 8,
+      "status": "delivered_in_works",
+      "score": 98,
+      "title": "《熄灯以北》垂直切片与双夜遥测",
+      "philosophy_implicit": "五色令人目盲；知止不殆（《道德经·十二/四十四章》）——江城雨夜关灯护鸟与留灯归途的温柔两难与视觉克制",
+      "revision": "R1",
+      "entry": "works/G-04/live.html",
+      "wingLab": "works/G-04/lab/wing/index.html"
+    },
+    {
+      "caseId": "M-01",
+      "chapter": 9,
+      "status": "delivered_in_works",
+      "title": "飞檐与字骨 · 营造斗拱×动态字形令牌工坊",
+      "philosophy_implicit": "天得一以清；天下同归而殊涂（《道德经·三十九章》《周易·系辞下》）——一源令牌统摄五态媒介，如斗拱层叠卸力",
+      "revision": "R2",
+      "score": 100,
+      "entry": "works/M-01/live.html"
+    },
+    {
+      "caseId": "M-02",
+      "chapter": 10,
+      "status": "delivered_in_works",
+      "title": "典籍循证策展 · 宣纸善本玻璃灯箱光桌",
+      "philosophy_implicit": "信言不美，美言不信；审问明辨（《道德经·八十一章》《礼记·中庸》）——拒华丽幻觉，以可逆预览与原典溯源守真",
+      "revision": "R1",
+      "score": 100,
+      "entry": "works/M-02/live.html"
+    },
+    {
+      "caseId": "M-03",
+      "chapter": 11,
+      "status": "delivered_in_works",
+      "title": "玫瑰与手术刀 · 红砖营房×光学亚克力玫瑰仪",
+      "philosophy_implicit": "合抱之木，生于毫末；判天地之美，析万物之理（《道德经·六十四章》《庄子·天下》）——毫厘度量与诚实面积编码",
+      "revision": "R1",
+      "score": 100,
+      "entry": "works/M-03/live.html"
+    },
+    {
+      "caseId": "M-04",
+      "chapter": 12,
+      "status": "delivered_in_works",
+      "title": "清水美术馆 · 安藤风狭缝光与具身工效舱",
+      "philosophy_implicit": "官知止而神欲行（《庄子·养生主》）——尊崇人体疲劳与视觉尺度，让身体舒适而精神自由游弋",
+      "revision": "R1",
+      "score": 100,
+      "entry": "works/M-04/live.html"
+    },
+    {
+      "caseId": "C-01",
+      "chapter": 13,
+      "status": "queued",
+      "title": "博物多宝格 · 8×6 传感执行工坊",
+      "philosophy_implicit": "天有时，地有气，材有美，工有巧；朴散则为器（《考工记》《道德经·二十八章》）——器物分寸与减法美学"
+    },
+    {
+      "caseId": "C-02",
+      "chapter": 14,
+      "status": "queued_flagship",
+      "title": "《灵凫》宋错金银凫尊多连杆爆炸台",
+      "philosophy_implicit": "天下之至柔，驰骋天下之至坚；技兼于事（《道德经·四十三章》《庄子·天道》）——薄木巧构化刚为柔、避开死点"
+    },
+    {
+      "caseId": "C-03",
+      "chapter": 15,
+      "status": "queued",
+      "title": "书案灵凫与三维安全电路联调台",
+      "philosophy_implicit": "致虚极，守静笃；清静为天下正（《道德经·十六/四十五章》）——不喧哗、有迟滞、按自然呼吸静默陪伴"
+    },
+    {
+      "caseId": "C-04",
+      "chapter": 16,
+      "status": "queued",
+      "title": "数字孪生抗倾覆与 1:1 激光刀模舱",
+      "philosophy_implicit": "重为轻根，静为躁君（《道德经·二十六章》）——质心沉底乃稳态不倒之本，虚实同源直通精密制造"
+    },
+    {
+      "caseId": "X-01",
+      "chapter": 17,
+      "status": "queued_flagship",
+      "title": "格物美术馆 · 跨媒介同源总控台",
+      "philosophy_implicit": "致知在格物；道生一，一生二，二生三，三生万物（《礼记·大学》《道德经·四十二章》）——一源化三界，复归人类裁决"
+    }
+  ],
+  "diversification_policy": {
+    "effective_from": "G-01",
+    "rule": "导论篇 B-01..B-04 构成清冷格物水境四联画；自第 5 章 G-01 起的 12 章须彻底打破单一暗青蓝夜棚+玻璃水槽模板，在色温、材质、形制（水平/垂直高塔/光桌/爆炸台/双工位硬件台）上形成博物馆级多元视觉节奏。"
+  },
+  "new_curated_sources_20261222": [
+    {
+      "id": "williams_2017_ch4",
+      "citation": "Williams, Andrew. History of Digital Games: Developments in Art, Design and Interaction, Chapter 4: The Golden Age Arcade (1978–1984), pp. 71–89. CRC Press / Taylor & Francis Group, 2017. ISBN 978-1-138-88555-4.",
+      "applied_chapters": [
+        "G-01",
+        "G-02",
+        "G-04",
+        "M-02",
+        "M-03"
+      ],
+      "key_concepts": [
+        "招徕模式无字教学与 90 秒核心局节奏",
+        "多类型统一操控零废键原则（Major Havoc, 1983）",
+        "实心 3D 透视机位远近风险-收益机制与非游戏艺术沙盒（I, Robot, 1983）",
+        "工业设计师以叙事引出四关空间机制（Donkey Kong, 1981）",
+        "防御转向与规则即伦理表达（Space Invaders, 1978; Missile Command, 1980）",
+        "《克劳斯世界硬币标准目录》证伪 100 日元硬币短缺都市传说（数据循证反例）"
+      ]
+    },
+    {
+      "id": "ai_motion_three_routes_2026",
+      "topic": "AI 动态与视频生成的三条技术路线祛魅图谱（行业实践观察，2026）",
+      "applied_chapters": [
+        "B-04",
+        "M-01",
+        "M-04"
+      ],
+      "routes": [
+        "路线 01：视频扩散模型 CLI 编排（大场景/角色表演，难做像素级精确局部修改）",
+        "路线 02：本地三维软件程序化驱动（Blender/C4D 建模、绑定、白模到渲染，物理精确可复用）",
+        "路线 03：Programmatic Video 代码动效（HTML/SVG/Remotion/Manim/WebGPU，一套素材自动适配 16:9/4:5/9:16 版式，专长动态字体贝塞尔锚点解构与品牌图形动效）"
+      ]
+    }
+  ]
+}

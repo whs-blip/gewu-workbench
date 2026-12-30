@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "智能艺术与创新设计 · 全书真相源",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion","revision","cases","metrics","figures"],
+  "properties": {
+    "$schema": {"type":"string"},
+    "schemaVersion": {"const":"2.0"},
+    "revision": {"$ref":"#/$defs/text"},
+    "notes": {"type":"string"},
+    "cases": {
+      "type":"array","uniqueItems":true,"minItems":18,"maxItems":18,
+      "description":"校准件与 17 个作品按 caseId 唯一登记。门户只列出有章节号的作品。",
+      "items":{"$ref":"#/$defs/case"}
+    },
+    "metrics": {
+      "type":"array","uniqueItems":true,
+      "description":"caseId、metricId、revision 组成唯一键。校验见 tests/gate.mjs。",
+      "items":{"$ref":"#/$defs/metric"}
+    },
+    "figures": {
+      "type":"array","uniqueItems":true,
+      "description":"通过 JSON Pointer 关联唯一图号与原始登记。底座清样独立列于 calibration。",
+      "items":{
+        "type":"object","additionalProperties":false,
+        "required":["figureId","caseId","source"],
+        "properties":{
+          "figureId":{"$ref":"#/$defs/text"},
+          "caseId":{"$ref":"#/$defs/caseId"},
+          "source":{"type":"string","pattern":"^figure_manifest\\.json#/(figures|calibration)/[0-9]+$"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text":{"type":"string","minLength":1},
+    "optionalText":{"type":["string","null"],"minLength":1},
+    "caseId":{"type":"string","pattern":"^(Pack-00|[BGMC]-0[1-4]|X-01)$"},
+    "case":{
+      "type":"object","additionalProperties":false,
+      "required":["caseId","chapter","title","focus","requires","entry","resources","revision","evidence","reviewed"],
+      "properties":{
+        "caseId":{"$ref":"#/$defs/caseId"},
+        "chapter":{"type":"integer","minimum":0,"maximum":17},
+        "title":{"$ref":"#/$defs/text"},
+        "focus":{"$ref":"#/$defs/text"},
+        "requires":{"type":"array","uniqueItems":true,"items":{"$ref":"#/$defs/caseId"}},
+        "entry":{"$ref":"#/$defs/text"},
+        "resources":{"type":"array","uniqueItems":true,"items":{"$ref":"#/$defs/text"}},
+        "revision":{"$ref":"#/$defs/optionalText"},
+        "evidence":{"$ref":"#/$defs/optionalText"},
+        "reviewed":{"type":"boolean"}
+      },
+      "if":{"properties":{"reviewed":{"const":true}}},
+      "then":{"properties":{"revision":{"$ref":"#/$defs/text"},"evidence":{"$ref":"#/$defs/text"}}}
+    },
+    "metric":{
+      "type":"object","additionalProperties":false,
+      "required":["caseId","metricId","revision","origin","value","unit","inputs","formulaOrSource","samplingWindow","precision","tolerance","environment","status","evidencePath","reviewedBy","reason"],
+      "properties":{
+        "caseId":{"$ref":"#/$defs/caseId"},
+        "metricId":{"$ref":"#/$defs/text"},
+        "revision":{"$ref":"#/$defs/text"},
+        "origin":{"enum":["collection","derived","design","simulated","measured","observed"]},
+        "value":{"type":["number","string","boolean","array","object","null"]},
+        "unit":{"$ref":"#/$defs/text"},
+        "inputs":{"type":"object"},
+        "formulaOrSource":{"$ref":"#/$defs/text"},
+        "samplingWindow":{"$ref":"#/$defs/optionalText"},
+        "precision":{"type":["integer","null"],"minimum":0,"description":"显示小数位数，非数值留空"},
+        "tolerance":{"type":["number","null"],"minimum":0,"description":"与 value 同单位的绝对容差"},
+        "environment":{"type":["object","null"],"minProperties":1},
+        "status":{"enum":["reference","not-run","pending-review","passed","failed"]},
+        "evidencePath":{"$ref":"#/$defs/optionalText"},
+        "reviewedBy":{"$ref":"#/$defs/optionalText"},
+        "reason":{"$ref":"#/$defs/optionalText"}
+      },
+      "allOf":[
+        {
+          "if":{"properties":{"status":{"const":"not-run"}}},
+          "then":{"properties":{"value":{"type":"null"},"reason":{"$ref":"#/$defs/text"}}},
+          "else":{"properties":{"value":{"not":{"type":"null"}}}}
+        },
+        {
+          "if":{"properties":{"status":{"const":"reference"}}},
+          "then":{"properties":{"origin":{"enum":["collection","derived","design"]}}}
+        },
+        {
+          "if":{"properties":{"status":{"enum":["passed","failed","pending-review"]}}},
+          "then":{"properties":{"evidencePath":{"$ref":"#/$defs/text"}}}
+        },
+        {
+          "if":{"properties":{"status":{"enum":["passed","failed"]}}},
+          "then":{"properties":{"reviewedBy":{"$ref":"#/$defs/text"}}}
+        },
+        {
+          "if":{"properties":{"status":{"enum":["passed","failed","pending-review"]},"origin":{"enum":["simulated","measured"]}}},
+          "then":{"properties":{"environment":{"type":"object","minProperties":1},"samplingWindow":{"$ref":"#/$defs/text"}}}
+        }
+      ]
+    }
+  }
+}

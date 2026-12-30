@@ -1,0 +1,88 @@
+{
+  "scene": "Instrument",
+  "authoring": "Blender 4.3.2",
+  "unit": "m",
+  "profileUnit": "mm",
+  "up": "Y",
+  "seed": 8603,
+  "triangles": 170048,
+  "ao": "14 BVH rays per vertex, radius 45 mm, linear COLOR_0",
+  "draco": true,
+  "files": [
+    {
+      "path": "bell.glb",
+      "bytes": 2742356,
+      "sha256": "0ead4f6d34ce1d54e451384d8ef9a6b47cf6feb38c6472a6f2969a368c9d43c8"
+    },
+    {
+      "path": "instrument.json",
+      "bytes": 125289,
+      "sha256": "a42e96015b3263288b46961179bcee3f67c7385f7670ed8a5eeb71a3643465c6"
+    },
+    {
+      "path": "vertex-ao.bin",
+      "bytes": 85340,
+      "sha256": "82f0a02622fff4aff147d9c15035a8a65c1e24eaa3fa78976858c34bcc9e9b3f"
+    },
+    {
+      "path": "textures/alloy-color.webp",
+      "bytes": 123082,
+      "sha256": "941fd4dbef5ece36985409fc637ed63e77845ad202e1849b869e8c8aa8f35f2b"
+    },
+    {
+      "path": "textures/alloy-normal.webp",
+      "bytes": 19558,
+      "sha256": "f221c858e2babd6c9d8b9b1530171bad8c7613f33bddc04e22bd832290abbb10"
+    },
+    {
+      "path": "textures/alloy-surface.webp",
+      "bytes": 159180,
+      "sha256": "d412e718f8212bafe5c0581695c34266d8f9f3a8128236d40f63bd7008314d17"
+    },
+    {
+      "path": "textures/basalt-color.webp",
+      "bytes": 523592,
+      "sha256": "4d4c3b67caa4c06807f7b98934feb9779224d28f3ee754f448fbef5211dd2a5d"
+    },
+    {
+      "path": "textures/basalt-normal.webp",
+      "bytes": 307908,
+      "sha256": "c5686d64dd5fe91654006239ffb1b3eef6fd3dfd826b20426861361c3089f4f1"
+    },
+    {
+      "path": "textures/basalt-surface.webp",
+      "bytes": 325150,
+      "sha256": "592b3c3b134bf09ad5b0fa378e361abfd05246957ec12e511a6b145d71a24701"
+    },
+    {
+      "path": "textures/glaze-color.webp",
+      "bytes": 227452,
+      "sha256": "c8649379cba880922f92616cec815b012143c87d68be1fece012b6fe336adc05"
+    },
+    {
+      "path": "textures/glaze-normal.webp",
+      "bytes": 60636,
+      "sha256": "2c2a8534d2abcfc0b9e3830018f4987334a8a9edf8bfec681dffaf24592e0d8b"
+    },
+    {
+      "path": "textures/glaze-surface.webp",
+      "bytes": 76368,
+      "sha256": "95eb9d181c1a1de13e0c30cc12abc120bdadda7a928cba2009e48efc9e8c8789"
+    },
+    {
+      "path": "textures/jujube-color.webp",
+      "bytes": 67730,
+      "sha256": "b1bc637a0ce8ae9f34c82e2912df60fd726f5d7c77059d6787e05533801928aa"
+    },
+    {
+      "path": "textures/jujube-normal.webp",
+      "bytes": 25166,
+      "sha256": "b8c19071458f165c789fe7924e46b99aaf1e21e84498fd80abe76445760fb9bd"
+    },
+    {
+      "path": "textures/jujube-surface.webp",
+      "bytes": 62932,
+      "sha256": "59acca2da6ae36e0d3f8ef68b7faaaa03d3093cda61b4139c38b2b1e3ac92b0f"
+    }
+  ]
+}

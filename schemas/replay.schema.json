@@ -1,0 +1,66 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"《听瓷》回放 · replay.json",
+  "description":"与同目录的 preset.schema.json 配套校验。时间轴从一次静止释放开始，步长为 1/120 秒。改变释放角会开启新时间轴。",
+  "type":"object",
+  "additionalProperties":false,
+  "required":["version","caseId","rate","camera","timeline"],
+  "properties":{
+    "version":{"const":1},
+    "caseId":{"const":"Pack-00"},
+    "rate":{"enum":[0.1,0.5,1]},
+    "camera":{
+      "type":"object","additionalProperties":false,
+      "required":["pos","target","ortho","zoom"],
+      "properties":{
+        "pos":{"$ref":"#/$defs/vector"},
+        "target":{"$ref":"#/$defs/vector"},
+        "ortho":{"type":"boolean"},
+        "zoom":{"type":"number","minimum":0.1,"maximum":12}
+      }
+    },
+    "timeline":{
+      "type":"object","additionalProperties":false,
+      "required":["version","initial","events","end"],
+      "properties":{
+        "version":{"const":1},
+        "initial":{"$ref":"preset.schema.json"},
+        "end":{"$ref":"#/$defs/tick"},
+        "events":{
+          "description":"shared/timeline.js 另查 seq 等于从 0 开始的数组下标，tick 单调不减且不超过 end。同一步按 seq 顺序提交。",
+          "type":"array","maxItems":199999,"items":{"$ref":"#/$defs/event"}
+        }
+      }
+    }
+  },
+  "$defs":{
+    "vector":{
+      "type":"array","minItems":3,"maxItems":3,
+      "items":{"type":"number","exclusiveMinimum":-200,"exclusiveMaximum":200}
+    },
+    "tick":{"type":"integer","minimum":0,"maximum":4320000},
+    "event":{
+      "type":"object","additionalProperties":false,
+      "required":["seq","tick","key","value"],
+      "properties":{
+        "seq":{"type":"integer","minimum":0,"maximum":199998},
+        "tick":{"$ref":"#/$defs/tick"},
+        "key":{"type":"string"},
+        "value":{"type":"number"}
+      },
+      "oneOf":[
+        {"properties":{"key":{"const":"damping"},"value":{"$ref":"preset.schema.json#/properties/knobs/properties/damping"}}},
+        {"properties":{"key":{"const":"roughness"},"value":{"$ref":"preset.schema.json#/properties/knobs/properties/roughness"}}},
+        {"properties":{"key":{"const":"volume"},"value":{"$ref":"preset.schema.json#/properties/knobs/properties/volume"}}},
+        {"properties":{"key":{"const":"radius"},"value":{"$ref":"preset.schema.json#/properties/knobs/properties/radius"}}},
+        {"properties":{"key":{"const":"cx"},"value":{"$ref":"preset.schema.json#/properties/knobs/properties/cx"}}},
+        {"properties":{"key":{"const":"cy"},"value":{"$ref":"preset.schema.json#/properties/knobs/properties/cy"}}},
+        {"properties":{"key":{"const":"cz"},"value":{"$ref":"preset.schema.json#/properties/knobs/properties/cz"}}},
+        {"properties":{"key":{"const":"azimuth"},"value":{"$ref":"preset.schema.json#/properties/knobs/properties/azimuth"}}},
+        {"properties":{"key":{"const":"elevation"},"value":{"$ref":"preset.schema.json#/properties/knobs/properties/elevation"}}},
+        {"properties":{"key":{"const":"noise"},"value":{"$ref":"preset.schema.json#/properties/knobs/properties/noise"}}},
+        {"properties":{"key":{"const":"burn"},"value":{"$ref":"preset.schema.json#/properties/knobs/properties/burn"}}}
+      ]
+    }
+  }
+}

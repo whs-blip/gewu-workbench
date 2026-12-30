@@ -1,0 +1,1000 @@
+{
+  "schemaVersion": "3.2",
+  "title": "《智能艺术与创新设计》×《格物工坊》v3.2 进阶生态树与母题映射表",
+  "policy": "未交付条目仅标示阶段与 L3 短任务，绝不渲染空链接；三方向 12 条支线与附录 A 12 张母题卡独立编号、多对多关联。",
+  "summary": {
+    "coreWorks": 17,
+    "extReady": [
+      "input-resilience",
+      "device-tier",
+      "watch-takeover"
+    ],
+    "extPlanned": [
+      "camera-optics",
+      "ir-reverb",
+      "patina-codex"
+    ],
+    "labs": {
+      "delivered": 16,
+      "p2a": 8,
+      "p2b": 3,
+      "total": 27
+    },
+    "specials": {
+      "delivered": 17,
+      "p2a": 2,
+      "p2b": 5,
+      "p3": 3,
+      "total": 27
+    }
+  },
+  "icebreaker": {
+    "id": "B-03",
+    "title": "前言五分钟破冰首站 · 寒江涡雪调音台",
+    "note": "只改一个中文滑块、保存快照、一键回退；先尝到掌控甜头，再入第 1 章立规矩。",
+    "entry": "works/B-03/live.html",
+    "explainer": "works/B-03/explainer.html"
+  },
+  "directions": [
+    {
+      "id": "game",
+      "part": "第一篇",
+      "name": "创新游戏设计",
+      "domain": "虚拟规则自洽界（第 5–8 章 · G1–G7 / M1–M8）",
+      "branches": [
+        {
+          "branchId": "G-I",
+          "foundation": "即时手感 × 风险止盈（G1/G5 · M2/M3/M4）",
+          "coreIds": [
+            "G-01"
+          ],
+          "motifIds": [
+            "M01",
+            "M07"
+          ],
+          "lab": {
+            "path": "labs/recoil-risk/index.html",
+            "title": "倍率与回弹临界台",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 一道闸，第一次存分：重放 0 秒与 6 秒缓冲，再调回弹和倍率，允许只存分不碰过载。"
+          },
+          "special": {
+            "path": "special/tide-station/index.html",
+            "explainer": "special/tide-station/explainer.html",
+            "title": "《子夜水闸 · 观澜守夜》",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R2 实机已交付并入库：159 部件 Blender Draco GLB 与真实镜面水、多部件「观澜 GL-01」稳控仪、首轮单闸至三闸联防（含导流标与保充能存分）、观摩随时接管与光学逐项归零。"
+          }
+        },
+        {
+          "branchId": "G-S1",
+          "foundation": "惯性滑行 × 90 ms 宽容窗 × 触屏遮挡对照（第 5–8 章一案贯通）",
+          "coreIds": [
+            "G-01",
+            "G-02",
+            "G-03",
+            "G-04"
+          ],
+          "motifIds": [
+            "M01",
+            "M07"
+          ],
+          "lab": {
+            "path": "labs/tray-inertia/index.html",
+            "title": "滑行、容错与惯性微台",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 一碗汤，三件事：对比纸球与汤碗松手滑行、检验 83.3 ms 与 91.7 ms 宽容窗边界，并在静音去分下完成盲测。"
+          },
+          "special": {
+            "path": "special/steady-tray/index.html",
+            "explainer": "special/steady-tray/explainer.html",
+            "title": "《端稳了！》小满饭庄跑堂街机",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R2.3 实机已交付并入库：暖阳手绘三关（大厅/窄道/急转角）、120 Hz 二阶汤面摆、X 判定框波形剖面、U/I 差一步救回慢放与三段 60 帧实机影片。"
+          }
+        },
+        {
+          "branchId": "G-S2",
+          "foundation": "12.2 米双平面流式地质剖面 × 倒车种子记忆 × 68 行 TSL 压草物理 × 无头 Blender 跨端管线（第 6 章 × 第 4 章）",
+          "coreIds": [
+            "G-02",
+            "B-04",
+            "G-01"
+          ],
+          "motifIds": [
+            "M01",
+            "M10"
+          ],
+          "lab": {
+            "path": "special/aftermath-diorama/minitool/index.html",
+            "title": "《流动沙盘》959 KB 移动端 WebGL 2 预解码轻量对照台",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 一段路，一次倒车：对比 WebGPU 完整版与 959 KB 预解码 WebGL 2 轻量包，切「履带微距」观察草叶挤压回弹，按 S 倒车核验碎石与履带印原位复现。"
+          },
+          "special": {
+            "path": "special/aftermath-diorama/index.html",
+            "explainer": "special/aftermath-diorama/explainer.html",
+            "title": "《流动沙盘 · 12.2 米无限路》流式剖面与 TSL 物理沙盘",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "已交付并入库：12.6×12.2 m 悬浮五层地质管线剖面、6 类模块化街区双段流式复用、5 种天气与 Web Audio 立体声混响（默认静音）、68 行 TSL 压草回弹及无头 Blender 建模源码。"
+          }
+        },
+        {
+          "branchId": "G-II",
+          "foundation": "空间引导 × 光学摄影与包浆（G3 · M5/M6）",
+          "coreIds": [
+            "G-02",
+            "B-04"
+          ],
+          "motifIds": [
+            "M09",
+            "M10"
+          ],
+          "lab": {
+            "path": "labs/optics-patina/index.html",
+            "title": "取景与包浆双画布台",
+            "phase": "P2-B",
+            "status": "planned",
+            "l3Task": "L3 · 一扇窗，两次对焦：固定 35 mm 焦距，分别调对焦、干湿与遮挡，如实记录机位、网格数与漏景。"
+          },
+          "special": {
+            "path": "special/afterlight-pavilion/index.html",
+            "title": "《照影录 · 旧水亭纪事》",
+            "phase": "P2-B",
+            "status": "planned",
+            "summary": "第一人称 35 mm 相机双取景与布面《勘影手记》，限定一扇窗先拍两次再展开园林，低配可关镜片效果。"
+          }
+        },
+        {
+          "branchId": "G-III",
+          "foundation": "环境叙事 × 受控角色记忆与开放街区（G4 · M6）",
+          "coreIds": [
+            "G-03"
+          ],
+          "motifIds": [
+            "M01",
+            "M08"
+          ],
+          "lab": {
+            "path": "labs/npc-memory/index.html",
+            "title": "角色记忆与状态锁透视台",
+            "phase": "P2-A",
+            "status": "planned",
+            "l3Task": "L3 · 进一次店，复核一句证词：记录进店、淋湿、持物三项，无授权内容不得送入角色候选资料。"
+          },
+          "special": {
+            "path": "special/mistport-v8/index.html",
+            "explainer": "special/mistport-v8/explainer.html",
+            "title": "《雾港夜航 V8》雨夜海港开放街区",
+            "phase": "P0",
+            "status": "delivered",
+            "summary": "已交付并完成 P0 升级：接通 X 教学剖面、三档核显分档、本地离线对话、观摩接管与语音/记忆防重复护栏。"
+          }
+        },
+        {
+          "branchId": "G-IV",
+          "foundation": "自然物理诗意 × 非对称双人协作（G2/G6/G7 · M7/M8）",
+          "coreIds": [
+            "G-04",
+            "B-03"
+          ],
+          "motifIds": [
+            "M05",
+            "M06",
+            "M07"
+          ],
+          "lab": {
+            "path": "labs/wind-grass/index.html",
+            "title": "提灯推雾与草海微实验台",
+            "phase": "P2-A",
+            "status": "planned",
+            "l3Task": "L3 · 独行三块桥石，回看足迹：区分透明度变化、方向扰动与流场求解，低配明示简化模型。"
+          },
+          "special": {
+            "path": "special/two-lanterns/index.html",
+            "title": "《渡潮双灯》非对称双人护航",
+            "phase": "P2-B",
+            "status": "planned",
+            "summary": "二期补齐 G6 非对称协作：桥上只知脚下雾与石墩，塔上只知全局潮窗与光柱；首期课堂可用双卡演练。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "part": "第二篇",
+      "name": "智能媒体与交互设计",
+      "domain": "公共传播认知界（第 9–12 章 · 当代四旗舰 ＋ 经典历史档案拓展区）",
+      "branches": [
+        {
+          "branchId": "M2-01",
+          "foundation": "视觉基因不变量 × 16 张亚洲城市海报穿屏破纸与星环变阵（第 9 章当代主案 · 上篇）",
+          "coreIds": [
+            "M-01"
+          ],
+          "motifIds": [
+            "M04",
+            "M08"
+          ],
+          "lab": {
+            "path": "special/asia-city/original/Asia-City.html",
+            "title": "《ASIA CITY》原始平面互动研究台（16 张海报穿屏前态）",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 16 张亚洲城市海报动态对照：核验暖白纸基（7.07:1 AAA）、朱红视觉焦标与字体骨架在平面到立体的不变量守恒。"
+          },
+          "special": {
+            "path": "special/asia-city/index.html",
+            "title": "《ASIA CITY · 海报突破纸面》上篇（第 1–3 幕视觉基因与星环变阵 · R2.2.1）",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R2.2.1 实机已入库并修复双壁 UV 镜像：16 张亚洲城市文化国际海报从静帧展壁破纸立起、列阵成星环，横向拖曳可逐帧检视平面版式与三维光影基因守恒。"
+          }
+        },
+        {
+          "branchId": "M2-02",
+          "foundation": "100:1 尺度错位 × 手作材质圣经与 12fps 定格景箱（第 10 章当代主案）",
+          "coreIds": [
+            "M-01",
+            "M-04"
+          ],
+          "motifIds": [
+            "M07",
+            "M09"
+          ],
+          "lab": {
+            "path": "labs/diorama-cinema/index.html",
+            "title": "尺度、定格抽帧与声画发条微台",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 移轴浅景深开关、60fps vs 12fps 定格盲比与跳轴修复 10A、发条停摆余韵盲测 10B 与 9:16 竖版窥视框追焦。"
+          },
+          "special": {
+            "path": "special/cat-express/index.html",
+            "explainer": "special/cat-express/explainer.html",
+            "title": "《午夜喵专列》黄铜景箱微缩定格短片与多层摄影台（R1）",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R1 实机与 18 秒立体声精编影片已入库：织锦挂毯与新艺术黄铜窥视框、毛毡橘猫专列 60s 四幕奇旅、蝴蝶发条手拧、12fps 定格律动、32° 四层景箱拆解与四轨手作拟音。"
+          }
+        },
+        {
+          "branchId": "M2-03",
+          "foundation": "只读热岛台账 × 谎言因子与 L1–L4 红蓝铅笔 Diff 审稿（第 11 章当代主案）",
+          "coreIds": [
+            "M-02",
+            "M-03"
+          ],
+          "motifIds": [
+            "M11",
+            "M12"
+          ],
+          "lab": {
+            "path": "labs/honest-chart-diff/index.html",
+            "title": "诚实图表与 AI 审稿微台",
+            "phase": "P2-A",
+            "status": "planned",
+            "l3Task": "L3 · 遮数估倍数 11A、亲手拖断纵轴看 LF 飙升与铅笔 3D 错觉、去出处盲审 11B 与单源口径联动。"
+          },
+          "special": {
+            "path": "special/heat-night/index.html",
+            "explainer": "special/heat-night/explainer.html",
+            "title": "《城市热夜》24h 数据新闻与 AI 核查编辑台",
+            "phase": "P2-A",
+            "status": "planned",
+            "summary": "第 11 章全新当代主案（书稿与 Pack-M203 提示词已就绪）：教学基准台账只读 SHA-256 验真、环形热瓣平滑展平柱尺、L3 Diff 拦截越界因果与四态容错。"
+          }
+        },
+        {
+          "branchId": "M2-04",
+          "foundation": "穿屏降落 × 拱顶双壁展廊、宽幕人体工效与网页/大屏同源双态（第 12 章当代主案 · 下篇）",
+          "coreIds": [
+            "M-04"
+          ],
+          "motifIds": [
+            "M09",
+            "M11"
+          ],
+          "lab": {
+            "path": "special/asia-city/film/ASIA-CITY_R2.2_35s.mp4",
+            "title": "《ASIA CITY》35 秒 1080p 展厅离线无损影片与声画对照",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 网页实时 WebGL2 交互版与 35 秒 1080p 展厅定版影片双态核验：比对第 4–6 幕穿屏降落、拱顶双壁正向阅读、展壁视距与免打扰静观节奏。"
+          },
+          "special": {
+            "path": "special/asia-city/index.html",
+            "title": "《ASIA CITY · 海报突破纸面》下篇（第 4–6 幕拱顶展廊与双态放映 · R2.2.1）",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R2.2.1 实机已入库并完成左右展壁正向 UV 校准：连续 35 秒无跳切运镜穿屏进入拱顶双壁展廊，完整演绎个人桌面交互与公共美术馆大屏放映同源双态发布。"
+          }
+        },
+        {
+          "branchId": "M-I",
+          "foundation": "多模态设计令牌 × 笔毫滞后与留白呼吸（M1/M2 · I1/I6）",
+          "coreIds": [
+            "M-01"
+          ],
+          "motifIds": [
+            "M04",
+            "M08"
+          ],
+          "lab": {
+            "path": "labs/brush-bone/index.html",
+            "title": "《墨里寻锋》笔毫五点与牵丝台",
+            "phase": "P2-A",
+            "status": "planned",
+            "l3Task": "L3 · 一笔收锋，一折成檐：同一笔迹对比 0、42、84 ms 滞后预设，保留原手势供回放。"
+          },
+          "special": {
+            "path": "special/living-scroll/index.html",
+            "title": "《法式长卷》60fps 多屏影院",
+            "phase": "P2-B",
+            "status": "planned",
+            "summary": "同一事件编号同步驱动 9:16 竖屏、16:9 桌面与 32:9 三联幕，步进导出与设备实时性能各自验收。"
+          }
+        },
+        {
+          "branchId": "M-II",
+          "foundation": "四态委托界面 × 慢看循证与防幻觉（M3/M4 · I3/I4）",
+          "coreIds": [
+            "M-02"
+          ],
+          "motifIds": [
+            "M04",
+            "M08"
+          ],
+          "lab": {
+            "path": "labs/agent-trust/index.html",
+            "title": "幻觉拦截与四态委托对照台",
+            "phase": "P2-A",
+            "status": "planned",
+            "l3Task": "L3 · 伏案核一字，撤回一次：空载/等待/就绪/长文四态不变，缺页单列异常，取消等待不提交旧预览。"
+          },
+          "special": {
+            "path": "special/scriptorium-archive/index.html",
+            "title": "《营造密室》第一人称善本循证漫游",
+            "phase": "P2-B",
+            "status": "planned",
+            "summary": "一次只查一字，高亮严格锚定真实来源并保留异文与查无所据；放大镜严禁生成底图不存在的字。"
+          }
+        },
+        {
+          "branchId": "M-III",
+          "foundation": "只读数据隔离 × 诚实面积编码与空间纪录（M2）",
+          "coreIds": [
+            "M-03"
+          ],
+          "motifIds": [
+            "M11",
+            "M12"
+          ],
+          "lab": {
+            "path": "labs/lie-factor/index.html",
+            "title": "一秒戳穿数据谎言台",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 一拱一月，亲手复算：用 9 与 16 对比开方半径 3:4 vs 线性面积 81:256，写明比较项与量法。"
+          },
+          "special": {
+            "path": "special/scutari-walk/index.html",
+            "explainer": "special/scutari-walk/explainer.html",
+            "title": "《1855 长廊 · 1854.04—1856.03》",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R1 实机已交付并入库：24 拱对应英军东方军各医院 24 个月原始月表（SHA-256 验真），按 L 看线性虚影刺破穹顶，按 Tab 翻开 1858 原始台账。"
+          }
+        },
+        {
+          "branchId": "M-IV",
+          "foundation": "长程阅读节奏 × 全龄人体工效与厅堂声场（M5 · I5）",
+          "coreIds": [
+            "M-04"
+          ],
+          "motifIds": [
+            "M09",
+            "M11"
+          ],
+          "lab": {
+            "path": "labs/ergo-acoustics/index.html",
+            "title": "全龄视距与厅堂混响台",
+            "phase": "P2-B",
+            "status": "planned",
+            "l3Task": "L3 · 一席一屏，换位重读：对比 1.2m/1.65m/1.15m 眼高试验参数，字幕支持手动开启，噪声标明模拟条件。"
+          },
+          "special": {
+            "path": "special/pavilion-broadcast/index.html",
+            "title": "《光隙剧场》多人流声场预演",
+            "phase": "P3",
+            "status": "planned",
+            "summary": "以 20 人与 40 人作为模拟情景，先试一席一屏，观察驻足、遮挡、绕行与三种建筑厅堂混响响应。"
+          }
+        },
+        {
+          "branchId": "M-S5",
+          "foundation": "三维竹海静观 ⇄ 金绢《竹境纲目》与《本草纲目》对读 × SIGGRAPH 展陈申报范本（第二篇 × 第 17 章）",
+          "coreIds": [
+            "M-02",
+            "M-03",
+            "X-01"
+          ],
+          "motifIds": [
+            "M04",
+            "M08",
+            "M12"
+          ],
+          "lab": {
+            "path": "special/bamboo-atlas/explainer.html",
+            "title": "《竹境》数据边界与 SIGGRAPH 2027 单屏展陈申报卷",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 一处观笋，一卷对读：在安吉或拉努马法纳完成两期物候观竹，翻阅《竹境纲目》核对出处边界，并研读 2×2 m 展位与 2′55″ 录屏分镜表。"
+          },
+          "special": {
+            "path": "special/bamboo-atlas/index.html",
+            "explainer": "special/bamboo-atlas/explainer.html",
+            "title": "《竹境 · Bamboo Atlas》世界竹林漫游与竹境纲目",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "已交付并入库：6 大洲 23 处实时三维竹林与晨昏四时、14,438 条 GBIF 木本竹标本与 5′ 预测分布地球仪、五卷一札记双语金绢《竹境纲目》、14 段开放授权动物原声及 SIGGRAPH 2027 CraftWare 申报底稿。"
+          }
+        },
+        {
+          "branchId": "M-S6",
+          "foundation": "代码拍片（Code-to-Video）八步白盒剥层 × 1920Hz 60 杆物理寻优 × TSL 公式木纹 × 模态声学与按帧确定性总控（导论第 4 章 × 第 10 章）",
+          "coreIds": [
+            "B-04",
+            "M-01",
+            "M-04"
+          ],
+          "motifIds": [
+            "M01",
+            "M07",
+            "M10"
+          ],
+          "lab": {
+            "path": "labs/code2video-pool/index.html",
+            "title": "《一杆清台 · 代码拍片八步剥层微台》",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 一杆黑八，八球剥层：依次验证球体细分、53 件错峰入场、缓动曲线、60 杆刚体寻优、TSL 零贴图木纹、噪声+共振合成音、720 帧倒放零漂移与 4% 变化宏块，复制「对 AI 这样说」八句导演口令。"
+          },
+          "special": {
+            "path": "labs/code2video-pool/explainer.html",
+            "explainer": "labs/code2video-pool/explainer.html",
+            "title": "《这一杆，全是用代码写出来的》八步白盒口令总表",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "已交付并入库：把常被误解为黑盒猜像素的 AI 代码拍片拆解为八道开源确定性工序，配套 12 秒 720 帧实时三维成片、亲手拉杆实玩模式与整套可直接复用的毕业短片提示词模板。"
+          }
+        },
+        {
+          "branchId": "M-S7",
+          "foundation": "法式厚涂油画沿边着色 × 七层 4.4m 铁艺电梯 90 秒一镜到底 × 实时双相机空间光圈连穿七境 × 380Hz→14kHz 门缝声场与 34.3 万点《云上点彩》（第 10 章 × 第 12 章 R9 合订旗舰）",
+          "coreIds": [
+            "M-01",
+            "M-04",
+            "X-01"
+          ],
+          "motifIds": [
+            "M01",
+            "M09",
+            "M11"
+          ],
+          "lab": {
+            "path": "labs/impasto-hotel/index.html",
+            "title": "《油画笔触着色、铁艺电梯转场、门缝声场与 35mm 变形画幅微台》（含 00-START 合订目录与云上点彩）",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 一道门缝，七层夜色：对比光滑白模 vs 沿边缘厚涂油画笔触、实测 4.4m 楼板冷暖色温过渡、推拉 308 房门验证 380Hz→14kHz 指数低通频谱与 35mm 2.39:1 变形宽银幕，并步入 points/ 云上点彩印画室体验双岛光圈穿越与 PLY/A4 印样。"
+          },
+          "special": {
+            "path": "special/hotel-1999/index.html",
+            "explainer": "special/hotel-1999/explainer.html",
+            "title": "《千禧旅馆 1999 · Hôtel de l’An 2000》R9 九版合订（七层三维油画长镜 ＋ 空间传送门漫游）",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R9 合订实机已入库：串联 SS 爵士吧、0F 翡翠总台、1F 冬日花房、204 蒙马特画室、308 新浪潮百叶房、4F 夜车船舱与 501 蔚蓝海岸露台七重法式油画三维空间，支持 90s/60s 一镜到底放映随时接管、passage.html 63s 连穿七境与手动 Q 掷门、21 路空间声源、142MB 导演成片 MP4 及 11 幅原生 4K 证据图版。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "craft",
+      "part": "第三篇",
+      "name": "智能文化创意产品设计",
+      "domain": "历史文脉物质界（第 13–16 章 · 五大品类 / S1–S8 / A1–A6）",
+      "branches": [
+        {
+          "branchId": "B-S0",
+          "foundation": "全书序曲物性切口 × 明定陵九龙九凤冠花丝点翠 R2 重构 × 回眸寻背面第九凤 × 120Hz 喙下悬珠余摆 vs 刚性贴牢对照（前言 B-00 × 第 1/14 章）",
+          "coreIds": [
+            "B-01",
+            "B-03",
+            "C-02"
+          ],
+          "motifIds": [
+            "M02",
+            "M03",
+            "M09"
+          ],
+          "lab": {
+            "path": "special/phoenix-crown/index.html?lab=pearl",
+            "title": "《近看悬珠 · 悬挂余摆 vs 贴牢刚体对照微台》",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 一次回眸，半拍余摆：切换「悬挂」与「贴牢」对比冠停珠未停的惯性生命感，调节 16–56 mm 等效摆长与阻尼并导出 JSON 物理配方。"
+          },
+          "special": {
+            "path": "special/phoenix-crown/index.html",
+            "explainer": "special/phoenix-crown/explainer.html",
+            "title": "《凤衔珠 · 第九只凤》明孝端皇后九龙九凤冠数字演绎（B-00 · R2）",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R2 离线实机已入库：重构立体花丝九龙、放射羽丝点翠、随形爪镶红蓝宝与双层珍珠梅花连弧，支持回眸寻第九凤、漆竹冠胎透视、0–100% 分层拆解、三幅工艺渲染图版及 R1→R2 造型进化与定陵侧面考据讲义。"
+          }
+        },
+        {
+          "branchId": "C-S5",
+          "foundation": "平面画作三维升维 × 修拉光学并置点云粒子化 × 1:100 破箱微缩漫游 × 水密 STL / 全彩 PLY / 五层亚克力智造（第 9/12 章 × 第 16 章跨篇专题）",
+          "coreIds": [
+            "M-01",
+            "M-04",
+            "C-04"
+          ],
+          "motifIds": [
+            "M08",
+            "M09",
+            "M11"
+          ],
+          "lab": {
+            "path": "special/pointcloud-island/explainer.html",
+            "title": "《点云打印、水晶内雕与水密切片工艺对照讲义》",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 一张画，三种物理落地：厘清悬空点云为何不可单喷头 FDM 直打，对比水密流形 .STL 浮雕块、K9 水晶激光内雕 .PLY 与含 50.0mm 核尺线的五层亚克力叠片 .SVG。"
+          },
+          "special": {
+            "path": "special/pointcloud-island/index.html",
+            "explainer": "special/pointcloud-island/explainer.html",
+            "title": "《点彩成岛 · 细彩版》画作立体块、哑光细彩粒子化、微缩漫游与 3D 打印工坊",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "Fine-Islands 细彩离线版已入库：默认 0.32× 哑光细彩笔触（0.12×–1.50× 可调，支持细彩/圆珠/方块三态与零依赖单文件离线双击运行），内置《大碗岛》(92,545 点)、《星夜》(72,699 点)、《千里江山》(48,675 点)、《翁弗勒尔灯塔》(39,665 点) 及任意照片导入微雕，支持 R 键画中漫游与 2560px PNG / 全彩 PLY / 114,240 面水密 STL / 五层 SVG 导出。"
+          }
+        },
+        {
+          "branchId": "C-S3",
+          "foundation": "翼下藏光 × 自绘羽脉异形 PCB × 四连杆 360° 避让与 1:1 纸模（第 14–16 章专题）",
+          "coreIds": [
+            "C-02",
+            "C-03",
+            "C-04"
+          ],
+          "motifIds": [
+            "M02",
+            "M11"
+          ],
+          "lab": {
+            "path": "labs/wing-pcb-fit/index.html",
+            "title": "翼下显隐、接口追踪与光色微台",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 核对 A/B/C 显隐三态、拉高羽脉疏密触发压字报警、点选 J1–J4 追踪四步接线并做白日/暗夜照度对照。"
+          },
+          "special": {
+            "path": "special/lingfu-pcb/index.html",
+            "explainer": "special/lingfu-pcb/explainer.html",
+            "title": "《灵凫 · 翼下藏光》自绘羽脉 PCB 工坊",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R1 实机已交付并入库：5200K 白昼切割垫工作台、开翼 75° 露出深青沉金羽脉板、Rev.A(-2.40 mm 撞杆/42° 漏光) vs Rev.B(+4.12 mm/14° 挡光檐) 对照、X 光禁入区与 1:1 SVG/KiCad/BOM 导出。"
+          }
+        },
+        {
+          "branchId": "C-S4",
+          "foundation": "无电纸艺机关 × V折/抽拉/旋转闭合 × 印前分层与 9×A3 刀模（第 13–16 章）",
+          "coreIds": [
+            "C-01",
+            "C-02",
+            "C-04"
+          ],
+          "motifIds": [
+            "M03",
+            "M08"
+          ],
+          "lab": {
+            "path": "labs/paper-fold/index.html",
+            "title": "折纸机关与闭合微台",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 一折立起，合书复验：测起折刚度、三机关循环开合、8 mm 错折越边、首读停留 CSV 与 180/250/350 g 纸厚槽余量。"
+          },
+          "special": {
+            "path": "special/banquet-popup/index.html",
+            "explainer": "special/banquet-popup/explainer.html",
+            "title": "《一拉就开席》三跨页无电家宴立体书（R2）",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R2 高定彩样版已入库：手绘木刻质感家宴插画、12 秒三跨页巡演（T）、三机位席间近看与点菜盘读菜序（V）、印前四层套准（X）及 2×A3 彩样 PDF + 1:1 / 9×A3 刀模 SVG。"
+          }
+        },
+        {
+          "branchId": "C2-01",
+          "foundation": "三轨决策矩阵（¥32 / ¥105 / ¥168）× 垂脊骨线提取 × 去皮盲测与端侧伴侣教学蓝图（第 13 / 16 章 ST-08 R1）",
+          "coreIds": [
+            "C-01",
+            "C-04"
+          ],
+          "motifIds": [
+            "M04",
+            "M01"
+          ],
+          "lab": {
+            "path": "labs/action-to-hardware/index.html",
+            "title": "动作选型与去皮盲测微台",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 先定动作再选硬件：根据真实生活动作判定是否需要通电、核验去皮盲测，并导出立项分界单与三轨方案比选。"
+          },
+          "special": {
+            "path": "special/blueprint-brief/index.html",
+            "explainer": "special/blueprint-brief/explainer.html",
+            "title": "《檐兽蓝图立项台 · R1》三轨对照与硬件立项台",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R1 实机已交付并入库：Blueprint 式纯离线立项台，串联《一拉就开席 R2》（¥32）、《灵凫》（¥105）与《檐兽》（¥168）三轨对照、垂脊三骨线提取、IID 三环与 76×64×52 mm 教学占位蓝图。"
+          }
+        },
+        {
+          "branchId": "C2-01-R2",
+          "foundation": "四道斜缝五分件雕塑 × 青釉露胎 4K PBR 打包 × Blender 4.3 至 Unity Built-in/URP/HDRP 规范交接（第 14 / 16 章 ST-08 R2）",
+          "coreIds": [
+            "C-02",
+            "C-04"
+          ],
+          "motifIds": [
+            "M04",
+            "M03"
+          ],
+          "lab": {
+            "path": "special/blueprint-brief/plates.html",
+            "title": "《檐兽》4K 实机图版卷与 X 光内部占位对照",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 区分概念蓝图与商业引擎分件资产：对照 R1（76×64×52 mm 硬件教学占位）与 R2（123.67×90.80×33.51 mm 五块青釉雕塑资产包）两条并行支线。"
+          },
+          "special": {
+            "path": "special/yanshou-r2-unity/index.html",
+            "title": "《檐兽 · 五块斜缝青釉雕塑（R2）》Blender 4.3 + Unity 商业引擎资产包",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R2 工业资产包已交付并入库：YS01–YS05 五块独立斜缝网格（493,620 三角面、统一 4K UV 与 YS_Mask 通道打包）、原生 Blender 双参拆装工程及 Unity 一键建预制件与四轴心吸附 C# 脚本。"
+          }
+        },
+        {
+          "branchId": "C-I",
+          "foundation": "文物描骨 × 多连杆机构与真机智造（品类 ①）",
+          "coreIds": [
+            "C-02",
+            "C-04"
+          ],
+          "motifIds": [
+            "M02",
+            "M05"
+          ],
+          "lab": {
+            "path": "labs/linkage-inverse/index.html",
+            "title": "描骨轨迹反推连杆计算台",
+            "phase": "P2-B",
+            "status": "planned",
+            "l3Task": "L3 · 一次点首，查极位与干涉：由轨迹求候选杆长并核验装配分支、死点、传动角与干涉，允许零解。"
+          },
+          "special": {
+            "path": "special/automata-bench/index.html",
+            "title": "《百工机巧案》多文物连杆工坊",
+            "phase": "P3",
+            "status": "planned",
+            "summary": "将《灵凫》方法横向拓展至多件馆藏器物（跨器物先核准馆藏条目与定名，不同材料分开试梳标定）。"
+          }
+        },
+        {
+          "branchId": "C-II",
+          "foundation": "时令光影灯具 × 点光源折光戏匣（品类 ② / ④）",
+          "coreIds": [
+            "C-01"
+          ],
+          "motifIds": [
+            "M01",
+            "M09",
+            "M10"
+          ],
+          "lab": {
+            "path": "labs/caustic-shadow/index.html",
+            "title": "点光源软影与单连通折影台",
+            "phase": "P2-A",
+            "status": "planned",
+            "l3Task": "L3 · 一灯一片，投出第一朵莲：固定几何只改发光面再验孤岛细筋；4 kHz 驱动预设与光输出实测分开记录。"
+          },
+          "special": {
+            "path": "special/shadow-lantern/index.html",
+            "title": "《藻井戏匣 · 茶室折光剧场》",
+            "phase": "P2-A",
+            "status": "planned",
+            "summary": "先做一灯一片，再做三层投影、传感器遮光与复位；刀模、板型、固件和打样分项签收。"
+          }
+        },
+        {
+          "branchId": "C-III",
+          "foundation": "触觉非遗织物 × 席间器用交互（品类 ③ / ⑤）",
+          "coreIds": [
+            "C-01"
+          ],
+          "motifIds": [
+            "M03",
+            "M06",
+            "M08"
+          ],
+          "lab": {
+            "path": "labs/textile-acoustics/index.html",
+            "title": "导电经纬电容与木腔共振台",
+            "phase": "P2-A",
+            "status": "planned",
+            "l3Task": "L3 · 拂一次纹，放一次空盏：干燥/隔垫/湿度分组测，回放响应与实物测量分开，落杯确认与触摸选择分开。"
+          },
+          "special": {
+            "path": "special/silk-teatable/index.html",
+            "title": "《抚纹听瓷》茶席无屏交互",
+            "phase": "P2-B",
+            "status": "planned",
+            "summary": "布片与空盏可验证原型；磁感应须配对触发部件，百元 BOM 仅作询价目标，量产与维护另计。"
+          }
+        },
+        {
+          "branchId": "C-IV",
+          "foundation": "平静生态 × 多器协同与商业算账（Calm Tech）",
+          "coreIds": [
+            "C-03",
+            "C-04"
+          ],
+          "motifIds": [
+            "M11"
+          ],
+          "lab": {
+            "path": "labs/calm-ecosystem/index.html",
+            "title": "多器声压合成与商业算账台",
+            "phase": "P2-A",
+            "status": "planned",
+            "l3Task": "L3 · 两件器物只让一件先回应：先试两件再增至六件，标明听音位与组合假设，42 dB(A) 为项目目标。"
+          },
+          "special": {
+            "path": "special/quiet-study-24h/index.html",
+            "title": "《二十四时书斋》平静器物生态",
+            "phase": "P3",
+            "status": "planned",
+            "summary": "保留昼夜编排与双轨 BOM，检验四件同时唤醒、单件掉线与用户手动关闭后不得自行复亮的响应秩序。"
+          }
+        }
+      ]
+    }
+  ],
+  "crown": {
+    "id": "X-01",
+    "title": "格物美术馆联展 · 跨媒介同源总控与西廊特展枢纽",
+    "entry": "works/X-01/live.html",
+    "explainer": "works/X-01/explainer.html",
+    "note": "17.1 以同一条“六滴雨记录”分给戏/卷/器三厅单独验一源三态；西侧回廊承接各方向已交付特展入口。"
+  },
+  "motifs": [
+    {
+      "id": "M01",
+      "name": "雨夜铜灯·拨芯守夜",
+      "carrier": "包浆黄铜灯盏 + 雨夜石阶水膜",
+      "verb": "拨亮灯芯驱散暗雾",
+      "level": "★☆☆",
+      "budget": "¥0 或 ¥65",
+      "branchIds": [
+        "G-I",
+        "G-III",
+        "C-II",
+        "G-S2"
+      ],
+      "coreIds": [
+        "G-01",
+        "C-01"
+      ]
+    },
+    {
+      "id": "M02",
+      "name": "博古灵凫·临水微倾",
+      "carrier": "宋代《错金银凫尊》(0.85) 转译曲木",
+      "verb": "手掌趋近轻点首回正",
+      "level": "★★☆",
+      "budget": "¥86.5（含孪生）",
+      "branchIds": [
+        "C-I"
+      ],
+      "coreIds": [
+        "C-02",
+        "C-03",
+        "C-04",
+        "X-01"
+      ]
+    },
+    {
+      "id": "M03",
+      "name": "宋瓷冰裂·温茶听开片",
+      "carrier": "天青厚釉冰裂瓷片 + 竹木茶席",
+      "verb": "注温感热渐显开片纹",
+      "level": "★☆☆",
+      "budget": "¥0 或 ¥55",
+      "branchIds": [
+        "C-III"
+      ],
+      "coreIds": [
+        "B-01",
+        "C-01"
+      ]
+    },
+    {
+      "id": "M04",
+      "name": "营造斗拱·地震卸力",
+      "carrier": "北宋《营造法式》层叠卯木与深挑飞檐",
+      "verb": "施压咬合缓冲归位",
+      "level": "★★☆",
+      "budget": "¥0 或 ¥78",
+      "branchIds": [
+        "M-I",
+        "M-II",
+        "M-S5"
+      ],
+      "coreIds": [
+        "B-04",
+        "M-01",
+        "M-02"
+      ]
+    },
+    {
+      "id": "M05",
+      "name": "候鸟迁徙·逆风编队",
+      "carrier": "苇丛羽翎剪影 + 季风气流场",
+      "verb": "顺风借力护航编队",
+      "level": "★★☆",
+      "budget": "¥0 或 ¥72",
+      "branchIds": [
+        "G-IV",
+        "C-I"
+      ],
+      "coreIds": [
+        "B-03",
+        "G-04"
+      ]
+    },
+    {
+      "id": "M06",
+      "name": "古琴减字·按弦取音",
+      "carrier": "大漆木腔面板 + 蚕丝琴弦微颤",
+      "verb": "顺徽位轻抚激发泛音",
+      "level": "★★☆",
+      "budget": "¥0 或 ¥68",
+      "branchIds": [
+        "G-IV",
+        "C-III"
+      ],
+      "coreIds": [
+        "Pack-00",
+        "C-01"
+      ]
+    },
+    {
+      "id": "M07",
+      "name": "潮汐石桥·顺拍渡海",
+      "carrier": "玄武岩断桥石墩 + 涨落潮沫白线",
+      "verb": "踏浪卡拍借宽容窗起跳",
+      "level": "★☆☆",
+      "budget": "¥0 或 ¥60",
+      "branchIds": [
+        "G-I",
+        "G-IV"
+      ],
+      "coreIds": [
+        "B-02",
+        "G-01"
+      ]
+    },
+    {
+      "id": "M08",
+      "name": "活字泥范·寻字归格",
+      "carrier": "胶泥/棠梨木反刻活字块 + 松烟墨痕",
+      "verb": "检字嵌入印版落槽",
+      "level": "★★☆",
+      "budget": "¥0 或 ¥82",
+      "branchIds": [
+        "G-III",
+        "M-I",
+        "M-II",
+        "C-III",
+        "M-S5"
+      ],
+      "coreIds": [
+        "G-03",
+        "M-01",
+        "M-02"
+      ]
+    },
+    {
+      "id": "M09",
+      "name": "敦煌藻井·仰观开合",
+      "carrier": "覆斗形层叠莲花藻井与矿物色盘",
+      "verb": "仰视聚焦逐层旋启",
+      "level": "★★★",
+      "budget": "¥0 或 ¥92",
+      "branchIds": [
+        "G-II",
+        "M-IV",
+        "C-II"
+      ],
+      "coreIds": [
+        "G-02",
+        "M-04",
+        "C-01"
+      ]
+    },
+    {
+      "id": "M10",
+      "name": "元代圭表·日影移寸",
+      "carrier": "青石横梁圭尺 + 铜表针孔光斑",
+      "verb": "拨动节气观测影长消长",
+      "level": "★☆☆",
+      "budget": "¥0 或 ¥64",
+      "branchIds": [
+        "G-II",
+        "C-II",
+        "G-S2"
+      ],
+      "coreIds": [
+        "G-01",
+        "M-01"
+      ]
+    },
+    {
+      "id": "M11",
+      "name": "城市暗夜·熄灯观星",
+      "carrier": "墨蓝夜空星野微光 + 城市霓虹光雾",
+      "verb": "敛去杂光显影星宿连线",
+      "level": "★☆☆",
+      "budget": "¥0 或 ¥58",
+      "branchIds": [
+        "M-III",
+        "M-IV",
+        "C-IV"
+      ],
+      "coreIds": [
+        "G-04",
+        "C-03"
+      ]
+    },
+    {
+      "id": "M12",
+      "name": "卫勤石版·微光护生",
+      "carrier": "1858 年英军东方军统计石版扇瓣",
+      "verb": "切换分母核验面积真相",
+      "level": "★★☆",
+      "budget": "¥0 或 ¥76",
+      "branchIds": [
+        "M-III",
+        "M-S5"
+      ],
+      "coreIds": [
+        "M-03"
+      ]
+    }
+  ]
+}

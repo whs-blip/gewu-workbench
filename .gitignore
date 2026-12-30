@@ -1,0 +1,15 @@
+# 严格对齐 portal/gate.js 的 ignored() 规则，确保 Git 工作树与本地发布目录干净一致
+/node_modules/
+/evidence/
+__MACOSX/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.log
+.env
+.env.*
+
+# 超过 GitHub 单文件 100 MiB 上限的两部无损导演成片托管于本仓 GitHub Release v3.2
+# （本机磁盘原片保持不动；新机器克隆后执行 `npm run fetch:films` 即可一键归位并校验 SHA-256）
+/special/asia-city/film/ASIA-CITY_R2.2_35s.mp4
+/special/hotel-1999/hotel_1999_director_cut.mp4

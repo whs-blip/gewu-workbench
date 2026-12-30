@@ -1,0 +1,14 @@
+{
+  "angle":{"label":"释放角","min":0,"max":15,"step":0.1,"default":8,"unit":"°"},
+  "damping":{"label":"摆动阻尼","min":0,"max":2.5,"step":0.01,"default":0.32,"unit":"s⁻¹"},
+  "roughness":{"label":"釉面粗糙度","min":0.05,"max":0.85,"step":0.01,"default":0.22,"unit":""},
+  "volume":{"label":"音量","min":0,"max":100,"step":1,"default":65,"unit":"%"},
+  "radius":{"label":"溶解半径","min":0,"max":1.2,"step":0.001,"default":0.18,"unit":"m"},
+  "cx":{"label":"球心 X","min":-0.4,"max":0.4,"step":0.001,"default":0,"unit":"m"},
+  "cy":{"label":"球心 Y","min":-0.16,"max":0.64,"step":0.001,"default":0.24,"unit":"m"},
+  "cz":{"label":"球心 Z","min":-0.4,"max":0.4,"step":0.001,"default":0,"unit":"m"},
+  "azimuth":{"label":"法线方位","min":-180,"max":180,"step":1,"default":0,"unit":"°"},
+  "elevation":{"label":"法线仰角","min":-90,"max":90,"step":1,"default":0,"unit":"°"},
+  "noise":{"label":"边缘噪声","min":0,"max":6,"step":0.1,"default":6,"unit":"mm"},
+  "burn":{"label":"法向置换","min":0,"max":1.5,"step":0.1,"default":1.5,"unit":"mm"}
+}
