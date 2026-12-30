@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "units": "m",
+  "three": "0.187.0",
+  "glb": "guanlan.glb",
+  "codec": "KHR_draco_mesh_compression",
+  "parts": 159,
+  "vertices": 816229,
+  "ao": {
+    "file": "vertex-ao.bin",
+    "encoding": "UNORM8",
+    "samples": 8,
+    "index": "ao-index.json"
+  },
+  "fallback": "patterns.json",
+  "files": [
+    {
+      "file": "Guanlan.blend",
+      "bytes": 11474038,
+      "sha256": "0d8541c3fa81d6db2e6bc82c078147d2acdca354ebecfac24702889a9230646a"
+    },
+    {
+      "file": "REBUILD.md",
+      "bytes": 2852,
+      "sha256": "f725d21f714274a1fb2880fafd7a340df8ab9157d35ff9436f2a7f59bb32a199"
+    },
+    {
+      "file": "ao-index.json",
+      "bytes": 4633,
+      "sha256": "bf1f81f373122e11eec88f64072d8c492ccab08785f12470d7937622d084d25a"
+    },
+    {
+      "file": "build_assets.py",
+      "bytes": 19340,
+      "sha256": "19620bea42c9b3c8d2704142144e3a6c48caaf92b35b242bfc14899f6310ba37"
+    },
+    {
+      "file": "compress.mjs",
+      "bytes": 1402,
+      "sha256": "572baaf99f5a11ab91f5a364083e010ae0923a4dc178122392122ddc26514246"
+    },
+    {
+      "file": "forge_wave.py",
+      "bytes": 3182,
+      "sha256": "84a800a9d367be0e1935c0445182eef1aca03f77285e966d34ad5312635b77c1"
+    },
+    {
+      "file": "guanlan.glb",
+      "bytes": 5071320,
+      "sha256": "e7a3f48472f1112023a7f9ab9454bfaba52b2f0aa2501e8388f661305ae03bef"
+    },
+    {
+      "file": "patterns.json",
+      "bytes": 4425491,
+      "sha256": "7d07d3b47d80ba773f1aa087c91317af4318e550b46207944f1f70c792b5d1f1"
+    },
+    {
+      "file": "pbr/bronze-albedo.webp",
+      "bytes": 379070,
+      "sha256": "87bba13ebf11464ce43b8e704b67630f853c5bc1e1bf42871f9f89113e1ac937"
+    },
+    {
+      "file": "pbr/bronze-metallic.webp",
+      "bytes": 164042,
+      "sha256": "40b0aef90c353533dfb7fd6c754fe4796388daf851770bc98dc5699e2228f335"
+    },
+    {
+      "file": "pbr/bronze-normal.webp",
+      "bytes": 275248,
+      "sha256": "35fad0802e28caf399c40ebe364ac36d53f5b1e2096a96f569031ab85788f628"
+    },
+    {
+      "file": "pbr/bronze-patina-weather.webp",
+      "bytes": 346778,
+      "sha256": "848b48f21c68af62e392beb54da1d755889dc30b3a752e16c9d4c3a0d1f4df5e"
+    },
+    {
+      "file": "pbr/bronze-roughness.webp",
+      "bytes": 349868,
+      "sha256": "e34a86941c16ca51bcb7577f60740f4662176f17cc67e5f3ae9414f6139c0a17"
+    },
+    {
+      "file": "pbr/steel-albedo.webp",
+      "bytes": 223644,
+      "sha256": "8837820b7ba97cc8d6436f68b64b7df363234b2ae92e92aebcbb9b4f1e5bcc85"
+    },
+    {
+      "file": "pbr/steel-metallic.webp",
+      "bytes": 196110,
+      "sha256": "3ebb471294468285a9300332d4b4b4f74806600caa8366d98f8e07707786dfbb"
+    },
+    {
+      "file": "pbr/steel-normal.webp",
+      "bytes": 274588,
+      "sha256": "d454823c41f4fe86f8130f2e0a4400e565f6796fbe5e046889323ab3ee70d24d"
+    },
+    {
+      "file": "pbr/steel-patina-weather.webp",
+      "bytes": 376658,
+      "sha256": "512eae1a4c1504a9688fda85ad8b51509db2475df167bc92cf0884d8996e1b5a"
+    },
+    {
+      "file": "pbr/steel-roughness.webp",
+      "bytes": 356634,
+      "sha256": "26ee632f253caf5966743583b8aa9619f6d7d57cfbe3986fbbf68e8be9d306eb"
+    },
+    {
+      "file": "pbr/stone-albedo.webp",
+      "bytes": 208056,
+      "sha256": "edaceb3a2392f4c6ef478f24012828d5991af3ea64fe29e75c200072007d2836"
+    },
+    {
+      "file": "pbr/stone-metallic.webp",
+      "bytes": 1926,
+      "sha256": "fa00cdbbaa5103a72ab97cb8c24cbe9f8284c0d6ee846e3bb32aa63cdf4bacf3"
+    },
+    {
+      "file": "pbr/stone-normal.webp",
+      "bytes": 557860,
+      "sha256": "0d9de1a6d4475ba90500b18b55720d33e9267ba297cb956a7df747015ef3066c"
+    },
+    {
+      "file": "pbr/stone-patina-weather.webp",
+      "bytes": 310754,
+      "sha256": "444832ad8f64bbe4a433324bac51a0c8b5465dc02f12acf3d5e3ba0a3b4f94aa"
+    },
+    {
+      "file": "pbr/stone-roughness.webp",
+      "bytes": 338686,
+      "sha256": "fcdf1bbb9b89ea2bfc49705edb55e53fc12174e5d7a943d45bc5c4e5db08c878"
+    },
+    {
+      "file": "pbr/timber-albedo.webp",
+      "bytes": 301762,
+      "sha256": "f5bcbc53f0d0343c506b4e91d9b2f2a878e2a643f7861bf4eccd6f8f1600c0f4"
+    },
+    {
+      "file": "pbr/timber-metallic.webp",
+      "bytes": 1926,
+      "sha256": "fa00cdbbaa5103a72ab97cb8c24cbe9f8284c0d6ee846e3bb32aa63cdf4bacf3"
+    },
+    {
+      "file": "pbr/timber-normal.webp",
+      "bytes": 283292,
+      "sha256": "601b84e9f24d3444b8e1925f8832bc47cecd38e580ae6f1cbb7b8b9dc3b22314"
+    },
+    {
+      "file": "pbr/timber-patina-weather.webp",
+      "bytes": 370762,
+      "sha256": "6690a6a6d9e451fa0d1d885af6bff47adae47c65ad5851e594d5cea0a3ccc4bf"
+    },
+    {
+      "file": "pbr/timber-roughness.webp",
+      "bytes": 351290,
+      "sha256": "23f04145e056aa5707b5d01b0b254bbf73e9a94048cc030b97d044c28089c463"
+    },
+    {
+      "file": "previews/book.webp",
+      "bytes": 1693732,
+      "sha256": "ad9f5d8f2db6c951de75f12675af4a6613615a34e08d8ed9905a42b248984b57"
+    },
+    {
+      "file": "previews/dissolve.webp",
+      "bytes": 659792,
+      "sha256": "38b662c24665786fc13e53ce256e2cb0e52a068ae1e9fe6d1729494e35cd1950"
+    },
+    {
+      "file": "previews/game.webp",
+      "bytes": 635608,
+      "sha256": "dbd1e3fc1626a330fbd1080ead5b235500ab32e30e1f37c50ddb3503875b5f02"
+    },
+    {
+      "file": "previews/gate-emblems.webp",
+      "bytes": 806022,
+      "sha256": "e15bc9ddf8c54c8602107162847b5faac67c83e5cdf4584571dfb055dd16a46e"
+    },
+    {
+      "file": "previews/instrument.webp",
+      "bytes": 934972,
+      "sha256": "418e9495b9629aa0f43eb98b149bb78cd859c272c772fed945eb09a653e9a924"
+    },
+    {
+      "file": "previews/lab.webp",
+      "bytes": 1104260,
+      "sha256": "e6b33436d4b1df5855ec7ed36cdd3edf1d06220f0a2f1900c2e99113bdbf20fc"
+    },
+    {
+      "file": "previews/landing.webp",
+      "bytes": 475296,
+      "sha256": "b475a3bc43c2cb9aadd88f1e038f9fc68d2d25c0bf70d3fc522c51d22f95aca8"
+    },
+    {
+      "file": "previews/opening.webp",
+      "bytes": 2200104,
+      "sha256": "179225d91066ba383063e39ea415245aee8feb4ebe60e28abbc6676db5f2276b"
+    },
+    {
+      "file": "previews/xray.webp",
+      "bytes": 574284,
+      "sha256": "c47bf898bc8bc7509ad3fbfcef8a4527ffa51e87a2e1dc7ba3e1a98c80c78df1"
+    },
+    {
+      "file": "revision.py",
+      "bytes": 18312,
+      "sha256": "db968d6359f96ae550a6c144c0e3b127d65a0adfbd60ba5b06955ddb9101c836"
+    },
+    {
+      "file": "textures.py",
+      "bytes": 1788,
+      "sha256": "bf263b456c0ba45c98f67e2b1c2960f195e2c045e3d5db8faf08695cb9791c28"
+    },
+    {
+      "file": "tide-relief.json",
+      "bytes": 124965,
+      "sha256": "95718e51ba125426702c5fc7882c05b3f7b4f99318120d4c2aa8d9686d52e88b"
+    },
+    {
+      "file": "tide-relief.svg",
+      "bytes": 1768,
+      "sha256": "75afa00a01495ed5f8fc7a7c13071ac91e118954e24c4e5326f7bf1d63876909"
+    },
+    {
+      "file": "title.svg",
+      "bytes": 2263,
+      "sha256": "6896c37670c75c1942a95a54f92b55b5a6c3cbbefbd7ae53e30c20009f5a84e5"
+    },
+    {
+      "file": "vertex-ao.bin",
+      "bytes": 816229,
+      "sha256": "73e9c27f9353832f2ccaf4844b67db6e1e33325cfe97ad245f4aaeb4de4eea07"
+    }
+  ]
+}
