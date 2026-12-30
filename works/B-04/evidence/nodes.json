@@ -1,0 +1,91 @@
+{
+  "output": {
+    "label": "WebGL2 · TSL",
+    "source": "程序网格 / WebP",
+    "version": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "boot": {
+      "calls": 49,
+      "tri": 1913147,
+      "renderCalls": 48,
+      "tiles": 12276,
+      "bricks": 676,
+      "stems": 1400,
+      "leaves": 24000,
+      "instances": 38352,
+      "batched": 38352,
+      "mode": "B",
+      "masters": 8,
+      "drawn": 38352,
+      "leaks": 0,
+      "loose": 0,
+      "tick": 0,
+      "lod": 3,
+      "sunElevation": 30,
+      "paths": 17
+    },
+    "medium": {
+      "stats": {
+        "calls": 72,
+        "tri": 2868416,
+        "renderCalls": 52,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 38352,
+        "mode": "B",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 0,
+        "tick": 0,
+        "lod": 3,
+        "sunElevation": 30,
+        "paths": 17
+      },
+      "msSubmit": 1127.6000000014901,
+      "msComplete": 1128.6000000014901,
+      "tick": 0,
+      "leaks": 0,
+      "geometry": 28,
+      "textures": 35
+    },
+    "plane": {
+      "stats": {
+        "calls": 77,
+        "tri": 2869026,
+        "renderCalls": 56,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 38352,
+        "mode": "B",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 0,
+        "tick": 2,
+        "lod": 3,
+        "sunElevation": 30,
+        "paths": 17
+      },
+      "msSubmit": 17048.39999999851,
+      "msComplete": 17048.5,
+      "tick": 2,
+      "leaks": 0,
+      "geometry": 30,
+      "textures": 37
+    }
+  },
+  "report": {
+    "warnings": [
+      "[.WebGL-0xf14003d5000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): Running out of reserved outsideRenderPass queueSerial. ending renderPass now."
+    ],
+    "errors": [],
+    "browser": "158.0.8127.0",
+    "softwareRequested": true
+  }
+}
