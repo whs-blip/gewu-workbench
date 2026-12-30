@@ -1,0 +1,123 @@
+/* Scene controls */
+.soundBar{display:flex;align-items:center;padding:0;gap:0}
+.audio,.mix{height:100%;border-radius:26px;font-size:14px;padding:0 15px}
+.mix{width:43px;position:relative;padding:0 5px 0 0}
+.mix:before{position:absolute;left:-4px;width:1px;height:18px;content:"";background:#dceaf552}
+.mix svg{width:18px}
+.mix:hover,.audio:hover,.audio[aria-pressed=true]{color:#ffdf90}
+#mixer{width:min(388px,90vw)}
+#mixer h2{margin-bottom:1px}
+.soundrow{display:flex;align-items:center;gap:14px;margin:18px 0}
+.soundrow input{flex:1;min-width:35px;accent-color:#cae6bc}
+.soundrow button[aria-pressed=false],.soundrow output,#soundCredit{color:#b4c6c2}
+.soundrow output{width:28px;text-align:right;font:15px monospace}
+#soundCredit{font-size:14px;text-decoration:underline;text-underline-offset:4px}
+#details{overflow-wrap:anywhere}
+/* Planetary atlas */
+#atlas{background:#02060d;color:#e2f4ff;--line:#6494b447;--ice:#7bdeff;--gold:#ffb763;--deep:#061422;--sub:#92afc1}
+#atlas header{background:linear-gradient(96deg,#0d2338,#050d17 55%,#071423);padding:15px 25px 15px 28px}
+.station,.roster,.telemetry,.orbitTip{display:flex;align-items:center}
+.station{gap:15px;letter-spacing:.1em;font-size:24px;font-weight:600}
+.station>svg{color:#9de4ff;width:32px;height:32px;stroke-width:1.15}
+.station small{font:13px 'Courier New',monospace;letter-spacing:.19em;color:var(--ice);border-left:1px solid #5486a2;padding-left:16px}
+#atlas .glass,#atlas .panel,#atlas .zoom,#atlas .key{background:#061627d9;backdrop-filter:blur(13px);border-color:#87cde44a;border-radius:4px}
+#atlas .glass{height:40px}
+#atlas .glass:hover,#atlas .zoom button:hover{background:#153249}
+#atlas .glass.circle{width:40px}
+#atlas .audio{font-size:14px}
+#atlas aside{background:linear-gradient(95deg,#091625f2,#03101bdf);padding:21px 18px 0;position:relative;width:clamp(315px,25.6vw,406px)}
+.roster{justify-content:space-between;font-size:17px;letter-spacing:.13em;margin:0 1px 15px}
+.roster span{font:14px monospace;color:#93bdd7;letter-spacing:.08em}
+#atlas .search{background:#0e253692;border-radius:4px;border-color:#588aa856;padding:9px 12px;gap:12px;margin-bottom:14px}
+#atlas .search:focus-within{border-color:#7bdaff}
+#atlas input::placeholder{color:#98afc4}
+#count{margin:0 5px 12px}
+#results{scrollbar-color:#20506a transparent;scrollbar-width:thin}
+#results button{border-radius:2px;border:1px solid transparent;padding:12px 10px;border-bottom-color:#86c4d81b;letter-spacing:.04em}
+#results button:hover{background:#0d324b}
+#results .chosen{background:linear-gradient(90deg,#11507688,#0e283d99);border-color:#487f9f6e;border-left:3px solid #71dcff}
+#results .chosen span{color:#acf0ff}
+#results .specimen:before{background:#ffb358}
+#results small{font-size:14px}
+#mapArea{overflow:hidden;background:radial-gradient(ellipse,#102335,#010711)}
+#mapLoading{position:absolute;inset:48% 0 auto;text-align:center;letter-spacing:.08em;font-size:15px;color:#a3d9f1;pointer-events:none}
+#atlas .key{border:none;gap:24px;padding:9px 15px;left:18px;top:16px;background:#020a1296}
+#atlas .key i{border:1px solid var(--ice);box-shadow:0 0 7px #67e0ff8f;background:#419ec8}
+#atlas #points i{background:#ffb356;border:none;box-shadow:none}
+#atlas #range i{background:#50cca9;border:none;box-shadow:none}
+#atlas .telemetry{position:absolute;right:26px;top:22px;color:#a4cbe5;gap:12px;font-size:13px}
+#center{font:14px 'Courier New',monospace;letter-spacing:.035em;white-space:pre;color:var(--ice)}
+#atlas .zoom{right:24px;bottom:46px}
+#atlas .zoom button{border-radius:0;width:44px;height:44px;border-top:1px solid var(--line)}
+#zoomVal{font:13px monospace;color:var(--ice);text-align:center;padding:9px 0}
+#credits{bottom:13px;right:25px;color:#8da8bd}
+.orbitTip{position:absolute;bottom:19px;left:25px;color:#a5c3d9;letter-spacing:.07em;font-size:13px;pointer-events:none}
+.orbitTip:before,.roster:before{content:"";width:18px;height:11px;transform:skew(-26deg);margin-right:12px;background:repeating-linear-gradient(90deg,#73c9ed 0 4px,transparent 4px 7px)}
+.roster:before{display:none}
+#atlas #selected{border-left:2px solid #f3ac5b;bottom:52px;background:#031325ed}
+#selected small{color:#9bcdec}
+#selected h2{font:500 24px/1.38 system-ui,sans-serif}
+#selected p{color:#bdd2df}
+#selected .visit{color:#021624;background:#8ce1ff;border-radius:3px;font-weight:600;letter-spacing:.04em}
+#selected .visit:hover{background:#c3f3ff}
+#selected .foot a{color:#a8c8df}
+#selected .close:hover{background:#214467}
+@media(max-width:1100px){
+  #atlas .telemetry span,.station small{display:none}
+  #atlas .key{gap:14px}
+}
+@media(max-width:930px){
+  .audio span,#atlas .telemetry,.orbitTip{display:none}
+  #atlas .soundBar{gap:0}
+  #atlas nav{gap:13px}
+  #atlas aside{width:290px}
+  .soundBar .audio{width:44px;padding:0}
+}
+@media(max-width:740px){
+  #atlas header{padding:13px 16px}
+  .station{font-size:18px;gap:8px}
+  .station>svg{height:23px;width:23px}
+  .mix{width:35px}
+  #atlas .soundBar,#atlas .glass.circle{height:36px}
+  #atlas .glass.circle{width:36px}
+  #atlas #sources{font-size:14px}
+  #atlas .key{top:6px;left:50%;transform:translateX(-50%);font-size:13px;padding:6px 10px;gap:14px}
+  #atlas aside{width:100%;padding:10px 13px 0}
+  #atlas .roster{display:none}
+  #atlas .search{padding:6px 12px;margin-bottom:5px}
+  #atlas .zoom{right:8px;bottom:24px}
+  #atlas .zoom button{width:34px;height:34px}
+  #zoomVal{font-size:12px}
+  #credits{bottom:3px;right:12px}
+  #atlas #selected{bottom:24px;left:10px;width:calc(100% - 62px);max-height:calc(100% - 72px);overflow:auto}
+  #selected p{font-size:14px;margin-bottom:7px}
+  #selected h2{font-size:21px}
+  .where p{letter-spacing:.02em;gap:5px;flex-wrap:wrap}
+  #place{margin:2px 0 5px}
+  #stick{width:79px;height:79px}
+}
+@media(max-width:475px){
+  #stage #full{display:none}
+  #stage header{padding-inline:15px}
+  #stage .brand{font-size:21px}
+  #stage .brand img{width:25px}
+  #atlas nav{gap:9px}
+  .station{font-size:17px;letter-spacing:.04em}
+}
+@media(max-width:370px){
+  .station svg,.mix:before{display:none}
+  #atlas .soundBar .audio,.soundBar .audio{width:36px}
+  #atlas header{padding:11px 9px}
+  .glass{padding-inline:10px}
+  .soundBar{padding:0}
+  #stage nav{gap:5px}
+  #stage .brand{font-size:19px}
+  #stage .brand img{width:22px;margin-right:4px}
+}
+@media(max-height:550px) and (orientation:landscape){
+  #atlas header{padding-block:6px}
+  #atlas aside{width:36%;height:100%;padding:6px}
+  #atlas .roster{display:none}
+  .where{bottom:28px}
+  #atlas #selected{max-height:69%;bottom:21px;overflow:auto}
+}

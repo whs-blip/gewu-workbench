@@ -1,0 +1,219 @@
+[
+  {
+    "name": "毛竹",
+    "latin": "Phyllostachys edulis",
+    "alias": "楠竹、孟宗竹",
+    "family": "禾本科 · 刚竹属",
+    "gist": "一根竹秆能长到二十多米，叶片却常常只有几厘米长。",
+    "field": "幼秆上覆着白粉和一层细柔的毛。顺着秆往上看，近地面的竹节挨得很紧，到了中段，两节之间能隔开四十厘米。",
+    "life": "春天，笋尖破土，长成新竹。到了夏末秋初，地下横走的竹鞭继续延伸，新的笋芽又在土里孕育。",
+    "places": [
+      0,
+      1,
+      3,
+      4,
+      15,
+      16,
+      17,
+      19
+    ],
+    "linkNote": "安吉、蜀南和岚山都有毛竹林。潭阳的记录在竹绿苑附近的万成里，欧美各处为引种栽培记录。",
+    "source": "江苏省林业科学研究院 · 毛竹",
+    "source2": "湖南省林业局 · 毛竹培育技术",
+    "url2": "https://lyj.hunan.gov.cn/lyj/ztzl/gdzt/ctpf/201604/t20160429_2587179.html",
+    "url1": "https://www.jaf.ac.cn/index.php?s=%2FMobile%2FShow%2Findex%2Fcid%2F41%2Fid%2F302.html"
+  },
+  {
+    "name": "龟甲竹",
+    "latin": "Phyllostachys edulis 'Heterocycla'",
+    "alias": "毛竹的栽培品种",
+    "family": "禾本科 · 刚竹属",
+    "gist": "“龟甲”是竹节斜着相接留下的轮廓。",
+    "field": "从竹秆的下半截找起。相邻两道竹节朝相反方向倾斜，几乎在一侧相接，另一侧的节间则向外鼓起。",
+    "life": "普通毛竹林里偶尔会冒出几株这样的竹子，很少能铺满整片山坡。园林里的人看中了这段异形竹秆，把它留下来观赏。",
+    "places": [
+      0
+    ],
+    "linkNote": "湖州档案记载安吉竹种园曾收集龟甲竹。与大竹海同在安吉，两处园地有别。",
+    "source": "湖南省林业局 · 毛竹与观赏品种",
+    "source2": "湖州市档案馆 · 安吉竹种园",
+    "url2": "https://daj.huzhou.gov.cn/dawh/rwls/msp/20081119/i3926541.html",
+    "url1": "https://lyj.hunan.gov.cn/lyj/ztzl/gdzt/ctpf/201604/t20160429_2587179.html"
+  },
+  {
+    "name": "紫竹",
+    "latin": "Phyllostachys nigra",
+    "alias": "黑竹、墨竹、乌竹",
+    "family": "禾本科 · 刚竹属",
+    "gist": "同一片紫竹林里，翠绿的新秆和墨黑的老秆并肩而立。",
+    "field": "新秆是绿色的，表面有细毛和白粉。长过一年，秆上渐渐浮出紫斑，随后连成一片紫黑，细毛也脱落了。",
+    "life": "紫竹秆壁薄而坚韧，能做箫笛，也能做伞柄。留在园子里，深色的老秆和鲜亮的新竹正好可以放在一起看。",
+    "places": [
+      16,
+      18,
+      22
+    ],
+    "linkNote": "温哥华和邱园有栽培记录。夏威夷皮皮怀步道附近的紫竹林由外来竹种形成。",
+    "source": "江苏省林业科学研究院 · 紫竹",
+    "source2": "江西农业大学 · 紫竹",
+    "url2": "https://bamboo.jxau.edu.cn/info/1015/1113.htm",
+    "url1": "https://www.jaf.ac.cn/index.php?s=%2FMobile%2FShow%2Findex%2Fcid%2F41%2Fid%2F431.html"
+  },
+  {
+    "name": "佛肚竹",
+    "latin": "Bambusa ventricosa",
+    "alias": "小佛肚竹、佛竹",
+    "family": "禾本科 · 簕竹属",
+    "gist": "同一种竹子，既能长得修长挺拔，也能节节鼓起。",
+    "field": "看竹节之间的形状。常见的观赏株节间短而膨大，像一串圆肚子。高大的竹秆则大致呈圆筒形，基部略有曲折。",
+    "life": "在地里，佛肚竹能长成高大的竹丛，间或冒出几根短胖的竹秆。盆栽时，园丁常借修剪培育出这种形态。",
+    "places": [
+      6
+    ],
+    "linkNote": "阿姆拉瓦蒂竹园的名录收有佛肚竹的栽培品种 ‘Kimmei’。",
+    "source": "厦门大学 · 佛肚竹",
+    "source2": "印度国家转型委员会 · 阿姆拉瓦蒂竹园名录",
+    "url2": "https://www.niti.gov.in/sites/default/files/2023-08/Technical_Session_1_Commercial_Bamboo_Varieties_and_their_production_in_the_different_states_of_India_Shri_Syed_Salim.pdf#page=6",
+    "url1": "https://lifelab.xmu.edu.cn/info/1085/11171.htm"
+  },
+  {
+    "name": "拐棍竹",
+    "latin": "Fargesia robusta",
+    "alias": "",
+    "family": "禾本科 · 箭竹属",
+    "gist": "卧龙的春天，大熊猫会跟着这片竹子的笋期上山。",
+    "field": "竹秆直径约一至三厘米，新秆带一层白粉。留意分枝处，同一个节上能挤出十五至二十根细枝。",
+    "life": "山下的竹笋先长到适合大熊猫取食的高度，山上的晚一些。卧龙的追踪记录里，大熊猫也随着出笋的节奏向高处移动。",
+    "places": [
+      2,
+      16
+    ],
+    "linkNote": "四川卧龙有野外取食研究，温哥华的大学植物园则把拐棍竹列入了丛生竹收藏。",
+    "source": "《中国植物志》英文修订版 · 拐棍竹",
+    "source2": "张明春等 · 卧龙大熊猫取食与移动研究",
+    "url2": "https://link.springer.com/article/10.1007/s11356-017-0919-9",
+    "url1": "https://www.iplant.cn/foc/pdf/Poaceae.pdf#page=94"
+  },
+  {
+    "name": "阿雅巨竹",
+    "latin": "Gigantochloa aya",
+    "alias": "Bambu aya（巴厘岛当地名，中文为音译）",
+    "family": "禾本科 · 巨竹属",
+    "gist": "在巴厘岛的彭利普兰村，连门楼的屋顶也用竹片铺成。",
+    "field": "竹秆密集成丛，直立时可达十五米。包着新秆的笋壳顶端有一片直立的三角形小叶，底边几乎和笋壳一样宽。",
+    "life": "村民把阿雅巨竹劈成薄片，层层铺在门楼、厨房和住宅顶上。村里不少神庙建筑的屋顶也盖着竹瓦。",
+    "places": [
+      5
+    ],
+    "linkNote": "阿雅巨竹原生于巴厘岛。彭利普兰的民族植物学调查记下了村民选竹制瓦的习惯。",
+    "source": "英国皇家植物园邱园 · 阿雅巨竹",
+    "source2": "《Reinwardtia》· 巴厘岛的竹与传统建筑",
+    "url2": "https://biologyjournal.brin.go.id/index.php/reinwardtia/article/download/462/422#page=10",
+    "url1": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77065060-1/general-information"
+  },
+  {
+    "name": "龙头竹",
+    "latin": "Bambusa vulgaris",
+    "alias": "泰山竹",
+    "family": "禾本科 · 簕竹属",
+    "gist": "刚展开的嫩叶是亮黄色，过些日子才转绿。",
+    "field": "竹秆一丛丛直立生长，高可达二十米。叶子像细长的矛头，边缘粗糙，一根小枝上通常排着八九片叶。",
+    "life": "同一根竹秆有几种用法。整秆能搭篱笆、盖小屋，剖成细篾就能编篮子，竹材也能拿来造纸。",
+    "places": [
+      6,
+      7,
+      21
+    ],
+    "linkNote": "阿姆拉瓦蒂收有龙头竹，布里斯班的旧名录载有其栽培品种。新加坡有栽培资料，静谧园未注明具体竹种。",
+    "source": "新加坡国家公园局 · 龙头竹",
+    "source2": "布里斯班市立植物园 · 1995 年植物名录",
+    "url2": "https://brisbanebotanictreasures.info/wp-content/uploads/2017/04/BCBGplants1995-ALL.pdf#page=18",
+    "url1": "https://www.nparks.gov.sg/florafaunaweb/flora/3/6/3600"
+  },
+  {
+    "name": "非洲高山竹",
+    "latin": "Oldeania alpina",
+    "alias": "旧名 Yushania alpina",
+    "family": "禾本科 · Oldeania 属",
+    "gist": "在东非，越过海拔两千四百米，山坡上仍能遇到大片竹林。",
+    "field": "一根根竹秆相隔得颇均匀，秆壁厚，上部每个节上伸出几根枝。幼秆披着绒毛，翠绿的秆随年岁转黄或变褐。",
+    "life": "维龙加山地里，金猴和山地大猩猩都吃这种竹子。研究者逐季数新笋，也记录有多少笋被动物取食。",
+    "places": [
+      8,
+      9,
+      10
+    ],
+    "linkNote": "贝尔山地、维龙加和埃尔贡山都在东非高山竹分布区。取食研究地点为卢旺达火山国家公园。",
+    "source": "英国皇家植物园邱园 · 《东非热带植物志》",
+    "source2": "《科学报告》· 卢旺达高山竹更新调查",
+    "url2": "https://www.nature.com/articles/s41598-019-49519-w",
+    "url1": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77131105-1/general-information"
+  },
+  {
+    "name": "马达加斯加狐猴竹",
+    "latin": "Cathariostachys madagascariensis",
+    "alias": "马达加斯加巨竹",
+    "family": "禾本科 · 狐猴竹属",
+    "gist": "找这种竹子的嫩芽，既要低头看地面，也要抬头看树冠。",
+    "field": "竹秆长约十至十五米，顶梢常常斜垂。两节之间能隔四十到六十厘米，包在秆上的笋壳留得久，表面生有黑色硬毛。",
+    "life": "金竹狐猴常来寻找这种竹子。除了从地下茎钻出的新笋，研究人员还在离地十多米高的枝条上找到了嫩芽。",
+    "places": [
+      11
+    ],
+    "linkNote": "研究者在拉努马法纳国家公园附近采集了这种竹子，并分别研究地面的笋和树冠层的枝芽。",
+    "source": "英国皇家植物园邱园 · 狐猴竹属",
+    "source2": "《PLOS ONE》· 马达加斯加竹与竹狐猴",
+    "url2": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0158935",
+    "url1": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A1001978-1/general-information"
+  },
+  {
+    "name": "亚马孙瓜多竹",
+    "latin": "Guadua spp.",
+    "alias": "亚马孙西南部多种瓜多竹的合称",
+    "family": "禾本科 · 瓜多竹属",
+    "gist": "雨林里有会爬树的竹子，钩子就长在秆上。",
+    "field": "这里常见的两种瓜多竹，基部都能自己直立。向上伸长的竹秆生着倒弯的刺，钩住周围的树枝，借着树冠继续攀高。",
+    "life": "同一片竹林里，许多植株会在几十年后一起开花、结果，随后枯死。相邻的竹林却可能还要再等上好几年。",
+    "places": [
+      12,
+      13
+    ],
+    "linkNote": "坦博帕塔的调查记到属。希科·门德斯则记录了 G. weberbaueri 和 G. sarcocarpa 两种攀援竹。",
+    "source": "《PLOS ONE》· 亚马孙西南部竹林的开花周期",
+    "source2": "《PLOS ONE》· 希科·门德斯保护区竹林研究",
+    "url2": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0033373",
+    "url1": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0054852"
+  },
+  {
+    "name": "科利韦竹",
+    "latin": "Chusquea culeou",
+    "alias": "Caña colihue（西班牙语，中文为音译）",
+    "family": "禾本科 · Chusquea 属",
+    "gist": "竹子也有实心的，科利韦竹就是一例。",
+    "field": "从自然断裂的竹秆看横截面，节间也填得满满的。叶片细长，只有二至十厘米长，叶尖很硬。",
+    "life": "它喜欢湿润的南青冈林下。2011 到 2012 年，巴塔哥尼亚几座国家公园的科利韦竹从北向南接连开花，多数植株随后枯死。",
+    "places": [
+      14
+    ],
+    "linkNote": "阿根廷国家公园管理局在纳韦尔瓦皮记录过这场大规模开花，少数植株几年后又发了芽。",
+    "source": "阿根廷国家公园管理局 · 科利韦竹",
+    "url1": "https://sib.gob.ar/especies/chusquea-culeou"
+  },
+  {
+    "name": "阿纳姆竹",
+    "latin": "Bambusa arnhemica",
+    "alias": "Arnhem Land bamboo（中文随地名译）",
+    "family": "禾本科 · 簕竹属",
+    "gist": "澳大利亚北部的河岸上，有一种以阿纳姆地区命名的本土竹。",
+    "field": "抬头看，竹秆能升到十多米高。近看秆的中段，节间光滑无毛。细长的叶片上却有一层细毛。",
+    "life": "1999 年末，阿德莱德河下游的竹丛大片枯死。沿河调查发现，许多竹子在此前一起开过花、结过籽。",
+    "places": [
+      20
+    ],
+    "linkNote": "这里的阿德莱德河在北领地。沿河生长的阿纳姆竹也见于附近的戴利河流域。",
+    "source": "澳大利亚禾草志 AusGrass · 阿纳姆竹",
+    "source2": "澳大利亚北领地公园与野生动物委员会 · 河岸竹林",
+    "url2": "https://dth.nt.gov.au/media/docs/pwc-docs/junior-ranger/2000/jrr00_issue4.pdf#page=2",
+    "url1": "https://ausgrass.org/content/bambusa-arnhemica"
+  }
+]

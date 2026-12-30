@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="mark.svg">
+<title>竹境 · 创作解剖与 SIGGRAPH 2027 展陈申报范本</title>
+<style>
+@font-face{font-family:Groves;src:url(serif.woff) format("woff");font-display:swap}
+:root{
+  --bg:#0b1b17;
+  --card:#112520;
+  --silk:#f5ecd8;
+  --silk-ink:#241d15;
+  --silk-sub:#665541;
+  --paper:#eef3e6;
+  --sub:#b2c5ba;
+  --gold:#dfb97a;
+  --jade:#79d4b3;
+  --line:rgba(235,248,228,.16);
+  --serif:Groves,"Noto Serif CJK SC","Songti SC","STSong",serif;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:radial-gradient(circle at 50% 0%,#17352c 0%,var(--bg) 58%,#07120f 100%);
+  color:var(--paper);
+  font:16px/1.85 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1120px,92vw);margin:0 auto;padding:32px 0 72px}
+.topbar{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;
+  padding-bottom:20px;border-bottom:1px solid var(--line);
+}
+.brand{display:flex;align-items:center;gap:12px;font:600 22px/1.2 var(--serif);letter-spacing:.08em}
+.brand img{width:28px;height:28px}
+.brand small{font:13px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--sub);letter-spacing:.12em}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:999px;
+  border:1px solid var(--line);background:rgba(17,37,32,.78);color:var(--paper);
+  font-size:14px;letter-spacing:.04em;text-decoration:none!important;transition:all .2s;
+}
+.btn:hover{background:#214137;border-color:rgba(223,185,122,.55)}
+.btn.primary{background:var(--silk);color:#172b22;font-weight:600;border-color:#fff6}
+.btn.primary:hover{background:#fff8ea}
+.btn.gold{border-color:rgba(223,185,122,.55);color:#ffe2ad}
+
+.hero{
+  display:grid;grid-template-columns:1.25fr .95fr;gap:28px;align-items:center;
+  padding:36px 0 28px;
+}
+.eyebrow{
+  display:inline-block;font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
+  letter-spacing:.18em;color:var(--jade);text-transform:uppercase;margin-bottom:10px;
+}
+h1{font:600 clamp(30px,3.6vw,46px)/1.3 var(--serif);margin:0 0 14px;letter-spacing:.05em}
+.lead{font-size:17px;color:#dce7df;margin:0 0 18px}
+.metrics{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px;
+}
+.metric{
+  padding:12px 14px;border-radius:14px;background:rgba(16,35,29,.82);border:1px solid var(--line);
+}
+.metric b{display:block;font:600 21px/1.25 var(--serif);color:#ffe6b5}
+.metric span{font-size:12.5px;color:var(--sub)}
+
+.silk-card{
+  background:var(--silk);color:var(--silk-ink);border-radius:18px;padding:16px;
+  box-shadow:0 20px 60px rgba(0,0,0,.38);border:1px solid #d7c09a;
+}
+.silk-card img{width:100%;height:340px;object-fit:cover;border-radius:11px;display:block}
+.silk-caption{
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+  margin-top:10px;font-size:13.5px;color:var(--silk-sub);
+}
+.silk-caption strong{font-family:var(--serif);font-size:16px;color:var(--silk-ink)}
+
+section{margin-top:42px;padding-top:32px;border-top:1px solid var(--line)}
+h2{font:600 26px/1.38 var(--serif);margin:0 0 14px;letter-spacing:.04em;color:#f7f4e8}
+h3{font:600 18px/1.45 var(--serif);margin:0 0 8px;color:#ffe4b5}
+p{margin:0 0 14px;color:#d6e3dc}
+
+.triptych{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0}
+.place-card{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  display:flex;flex-direction:column;
+}
+.place-card img{width:100%;height:176px;object-fit:cover;display:block}
+.place-body{padding:15px 17px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.place-body small{color:var(--jade);font-size:12.5px;letter-spacing:.08em}
+.place-body p{font-size:14.5px;margin:6px 0 12px}
+
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.box{
+  background:rgba(17,37,32,.78);border:1px solid var(--line);border-radius:16px;padding:20px 22px;
+}
+.box ul{margin:8px 0 0;padding-left:20px;color:#d5e2db}
+.box li{margin-bottom:8px;font-size:15px}
+
+.svg-frame{
+  background:#fff;border-radius:16px;padding:12px;border:1px solid var(--line);
+  box-shadow:0 12px 36px rgba(0,0,0,.28);
+}
+.svg-frame img{width:100%;height:auto;display:block;border-radius:8px}
+
+table{
+  width:100%;border-collapse:collapse;margin-top:14px;font-size:14.5px;
+  background:rgba(15,32,27,.76);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:rgba(255,255,255,.05);color:#ffe4b5;font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+code{
+  font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
+  background:rgba(255,255,255,.08);padding:2px 6px;border-radius:5px;color:#ffe9bf;
+}
+.callout{
+  margin-top:18px;padding:15px 18px;border-radius:14px;
+  background:rgba(223,185,122,.1);border-left:3px solid var(--gold);font-size:14.5px;color:#efe7d4;
+}
+footer{
+  margin-top:46px;padding-top:22px;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--sub);
+}
+@media(max-width:860px){
+  .hero,.triptych,.grid-2{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand">
+      <img src="mark.svg" alt="">
+      <div>竹境 · 创作解剖与国际展陈卷<br><small>GEWU WORKBENCH · DIGITAL HUMANITIES &amp; SIGGRAPH CASE</small></div>
+    </div>
+    <nav class="actions" aria-label="快捷入口">
+      <a class="btn" href="../../portal/index.html">← 返回格物门户</a>
+      <a class="btn primary" href="./index.html?lang=zh">步入三维竹境 ↗</a>
+      <a class="btn gold" href="./index.html?lang=zh#book/p0">翻阅《竹境纲目》绢本 ↗</a>
+      <a class="btn" href="./index.html?lang=en">English Edition ↗</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <span class="eyebrow">第二篇 · 智能媒体 ⇄ 第 17 章 · 展赛转化实战范本</span>
+      <h1>如果一部古代博物图谱，变成一座可以走进去的竹林？</h1>
+      <p class="lead">《竹境（Bamboo Atlas）》把<strong>实时程序化三维竹林漫游</strong>、<strong>宋画金绢质感的五卷双语《竹境纲目》</strong>与<strong>全球木本竹标本地球仪</strong>融为一体：不催促玩家赶路打卡，而是邀请观者在林间停步静观春笋出箨、细听 14 种真实生灵原声，再翻开《本草纲目》卷三十七与现代植物学档案彼此印证。</p>
+      <div class="metrics">
+        <div class="metric"><b>6 洲 · 23 站</b><span>实时程序化竹林、保护区与竹园</span></div>
+        <div class="metric"><b>14,438 条</b><span>GBIF 木本竹馆藏标本与 5′ 预测分布</span></div>
+        <div class="metric"><b>5 卷 + 札记</b><span>竹谱/禽鸟/走兽/地志/《本草纲目》对读</span></div>
+        <div class="metric"><b>2′55″ · 2×2 m</b><span>SIGGRAPH 2027 CraftWare 展陈范本</span></div>
+      </div>
+    </div>
+    <div class="silk-card">
+      <img src="folio/silk/moso.webp" alt="《竹境纲目》毛竹金绢风格插图，含太湖石、春笋出箨与红蜻蜓">
+      <div class="silk-caption">
+        <strong>《竹境纲目》卷一 · 毛竹（<i>Phyllostachys edulis</i>）</strong>
+        <span>金绢设色示意 · 对读《本草纲目》卷三十七</span>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2>一、两种注意力的穿行：林间漫游 ⇄ 案头翻卷</h2>
+    <p>很多数字人文作品容易滑向两个极端：要么只有脱离文献依据的视觉漫游，要么只是把纸质百科搬上屏幕的线性长网页。《竹境》在交互结构上设计了<strong>「外景静观」与「内卷细读」的双向咬合</strong>——在林中停步看清一只动物、或蹲下观察一株竹笋脱箨，观察所得会自动落入浏览器的《我的札记》；反过来，在《竹境纲目》里读到《本草纲目》“茎有节，节有枝，节节皆有箨”，点一下地名就能立刻切入对应的三维竹海与晨昏时刻。</p>
+
+    <div class="triptych">
+      <article class="place-card">
+        <img src="views/0.webp" alt="中国浙江安吉大竹海晨光三维实景">
+        <div class="place-body">
+          <div>
+            <small>01 · 中国浙江 · 安吉大竹海</small>
+            <h3>观笋出箨与季节物候</h3>
+            <p>五鹤村漫山毛竹随晨光、正午、黄昏、月夜四时流转。开启左下角「观竹（<code>H</code>）」可对比嫩笋交叠斑箨与青秆露节脱箨两期物候。</p>
+          </div>
+          <a class="btn gold" href="./index.html?lang=zh&amp;site=0">进入安吉晨光 ↗</a>
+        </div>
+      </article>
+      <article class="place-card">
+        <img src="views/2.webp" alt="中国四川卧龙箭竹林高山冷杉与云雾三维实景">
+        <div class="place-body">
+          <div>
+            <small>02 · 中国四川 · 卧龙箭竹林</small>
+            <h3>停步静观与高山生灵</h3>
+            <p>海拔约 2,100 米的冷杉林下箭竹丛生。作品把“停下脚步”设为触发条件：唯有放慢移动、静静注视，大熊猫与林间鸟兽才会被收入个人观察札记。</p>
+          </div>
+          <a class="btn gold" href="./index.html?lang=zh&amp;site=2&amp;time=2">进入卧龙黄昏 ↗</a>
+        </div>
+      </article>
+      <article class="place-card">
+        <img src="views/11.webp" alt="马达加斯加拉努马法纳雨林三维实景">
+        <div class="place-body">
+          <div>
+            <small>03 · 马达加斯加 · 拉努马法纳</small>
+            <h3>跨洲雨林与侧芽舒叶</h3>
+            <p>跳出东亚水墨语境，进入南半球山地雨林：沿斜伸细枝向上观察未展卷芽到舒展竹叶的节律，聆听金竹狐猴栖居地的雨林声景。</p>
+          </div>
+          <a class="btn gold" href="./index.html?lang=zh&amp;site=11">进入马达加斯加雨林 ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>二、科学档案与艺术模拟的诚实边界</h2>
+    <p>呼应教材第 10–11 章的「循证设计」与第 17 章的「学术与版权合规」，本作在界面「数据说明」与图鉴页脚处处恪守<strong>“有一分证据说一分话”</strong>的诚实披露：</p>
+    <div class="grid-2">
+      <div class="box">
+        <h3>真实锚定的文献与开放科学底座</h3>
+        <ul>
+          <li><strong>全球演化支预测与馆藏标本</strong>：地球仪（<code>M</code> 键）叠加 Tyrrell（2025）三类木本竹 5 角分预测分布并集，以及 GBIF <code>14,438</code> 条带采集年份、竹属与定位误差半径的真实馆藏标本点。</li>
+          <li><strong>古典本草与现代植物志双轨分列</strong>：古籍卷严守《本草纲目》原文分题选读，将“苦竹、筀竹、仙人杖”等古名与现代禾本科分类明确分列，不强行混同。</li>
+          <li><strong>14 段开放授权原声节选</strong>：每段动物鸣叫均透明列出 Wikimedia Commons / iNaturalist 原录音者、许可协议及“截取、滤波、降噪、淡入淡出”处理工序。</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>坦诚告知观者的四条艺术模拟边界</h3>
+        <ul>
+          <li><strong>程序化景观非测绘重建</strong>：23 处三维竹林与标本漫游为按演化支与坐标生成的程序化艺术模拟，不能据此推断现存林地边界或今日实地植被。</li>
+          <li><strong>AI 绢本图绘非分类学检索图</strong>：宋院体风格金绢插图用于营造册页细读氛围，界面明示“不能单独用于物种鉴定”。</li>
+          <li><strong>录音产地与相遇机制说明</strong>：同种动物录音录制地可能位于漫游点之外；标本模拟中的蜻蜓与蝴蝶为通用引导生灵，不推断标本采集地伴生动物。</li>
+          <li><strong>纯离线零外链运行</strong>：三维引擎、压缩纹理、字体子集与音频全部打包于本地目录，断网教室与展厅主机均可直接稳定运行。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>三、从课程作品到国际顶会：SIGGRAPH 2027 Art Gallery 展陈申报范本</h2>
+    <p>很多同学做出优秀的网页交互作品后，往往不知道如何把它转化为国际艺术节与学术顶会的规范申报包。随案完整收录了主创面向 <strong>SIGGRAPH 2027 Art Gallery（主题：CraftWare · 数字工艺）</strong> 撰写的真实工作底稿（位于 <code>siggraph-entry/</code> 目录），供第 17 章课程结课与毕设投展直接对标学习：</p>
+
+    <div class="grid-2">
+      <div class="svg-frame">
+        <img src="siggraph-entry/04_installation.svg" alt="SIGGRAPH 2027 Bamboo Atlas 2.0m x 2.0m 单屏静观展位俯视平面图">
+      </div>
+      <div class="box">
+        <h3>为什么回应「CraftWare（数字工艺）」？</h3>
+        <p>申报陈述没有把“数字工艺”肤浅地写成“屏幕模仿绢本材质”，而是精准提炼出一个策展切口：<strong>传统册页装裱、工笔设色与田野博物札记所培育的那种“俯身细看、驻足凝神（Attentive Observation）”，如何转化为当代实时计算界面的交互节律？</strong></p>
+        <ul>
+          <li><strong>2.0 × 2.0 m 单人静观展位</strong>：一张 <code>1.2 × 0.6 m</code> 展桌、27–32 寸显示器与封闭式监听耳机，压暗环境光避免眩光，让一人坐下漫游翻卷、后方观众静默旁观。</li>
+          <li><strong>60–90 分钟布展与恢复自检</strong>：预留本地离线静态部署方案，避免展馆现场公网波动导致地球纹理或音频加载失败。</li>
+          <li><strong>14 项权利与 AI 溯源核查单</strong>：在正式勾选题材版权承诺前，将实机截图、无剪辑造假录屏、字体 OFL 许可、CC 音频署名与 AI 辅助范围逐项列为必检清单（详见 <a href="siggraph-entry/03_assets_rights.csv">03_assets_rights.csv</a> 与 <a href="siggraph-entry/01_English_submission.md">01_English_submission.md</a>）。</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="margin-top:26px">附：2 分 55 秒实机交互演示录屏分镜表（严禁伪造渲染镜头，全程实机捕获）</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>时间码</th>
+          <th>场景模块</th>
+          <th>实机交互动作</th>
+          <th>英文展映字幕（English Caption）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><code>00:00–00:15</code></td><td>观测站地球仪（Atlas）</td><td>打开双语站点与三维地球仪，展示 23 处竹林与标本分布层</td><td>Bamboo Atlas</td></tr>
+        <tr><td><code>00:15–00:45</code></td><td>浙江安吉（Anji）</td><td>步入毛竹林开启田野「观竹」，近看春笋交叠斑箨与出节</td><td>Observe seasonal growth</td></tr>
+        <tr><td><code>00:45–01:15</code></td><td>四川卧龙（Wolong）</td><td>在高山冷杉箭竹林中停步静观野生动物，触发观察记录</td><td>Stillness reveals more</td></tr>
+        <tr><td><code>01:15–01:45</code></td><td>拉努马法纳（Ranomafana）</td><td>切换季节物候，沿雨林竹枝向上核对卷芽与展叶</td><td>Explore contrasting habitats</td></tr>
+        <tr><td><code>01:45–02:20</code></td><td>《竹境纲目》（Compendium）</td><td>翻开五卷图谱并放大金绢插图，对读《本草纲目》与原声</td><td>From silk painting to digital craft</td></tr>
+        <tr><td><code>02:20–02:45</code></td><td>我的札记（Journal）</td><td>保存田野观察所得，从双语界面平滑切回全球观测站</td><td>Record and revisit</td></tr>
+        <tr><td><code>02:45–02:55</code></td><td>片尾署名（Credits）</td><td>展示作品题名、开放数据致谢与诚实边界说明</td><td>An interactive reimagining of Chinese natural history</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <strong>教学诚实注记</strong>：<code>siggraph-entry/</code> 中的五份文档（投稿指南、50/500 词英文申报稿、分镜 CSV、权利清单 CSV 与展陈平面 SVG）为投递前策展工作底稿，明确标注“尚未注册提交、非正式入选回执”，专门用于向学生示范国际艺术展赛从<strong>交互实机 → 空间落地 → 权利审计</strong>的完整准备标准。
+    </div>
+  </section>
+
+  <footer>
+    <span>操作速查：<code>W A S D</code> 行走 · 拖动或 <code>Q / E</code> 环视 · <code>F</code> 随蝶漫游 · <code>B</code> 竹境纲目 · <code>M</code> 世界地图 · <code>H</code> 田野观竹 · <code>J</code> 我的札记</span>
+    <span><a href="./CREDITS.md">查看完整来源署名与 GB 45438—2025 生成披露（CREDITS.md）→</a></span>
+  </footer>
+</div>
+</body>
+</html>

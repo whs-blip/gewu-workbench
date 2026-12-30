@@ -1,0 +1,176 @@
+/* The viewfinder stays clear while walking. */
+#stage header{z-index:1}
+#stage #language{font:500 14px/1 Georgia,"Songti SC",serif;letter-spacing:.04em}
+#stage .where p svg{color:#ffde9b}
+#stage .where p{font-weight:500;text-shadow:0 1px 7px #03150fe0}
+#stage #coords{color:#fffce3de}
+#stage #commands #follow[aria-pressed=true]{background:#182e21d9;color:#ffe3a0}
+#stage #follow[aria-pressed=true] svg{width:18px}
+#node{position:absolute;transform:translate(-50%,-50%);height:42px;width:42px;color:#fff7da}
+#node i{width:23px;height:23px;border-radius:50%;border:1px solid #fff7d9;box-shadow:0 1px 8px #15251688,inset 0 0 6px #001b1355;background:radial-gradient(circle,#ffedb7 3px,#273b2454 4px);transition:transform .25s}
+#node span{position:absolute;left:calc(100% + 20px);font:15px/1.4 var(--serif);letter-spacing:.09em;white-space:nowrap;text-shadow:0 1px 3px #00170c;background:#12271f9c;backdrop-filter:blur(9px);padding:6px 13px;border-radius:18px;border:1px solid #fff2ca55}
+#node:before{content:'';position:absolute;left:32px;background:#fff1cbb8;width:30px;height:1px}
+#node.west span{right:calc(100% + 20px);left:auto}
+#node.west:before{right:32px;left:auto}
+#node:hover i,#node:focus-visible i{transform:scale(1.18)}
+#observing{position:absolute;top:69%;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:9px;color:#fff7d9;letter-spacing:.14em;font-size:14px;text-shadow:0 1px 3px #000;pointer-events:none}
+#observing i{width:22px;height:22px;border-radius:50%;background:conic-gradient(#ffde9b var(--progress),#fff8 0);mask:radial-gradient(transparent 54%,black 57%);filter:drop-shadow(1px 1px 4px #00170c)}
+#infoBox:has(.nodeLeaf){border-radius:6px;background:linear-gradient(130deg,#fffbed,#ece7d6);color:#194034;box-shadow:0 18px 90px #001e1380}
+#infoBox .nodeLeaf small{display:block;padding-right:24px;color:#617362;font-size:13px}
+#infoBox .nodeLeaf blockquote{font:400 clamp(22px,6vw,34px)/1.6 var(--serif);letter-spacing:.08em;margin:22px 0 10px}
+#infoBox .nodeLeaf p{color:#365243;line-height:1.6}
+.nodeLeaf>div{display:flex;gap:20px;flex-wrap:wrap;border-top:1px solid #21371830;margin-top:22px;padding-top:18px}
+.nodeLeaf button{color:#933c28;gap:6px;font-size:15px;white-space:normal}
+.nodeLeaf svg{width:18px}
+#infoBox:has(.nodeLeaf) button:focus-visible{outline-color:#933c28}
+html:lang(en){--serif:Georgia,"Times New Roman",Groves,serif}
+html:lang(en) #stage .glass,html:lang(en) #stage .where p,html:lang(en) #atlas .roster,html:lang(en) #results button{letter-spacing:.01em}
+html:lang(en) #stage #place{letter-spacing:-.02em;line-height:1.1;font-size:clamp(38px,4.25vw,72px)}
+html:lang(en) #stage #place.long{font-size:clamp(30px,3.25vw,56px)}
+html:lang(en) #stage #language{font-family:Groves,serif;font-size:17px}
+html:lang(en) #node span{letter-spacing:.01em}
+html:lang(en) .roster span{letter-spacing:0;font-size:12px}
+@media(max-width:1440px){
+  #stage #compass{left:42%;width:180px}
+  #stage nav{gap:9px}
+  #stage .glass:not(.circle,.soundBar){padding-inline:16px}
+}
+@media(max-width:1250px){
+  #stage .audio span{display:none}
+  #stage .audio{width:44px;padding:0}
+  #stage nav{gap:8px}
+  #stage .brand span{display:none}
+  #stage #compass{left:36%}
+  html:lang(en) #stage #hints{display:none}
+}
+@media(max-width:1050px){
+  #stage #compass{width:150px;left:30%}
+  #stage #showMap span{display:none}
+  #stage #showMap{width:44px;padding:0}
+}
+@media(max-width:850px){
+  #stage #compass{left:50%;top:88px}
+  #stage #discovery{top:138px}
+}
+@media(max-width:740px),(pointer:coarse){
+  .where{max-width:calc(100% - var(--page)*2)}
+  html:lang(en) #stage #place{font-size:clamp(32px,8.8vw,43px)}
+  html:lang(en) #stage #place.long{font-size:clamp(27px,7.4vw,38px)}
+  #stage #place{margin-block:7px}
+  #stage #commands .glass{padding:0 14px}
+  #stage #discovery{font-size:14px;max-width:94vw}
+  #stage #node span{font-size:14px}
+  #observing{top:56%}
+}
+@media(max-width:510px){
+  #stage #time span{display:none}
+  #stage #commands #time{width:44px;padding:0}
+  #stage .glass#openBook{padding-inline:12px}
+  #stage #compass{top:76px}
+  #stage nav{gap:6px}
+  #stage #showMap{width:41px}
+  #stage .soundBar .audio{width:40px}
+  #stage #full{display:none}
+  #stage #commands{gap:6px}
+  #stage #commands #follow{font-size:14px;padding-inline:12px}
+  #stage #times{right:52px}
+}
+@media(max-width:445px){
+  #stage .glass#openBook{font-size:0;gap:0;width:41px;padding:0}
+  #stage .glass#openBook svg{display:block}
+  #stage .brand img{display:block}
+}
+@media(max-width:375px){
+  #stage header{padding-inline:10px}
+  #stage nav{gap:4px}
+  #stage #showMap,#stage .glass#openBook,#stage #language{width:37px;height:37px}
+  #stage .soundBar{height:37px}
+  #stage .soundBar .audio,#stage .mix{width:34px}
+  #stage #commands{right:12px}
+  #stage #stick{left:12px;width:68px;height:68px;bottom:48px}
+  html:lang(en) #stage #commands #follow{font-size:13px;padding-inline:8px;gap:4px}
+  html:lang(en) #atlas .key{gap:8px;font-size:12px}
+}
+@media(max-height:550px){
+  #stage #compass{display:none}
+  #stage #discovery{top:85px}
+  #stage .where{max-width:39%;left:15%}
+  #stage #place,#stage #place.long,html:lang(en) #stage #place,html:lang(en) #stage #place.long{font-size:clamp(19px,3.5vw,28px);margin:4px 0}
+  #stage #coords{font-size:11px}
+  #stage #time span{display:none}
+  #stage #stick{height:64px;width:64px;left:15px}
+}
+@media(prefers-reduced-motion:no-preference){
+  #node:not([hidden]),#discovery:not([hidden]){animation:appear .6s ease-out both}
+  @keyframes appear{from{opacity:0}to{opacity:1}}
+}
+
+/* Field studies */
+#stage .where p{flex-wrap:wrap}
+#fieldTrip{font:15px/1.25 var(--serif);letter-spacing:.05em;gap:6px;color:#ffeac0;min-height:36px;padding:0 11px;margin-left:5px;border:1px solid #ffe2a670;background:#0c2119a6;border-radius:25px;backdrop-filter:blur(8px)}
+#fieldTrip:hover,#stage #commands #follow.pause{background:#203725f5;border-color:#fdd897;color:#ffe4a5}
+#stage #fieldTrip svg:last-child{width:14px}
+#fieldMenu{width:470px;max-height:90dvh;padding:20px clamp(20px,5vw,35px) 18px;background:#f7ead0 url(folio/silk/right.webp) 50% 15%/116% auto;color:#203c30;border-radius:5px;box-shadow:0 16px 60px #05171277,inset 0 0 0 1px #f5deb9,inset 0 0 0 6px #113f33,inset 0 0 0 7px #b6a37f}
+#fieldMenu .close{right:16px;top:15px}
+#fieldMenu button:hover{color:#8b3625}
+#fieldMenu .close:hover{background:#67260810}
+#fieldMenu button:focus-visible{outline-color:#933c28}
+.fieldRegions{display:flex;gap:clamp(12px,4vw,24px);margin-right:24px}
+.fieldRegions button{font:16px/2.2 var(--serif);border-bottom:1px solid transparent}
+.fieldRegions [aria-pressed=true]{color:#97351f;border-color:currentColor}
+#fieldMenu h2{font:normal clamp(29px,7vw,38px)/1.2 Brush,var(--serif);margin:20px 0 10px}
+html:lang(en) #fieldMenu h2{font:normal 30px/1.1 Georgia,serif}
+#fieldMenu p{color:#415044;font:16px/1.7 var(--serif);margin:0 0 16px}
+.when,.seasons,.underleaf,.lensLinks{display:flex;align-items:center}
+#fieldMenu .when{justify-content:space-between;padding:10px 0;gap:4px;flex-wrap:wrap;border-block:1px solid #79572845;font-size:14px;color:#536457}
+.seasons{flex:none;padding:3px;border:1px solid #96764d5e;border-radius:4px}
+.seasons button{font-size:14px;min-height:33px;padding:0 13px;border-radius:2px}
+#fieldMenu .seasons [aria-pressed=true]{color:#fff4d2;background:#1b4537 url(folio/silk/brocade.webp) center/348px}
+.fieldLink{font:21px/1.4 var(--serif);width:100%;text-align:left;justify-content:flex-start;gap:15px;white-space:normal;padding:16px 0;border-bottom:1px solid #79572845}
+.fieldLink b{font:18px Brush,var(--serif);border:1px solid #a0422b;padding:6px 4px;color:#962c1c;border-radius:3px;align-self:flex-start}
+.fieldLink em{font:14px/1.5 var(--serif);display:block;color:#536452;margin-top:4px}
+#fieldMenu .fieldLink small{font-size:13px;color:#963321;margin-left:10px}
+.fieldLink svg,#nextPoint svg{transform:rotate(90deg);width:15px;margin-left:auto}
+.underleaf{font:13px/1.45 var(--serif);color:#67573c;gap:6px;margin-top:17px}
+.underleaf svg{width:17px}
+#stage.studying :is(.where,#commands,#stick,#hints,#compass,#discovery,#notice){display:none}
+#stage.studying .shade{background:linear-gradient(#03181285,transparent 20%,transparent 50%,#00180fb8)}
+#lens{position:absolute;bottom:max(22px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(670px,94vw);max-height:45dvh;overflow:auto;padding:17px 26px 13px;border:1px solid #cbb88c80;background:linear-gradient(120deg,#0d261ff5,#0e241eef),url(folio/silk/brocade.webp) center/350px;border-radius:6px;color:#fff5d9;box-shadow:0 14px 44px #03170c54;scrollbar-width:thin}
+#lens .close{position:absolute;top:7px;right:9px;width:38px;height:38px}
+#sourceLine{font:17px/1.5 var(--serif);color:#efcf98;flex-wrap:wrap;gap:0 9px;margin-right:28px;justify-content:start;white-space:normal;text-align:left}
+#sourceLine span{font-size:14px}
+#sourceLine q{quotes:'「' '」'}
+#sourceLine svg,.lensLinks svg{width:17px}
+#lens h2{font:400 23px/1.42 var(--serif);margin:7px 0 13px;text-wrap:pretty}
+#lens .when{gap:17px}
+#lens .seasons{border-color:#cfbf9961;background:#0002}
+#lens .seasons [aria-pressed=true]{background:#f4e5c3;color:#233528}
+#lens p{margin:0;font:16px/1.56 var(--serif);color:#f7f4e5}
+.lensLinks{border-top:1px solid #c9c6a737;padding-top:8px;gap:25px;margin-top:15px}
+.lensLinks button{gap:6px;min-height:36px;font-size:14px}
+#nextPoint{margin-left:auto}
+#writeNote,.lensLinks button:hover,#sourceLine:hover{color:#ffda90}
+@media(max-width:1000px){
+  #lens{bottom:max(58px,env(safe-area-inset-bottom))}
+}
+@media(max-width:740px){
+  #fieldTrip{font-size:14px;margin-left:0;padding-inline:9px}
+  #stage .where p{gap:6px}
+  #lens{padding:13px 17px 9px}
+  #sourceLine{font-size:15px}
+  #lens h2{font-size:20px;margin:6px 0 10px}
+  #lens .when{align-items:start;flex-direction:column;gap:9px}
+  #lens p{font-size:15px}
+  .lensLinks{gap:10px;justify-content:space-between;flex-wrap:wrap;margin-top:10px;padding-top:4px}
+  .lensLinks button{font-size:13px;gap:3px}
+  #nextPoint{margin:0}
+  .seasons button{font-size:13px;padding-inline:10px}
+  html:lang(en) .fieldRegions button{font-size:14px}
+}
+@media(max-height:550px) and (orientation:landscape){
+  #lens{bottom:10px;max-height:47dvh;padding:10px 17px;width:min(95vw,680px)}
+  #lens h2{font-size:17px;margin:3px 0}
+  #lens .when{flex-direction:row;align-items:center}
+  #lens p{font-size:14px}
+  .lensLinks{margin-top:4px;padding-top:2px;padding-bottom:36px}
+}

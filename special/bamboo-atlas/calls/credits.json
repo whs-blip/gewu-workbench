@@ -1,0 +1,142 @@
+[
+  {
+    "file": "panda.mp3",
+    "title": "大熊猫",
+    "original": "Giant panda twittering.ogg",
+    "author": "Mizunoryu",
+    "source": "https://commons.wikimedia.org/wiki/File:Giant_panda_twittering.ogg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Giant_panda_twittering.ogg",
+    "changes": "节选、滤波、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "macaque.mp3",
+    "title": "日本猕猴",
+    "original": "Japanese macaque · Supplemental Audio 1, doi:10.1038/srep32042",
+    "author": "Furuyama T, Kobayasi K, Riquimaroux H",
+    "source": "https://commons.wikimedia.org/wiki/File:Role-of-vocal-tract-characteristics-in-individual-discrimination-by-Japanese-macaques-(Macaca-srep32042-s2.oga",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "节选、滤波、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "magpie.mp3",
+    "title": "喜鹊",
+    "original": "Pica serica · iNaturalist #1671974",
+    "author": "Kalvin Chan",
+    "source": "https://www.inaturalist.org/observations/321835941",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "节选、滤波、降噪、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "longtail.mp3",
+    "title": "长尾猕猴",
+    "original": "Macaca fascicularis · iNaturalist #287319",
+    "author": "Gavin",
+    "source": "https://www.inaturalist.org/observations/89917230",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "节选、滤波、降噪、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "peacock.mp3",
+    "title": "蓝孔雀",
+    "original": "Indian Peafowl.ogg",
+    "author": "Gypsypkd",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_Peafowl.ogg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Indian_Peafowl.ogg",
+    "changes": "节选、滤波、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "plantain.mp3",
+    "title": "大蕉松鼠（观察者鉴定）",
+    "original": "Callosciurus notatus · iNaturalist #1541834",
+    "author": "lunarjade",
+    "source": "https://www.inaturalist.org/observations/292752910",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "节选、滤波、降噪、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "macaw.mp3",
+    "title": "绯红金刚鹦鹉",
+    "original": "Scarlet macaw 01.wav",
+    "author": "Ganesh Mohan T",
+    "source": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_01.wav",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "节选、滤波、降噪、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "deer.mp3",
+    "title": "白尾鹿幼鹿",
+    "original": "Odocoileus virginianus · iNaturalist #2051361",
+    "author": "Anne Parker",
+    "source": "https://www.inaturalist.org/observations/377032898",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "节选、滤波、降噪、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "douglas.mp3",
+    "title": "道格拉斯松鼠",
+    "original": "Tamiasciurus douglasii · iNaturalist #1650447",
+    "author": "August T",
+    "source": "https://www.inaturalist.org/observations/317038976",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "节选、滤波、降噪、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "red.mp3",
+    "title": "欧亚红松鼠",
+    "original": "Sciurus vulgaris · iNaturalist #1741686",
+    "author": "Slaven Kljucanin",
+    "source": "https://www.inaturalist.org/observations/334825241",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "节选、滤波、降噪、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "parakeet.mp3",
+    "title": "红领绿鹦鹉",
+    "original": "Perruche.ogg",
+    "author": "Bubulcus",
+    "source": "https://commons.wikimedia.org/wiki/File:Perruche.ogg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "节选、滤波、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "pheasant.mp3",
+    "title": "环颈雉",
+    "original": "Phasianus colchicus.ogg",
+    "author": "U.S. National Park Service",
+    "source": "https://commons.wikimedia.org/wiki/File:Phasianus_colchicus.ogg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Phasianus_colchicus.ogg",
+    "changes": "节选、滤波、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "kookaburra.mp3",
+    "title": "笑翠鸟",
+    "original": "Dacelo novaeguineae ANWC X00520.opus",
+    "author": "Powys, V.",
+    "source": "https://commons.wikimedia.org/wiki/File:Dacelo_novaeguineae_ANWC_X00520.opus",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "节选、滤波、渐变、音量均衡、MP3 转码"
+  },
+  {
+    "file": "iiwi.mp3",
+    "title": "镰嘴管舌鸟",
+    "original": "Drepanis coccinea · iNaturalist #1737488",
+    "author": "Damien Wallace",
+    "source": "https://www.inaturalist.org/observations/334179647",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "节选、滤波、降噪、渐变、音量均衡、MP3 转码"
+  }
+]

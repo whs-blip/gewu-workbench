@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1c18">
+<title>竹境 · 世界竹林漫游与竹境纲目</title>
+<meta name="description" content="走进六大洲的竹林，随蝶寻访林间生灵。翻阅《竹境纲目》，对读竹谱、禽兽、地志和《本草纲目》选段，在地球上查阅木本竹标本。">
+<link rel="preload" as="image" href="lite/0.webp">
+<link rel="modulepreload" href="three.js">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="console.css">
+<link rel="stylesheet" href="book.css">
+<link rel="stylesheet" href="field.css">
+<link rel="icon" href="mark.svg">
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="groveMark" viewBox="0 0 24 24"><path d="M8 21V3m-2 5h4M6 15h4m4.5 6 2.1-12m-3 6 4 .7M9 12Q16 11 15 4 9 6 9 12ZM7 17Q1 15 2 10q5 1 5 7Zm10.4-5Q22 10 22 5q-5 2-4.6 7Z"/></symbol>
+  <symbol id="reserveMark" viewBox="0 0 24 24"><path d="m1.5 19 8-15 8 15H1.5Zm5-9 3 2.5 2.8-2.8M14 12l3-5 6 12h-5.5"/></symbol>
+  <symbol id="gardenMark" viewBox="0 0 24 24"><path d="M2 20h20m-18 0v-7a8 8 0 0 1 16 0v7m-12 0v-7q0-5 4-8 4 3 4 8v7M2 13h20M12 5V2m-1 18v-4h2v4"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 4.5v15q5-1.5 10 1 5-2.5 10-1v-15Q17 3 12 6v14.5"/><path d="M5 8q2-.3 4 .5M5 12q2-.3 4 .5m6-4q2-.8 4-.5m-4 4.5q2-.8 4-.5"/></symbol>
+  <symbol id="ribbon" viewBox="0 0 24 24"><path d="M5 4a1 1 0 011-1h12a1 1 0 011 1v17l-7-4.5L5 21Z"/></symbol>
+  <symbol id="ink" viewBox="0 0 24 24"><path d="M4 18c-.3-9 7-15 17-16-.2 4-1 6-2 8l-4 1 2.3 1.4C14 17 9 19 4 18ZM2 22 14 9"/></symbol>
+  <symbol id="tune" viewBox="0 0 24 24"><path d="M3 6h3m5 0h10M3 12h11m5 0h2M3 18h5m5 0h8"/><circle cx="8.5" cy="6" r="2"/><circle cx="16.5" cy="12" r="2"/><circle cx="10.5" cy="18" r="2"/></symbol>
+  <symbol id="music" viewBox="0 0 24 24"><path d="M8 17.5V6l12-3v12M8 10l12-3"/><ellipse cx="5" cy="17.5" rx="3" ry="2.4"/><ellipse cx="17" cy="15" rx="3" ry="2.4"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><ellipse cx="12" cy="12" rx="4.4" ry="9.3"/><path d="M3 12h18M4.7 6.7Q12 9.3 19.3 6.7M4.7 17.3Q12 14.7 19.3 17.3"/></symbol>
+  <symbol id="mute" viewBox="0 0 24 24"><path d="M11 4 5.8 9H2.5v6h3.3l5.2 5zM16 10l5 5m0-5-5 5"/></symbol>
+  <symbol id="wave" viewBox="0 0 24 24"><path d="M11 4 5.8 9H2.5v6h3.3l5.2 5zM15 8.4a5 5 0 0 1 0 7.2M18 5a9 9 0 0 1 0 14"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+  <symbol id="shrink" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5m0 6h-5v5m-6 0v-5H4"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.4v.1" stroke-width="2.1"/></symbol>
+  <symbol id="mouse" viewBox="0 0 24 24"><rect x="5.3" y="1.8" width="13.4" height="20.4" rx="6.7"/><path d="M12 6v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+  <symbol id="dawn" viewBox="0 0 24 24"><path d="M2 16h20M5 20h14M6.2 16a5.8 5.8 0 0 1 11.6 0M12 3v3M4 6l2.1 2.1M18 8l2-2M2 11l1.5.6m17 0L22 11"/></symbol>
+  <symbol id="dusk" viewBox="0 0 24 24"><path d="M2 15.5h20M5 19h14M8 22h8M6.5 15.5a5.5 5.5 0 0 1 11 0M12 2v4m-2-2 2 2 2-2M3.5 6l2.3 2.3m12.4 0L20.5 6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M21 14.5A9.5 9.5 0 0 1 9.5 3 9.5 9.5 0 1 0 21 14.5Z"/><path d="M16 3v5m-2.5-2.5h5"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="m5 15 7-7 7 7"/></symbol>
+  <symbol id="fly" viewBox="0 0 28 24"><path stroke="none" fill="currentColor" d="M13 11C9 2 1-1 1 2c0 5 1 10 6 11-7 3-1 12 4 7l2-4c1 7 1 7 2 0l2 4c5 5 11-4 4-7 5-1 6-6 6-11 0-3-8 0-12 9q-1-3-2 0"/><path stroke-width="1" d="m14 12-2-8m2 8 2-8"/></symbol>
+  <symbol id="stop" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M3 5h1m4 0h13M3 12h1m4 0h13M3 19h1m4 0h13"/></symbol>
+</svg>
+<main id="stage">
+  <img id="poster" src="lite/0.webp" alt="" fetchpriority="high">
+  <canvas id="scene" aria-label="可漫游的三维竹林，拖动环视，使用 W A S D 行走"></canvas>
+  <div class="shade"></div>
+  <header>
+    <div class="brand"><img src="mark.svg" alt="">竹境<span lang="en">Bamboo Atlas</span></div>
+    <div class="portalNav"><a class="portalPill" href="../../portal/index.html" title="返回格物工坊门户">← 格物门户</a><a class="portalPill" href="./explainer.html" title="创作解剖与 SIGGRAPH 展陈申报范本">展陈解剖</a></div>
+    <canvas id="compass" width="500" height="88" aria-label="朝向"></canvas>
+    <nav>
+      <button id="openBook" aria-keyshortcuts="B" class="glass" title="查阅竹境纲目 (B)" aria-haspopup="dialog"><svg><use href="#book"/></svg>竹境纲目</button>
+      <button id="showMap" aria-keyshortcuts="M" class="glass" title="世界地图 (M)" aria-label="世界地图"><svg><use href="#globe"/></svg><span>世界地图</span></button>
+      <div class="glass soundBar"><button class="audio" title="开启声音" aria-label="开启声音" aria-pressed="false"><svg><use href="#mute"/></svg><span>开启声音</span></button><button class="mix" aria-label="音效与音乐设置" title="音效与音乐设置"><svg><use href="#tune"/></svg></button></div>
+      <button id="language" class="glass circle" lang="en" aria-label="Switch to English" title="Switch to English">EN</button>
+      <button id="full" class="glass circle" title="全屏" aria-label="全屏"><svg><use href="#expand"/></svg></button>
+    </nav>
+  </header>
+  <button id="node" hidden aria-haspopup="dialog"><i></i><span>观察竹节</span></button>
+  <div id="observing" hidden><i></i>静观</div>
+  <button id="discovery" class="glass" hidden><svg><use href="#ink"/></svg><span></span> · 翻阅图鉴</button>
+  <section class="where">
+    <p><svg><use href="#pin"/></svg><span id="region">中国 · 浙江 · 安吉</span><button id="fieldTrip" aria-keyshortcuts="H" aria-haspopup="dialog" hidden></button></p>
+    <button id="place" title="查看此地的竹境纲目"><span id="name">安吉大竹海</span><svg><use href="#info"/></svg></button>
+    <div id="coords">30°29′ N　119°39′ E</div>
+  </section>
+  <div id="commands">
+    <div id="times" class="panel" hidden></div>
+    <button id="time" class="glass" aria-expanded="false"><svg><use href="#dawn"/></svg><span>晨光</span><svg class="small"><use href="#up"/></svg></button>
+    <button id="follow" aria-keyshortcuts="F" class="glass" aria-pressed="false"><svg><use href="#fly"/></svg><span>随蝶漫游</span></button>
+  </div>
+  <div id="hints"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 行走</span><span><svg><use href="#mouse"/></svg>拖动环视</span></div>
+  <div id="stick"><div></div></div>
+  <section id="lens" hidden></section>
+  <div id="notice" role="status" hidden></div>
+</main>
+<dialog id="fieldMenu" class="sheet" aria-labelledby="fieldTheme"></dialog>
+<dialog id="mixer" class="panel sheet">
+  <button class="circle close" aria-label="关闭声音设置"><svg><use href="#close"/></svg></button>
+  <h2>声音</h2>
+  <small id="trackTitle"></small>
+  <div class="soundrow"><button id="fxToggle" aria-label="环境音效"><svg><use href="#wave"/></svg>音效</button><input type="range" min="0" max="100" value="0" id="fxVol" aria-label="音效音量"><output id="fxText">0</output></div>
+  <div class="soundrow"><button id="musicToggle" aria-label="背景音乐"><svg><use href="#music"/></svg>音乐</button><input type="range" min="0" max="100" value="0" id="musicVol" aria-label="音乐音量"><output id="musicText">0</output></div>
+  <button id="soundCredit">查看音乐与录音来源</button>
+</dialog>
+<dialog id="infoBox" class="panel sheet">
+  <button type="button" class="circle close" aria-label="关闭"><svg><use href="#close"/></svg></button>
+  <div id="details"></div>
+</dialog>
+<dialog id="atlas">
+  <header>
+    <div class="station"><svg><use href="#globe"/></svg>竹林观测站<small>PLANETARY ATLAS</small></div>
+    <nav><div class="glass soundBar"><button class="audio" title="开启声音" aria-label="开启声音" aria-pressed="false"><svg><use href="#mute"/></svg><span>开启声音</span></button><button class="mix" aria-label="音效与音乐设置" title="音效与音乐设置"><svg><use href="#tune"/></svg></button></div><button id="sources">数据说明</button><button class="circle glass close" aria-label="返回竹林"><svg><use href="#close"/></svg></button></nav>
+  </header>
+  <div class="atlasBody">
+    <aside>
+      <div class="roster">漫游地点<span>06 洲　23 站</span></div>
+      <label class="search"><svg><use href="#search"/></svg><input type="search" id="query" placeholder="地名、动物或竹属" aria-label="地名、动物或竹属"></label>
+      <p id="count" aria-live="polite"></p><div id="results"></div>
+    </aside>
+    <div id="mapArea">
+      <canvas id="map" aria-label="世界竹林地图"></canvas>
+      <div id="mapLoading">正在载入地球影像</div>
+      <div class="telemetry"><span>地心视图</span><b id="center"></b></div>
+      <div class="orbitTip">拖动旋转　·　滚轮或双指缩放</div>
+      <div class="key"><span><i></i>漫游地点</span><button aria-pressed="true" id="points"><i></i>馆藏标本</button><button aria-pressed="true" id="range"><i></i>预测分布</button></div>
+      <div class="zoom"><span id="zoomVal"></span><button title="放大" aria-label="放大" id="plusBtn"><svg><use href="#plus"/></svg></button><button title="缩小" aria-label="缩小" id="minusBtn"><svg><use href="#minus"/></svg></button><button title="全球视图" aria-label="全球视图" id="fit"><svg><use href="#globe"/></svg></button></div>
+      <article id="selected" class="panel" hidden></article>
+      <div id="credits">NASA　/　Natural Earth　/　GBIF　/　Tyrrell 2025</div>
+    </div>
+  </div>
+</dialog>
+<dialog id="compendium" aria-labelledby="bookName">
+  <div class="bookHead">
+    <h1 id="bookName"><img src="mark.svg" alt="">竹境纲目</h1>
+    <nav id="volumes" aria-label="分卷查阅"></nav>
+    <button id="showIndex"><svg><use href="#search"/></svg>目录</button>
+    <button class="closeBook" aria-label="合上竹境纲目"><svg><use href="#close"/></svg></button>
+  </div>
+  <div class="bookBody">
+    <div class="directory">
+      <label><svg><use href="#search"/></svg><input type="search" placeholder="搜索全书或学名" id="bookQuery" aria-label="搜索全书或学名"></label>
+      <div class="volumeInfo">
+        <span id="bookCount" aria-live="polite"></span>
+        <div id="regionFilter" hidden>
+          <svg aria-hidden="true"><use href="#globe"/></svg>
+          <select id="continents" aria-label="按大洲筛选地志"></select>
+          <svg aria-hidden="true"><use href="#up"/></svg>
+        </div>
+        <button id="clearFilter" hidden>清除</button>
+      </div>
+      <div id="entryList"></div>
+    </div>
+    <article id="spread" tabindex="-1"></article>
+  </div>
+</dialog>
+<dialog id="artView"></dialog>
+<script type="module" src="main.js"></script>
+</body>
+</html>
