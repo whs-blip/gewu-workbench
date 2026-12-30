@@ -1,0 +1,301 @@
+{
+  "output": {
+    "game": {
+      "tick": 240,
+      "seconds": 2,
+      "comparison": 7271,
+      "wind": 1.5,
+      "knobs": {
+        "sunAzimuth": 32,
+        "sunElevation": 37,
+        "tileDensity": 1,
+        "bambooLeaves": 24000,
+        "breezeStrength": 0.75,
+        "wallWeathering": 0.48,
+        "windowPattern": 4,
+        "volume": 50,
+        "cx": -0.8,
+        "cy": 1.46,
+        "cz": 0.34,
+        "radius": 3.8,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 27,
+        "burn": 2
+      },
+      "backend": "WebGL2 · GLSL",
+      "source": "Blender · Draco / WebP",
+      "size": [
+        3840,
+        2160
+      ],
+      "camera": {
+        "ortho": false,
+        "pos": [
+          7.73,
+          7.379999999999999,
+          21.649999999999995
+        ],
+        "target": [
+          0.22,
+          1.448,
+          0.2
+        ],
+        "zoom": 1
+      },
+      "fov": 26,
+      "stats": {
+        "calls": 71,
+        "tri": 2866433,
+        "renderCalls": null,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 38352,
+        "mode": "B",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 0,
+        "tick": 240,
+        "lod": 3,
+        "sunElevation": 37,
+        "paths": 17
+      },
+      "splitStats": {
+        "calls": 7271,
+        "tri": 2866433,
+        "renderCalls": null,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 35952,
+        "mode": "A",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 2400,
+        "tick": 240,
+        "lod": 3,
+        "sunElevation": 37,
+        "paths": 17
+      },
+      "splitReleased": {
+        "before": 2400,
+        "geometries": 2400,
+        "materials": 2400,
+        "bytes": 1984880,
+        "remaining": 0
+      },
+      "path": "evidence/game.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "173bb18e05a4f6c23835c7594ccc732dcda10d8d295421dd5dba6c63b30a10fc",
+      "bytes": 8915082
+    },
+    "dissolve": {
+      "tick": 240,
+      "seconds": 2,
+      "comparison": 7271,
+      "wind": 1.5,
+      "knobs": {
+        "sunAzimuth": 32,
+        "sunElevation": 37,
+        "tileDensity": 1,
+        "bambooLeaves": 24000,
+        "breezeStrength": 0.75,
+        "wallWeathering": 0.48,
+        "windowPattern": 4,
+        "volume": 50,
+        "cx": -0.8,
+        "cy": 1.46,
+        "cz": 0.34,
+        "radius": 3.8,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 27,
+        "burn": 2
+      },
+      "backend": "WebGL2 · GLSL",
+      "source": "Blender · Draco / WebP",
+      "size": [
+        3840,
+        2160
+      ],
+      "camera": {
+        "ortho": false,
+        "pos": [
+          7.73,
+          7.379999999999999,
+          21.649999999999995
+        ],
+        "target": [
+          0.22,
+          1.448,
+          0.2
+        ],
+        "zoom": 1
+      },
+      "fov": 26,
+      "stats": {
+        "calls": 76,
+        "tri": 2867043,
+        "renderCalls": null,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 38352,
+        "mode": "B",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 0,
+        "tick": 240,
+        "lod": 3,
+        "sunElevation": 37,
+        "paths": 17
+      },
+      "splitStats": {
+        "calls": 7271,
+        "tri": 2866433,
+        "renderCalls": null,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 35952,
+        "mode": "A",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 2400,
+        "tick": 240,
+        "lod": 3,
+        "sunElevation": 37,
+        "paths": 17
+      },
+      "splitReleased": {
+        "before": 2400,
+        "geometries": 2400,
+        "materials": 2400,
+        "bytes": 1984880,
+        "remaining": 0
+      },
+      "path": "evidence/dissolve.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "665e8892f4d763403b8e46e8d53d75fe8947e7c43f8550fb41efe2aa22b5da50",
+      "bytes": 8063072
+    },
+    "xray": {
+      "tick": 240,
+      "seconds": 2,
+      "comparison": 7271,
+      "wind": 1.5,
+      "knobs": {
+        "sunAzimuth": 32,
+        "sunElevation": 37,
+        "tileDensity": 1,
+        "bambooLeaves": 24000,
+        "breezeStrength": 0.75,
+        "wallWeathering": 0.48,
+        "windowPattern": 4,
+        "volume": 50,
+        "cx": -0.8,
+        "cy": 1.46,
+        "cz": 0.34,
+        "radius": 3.8,
+        "azimuth": 0,
+        "elevation": 0,
+        "noise": 27,
+        "burn": 2
+      },
+      "backend": "WebGL2 · GLSL",
+      "source": "Blender · Draco / WebP",
+      "size": [
+        3840,
+        2160
+      ],
+      "camera": {
+        "ortho": false,
+        "pos": [
+          7.73,
+          7.379999999999999,
+          21.649999999999995
+        ],
+        "target": [
+          0.22,
+          1.448,
+          0.2
+        ],
+        "zoom": 1
+      },
+      "fov": 26,
+      "stats": {
+        "calls": 71,
+        "tri": 2865809,
+        "renderCalls": null,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 38352,
+        "mode": "B",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 0,
+        "tick": 240,
+        "lod": 3,
+        "sunElevation": 37,
+        "paths": 17
+      },
+      "splitStats": {
+        "calls": 7271,
+        "tri": 2866433,
+        "renderCalls": null,
+        "tiles": 12276,
+        "bricks": 676,
+        "stems": 1400,
+        "leaves": 24000,
+        "instances": 38352,
+        "batched": 35952,
+        "mode": "A",
+        "masters": 8,
+        "drawn": 38352,
+        "leaks": 0,
+        "loose": 2400,
+        "tick": 240,
+        "lod": 3,
+        "sunElevation": 37,
+        "paths": 17
+      },
+      "splitReleased": {
+        "before": 2400,
+        "geometries": 2400,
+        "materials": 2400,
+        "bytes": 1984880,
+        "remaining": 0
+      },
+      "path": "evidence/xray.png",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "2e73f3c849b0a4e52d55fdf1fb48bcc180412a728f1212f37b97616d9a90d1dd",
+      "bytes": 8816347
+    }
+  },
+  "report": {
+    "warnings": [],
+    "errors": [],
+    "browser": "158.0.8127.0",
+    "softwareRequested": true
+  }
+}
