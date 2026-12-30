@@ -1,0 +1,94 @@
+{
+  "title": "metric · C-01",
+  "type": "object",
+  "properties": {
+    "caseId": {
+      "const": "C-01"
+    },
+    "revision": {
+      "const": "R2"
+    },
+    "metricId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "value": {
+      "type": "number"
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origin": {
+      "enum": [
+        "measured",
+        "derived",
+        "simulated"
+      ]
+    },
+    "inputs": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "pattern": "^EVIDENCE[.]json#/values/",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "formulaOrSource": {
+      "type": "string",
+      "minLength": 1
+    },
+    "precision": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 12
+    },
+    "samplingWindow": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tolerance": {
+      "type": "number",
+      "minimum": 0
+    },
+    "environment": {
+      "type": "object"
+    },
+    "status": {
+      "const": "pending-review"
+    },
+    "evidencePath": {
+      "const": "works/C-01/EVIDENCE.json"
+    },
+    "reviewedBy": {
+      "const": null
+    },
+    "reason": {
+      "const": null
+    }
+  },
+  "required": [
+    "caseId",
+    "revision",
+    "metricId",
+    "value",
+    "unit",
+    "origin",
+    "inputs",
+    "formulaOrSource",
+    "precision",
+    "samplingWindow",
+    "tolerance",
+    "environment",
+    "status",
+    "evidencePath",
+    "reviewedBy",
+    "reason"
+  ],
+  "additionalProperties": false
+}

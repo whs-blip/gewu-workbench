@@ -1,0 +1,323 @@
+{
+  "title": "evidence · C-01",
+  "type": "object",
+  "properties": {
+    "caseId": {
+      "const": "C-01"
+    },
+    "revision": {
+      "const": "R2"
+    },
+    "environment": {
+      "type": "object"
+    },
+    "probes": {
+      "type": "object",
+      "properties": {
+        "P1": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "pass"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "origin": {
+              "enum": [
+                "measured",
+                "derived",
+                "simulated"
+              ]
+            }
+          },
+          "required": [
+            "status",
+            "title",
+            "origin"
+          ],
+          "additionalProperties": true
+        },
+        "P2": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "pass"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "origin": {
+              "enum": [
+                "measured",
+                "derived",
+                "simulated"
+              ]
+            }
+          },
+          "required": [
+            "status",
+            "title",
+            "origin"
+          ],
+          "additionalProperties": true
+        },
+        "P3": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "pass"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "origin": {
+              "enum": [
+                "measured",
+                "derived",
+                "simulated"
+              ]
+            }
+          },
+          "required": [
+            "status",
+            "title",
+            "origin"
+          ],
+          "additionalProperties": true
+        },
+        "P4": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "pass"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "origin": {
+              "enum": [
+                "measured",
+                "derived",
+                "simulated"
+              ]
+            }
+          },
+          "required": [
+            "status",
+            "title",
+            "origin"
+          ],
+          "additionalProperties": true
+        },
+        "P5": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "pass"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "origin": {
+              "enum": [
+                "measured",
+                "derived",
+                "simulated"
+              ]
+            }
+          },
+          "required": [
+            "status",
+            "title",
+            "origin"
+          ],
+          "additionalProperties": true
+        },
+        "P6": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "pass"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "origin": {
+              "enum": [
+                "measured",
+                "derived",
+                "simulated"
+              ]
+            }
+          },
+          "required": [
+            "status",
+            "title",
+            "origin"
+          ],
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "additionalProperties": false
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "enum": [
+              "game",
+              "dissolve",
+              "xray"
+            ]
+          },
+          "width": {
+            "const": 3840
+          },
+          "height": {
+            "const": 2160
+          },
+          "tick": {
+            "const": 360
+          },
+          "camera": {
+            "type": "object"
+          },
+          "file": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "required": [
+          "mode",
+          "width",
+          "height",
+          "tick",
+          "camera",
+          "file",
+          "sha256"
+        ],
+        "additionalProperties": true
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "$ref": "metric.schema.json"
+      },
+      "minItems": 6
+    },
+    "values": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number"
+      }
+    },
+    "units": {
+      "type": "object"
+    },
+    "browser": {
+      "type": "object"
+    },
+    "resources": {
+      "type": "object"
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    },
+    "study": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "const": "world"
+        },
+        "width": {
+          "const": 3840
+        },
+        "height": {
+          "const": 2160
+        },
+        "tick": {
+          "const": 360
+        },
+        "camera": {
+          "type": "object"
+        },
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "stage": {
+          "const": 1
+        }
+      },
+      "required": [
+        "mode",
+        "width",
+        "height",
+        "tick",
+        "camera",
+        "file",
+        "sha256"
+      ],
+      "additionalProperties": true
+    },
+    "details": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "caseId",
+    "revision",
+    "environment",
+    "probes",
+    "shots",
+    "metrics",
+    "values",
+    "units",
+    "browser",
+    "resources",
+    "limits",
+    "files",
+    "study",
+    "details"
+  ],
+  "additionalProperties": false
+}

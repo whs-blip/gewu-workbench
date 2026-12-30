@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>光隔一张纸 · 格物工坊</title><link rel="icon" href="../../mark.svg">
+<style>
+:root{color-scheme:dark;--c:#8fdbc8;--a:#e6b372;--l:#524338;--bg:#191815}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#eee1cc;font:16px/1.85 "Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+main,header{width:min(90%,1056px);margin:auto}header{display:flex;align-items:center;justify-content:space-between;padding:19px 0;border-bottom:1px solid var(--l);font-size:14px}
+a{color:var(--a);text-underline-offset:5px}header a:first-child{display:flex;gap:12px;align-items:center;color:#f8eacd;text-decoration:none;letter-spacing:.18em}
+article{display:grid;grid-template-columns:1fr 1.3fr;gap:6%;padding:60px 0;align-items:center;border-bottom:1px solid var(--l)}
+h1,h2{font:500 clamp(27px,3.4vw,49px)/1.35 "Noto Serif CJK SC",serif;margin:12px 0 20px;letter-spacing:.06em}h2{font-size:clamp(24px,2.3vw,36px)}
+p{color:#d2c3b0;margin:12px 0 20px}small{display:block;letter-spacing:.15em;font-size:13px;color:var(--a)}
+b{color:var(--c)}em{color:var(--a);font-style:normal}img:not(header img){width:100%;display:block;border-radius:3px}figure{margin:0}figcaption{font-size:13px;color:#bbad9a;margin-top:8px}
+form{padding:24px;background:#24221e;border:1px solid #504339;border-radius:6px}
+input,canvas{width:100%;display:block}canvas{margin-bottom:10px}input{margin:12px 0 22px;accent-color:var(--c)}output{float:right;color:var(--a);font-variant-numeric:tabular-nums}label{display:block;font-size:14px}
+#readout,#load{font-size:14px;font-variant-numeric:tabular-nums}.red{color:#ff8d71}
+details{margin:16px 0;color:#c8bba9;font-size:14px}summary{color:var(--a);cursor:pointer}code{display:block;margin:15px 0;padding:12px 16px;background:#11110f;overflow-wrap:anywhere;line-height:1.7;color:#dfd5bc}
+footer{display:flex;flex-wrap:wrap;gap:20px;padding:40px 0 68px;justify-content:space-between;font-size:14px}
+@media(max-width:735px){article{display:flex;flex-direction:column;gap:18px;padding:33px 0;align-items:stretch}article:nth-child(even)>div{order:-1}form{padding:16px}body{font-size:15px}}
+</style></head><body>
+<header><a href="live.html"><img src="mark.svg" alt="" width="26">格物工坊</a><a href="live.html">回到案前 ↗</a></header>
+<main>
+<article><div><small>第十三章　/　活态文创五器</small><h1>光隔一张纸</h1>
+<p>纸贴着灯珠，眼睛先看见一颗颗白点。把纸往外挪，邻近的光就能搭到一起。纸上最暗的地方亮起来，灯也就柔和了。</p>
+<p>先把纸厚留在 55%。试试 1 毫米，再退到 <b>7 毫米</b>。看右边那条线，谷底越浅，光越匀。</p>
+<a href="live.html?stage=lab">去小原理台试手 ↗</a></div>
+<form onsubmit="return false">
+<canvas id="chart" width="960" height="338" aria-label="跨过四个灯距，显示亮度曲线与宣纸光带"></canvas>
+<label>混光腔深 <output id="distance"></output><input id="depth" type="range" min="0" max="14" step=".1" value="7"></label>
+<label>宣纸漫射厚薄 <output id="thickness"></output><input id="paper" type="range" min="0" max="1" step=".01" value=".55"></label>
+<div id="readout" aria-live="polite"></div>
+<details><summary>这条线怎么算</summary><p>灯珠中心相隔 9.6 毫米。取中间一格，分成 96 份。每一点都加上左右相邻灯珠送来的光。纸厚用 0 到 1 的系数 t 表示，d 是腔深。</p>
+<code>h² = d² + (0.85 + 2.45t)²<br>E(x) = 8800 exp(−0.56t) × Σ h² / [(x − 9.6j)² + h²]²<br>j 从 −18 到 18</code>
+<p>均匀度取最低值除以平均值。亮斑对比度取峰谷之差除以峰谷之和。峰均比用来提示亮斑有多扎眼。曲线每次按自己的峰值画，读数用相对照度。这里没有做照度计标定或标准眩光测量。</p>
+<p>本样机把不足 4 毫米标红，7 到 10 毫米且均匀度高于 80% 标青。再退，光还会更匀，但纸面也暗了。换了纸或灯距，合用的范围也会变。</p></details></form></article>
+<article><figure><img src="assets/previews/dissolve.webp" alt="球形切面穿过木灯，露出内部灯列与木鸟机关"><figcaption>切开木壳，琥珀色光丝从检验窗通往选中的器物。</figcaption></figure>
+<div><small>第二步　/　留一点静</small><h2>手拂过，一声就好</h2>
+<p>手边有八种动作，案上有六种回应。一张茶席能轻响，也能泛光。把每样回应都接上，反倒听不清那一点木音。</p>
+<label>同时接上几路 <output id="qty"></output><input type="range" id="routes" min="0" max="6" value="2"></label>
+<div id="load" aria-live="polite"></div>
+<details><summary>为何接到第四路就停</summary><p>3.3 V 这一头传信号，5 V 那一头出力。演示用相同负载估算每一路。电压低于 4.65 V 或预计声级超过 42 dB(A)，保护就会停下所有回应。</p>
+<code>I = 0.086 + 0.305n<br>V = max(0, 5 − 0.19I − 1.18 max(0, I − 1.08))<br>L = 10 log₁₀(10²·⁸ + n × 10³·⁶⁵)</code>
+<p>表里给的是保护动作前的需求。背景取 28 dB(A)，各路独立取 36.5 dB(A)，按声能相加。这组数是教学估算，不能拿来定实物电源或推断扬声器音量。</p></details></div></article>
+<article><div><small>第三步　/　辨古今</small><h2>借它的身段</h2>
+<p><b>青绿线</b>沿着宋《错金银凫尊》的器形走。台北故宫藏品中銅001540N000000000，长 34.5、宽 15.0、高 29.3 厘米。高除以长，约为 0.85。</p>
+<p>木鸟从嘴尖量到尾端长 132 毫米，宽 58 毫米，高 112 毫米。手绘侧线只帮人认轮廓，细纹和活动处由今天重新设计。</p>
+<p><em>琥珀线</em>画的是新做法。3 毫米椴木活页让颈子能弯，圆弧底壳给传动和线束留了地方。原器没有这些机关。</p>
+<a href="live.html?stage=lab&amp;mode=xray">打开透视 X ↗</a></div>
+<figure><img src="assets/previews/xray.webp" alt="青绿色凫尊轮廓和琥珀色当代部件线框"><figcaption>原器高长比 0.84928　／　木鸟 0.84848　／　相对误差约 0.093%</figcaption></figure></article>
+<article><figure><img src="assets/previews/world.webp" alt="暮色庭院旁的胡桃木书案"></figure>
+<div><small>第四步　/　回到日常</small><h2>让天色来开灯</h2><p>换到书房。天色渐暗，节气灯自己亮起来。开声后拂过锦面，木腔就响一次。指针走近木鸟，它低头致意。点一下面前的茶承，等水纹慢慢散开。</p>
+<details><summary>木鸟点头的分寸</summary><p>将指针投到案面，进入木鸟脚边 45 厘米内才触发。阻尼比取 0.78，自然角频率取每秒 12 弧度。两次相隔 0.35 秒的阶跃相减，形成一次低头、回正的动作。按 Still 可以停住运动。</p><p>暮色旋钮从 3600 K 走到 2200 K，窗外山色另加蓝调，纸灯保持暖光。这些是美术设计值。麦克风只在点选后短时读取音量，环境响声也可能触发水纹。</p></details>
+<a href="live.html?stage=world">坐到黄昏书案前 ↗</a></div></article>
+<article id="records"><figure><a href="records.html#duck"><img src="assets/npm-1935.png" alt="宋代铜尊馆藏原图"></a><figcaption>馆藏图　／　国立故宫博物院（台北），中銅001540N000000000</figcaption></figure>
+<div><small>再看一眼　/　馆藏与工艺</small><h2>原器长什么样？</h2><p>顺着嘴尖往后看。曲颈、圆腹和背上的提梁，是木鸟保留下来的身段。点开图册，能把原器与模型放到一起看。</p><p>另有龙泉窑莲瓣碗、南宋扇面和窗外庭院的原始资料。图册标明了每项参考的出处和用途。</p><a href="records.html">翻阅《五器入案》 ↗</a>　<a href="live.html?pose=duck">转动木鸟细看 ↗</a></div></article>
+<footer><span>格物工坊　·　C-01　/　R2</span><a href="live.html?stage=lab&amp;clean=1">只看五器 ↗</a></footer>
+</main>
+<script type="module">
+import {load,optics} from './physics.mjs'
+const $=id=>document.getElementById(id)
+function update(){
+ const d=+$('depth').value,t=+$('paper').value,n=+$('routes').value
+ const s=optics(d,t),p=load(n),c=$('chart').getContext('2d')
+ let rgb=s.zone==='cyan'?[125,234,211]:s.zone==='red'?[255,112,78]:[245,179,96]
+ c.fillStyle='#151512';c.fillRect(0,0,960,338)
+ c.strokeStyle='#ffffff20';c.lineWidth=2
+ for(let y of [40,105,170,235]){c.beginPath();c.moveTo(0,y);c.lineTo(960,y);c.stroke()}
+ c.strokeStyle='rgb('+rgb.join(',')+')';c.lineWidth=5;c.beginPath()
+ for(let x=0;x<960;x++){
+  const k=(x/240+.5)*96,a=Math.floor(k),f=k-a,v=((1-f)*s.field[a%96]+f*s.field[(a+1)%96])/s.peak
+  c.lineTo(x,235-195*v);c.fillStyle='rgb('+rgb.map(x=>Math.round(x*v)).join(',')+')';c.fillRect(x,265,1,73)
+ }
+ c.stroke()
+ $('distance').value=d.toFixed(1)+' mm';$('thickness').value=Math.round(t*100)+'%'
+ $('readout').textContent='均匀度 '+(s.uniform*100).toFixed(1)+'%　亮斑对比度 '+s.contrast.toFixed(3)+'　峰均比 '+s.glare.toFixed(3)
+ $('qty').value=n+' 路';$('load').textContent='预计 '+p.db.toFixed(2)+' dB(A)　'+p.demandV.toFixed(3)+' V　'+(p.blocked?'已拦下，请少接一路。':'还算安静。')
+ $('load').className=p.blocked?'red':''
+}
+document.addEventListener('input',update);update()
+</script></body></html>

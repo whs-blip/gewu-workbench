@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,user-scalable=no"><title>活态文创五器 · 格物工坊</title>
+<link rel="icon" href="../../mark.svg">
+<link rel="stylesheet" href="desk.css">
+<script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}</script>
+</head>
+<body>
+<header class="chrome">
+<div id="name"><a href="../../portal/index.html" id="brand">格物工坊</a><b>活态文创五器</b><small>C-01</small></div>
+<nav class="seg modes"><button data-mode="scene">Scene</button><button data-mode="game">Game</button><button data-mode="dissolve">Dissolve</button><button data-mode="xray">透视 X</button><a href="explainer.html" target="_blank" rel="noopener">原理 ↗</a></nav>
+<button id="stage"><span>小原理台 <em>Lab</em></span>⇄<span>黄昏书房实景 <em>In-World</em></span></button>
+<nav class="play"><button id="play" aria-label="播放或暂停">Ⅱ</button><button id="step">单步</button><select id="speed" title="倍速" aria-label="倍速"><option value="1">1×</option><option value="0.25">¼×</option><option value=".5">½×</option><option value="2">2×</option></select></nav>
+<nav class="tools"><button id="sound">开声</button><button id="caption">字幕 C</button><select id="quality" title="画质" aria-label="画质"><option value="1">画质</option><option value="1.65">精细</option><option value=".68">轻快</option></select>
+<select id="backend" title="渲染路径" aria-label="渲染路径"><option value="glsl">WebGL2 · GLSL</option><option value="webgpu">WebGPU · TSL</option><option value="tsl">WebGL2 · TSL</option></select>
+<button id="still">Still</button><button id="hide">隐藏 H</button><button id="screen">全屏</button><button id="inspect">检视</button></nav>
+</header>
+<main id="view">
+<canvas id="stage3d" tabindex="0" aria-label="拖动转动案台，滚轮移近，轻触器物"></canvas>
+<div id="intro"><small>第 十 三 章　 /　 器 物 与 人</small><h1>让光慢一点</h1><div>移开灯珠，看看光怎样在纸上铺匀。</div></div>
+<div id="stamp">AI 生成 · 教学演示</div><div id="motto">材有美，工有巧　《考工记》</div>
+<div id="poses"><button data-pose="0">全案</button><button data-pose="1">灵凫</button><button data-pose="2">灯里</button><button data-pose="3">近看光腔</button><button id="snap" title="Shift + P">留影 4K</button></div>
+<canvas id="gizmo" width="192" height="192" title="点按回到正面"></canvas>
+<div id="watch"></div><div id="legend">●　馆藏依据　<span>●　今日做法</span></div><div id="sub" role="status"></div>
+<div id="hint"></div><div id="loader"><span>正在布案…</span></div>
+</main>
+<aside id="inspector">
+<div class="group" id="daily">
+<div class="title"><span id="task">试一试光</span><small id="zone"></small></div>
+<div id="labctrl">
+<label>混光腔深（0–14 mm）<output id="dl"></output><input aria-label="混光腔深" type="range" min="0" max="14" step=".1" value="7" id="depth"></label>
+<label>宣纸漫射厚薄<output id="tl"></output><input aria-label="宣纸漫射厚薄" type="range" min="0" max="1" step=".01" value=".55" id="paper"></label>
+<div id="field"></div><div class="compare"><span>贴壳 · 亮斑</span><span id="uniform"></span></div>
+<div class="row"><button data-depth="1">贴近看</button><button data-depth="7">退到 7 mm</button><button id="open">剖开看</button></div>
+</div>
+<div id="worldctrl">
+<label>窗外天色<output id="kl"></output><input aria-label="窗外天色" type="range" min="0" max="1" step=".001" id="dusk"></label>
+<p>天暗，灯自明。靠近灵凫，拂过茶席，再轻点茶承。</p>
+<div class="row"><button id="breath" title="只在本机听四秒，不存录音">用麦克风轻吹</button><button id="auto">看天色渐暗</button></div></div></div>
+<details open class="group" id="patch"><summary>少接一路 <small>动作 × 回应</small></summary><div id="matrix"></div><div id="warning" role="status"></div></details>
+<details class="group" id="tree" open><summary>Hierarchy <small>案上的器物</small></summary><div id="objects"></div>
+<div id="study"><label for="lens">近看做法</label><select id="lens">
+<option value="0">全案</option><option value="1">灵凫 · 错金与木作</option><option value="2">纸灯 · 百叶与纸</option><option value="6">宋锦 · 经纬与纹样</option><option value="4">戏匣 · 镂空与透光</option><option value="5">茶承 · 积釉与水光</option>
+</select><div id="studyNotes" hidden><img id="archive" src="assets/npm-1935.png" alt="台北故宫藏宋错金银凫尊侧照" hidden><p id="method"></p><a href="explainer.html#records" target="_blank" rel="noopener">看资料出处 ↗</a></div></div></details>
+<details class="group" open><summary>Inspector <small>手边的工具</small></summary>
+<div class="row"><button id="saveP">存配方</button><button id="saveR">存回放</button><button id="read">读入</button><input type="file" hidden id="file" accept=".json"></div>
+<details id="cuts"><summary>球形溶解</summary><div id="fx"></div></details>
+</details></aside>
+<footer class="chrome"><nav id="tabs"><button data-tab="console">Console</button><button data-tab="timeline" class="on">Timeline <em>120 Hz</em></button><button data-tab="profiler">Profiler</button><button id="demo">▷ 演示回放</button></nav>
+<div id="timeline"><output id="time"></output><input id="seek" aria-label="时间轴" type="range" min="0" max="1440" step="1" value="0"><span>12 s</span></div><div id="console" hidden></div><div id="profiler" hidden></div></footer>
+<script type="module" src="main.mjs"></script></body></html>

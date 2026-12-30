@@ -1,0 +1,1948 @@
+{
+  "caseId": "C-02",
+  "revision": "R1",
+  "environment": {
+    "browser": "149.0.7827.0",
+    "renderer": "Chromium headless · SwiftShader",
+    "node": "v24.24.0",
+    "platform": "linux x64",
+    "three": "r182",
+    "blender": "5.0.1",
+    "stepHz": 120
+  },
+  "probes": {
+    "P1": {
+      "box": [
+        132,
+        58,
+        112
+      ],
+      "original": [
+        34.5,
+        15,
+        29.3
+      ],
+      "ratio": 0.8484848484848485,
+      "errorPercent": 0.09308098045299751
+    },
+    "P2": {
+      "F": 1,
+      "margin": 19,
+      "gamma": 46.04336292673828,
+      "sweep": 48.2650551046739,
+      "nod": 13.795799754079406,
+      "dead34": true,
+      "dead22": true,
+      "maxClosureError": 2.1316282072803006e-14,
+      "samples": 3601
+    },
+    "P3": {
+      "step": 0.25,
+      "shape": [
+        312,
+        184
+      ],
+      "intact": {
+        "count": 1,
+        "sizes": [
+          0,
+          20291
+        ],
+        "min": 3.8197051490249265,
+        "weak": 0,
+        "alarm": false,
+        "islands": 0
+      },
+      "torn": {
+        "count": 2,
+        "sizes": [
+          0,
+          17109,
+          2833
+        ],
+        "min": 0.30901699437494745,
+        "weak": 3,
+        "alarm": true,
+        "islands": 1
+      },
+      "fixed": {
+        "count": 1,
+        "sizes": [
+          0,
+          20291
+        ],
+        "min": 3.8197051490249265,
+        "weak": 0,
+        "alarm": false,
+        "islands": 0
+      },
+      "adult": {
+        "count": 1,
+        "sizes": [
+          0,
+          1440
+        ],
+        "min": 2.25,
+        "weak": 0,
+        "alarm": false,
+        "islands": 0
+      },
+      "child": {
+        "count": 1,
+        "sizes": [
+          0,
+          1440
+        ],
+        "min": 2.25,
+        "weak": 152,
+        "alarm": true,
+        "islands": 0
+      },
+      "checked": 65
+    },
+    "P5": {
+      "ticks": 1441,
+      "frequency": 120,
+      "seekError": 0
+    },
+    "P4": {
+      "layouts": 20,
+      "spills": 0
+    },
+    "P5live": {
+      "resumeError": 0,
+      "oldAudio": 0
+    },
+    "P6": {
+      "cycles": 30,
+      "retained": 0,
+      "external": 0
+    }
+  },
+  "metrics": [
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P1_RATIO",
+      "value": 0.8484848484848485,
+      "unit": "1",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/ratio"
+      },
+      "formulaOrSource": "112 / 132",
+      "precision": 6,
+      "samplingWindow": "装配基准姿态",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P1_ERROR",
+      "value": 0.09308098045299751,
+      "unit": "%",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/errorPercent"
+      },
+      "formulaOrSource": "abs((112/132)/(29.3/34.5)−1) × 100",
+      "precision": 5,
+      "samplingWindow": "馆藏长高比对读",
+      "tolerance": 0.5,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P2_MOBILITY",
+      "value": 1,
+      "unit": "DOF",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P2/F"
+      },
+      "formulaOrSource": "3 × (6−1) − 2 × 7",
+      "precision": 0,
+      "samplingWindow": "曲柄一周，解析极值与 3601 个位置互校",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P2_MARGIN",
+      "value": 19,
+      "unit": "mm",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P2/margin"
+      },
+      "formulaOrSource": "36 + 42 − 14 − 45",
+      "precision": 1,
+      "samplingWindow": "曲柄一周，解析极值与 3601 个位置互校",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P2_GAMMA",
+      "value": 46.04336292673828,
+      "unit": "°",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P2/gamma"
+      },
+      "formulaOrSource": "以 31 mm 与 59 mm 为对边，取连杆与摇杆夹角的最小锐角",
+      "precision": 4,
+      "samplingWindow": "曲柄一周，解析极值与 3601 个位置互校",
+      "tolerance": 0.02,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P2_SWEEP",
+      "value": 48.2650551046739,
+      "unit": "°",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P2/sweep"
+      },
+      "formulaOrSource": "机架与摇杆夹角在对边为 56 mm 与 28 mm 处之差",
+      "precision": 4,
+      "samplingWindow": "曲柄一周，解析极值与 3601 个位置互校",
+      "tolerance": 0.01,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P2_NOD",
+      "value": 13.795799754079406,
+      "unit": "°",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P2/nod"
+      },
+      "formulaOrSource": "副杆长度 20、20，摇杆上取 7.83 mm 偏心，圆交点求两极角差",
+      "precision": 3,
+      "samplingWindow": "曲柄一周，解析极值与 3601 个位置互校",
+      "tolerance": 0.01,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P3_MIN",
+      "value": 3.8197051490249265,
+      "unit": "mm",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P3/intact/min"
+      },
+      "formulaOrSource": "欧氏距离变换提取对向最近边界，扣一格像素中心偏移",
+      "precision": 3,
+      "samplingWindow": "312 × 184 栅格，每格 0.25 mm",
+      "tolerance": 0.25,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P3_TORN",
+      "value": 1,
+      "unit": "块",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P3/torn/islands"
+      },
+      "formulaOrSource": "四邻域广搜，擦除半径 3 mm 后的次级分量数",
+      "precision": 0,
+      "samplingWindow": "312 × 184 栅格，每格 0.25 mm",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P3_REPAIR",
+      "value": 1,
+      "unit": "块",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P3/fixed/count"
+      },
+      "formulaOrSource": "按母板恢复后重跑四邻域广搜",
+      "precision": 0,
+      "samplingWindow": "312 × 184 栅格，每格 0.25 mm",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P4_SPILL",
+      "value": 0,
+      "unit": "项",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P4/spills"
+      },
+      "formulaOrSource": "可见面板边界、横向溢出与切签检测",
+      "precision": 0,
+      "samplingWindow": "20 个布局状态",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P5_SEEK",
+      "value": 0,
+      "unit": "tick",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P5live/resumeError"
+      },
+      "formulaOrSource": "在浏览器回到 89 步，重新求到 491 步，比较完整动力状态",
+      "precision": 0,
+      "samplingWindow": "491 → 89 → 491",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P5_AUDIO",
+      "value": 0,
+      "unit": "次",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P5live/oldAudio"
+      },
+      "formulaOrSource": "重算前后 AudioBufferSource 节点启动增量",
+      "precision": 0,
+      "samplingWindow": "两次定位",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P6_RETAIN",
+      "value": 0,
+      "unit": "个",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P6/retained"
+      },
+      "formulaOrSource": "逐轮核对渲染器和应用计数、声源及音频上下文",
+      "precision": 0,
+      "samplingWindow": "三条路径各十轮",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-02",
+      "revision": "R1",
+      "metricId": "C02_P6_NET",
+      "value": 0,
+      "unit": "次",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P6/external"
+      },
+      "formulaOrSource": "浏览器请求事件中非本机 HTTP 与 HTTPS 请求数",
+      "precision": 0,
+      "samplingWindow": "深链接、换页、重挂",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-02/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    }
+  ],
+  "shots": [
+    {
+      "mode": "game",
+      "stage": "world",
+      "tick": 32,
+      "pose": {
+        "O": [
+          31,
+          33
+        ],
+        "D": [
+          -14,
+          33
+        ],
+        "H": [
+          -29,
+          45
+        ],
+        "A": [
+          20.70174195040808,
+          42.48398023743276
+        ],
+        "a": 1.5129490130579824,
+        "B": [
+          -11.918657962016649,
+          68.9397831841112
+        ],
+        "E": [
+          -13.54730810673862,
+          40.81690284254419
+        ],
+        "b": 0.8946700790281179,
+        "K": [
+          -16.48447620636862,
+          60.600053338724415
+        ]
+      },
+      "counts": {
+        "calls": 165,
+        "triangles": 288936,
+        "geo": 167,
+        "tex": 21
+      },
+      "matrix": [
+        0.953936997595826,
+        6.938893903907228e-18,
+        0.30000700761459087,
+        0,
+        0.06283281556993114,
+        0.9778219658436288,
+        -0.1997904912683689,
+        0,
+        -0.29335344195256374,
+        0.2094378263678774,
+        0.9327805502801196,
+        0,
+        -146.32069833858776,
+        157.4647330833743,
+        465.2582243630515,
+        1
+      ],
+      "projection": [
+        3.551485227004713,
+        0,
+        0,
+        0,
+        0,
+        6.313751514675044,
+        0,
+        0,
+        -0.19000000000000006,
+        0,
+        -1.0008336807002918,
+        -1,
+        0,
+        0,
+        -2.0008336807002918,
+        0
+      ],
+      "phase": 2.397333333333333,
+      "clock": 15.5,
+      "path": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "size": 12816096,
+      "file": "evidence/game.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "bf7ec0b162a6614f1a39c0e650905ad4ca3af69b84b6fb92d1a22e505f2c3631"
+    },
+    {
+      "mode": "dissolve",
+      "stage": "world",
+      "tick": 32,
+      "pose": {
+        "O": [
+          31,
+          33
+        ],
+        "D": [
+          -14,
+          33
+        ],
+        "H": [
+          -29,
+          45
+        ],
+        "A": [
+          20.70174195040808,
+          42.48398023743276
+        ],
+        "a": 1.5129490130579824,
+        "B": [
+          -11.918657962016649,
+          68.9397831841112
+        ],
+        "E": [
+          -13.54730810673862,
+          40.81690284254419
+        ],
+        "b": 0.8946700790281179,
+        "K": [
+          -16.48447620636862,
+          60.600053338724415
+        ]
+      },
+      "counts": {
+        "calls": 229,
+        "triangles": 303040,
+        "geo": 231,
+        "tex": 21
+      },
+      "matrix": [
+        0.953936997595826,
+        6.938893903907228e-18,
+        0.30000700761459087,
+        0,
+        0.06283281556993114,
+        0.9778219658436288,
+        -0.1997904912683689,
+        0,
+        -0.29335344195256374,
+        0.2094378263678774,
+        0.9327805502801196,
+        0,
+        -146.32069833858776,
+        157.4647330833743,
+        465.2582243630515,
+        1
+      ],
+      "projection": [
+        3.551485227004713,
+        0,
+        0,
+        0,
+        0,
+        6.313751514675044,
+        0,
+        0,
+        -0.19000000000000006,
+        0,
+        -1.0008336807002918,
+        -1,
+        0,
+        0,
+        -2.0008336807002918,
+        0
+      ],
+      "phase": 2.397333333333333,
+      "clock": 15.5,
+      "path": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "size": 12434381,
+      "file": "evidence/dissolve.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "6eceb7048cb283bf35c8bc4d03b198bf762bf8e33b5a69ef6f7df22e2f56b914"
+    },
+    {
+      "mode": "xray",
+      "stage": "world",
+      "tick": 32,
+      "pose": {
+        "O": [
+          31,
+          33
+        ],
+        "D": [
+          -14,
+          33
+        ],
+        "H": [
+          -29,
+          45
+        ],
+        "A": [
+          20.70174195040808,
+          42.48398023743276
+        ],
+        "a": 1.5129490130579824,
+        "B": [
+          -11.918657962016649,
+          68.9397831841112
+        ],
+        "E": [
+          -13.54730810673862,
+          40.81690284254419
+        ],
+        "b": 0.8946700790281179,
+        "K": [
+          -16.48447620636862,
+          60.600053338724415
+        ]
+      },
+      "counts": {
+        "calls": 260,
+        "triangles": 303040,
+        "geo": 262,
+        "tex": 21
+      },
+      "matrix": [
+        0.953936997595826,
+        6.938893903907228e-18,
+        0.30000700761459087,
+        0,
+        0.06283281556993114,
+        0.9778219658436288,
+        -0.1997904912683689,
+        0,
+        -0.29335344195256374,
+        0.2094378263678774,
+        0.9327805502801196,
+        0,
+        -146.32069833858776,
+        157.4647330833743,
+        465.2582243630515,
+        1
+      ],
+      "projection": [
+        3.551485227004713,
+        0,
+        0,
+        0,
+        0,
+        6.313751514675044,
+        0,
+        0,
+        -0.19000000000000006,
+        0,
+        -1.0008336807002918,
+        -1,
+        0,
+        0,
+        -2.0008336807002918,
+        0
+      ],
+      "phase": 2.397333333333333,
+      "clock": 15.5,
+      "path": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "size": 10910642,
+      "file": "evidence/xray.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "035143cfa2ee62d41b5160d653b17acd6fc98d0fcc331ff5ba68af90983d9d89"
+    }
+  ],
+  "browser": {
+    "browser": "149.0.7827.0",
+    "args": [
+      "--disable-dev-shm-usage",
+      "--autoplay-policy=no-user-gesture-required",
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader",
+      "--enable-unsafe-webgpu",
+      "--enable-features=Vulkan",
+      "--use-vulkan=swiftshader"
+    ],
+    "layout": [
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 1440,
+        "h": 810,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 844,
+        "h": 390,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 360,
+        "h": 740,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 1024,
+        "h": 768,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 0,
+        "w": 1280,
+        "h": 760,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 1,
+        "w": 1280,
+        "h": 760,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 2,
+        "w": 1280,
+        "h": 760,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 0,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 1,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 2,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 0,
+        "w": 844,
+        "h": 390,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 1,
+        "w": 844,
+        "h": 390,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 2,
+        "w": 844,
+        "h": 390,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 844,
+        "h": 390,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 844,
+        "h": 390,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 1280,
+        "h": 768,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 320,
+        "h": 660,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 1024,
+        "h": 680,
+        "scroll": 0,
+        "fail": []
+      }
+    ],
+    "routes": [
+      {
+        "actual": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "bounds": [
+          132.00029754638672,
+          112,
+          58.00026321411133
+        ],
+        "hits": 186868,
+        "stage": "world",
+        "mode": "game",
+        "render": {
+          "calls": 165,
+          "triangles": 288936,
+          "geo": 167,
+          "tex": 21
+        },
+        "levels": 228,
+        "query": "stage=world"
+      },
+      {
+        "actual": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "bounds": [
+          132.00029754638672,
+          112,
+          58.00026321411133
+        ],
+        "hits": 186868,
+        "stage": "lab",
+        "mode": "game",
+        "render": {
+          "calls": 107,
+          "triangles": 277694,
+          "geo": 107,
+          "tex": 14
+        },
+        "levels": 147,
+        "query": "stage=lab"
+      },
+      {
+        "actual": "WebGPU · TSL",
+        "asset": "Draco GLB",
+        "bounds": [
+          132.00029754638672,
+          112,
+          58.00026321411133
+        ],
+        "hits": 186868,
+        "stage": "lab",
+        "mode": "dissolve",
+        "render": {
+          "calls": 206,
+          "triangles": 550871,
+          "geo": 119,
+          "tex": 19
+        },
+        "levels": 157,
+        "query": "stage=lab&path=gpu&mode=dissolve"
+      },
+      {
+        "actual": "WebGL2 · TSL",
+        "asset": "Draco GLB",
+        "bounds": [
+          132.00029754638672,
+          112,
+          58.00026321411133
+        ],
+        "hits": 186868,
+        "stage": "world",
+        "mode": "dissolve",
+        "render": {
+          "calls": 611,
+          "triangles": 889138,
+          "geo": 243,
+          "tex": 29
+        },
+        "levels": 229,
+        "query": "stage=world&path=tsl&mode=dissolve"
+      },
+      {
+        "actual": "WebGL2 · GLSL",
+        "asset": "procedural",
+        "bounds": [
+          132,
+          112.00000003576278,
+          58
+        ],
+        "hits": 187441,
+        "stage": "world",
+        "mode": "game",
+        "render": {
+          "calls": 165,
+          "triangles": 288936,
+          "geo": 167,
+          "tex": 21
+        },
+        "levels": 227,
+        "query": "stage=world&asset=procedural"
+      }
+    ],
+    "test": {
+      "before": {
+        "tick": 491,
+        "phase": 10.828400000000828,
+        "x": 0.9999999999953797,
+        "v": 2.8056659489798642e-11,
+        "l1": 20,
+        "l2": 42,
+        "near": 1,
+        "clock": 15.5,
+        "hit": 0,
+        "events": 3
+      },
+      "after": {
+        "tick": 491,
+        "phase": 10.828400000000828,
+        "x": 0.9999999999953797,
+        "v": 2.8056659489798642e-11,
+        "l1": 20,
+        "l2": 42,
+        "near": 1,
+        "clock": 15.5,
+        "hit": 0,
+        "events": 3
+      },
+      "delta": 0,
+      "events": 4,
+      "broken": {
+        "count": 2,
+        "min": 0.30901699437494745,
+        "weak": 3
+      },
+      "restored": {
+        "count": 1,
+        "min": 3.8197051490249265,
+        "weak": 0
+      }
+    },
+    "clean": [
+      true,
+      true
+    ],
+    "errors": [],
+    "external": [],
+    "warnings": []
+  },
+  "lifecycle": {
+    "gl": {
+      "rows": [
+        {
+          "i": 1,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 164,
+            "triangles": 288776,
+            "geo": 167,
+            "tex": 21,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 2,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 138,
+            "triangles": 277694,
+            "geo": 138,
+            "tex": 10,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 3,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 164,
+            "triangles": 288776,
+            "geo": 167,
+            "tex": 23,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 4,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 107,
+            "triangles": 277694,
+            "geo": 107,
+            "tex": 14,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 5,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 259,
+            "triangles": 302880,
+            "geo": 262,
+            "tex": 21,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 6,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 43,
+            "triangles": 261334,
+            "geo": 43,
+            "tex": 12,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 7,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 164,
+            "triangles": 288776,
+            "geo": 167,
+            "tex": 21,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 8,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 138,
+            "triangles": 277694,
+            "geo": 138,
+            "tex": 10,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 9,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 164,
+            "triangles": 288776,
+            "geo": 167,
+            "tex": 21,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 10,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 107,
+            "triangles": 277694,
+            "geo": 107,
+            "tex": 14,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        }
+      ],
+      "external": [],
+      "errors": []
+    },
+    "gpu": {
+      "rows": [
+        {
+          "i": 1,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 273,
+            "triangles": 557981,
+            "geo": 179,
+            "tex": 29,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 2,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 224,
+            "triangles": 292051,
+            "geo": 150,
+            "tex": 15,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 3,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 273,
+            "triangles": 557981,
+            "geo": 179,
+            "tex": 31,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 4,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 227,
+            "triangles": 551123,
+            "geo": 119,
+            "tex": 19,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 5,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 398,
+            "triangles": 329373,
+            "geo": 274,
+            "tex": 29,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 6,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 99,
+            "triangles": 518403,
+            "geo": 55,
+            "tex": 17,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 7,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 273,
+            "triangles": 557981,
+            "geo": 179,
+            "tex": 29,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 8,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 224,
+            "triangles": 292051,
+            "geo": 150,
+            "tex": 15,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 9,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 273,
+            "triangles": 557981,
+            "geo": 179,
+            "tex": 29,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 10,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 227,
+            "triangles": 551123,
+            "geo": 119,
+            "tex": 19,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        }
+      ],
+      "external": [],
+      "errors": []
+    },
+    "tsl": {
+      "rows": [
+        {
+          "i": 1,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 273,
+            "triangles": 557981,
+            "geo": 179,
+            "tex": 29,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 2,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 224,
+            "triangles": 292051,
+            "geo": 150,
+            "tex": 15,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 3,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 273,
+            "triangles": 557981,
+            "geo": 179,
+            "tex": 31,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 4,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 227,
+            "triangles": 551123,
+            "geo": 119,
+            "tex": 19,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 5,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 398,
+            "triangles": 329373,
+            "geo": 274,
+            "tex": 29,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 6,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 99,
+            "triangles": 518403,
+            "geo": 55,
+            "tex": 17,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 7,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 273,
+            "triangles": 557981,
+            "geo": 179,
+            "tex": 29,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 8,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 224,
+            "triangles": 292051,
+            "geo": 150,
+            "tex": 15,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 9,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 273,
+            "triangles": 557981,
+            "geo": 179,
+            "tex": 29,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 10,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 227,
+            "triangles": 551123,
+            "geo": 119,
+            "tex": 19,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        }
+      ],
+      "external": [],
+      "errors": []
+    }
+  },
+  "limits": [
+    "依单张侧照重建，背面、器壁厚度、足缘遮挡处和纹样细节属推定。",
+    "软件后端验证，不代表独立显卡的帧率或驱动表现。",
+    "几何、纹理和声源是受跟踪计数，不是进程堆快照。",
+    "依馆藏侧照及尺寸设计，未做实体试制、传动负载试验、照度测量或儿童产品认证。",
+    "栅格最窄处是对向边界的数值估计。板面外缘名义半径与板厚倒角分开记录。"
+  ],
+  "files": {
+    "CREDITS.md": "51b7c51ca08ef828474e1ec30dc3904e86eb1333019bacf7a485c09bd4db87a4",
+    "KNOBS.json": "7cb574786263792335661b78cb232173d7dcc5b688bb4751e72115e9d4cfc798",
+    "README.md": "55ff0ddfb8cd313bc7c250af874955e402a1ab136ba2e865c594022eafdf9453",
+    "SKILL.md": "7c4ed5e9e420d55b888ab469238117d975f2c5c2b0bc35b696b0f4c96d62bc02",
+    "app.mjs": "3c267d9fcb51e15ee8e5db81897b3f22afcbbc4be6dc56d103041d4aae3d69fe",
+    "assets/Brush-License.txt": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08",
+    "assets/REBUILD.md": "5ee35eae9b6b4b400bc8796fd237ec5b157958b68e37ab6ee4e58ae95bed1cb3",
+    "assets/asset-manifest.json": "84d5a9d8152c5fec519138902dd0c3cbc64c812efb1c90bd99d6bf27589fdf0b",
+    "assets/bamboo.webp": "1e5a9c830b5c58f86d0d253d4675a86032c7cef3b4f723267e251b68037b0db1",
+    "assets/bronze.glb": "3a9832ca1bd157e4ceed9683ee5d9a2ace924fff4f624301fcd86e082757c541",
+    "assets/bronze.webp": "e6f84815eb177a2179c6cf5f7e731f6380755ccfb97229e346dbe46de24591e3",
+    "assets/brush.woff": "4e8fcb857e35b4cda31c8a99adaf92017a03858a7eab9affbcb222b90a53eb42",
+    "assets/build_assets.py": "d028256f6470484919bd9e70c88ea7e3b6b17b48233406d3b3157e9ef0f2281c",
+    "assets/char.webp": "4b5879f753c95fe95cc2e1c33e1130eec781a76f6cae59810eb7efc30abb1920",
+    "assets/diff.webp": "daf8c841c6046f985fd6291d982a13db12ef01fbeee1cacbd5ec5a393f0eeb82",
+    "assets/export.mjs": "ecf132a19a6f0a0449adae67c9e5a1b3d0348e453b97074efeb5e21203238f43",
+    "assets/form.mjs": "cd81d0283a93d06df57c8425c18235aef893ef92cb7a29ffaf235698344d50ae",
+    "assets/frame.svg": "3f22984f11bf91f4f8ce9518e93e1303c5dc78c68b18818e9268abb167093546",
+    "assets/joint.wav": "528aa93ca71aa194ded748cf0b46487456d4ab74130440bc488935d1aa779363",
+    "assets/lingfu.blend": "ea966564984ee005a7be42d2dc098f063027eaecae90e2cdfa56072e52642f07",
+    "assets/lingfu.glb": "eceaec96867a04fa95f295543a0fdad1cb17f9a7cde893a0a6613a60bc8c7b5c",
+    "assets/nor_gl.webp": "67cb56cbe8235d6df0ed3605da1c405ddbe7ce28b88408ede676371acc7a3158",
+    "assets/original.png": "46ae5a35e458a03bbfbe7ff8256a5c6310dec309ae7c4c16be9ad54a60915b39",
+    "assets/oxide.webp": "60ad19854fb05d787b93878af1f1982b1828162e7103111572499e703ccffafe",
+    "assets/paper.webp": "6359f184ca028ae2d79938eb420151c649751377fd04bd4d2f5d8711ab4f979c",
+    "assets/patina.py": "563c2676d7fe34497300fb8b98126fa98d287041d012c855c8bb491782c3bb23",
+    "assets/pitting.webp": "5bff295dc1d98bbeee5932cf2e6ec7ec43ee30aaca964af31549acefe0bd1b0b",
+    "assets/portrait.py": "05f28a01ca6e543f57aa396bd5e800c7b883a0951bf5f7ce5675706b3b9752a9",
+    "assets/previews/board.webp": "e605f053ffa274dbd56d19d56a8f5dfea29b637d08d2dfa1bb6c6a06f21e2006",
+    "assets/previews/bronze.webp": "ae67972f8483c4dab85603c0dbb574cb23c4befd0df93e0ef2c9b2089d564878",
+    "assets/previews/dissolve.webp": "311045f453ba84ac68ad59bfa41bb97662ac709c5bb3a9dcf907c9945d26a92c",
+    "assets/previews/entry.webp": "a93ca028ccd8e0cdea518376d967809bb4df499b173ddb9592228fdeb9a2c0d8",
+    "assets/previews/folio.webp": "ec4683ae3c6a0c4b4b4f61bc68ceff630f6cfa97853c22441e32247cfe861d1e",
+    "assets/previews/game.webp": "92a539681c5b8dcafdaa819477d3db4bdbd6358ce0dcf0b06b1d793aa342249b",
+    "assets/previews/metal.webp": "85299cf976799fb9df7a522b1a49a5265afc49c1316da23bb6fb98924ee8d168",
+    "assets/previews/walnut.webp": "7d84cba683634f55c796ffeabc6e7fa6c61c5ed1752c173282cd4e8f7fba3e77",
+    "assets/previews/wing.webp": "1f1e8f4aeb120507a15b68cddf16d802e9e4ca73784601a039265b4248a26572",
+    "assets/previews/xray.webp": "10c93da1eb9529b80516f3c0002ecdca36049f2ce10c80466590ea556d7a738b",
+    "assets/resolve.mjs": "7990b1aab85ee42154ecf231dda1a0e94b1122660325ebeadaffa8b955e40b15",
+    "assets/room.hdr": "a258676673c09f07e26f4a62ff6695d2424b9bd33606feaca21cd4135c62f8d3",
+    "assets/rough.webp": "a6f3da6aee5f95142cc6d3567c8a7be5f0c1bfe71c92f07e6cec9f962b9414e5",
+    "assets/textures.py": "c915ec6b62bf4eb5d5ac773ebc2ed577399c4c762bc1d3ee67eaec8e826611f7",
+    "assets/title.svg": "b0189cd823fdc1c29832ab6328b846d7862902c78535a4b1c965dbc0a96157d7",
+    "assets/tones.cjs": "8c81ae0566aebf7ddcec2bbfd3d9c8eb32104f8aae46bb500b6af7aa975e6528",
+    "assets/vertex-ao.bin": "5ba4352e34f6e2c2c9ad04f4d1f1ecda7b551b7624e8bc0aed296d517ada1788",
+    "assets/walnut.glb": "cc787789c12f79698621f294e5047f14d18ee4c696bc38602a2980ab310b8b12",
+    "assets/wind.wav": "3e2d2ee5cf910b26679d649588c8a0078fa022e7a528d03b1c66c8c26b04e1ef",
+    "assets/wood-dark.webp": "2667c64102e34ee35f8f8976f97b06f91384116afea4088df89cd1223c8a8706",
+    "assets/wood-toned.webp": "8ac4f0c6eeb359df74119772aabbef13747a3035af5f19ec633baed670993e0a",
+    "atelier.css": "906b7bbcd81cacd64e5317e765b62484687da7c506652f6df0d8040007d7f173",
+    "browser-test.mjs": "5aae9dc0e112e15f3a6c1b6be7a76a51bdb6c7b1c8d031e6a3b5a9e25f1154b7",
+    "checks.mjs": "c522964ccb08c6728f0422639be02257f82251a0906bb3dc3c8fe84294769f40",
+    "collect.mjs": "f431d75fa9b75f923f1c3df1aaf2309239864537d091fa8e8f52c7bc6072212a",
+    "compare.html": "71d605d3b99a76ced5e491fa4a87dcefb0b27aa7928720d7b4471f127ad040fe",
+    "engine.mjs": "6b380489af2e5757f8a5fc53ed31e8c11c42a9d1e6345af08406a817978837c0",
+    "evidence/dissolve.png": "6eceb7048cb283bf35c8bc4d03b198bf762bf8e33b5a69ef6f7df22e2f56b914",
+    "evidence/game.png": "bf7ec0b162a6614f1a39c0e650905ad4ca3af69b84b6fb92d1a22e505f2c3631",
+    "evidence/xray.png": "035143cfa2ee62d41b5160d653b17acd6fc98d0fcc331ff5ba68af90983d9d89",
+    "examples/preset.json": "933ad64c59f3025e0dd4cb107167c97510a1d507c3e290b4284fbedc5eece63c",
+    "examples/replay.json": "c34cd83cae8b304080a371f5f11320244810624b6c44790100bca7bfe6e43699",
+    "explainer.html": "7434120a657d4e43fd52aa66df5d9109c79e332f437beba4d8b74b052735268f",
+    "lifecycle.mjs": "4b6d84ece485fdde7f3a4dee1660879b5fa7251cc303ad5003d0f3c69e18950a",
+    "live.html": "7cf069e313cad40341b083b334af605e6eec7a187ac4a22cabda9bafdca29425",
+    "mark.svg": "895a9ef7f74daa3eca5de9cf4553d2a2efc1a5c1e229f2b904db5c7a83782e0a",
+    "physics.mjs": "dcd8494f05d4e63d914d3d30726d5f71cfa6f706e532df5f011412ca2a40e1f0",
+    "register.mjs": "0712efaddaa470738ddf4b83dddc5b9c2187d444930cfc4b2c7f226fbe04ed95",
+    "room.mjs": "57d27dc3eb7e7dac70ad3a6b6e125f8b3d050e6d78d0e332c85e338c08eba053",
+    "runtime/LICENSE": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "runtime/addons/geometries/RoundedBoxGeometry.js": "c1b7c9bd2cddff2e3f3a0723f618a3d364a47450e3d25771d21faed88410bec8",
+    "runtime/addons/libs/draco/LICENSE": "d3709b0fb4b8a94bbb1d02b8a2e484f258b0d9c5c5a01f940391f3fe662cd1a4",
+    "runtime/addons/libs/draco/gltf/draco_decoder.wasm": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac",
+    "runtime/addons/libs/draco/gltf/draco_wasm_wrapper.js": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+    "runtime/addons/loaders/DRACOLoader.js": "18ed04342c7bc7d282157b566f22992329623ab3230030c913d0353d0880b216",
+    "runtime/addons/loaders/GLTFLoader.js": "a2d45c28c56774cc789b99154e914c34db3197f9ea2b89fee27600cc2509b14f",
+    "runtime/addons/loaders/HDRLoader.js": "6479a34109d0091e1ae61e4d9b8325b0fa79cac3f5c88a36360916b9fca5abe8",
+    "runtime/addons/utils/BufferGeometryUtils.js": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751",
+    "runtime/three/three.core.js": "283be43b2229e15f46dac84cd19354ede5f06cac7ffb185e765cfcfb2c1eec90",
+    "runtime/three/three.module.js": "d835eab0b3bca3fdfd51e2ce7d06911f4a089b08db73cc3cd70fe5e3005a623f",
+    "runtime/three/three.tsl.js": "6022b7041e43bccec80df0bc7de4c9bd33b013e215bb53b068f75422503034e7",
+    "runtime/three/three.webgpu.js": "7c563f76bb2a95a2d15bda8c8a70181974715973667b24ae53adf166ab143384",
+    "schemas/evidence.schema.json": "6e491a6ab271eaae14127df7664dc113a8f696eedfebee65ec7a2c5d1be577b1",
+    "schemas/knobs.schema.json": "25677ae99d2343f1c653e2817fd1f50d3757f20629b31c4e1715d1745fa696c9",
+    "schemas/metric.schema.json": "bd4d08a6bf0e66ce64ab07b0d060625623c7f0bedc8e33cf7c91a0c5032913fb",
+    "schemas/preset.schema.json": "37df1e58d9cffe68d9748ac651b4849226718d3289247c0b0e47da4c3dd5211b",
+    "schemas/replay.schema.json": "42d3990b2aed7a6064cd0cc90a4872c5c614e8c51a8a76cf8c2e1ddd9760fe4e",
+    "serve.mjs": "ba0fa83087f94810adf3e2a9b9cf77819dab6d8e43667f3275967a475195c845",
+    "sound.mjs": "1c6f95845f224e5bb2243c71da782b82806a241bd7b70010dd4ec610628178f2",
+    "studio.mjs": "511ab8732bb534cfdc7b27d9aa1c5f093dadf9daaad4f017915391c646886427",
+    "unit.mjs": "d862aacec3b6c94dbd8f1cf3524ccc757f1784e006de2ebbef7de27fcf938f88",
+    "verify.mjs": "0c9ac669d6cd1f4be74ee23d52e7b4f894123faa2ecb073096b051c52d7abc51",
+    "wing.mjs": "e5ff170b6a30ed837317ec88480bd43099a177525a90be7ee3e250342f2a5b0c"
+  }
+}

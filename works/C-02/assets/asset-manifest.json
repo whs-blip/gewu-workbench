@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "caseId": "C-02",
+  "units": "mm",
+  "dimensions": [
+    132,
+    58,
+    112
+  ],
+  "axes": "X 长 Y 高 Z 宽",
+  "mesh": "lingfu.glb",
+  "exchange": {
+    "files": [
+      "walnut.glb",
+      "bronze.glb"
+    ],
+    "units": "m",
+    "dimensions": [
+      0.132,
+      0.058,
+      0.112
+    ],
+    "embedded": true,
+    "variant": "relief"
+  },
+  "reference": {
+    "source": "original.png",
+    "size": [
+      600,
+      450
+    ],
+    "projectedOrigin": [
+      296,
+      390
+    ],
+    "pxPerMM": 2.791,
+    "yaw": 0.3047,
+    "pitch": 0.188,
+    "sourceViews": 1
+  },
+  "compression": "KHR_draco_mesh_compression",
+  "ao": "FU01 + uint32le count + N × (int16le xyz in 0.01 mm, uint8 occlusion)",
+  "files": [
+    {
+      "path": "Brush-License.txt",
+      "bytes": 4397,
+      "sha256": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08"
+    },
+    {
+      "path": "REBUILD.md",
+      "bytes": 4299,
+      "sha256": "5ee35eae9b6b4b400bc8796fd237ec5b157958b68e37ab6ee4e58ae95bed1cb3"
+    },
+    {
+      "path": "bamboo.webp",
+      "bytes": 259786,
+      "sha256": "1e5a9c830b5c58f86d0d253d4675a86032c7cef3b4f723267e251b68037b0db1"
+    },
+    {
+      "path": "bronze.glb",
+      "bytes": 6513004,
+      "sha256": "3a9832ca1bd157e4ceed9683ee5d9a2ace924fff4f624301fcd86e082757c541"
+    },
+    {
+      "path": "bronze.webp",
+      "bytes": 925420,
+      "sha256": "e6f84815eb177a2179c6cf5f7e731f6380755ccfb97229e346dbe46de24591e3"
+    },
+    {
+      "path": "brush.woff",
+      "bytes": 314588,
+      "sha256": "4e8fcb857e35b4cda31c8a99adaf92017a03858a7eab9affbcb222b90a53eb42"
+    },
+    {
+      "path": "build_assets.py",
+      "bytes": 4634,
+      "sha256": "d028256f6470484919bd9e70c88ea7e3b6b17b48233406d3b3157e9ef0f2281c"
+    },
+    {
+      "path": "char.webp",
+      "bytes": 441738,
+      "sha256": "4b5879f753c95fe95cc2e1c33e1130eec781a76f6cae59810eb7efc30abb1920"
+    },
+    {
+      "path": "diff.webp",
+      "bytes": 684992,
+      "sha256": "daf8c841c6046f985fd6291d982a13db12ef01fbeee1cacbd5ec5a393f0eeb82"
+    },
+    {
+      "path": "export.mjs",
+      "bytes": 281,
+      "sha256": "ecf132a19a6f0a0449adae67c9e5a1b3d0348e453b97074efeb5e21203238f43"
+    },
+    {
+      "path": "form.mjs",
+      "bytes": 16041,
+      "sha256": "cd81d0283a93d06df57c8425c18235aef893ef92cb7a29ffaf235698344d50ae"
+    },
+    {
+      "path": "frame.svg",
+      "bytes": 883,
+      "sha256": "3f22984f11bf91f4f8ce9518e93e1303c5dc78c68b18818e9268abb167093546"
+    },
+    {
+      "path": "joint.wav",
+      "bytes": 134478,
+      "sha256": "528aa93ca71aa194ded748cf0b46487456d4ab74130440bc488935d1aa779363"
+    },
+    {
+      "path": "lingfu.blend",
+      "bytes": 12182347,
+      "sha256": "ea966564984ee005a7be42d2dc098f063027eaecae90e2cdfa56072e52642f07"
+    },
+    {
+      "path": "lingfu.glb",
+      "bytes": 2376140,
+      "sha256": "eceaec96867a04fa95f295543a0fdad1cb17f9a7cde893a0a6613a60bc8c7b5c"
+    },
+    {
+      "path": "nor_gl.webp",
+      "bytes": 276204,
+      "sha256": "67cb56cbe8235d6df0ed3605da1c405ddbe7ce28b88408ede676371acc7a3158"
+    },
+    {
+      "path": "original.png",
+      "bytes": 129534,
+      "sha256": "46ae5a35e458a03bbfbe7ff8256a5c6310dec309ae7c4c16be9ad54a60915b39"
+    },
+    {
+      "path": "oxide.webp",
+      "bytes": 452870,
+      "sha256": "60ad19854fb05d787b93878af1f1982b1828162e7103111572499e703ccffafe"
+    },
+    {
+      "path": "paper.webp",
+      "bytes": 324570,
+      "sha256": "6359f184ca028ae2d79938eb420151c649751377fd04bd4d2f5d8711ab4f979c"
+    },
+    {
+      "path": "patina.py",
+      "bytes": 694,
+      "sha256": "563c2676d7fe34497300fb8b98126fa98d287041d012c855c8bb491782c3bb23"
+    },
+    {
+      "path": "pitting.webp",
+      "bytes": 1015184,
+      "sha256": "5bff295dc1d98bbeee5932cf2e6ec7ec43ee30aaca964af31549acefe0bd1b0b"
+    },
+    {
+      "path": "portrait.py",
+      "bytes": 4386,
+      "sha256": "05f28a01ca6e543f57aa396bd5e800c7b883a0951bf5f7ce5675706b3b9752a9"
+    },
+    {
+      "path": "previews/board.webp",
+      "bytes": 98260,
+      "sha256": "e605f053ffa274dbd56d19d56a8f5dfea29b637d08d2dfa1bb6c6a06f21e2006"
+    },
+    {
+      "path": "previews/bronze.webp",
+      "bytes": 148834,
+      "sha256": "ae67972f8483c4dab85603c0dbb574cb23c4befd0df93e0ef2c9b2089d564878"
+    },
+    {
+      "path": "previews/dissolve.webp",
+      "bytes": 82324,
+      "sha256": "311045f453ba84ac68ad59bfa41bb97662ac709c5bb3a9dcf907c9945d26a92c"
+    },
+    {
+      "path": "previews/entry.webp",
+      "bytes": 174670,
+      "sha256": "a93ca028ccd8e0cdea518376d967809bb4df499b173ddb9592228fdeb9a2c0d8"
+    },
+    {
+      "path": "previews/folio.webp",
+      "bytes": 156244,
+      "sha256": "ec4683ae3c6a0c4b4b4f61bc68ceff630f6cfa97853c22441e32247cfe861d1e"
+    },
+    {
+      "path": "previews/game.webp",
+      "bytes": 79864,
+      "sha256": "92a539681c5b8dcafdaa819477d3db4bdbd6358ce0dcf0b06b1d793aa342249b"
+    },
+    {
+      "path": "previews/metal.webp",
+      "bytes": 170228,
+      "sha256": "85299cf976799fb9df7a522b1a49a5265afc49c1316da23bb6fb98924ee8d168"
+    },
+    {
+      "path": "previews/walnut.webp",
+      "bytes": 140820,
+      "sha256": "7d84cba683634f55c796ffeabc6e7fa6c61c5ed1752c173282cd4e8f7fba3e77"
+    },
+    {
+      "path": "previews/wing.webp",
+      "bytes": 112990,
+      "sha256": "1f1e8f4aeb120507a15b68cddf16d802e9e4ca73784601a039265b4248a26572"
+    },
+    {
+      "path": "previews/xray.webp",
+      "bytes": 68352,
+      "sha256": "10c93da1eb9529b80516f3c0002ecdca36049f2ce10c80466590ea556d7a738b"
+    },
+    {
+      "path": "resolve.mjs",
+      "bytes": 259,
+      "sha256": "7990b1aab85ee42154ecf231dda1a0e94b1122660325ebeadaffa8b955e40b15"
+    },
+    {
+      "path": "room.hdr",
+      "bytes": 1624482,
+      "sha256": "a258676673c09f07e26f4a62ff6695d2424b9bd33606feaca21cd4135c62f8d3"
+    },
+    {
+      "path": "rough.webp",
+      "bytes": 1155548,
+      "sha256": "a6f3da6aee5f95142cc6d3567c8a7be5f0c1bfe71c92f07e6cec9f962b9414e5"
+    },
+    {
+      "path": "textures.py",
+      "bytes": 791,
+      "sha256": "c915ec6b62bf4eb5d5ac773ebc2ed577399c4c762bc1d3ee67eaec8e826611f7"
+    },
+    {
+      "path": "title.svg",
+      "bytes": 957,
+      "sha256": "b0189cd823fdc1c29832ab6328b846d7862902c78535a4b1c965dbc0a96157d7"
+    },
+    {
+      "path": "tones.cjs",
+      "bytes": 205,
+      "sha256": "8c81ae0566aebf7ddcec2bbfd3d9c8eb32104f8aae46bb500b6af7aa975e6528"
+    },
+    {
+      "path": "vertex-ao.bin",
+      "bytes": 1377580,
+      "sha256": "5ba4352e34f6e2c2c9ad04f4d1f1ecda7b551b7624e8bc0aed296d517ada1788"
+    },
+    {
+      "path": "walnut.glb",
+      "bytes": 7082860,
+      "sha256": "cc787789c12f79698621f294e5047f14d18ee4c696bc38602a2980ab310b8b12"
+    },
+    {
+      "path": "wind.wav",
+      "bytes": 1248078,
+      "sha256": "3e2d2ee5cf910b26679d649588c8a0078fa022e7a528d03b1c66c8c26b04e1ef"
+    },
+    {
+      "path": "wood-dark.webp",
+      "bytes": 570146,
+      "sha256": "2667c64102e34ee35f8f8976f97b06f91384116afea4088df89cd1223c8a8706"
+    },
+    {
+      "path": "wood-toned.webp",
+      "bytes": 676964,
+      "sha256": "8ac4f0c6eeb359df74119772aabbef13747a3035af5f19ec633baed670993e0a"
+    }
+  ]
+}
