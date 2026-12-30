@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>灵凫 · 翼下藏光｜自绘羽脉 PCB 与入壳装配工坊</title>
+<link rel="stylesheet" href="./src/studio.css">
+</head>
+<body>
+<canvas id="stage" aria-label="灵凫 翼下藏光三维工业硬件工作台"></canvas>
+
+<!-- Top Swiss Instrument Status Ruler -->
+<header class="hud-top">
+  <div class="hud-brand">
+    <span class="badge-seal">PACK-S3</span>
+    <div class="brand-titles">
+      <strong>灵凫 · 翼下藏光</strong>
+      <small>宋尊 0.85 案头木样 × 深青沉金羽脉 PCB（当代演绎）</small>
+    </div>
+  </div>
+  <div class="spec-ruler" id="specRuler">
+    <span><label>高长比</label><b>0.848</b></span>
+    <span><label>板面</label><b>70.0×38.5 mm</b></span>
+    <span><label>连杆净距</label><b id="valClearance" class="ok">+4.12 mm</b></span>
+    <span><label>开翼</label><b id="valWing">0.0°</b></span>
+    <span><label>照度</label><b id="valLux">5200K 白昼</b></span>
+  </div>
+  <div class="hud-actions">
+    <a class="chip-btn" href="../../labs/wing-pcb-fit/index.html">← 显隐微台</a>
+    <button type="button" class="chip-btn" id="btnBlinds" title="快捷键 B">拉帘暗室 B</button>
+    <button type="button" class="chip-btn" id="btnFolio" title="快捷键 Tab">评审卷 Tab</button>
+    <button type="button" class="chip-btn" id="btnSound" title="快捷键 M">静音 M</button>
+    <button type="button" class="chip-btn" id="btnPure" title="快捷键 H">纯净 H</button>
+    <button type="button" class="chip-btn accent" id="btnSnap" title="快捷键 Shift+P">4K 留影</button>
+  </div>
+</header>
+
+<!-- Left Frosted-White Swiss Engineering Rail (ZERO dark wooden plaques) -->
+<aside class="hud-rail" id="hudRail" aria-label="五态装配与制板控制">
+  <nav class="mode-list" role="tablist">
+    <button type="button" class="mode-btn is-on" data-mode="closed">
+      <span class="idx">01</span>
+      <span class="lbl"><b>日常闭翼态</b><small>半露 2.2 mm · 13.8° 掠光</small></span>
+    </button>
+    <button type="button" class="mode-btn" data-mode="open">
+      <span class="idx">02</span>
+      <span class="lbl"><b>翻翼检修态</b><small>开翼 75° · 点选器件查网表</small></span>
+    </button>
+    <button type="button" class="mode-btn" data-mode="compare">
+      <span class="idx">03</span>
+      <span class="lbl"><b>Rev.A ⇄ Rev.B</b><small>图 15-5 撞杆漏光 vs 卧插挡檐</small></span>
+    </button>
+    <button type="button" class="mode-btn" data-mode="xray">
+      <span class="idx">04</span>
+      <span class="lbl"><b>X 光与连杆包络</b><small>360° 禁入区 · ≥ 3.6 mm 净距</small></span>
+    </button>
+    <button type="button" class="mode-btn" data-mode="export">
+      <span class="idx">05</span>
+      <span class="lbl"><b>1:1 制板文件直出</b><small>等大 SVG / KiCad / BOM</small></span>
+    </button>
+  </nav>
+
+  <!-- Contextual Engineering Panel -->
+  <div class="rail-body">
+    <!-- Pane 01: Closed Glint -->
+    <div class="pane" data-pane="closed">
+      <p class="pane-lead">日常闭翼时木翼压住板身，仅在背脊露出 2.2 mm 深青沉金弧边；手掌趋近触发 13.8° 温柔点首，翼底掠过一线 2200 K 暖金微光。</p>
+      <div class="ctrl-row">
+        <button type="button" class="action-btn primary" id="btnNod3D">模拟手掌靠近（13.8° 点首）</button>
+      </div>
+      <div class="slider-group">
+        <div class="slider-label"><span>北窗百叶帘（暗室验光）</span><b id="outBlinds3D">12%</b></div>
+        <input id="rngBlinds3D" type="range" min="0" max="1" step="0.01" value="0.12">
+      </div>
+      <div class="micro-spec">
+        <div><span>驱动频率</span><b>4000 Hz PWM · 2200 K</b></div>
+        <div><span>挡光檐</span><b>3.2 mm 胡桃木斜唇（14° 出光）</b></div>
+      </div>
+    </div>
+
+    <!-- Pane 02: Open Wing Inspection -->
+    <div class="pane" data-pane="open" hidden>
+      <p class="pane-lead">木翼沿黄铜转轴翻开 75° 露出“第二层羽翼”。直接点击三维板面上的器件或接口，查看网络名与插拔方向。</p>
+      <div class="ctrl-row seg3">
+        <button type="button" class="seg-btn is-on" data-mask3d="teal">深青沉金</button>
+        <button type="button" class="seg-btn" data-mask3d="ivory">象牙白</button>
+        <button type="button" class="seg-btn" data-mask3d="black">哑黑沉金</button>
+      </div>
+      <button type="button" class="action-btn" id="btnMacroView">微距聚焦板面羽脉 ↗</button>
+      <div class="inspect-box" id="inspectBox">
+        <span class="inspect-id">U1 · ESP32-C3 SuperMini</span>
+        <strong>核心主控载板插座（避开启动脚 2/8/9）</strong>
+        <p>GPIO6/7 接 J1_TOF（I2C），GPIO5 接 J2_SRV（舵机），GPIO4 驱动 Q1(AO3400) 控制 2200 K 翼灯。</p>
+      </div>
+    </div>
+
+    <!-- Pane 03: Rev.A vs Rev.B -->
+    <div class="pane" data-pane="compare" hidden>
+      <p class="pane-lead">图 15-5 核心改版对照：检验排针朝向是否侵入四连杆 360° 运动包络，以及木翼底缘是否收住灯珠直射炫光。</p>
+      <div class="ctrl-row seg2">
+        <button type="button" class="seg-btn" data-rev="A">Rev.A 初版故障</button>
+        <button type="button" class="seg-btn is-on" data-rev="B">Rev.B 改版通过</button>
+      </div>
+      <div class="rev-card ok" id="revCard">
+        <strong id="revTitle">Rev.B 改版 · 机械与光学双通过</strong>
+        <p id="revDesc">正面卧式侧插排针将背面凸出压至 0.78 mm，与四连杆保持 +4.12 mm 安全净距；3.2 mm 木翼挡光檐将漏光角收敛至 14°。</p>
+      </div>
+    </div>
+
+    <!-- Pane 04: X-Ray Layers & DRC -->
+    <div class="pane" data-pane="xray" hidden>
+      <p class="pane-lead">逐层拆解板框、铜线、羽脉丝印、木翼遮光层与四连杆 360° 运动禁入区（快捷键 X）。</p>
+      <div class="layer-list">
+        <label><input type="checkbox" data-layer="edgeCuts" checked><i class="sw sw-red"></i>Edge.Cuts 实测板框 (1471.6 mm²)</label>
+        <label><input type="checkbox" data-layer="copper" checked><i class="sw sw-gold"></i>F.Cu 顶层铜线 (0.25 / 0.70 mm)</label>
+        <label><input type="checkbox" data-layer="silk" checked><i class="sw sw-jade"></i>F.SilkS 羽脉丝印 (0 处压字)</label>
+        <label><input type="checkbox" data-layer="wingBaffle" checked><i class="sw sw-wood"></i>木翼与 3.2 mm 挡光檐</label>
+        <label><input type="checkbox" data-layer="keepout" checked><i class="sw sw-mint"></i>四连杆 360° 运动禁入区</label>
+      </div>
+      <div class="micro-spec">
+        <div><span>最小机械净距</span><b id="xrayClearVal">+4.12 mm (≥ 3.60 mm)</b></div>
+        <div><span>启动脚复核</span><b class="ok">GPIO 2/8/9 全悬空</b></div>
+        <div><span>线宽 / 过孔</span><b>0.25 mm / Ø0.30 mm</b></div>
+      </div>
+    </div>
+
+    <!-- Pane 05: 1:1 Exports -->
+    <div class="pane" data-pane="export" hidden>
+      <p class="pane-lead">由同一 <code>pcb-kernel.mjs</code> 实时导出真实 1:1 工程文件。打印 SVG 时请选择“实际大小 100%”并用左下 20 mm 标尺复核。</p>
+      <div class="export-stack">
+        <button type="button" class="action-btn primary" data-export="svg">↓ 导出 1:1 等大试装 SVG（含五层）</button>
+        <button type="button" class="action-btn" data-export="sch">↓ 导出 KiCad 原理图 (.kicad_sch)</button>
+        <button type="button" class="action-btn" data-export="pcb">↓ 导出 KiCad 异形板 (.kicad_pcb)</button>
+        <button type="button" class="action-btn" data-export="bom">↓ 导出物料与成本清单 (.csv)</button>
+      </div>
+      <a class="explainer-link" href="./explainer.html">打开完整制板指南与 4K 图版对照 →</a>
+    </div>
+  </div>
+</aside>
+
+<!-- Sound Captions & Honesty Micro-Footer -->
+<div class="caption-pill" id="captionPill" hidden></div>
+<footer class="hud-foot">
+  <span>参考原器：台北故宫博物院宋《错金银凫尊》（中銅001540N000000000 · 0.85 → 132×58×112 mm）· 羽脉板框属当代演绎</span>
+  <span>可制造参考设计，实板须按选定板厂工艺与教师安全复核后通电 · 快捷键：1–5 切态 / X 透视 / B 拉帘 / R 改版 / Tab 评审卷 / H 纯净</span>
+</footer>
+
+<!-- Tab Review Folio Modal (《翼下藏光制板与评审卷》) -->
+<div class="folio-backdrop" id="folioModal" hidden role="dialog" aria-modal="true" aria-labelledby="folioTitle">
+  <div class="folio-book">
+    <div class="folio-head">
+      <div>
+        <span class="kicker">PACK-S3 · 制板与入壳评审卷（TAB 合卷）</span>
+        <h2 id="folioTitle">翼下藏光：五阶验证与透明成本表</h2>
+      </div>
+      <div class="folio-actions">
+        <a class="chip-btn" href="./explainer.html">完整制板长文 ↗</a>
+        <button type="button" class="chip-btn" id="btnCloseFolio">合卷 Esc</button>
+      </div>
+    </div>
+    <div class="folio-spread">
+      <section class="folio-page">
+        <h3>左页 · 从设计稿到入壳：五阶各自验证什么</h3>
+        <table class="spec-table">
+          <thead><tr><th>阶段</th><th>实物载体</th><th>核心验证项（不跨阶透支结论）</th></tr></thead>
+          <tbody>
+            <tr><td><b>01 设计稿</b></td><td>原理图 + 3D X 光</td><td>核对启动脚 <code>GPIO 2/8/9</code> 避让、470 μF/1A PTC 防护、连杆 360° 净距 ≥ 3.6 mm。</td></tr>
+            <tr><td><b>02 等大纸模</b></td><td>1:1 打印厚卡纸</td><td>剪下 <code>lingfu_wing_pcb_1to1.svg</code> 套进木壳，手量 20 mm 标尺与 M2 孔位，检验插头不顶壳。</td></tr>
+            <tr><td><b>03 裸板回厂</b></td><td>1.6 mm 深青沉金板</td><td>万用表蜂鸣档首查 <code>5V–GND</code> 与 <code>3V3–GND</code> 绝无短路，肉眼核对丝印清晰无压字。</td></tr>
+            <tr><td><b>04 分步焊装</b></td><td>带电裸板测试</td><td>先焊电源与 PTC/电容测 5V/3.3V，再插 ESP32-C3、逐一单测 ToF、4000 Hz 翼灯与舵机。</td></tr>
+            <tr><td><b>05 入壳试光</b></td><td>成品木壳合拢</td><td>在 5200K 白日与暗室分别验 13.8° 点头掠光、无刺眼漏光、开翼 75° 线束无拉扯。</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="folio-page">
+        <h3>右页 · 透明成本估算与通电前安全自查</h3>
+        <table class="spec-table">
+          <thead><tr><th>批次 / 项目</th><th>估算成本 (RMB)</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td><b>首轮打样（5 片起）</b></td><td>¥ 60（约 ¥12/片）</td><td>双层 1.6 mm 深青哑光沉金，常规板厂 70×38.5 mm 异形铣边</td></tr>
+            <tr><td><b>单套元器件 BOM</b></td><td>¥ 32.40 / 套</td><td>ESP32-C3 SuperMini + VL53L0X + PTC + 470μF + AO3400 + 4×2200K LED + M2 铜柱</td></tr>
+            <tr><td><b>预留返修预算</b></td><td>¥ 80 / 组</td><td>按 1 次改版（如 Rev.A→Rev.B 调整排针方向）预留二次打样与耗材</td></tr>
+            <tr><td><b>课程小批（50 套）</b></td><td>≈ ¥ 34.80 / 套</td><td>板费摊薄至约 ¥4.2/片，SMT 贴片可省手工焊 0603/SOT-23 工时</td></tr>
+          </tbody>
+        </table>
+        <div class="safety-box">
+          <strong>通电前教师复核四项必检（零跳步）</strong>
+          <ul>
+            <li>实测 <code>5V_RAW</code> 与 <code>GND</code> 间阻值正常，绝无焊锡桥连；</li>
+            <li>确认 <code>1.0 A PTC</code> 串接于电源总入口，<code>470 μF</code> 电解电容正负极性无反接；</li>
+            <li>确认 <code>ESP32-C3</code> 启动脚 <code>GPIO 2 / 8 / 9</code> 未被外设下拉或上拉锁死；</li>
+            <li>首次上电使用限流 ≤ 0.8 A 稳压电源，观察无异常发热后再接入舵机动作。</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "./runtime/three/three.module.js",
+    "three/addons/": "./runtime/addons/"
+  }
+}
+</script>
+<script type="module" src="./src/app.js"></script>
+</body>
+</html>

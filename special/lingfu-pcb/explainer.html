@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>翼下藏光：自绘羽脉 PCB 与入壳装配长文｜格物工坊 Pack-S3</title>
+<style>
+:root { --bg:#f5f8f6; --card:#ffffff; --ink:#16201b; --muted:#4b5d54; --teal:#103d40; --gold:#b98a34; --line:rgba(22,32,27,.18); --mono:ui-monospace,Menlo,monospace; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15.5px/1.75 -apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif; }
+header, main, footer { width:min(1100px,92%); margin:auto; }
+header { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:18px 0; border-bottom:1.5px solid var(--ink); flex-wrap:wrap; }
+header b { font-size:18px; letter-spacing:.04em; }
+nav { display:flex; gap:10px; }
+nav a { text-decoration:none; font-size:13px; font-weight:600; padding:8px 13px; border:1px solid var(--ink); color:var(--ink); background:#fff; }
+nav a.primary { background:var(--teal); color:#f2cf7a; }
+section { padding:30px 0; border-bottom:1px solid var(--line); }
+.kicker { font:700 11px/1 var(--mono); color:var(--teal); letter-spacing:.08em; text-transform:uppercase; }
+h1 { margin:8px 0 12px; font-size:clamp(30px,4vw,46px); line-height:1.15; }
+h2 { margin:6px 0 10px; font-size:24px; line-height:1.25; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:20px; align-items:start; }
+.grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+figure { margin:0; background:#fff; border:1px solid var(--ink); }
+figure img { display:block; width:100%; height:auto; }
+figcaption { padding:9px 12px; font-size:13px; color:var(--muted); border-top:1px solid var(--line); }
+.downloads { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
+.downloads a { text-decoration:none; font:600 12.5px/1 var(--mono); padding:10px 13px; border:1px solid var(--teal); color:var(--teal); background:#e6f2ef; }
+.downloads a:hover { background:var(--teal); color:#f6ead0; }
+.note { background:#eef4f1; border-left:3px solid var(--teal); padding:12px 15px; font-size:14px; color:var(--muted); }
+footer { padding:20px 0 36px; font:500 12px/1.6 var(--mono); color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+@media (max-width:860px){ .grid2,.grid3 { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <b>格物工坊　/　PACK-S3《灵凫 · 翼下藏光》</b>
+  <nav>
+    <a href="../../labs/wing-pcb-fit/index.html">显隐与接口微台</a>
+    <a class="primary" href="./index.html">进入三维白昼工作台 ↗</a>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <div class="kicker">第三篇智能文创专题 · 改稿清单第 38–39 页 · 第 15 章 164–165</div>
+    <h1>让电路板成为《灵凫》的第二层羽翼</h1>
+    <p>本案承接台北故宫博物院藏宋《错金银凫尊》（<code>中銅001540N000000000</code>，原器 34.5×15.0×29.3 cm，高长比 0.85 → 案头胡桃木样 132×58×112 mm）。我们不再把一块方正绿板硬塞进木腹，而是将双层 1.6 mm 深青哑光沉金 PCB 按羽翼轮廓修剪为 70.0×38.5 mm 的“第二层羽翼”，平时收在木翼之下半露一线，开翼 75° 即成可检修、可教学的精密硬件展面。</p>
+    <div class="note"><strong>学术与工程边界声明：</strong>所有羽脉外形与沉金丝印装饰均属当代演绎；本案引脚分配（ESP32-C3 避开启动脚 GPIO 2/8/9；GPIO 6/7 接 VL53L0X；GPIO 4 经 AO3400 驱动 4000 Hz / 2200 K 翼灯；GPIO 5 驱动舵机；5V 入口配 1.0 A PTC 与 470 μF 退耦）为可制造参考设计，实板打样前须按选定板厂工艺表与教师安全复核后通电。</div>
+  </section>
+
+  <section>
+    <div class="kicker">一、同机位闭翼掠光 ⇄ 开翼检修</div>
+    <h2>合拢时克制一缕微光，翻翼后读懂全部电路</h2>
+    <div class="grid2">
+      <figure><img src="./evidence/closed-glint.png" alt="日常闭翼点头时翼缝掠过一线 2200K 暖光"><figcaption>图 1：日常闭翼态（5200K 北窗设计桌），13.8° 点首时翼底掠过一线温润暖光，背脊仅半露 2.2 mm 深青沉金弧边。</figcaption></figure>
+      <figure><img src="./evidence/open-wing.png" alt="同机位翻开胡桃木翼 75 度露出深青羽脉 PCB"><figcaption>图 2：同机位沿黄铜转轴翻开木翼 75°，完整露出深青沉金羽脉电路板、ESP32-C3 载板与四组卧式接口。</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">二、图 15-5 改版对照与微距工艺</div>
+    <h2>为什么 Rev.A 必须改版？排针撞杆与无挡檐漏光</h2>
+    <div class="grid2">
+      <figure><img src="./evidence/pcb-detail.png" alt="深青沉金羽脉丝印与接口留白微距特写"><figcaption>图 3：板面微距——羽脉丝印由前疏至后密收向尾羽，J1_TOF / J2_SRV / J3_LED / J4_USB 文字区严格留白零压字。</figcaption></figure>
+      <figure><img src="./evidence/revA-vs-revB.png" alt="Rev.A 初版故障与 Rev.B 改版左右对照图"><figcaption>图 4（图 15-5）：左 Rev.A 背面直插排针撞入四连杆（-2.40 mm 干涉）且 42° 漏光；右 Rev.B 改为正面卧式侧插（+4.12 mm 净距）+ 3.2 mm 挡光檐。</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">三、X 光运动包络与微台实验</div>
+    <h2>把“合不上壳”消灭在制板之前</h2>
+    <div class="grid2">
+      <figure><img src="./evidence/xray-clearance.png" alt="Edge.Cuts 与四连杆 360 度运动禁入区 X 光叠合"><figcaption>图 5：X 光分层叠合 Edge.Cuts、F.Cu 铜线与四连杆 360° 运动禁入区，实算最小机械净距 +4.12 mm ≥ 3.60 mm。</figcaption></figure>
+      <figure><img src="./evidence/lab.png" alt="翼下显隐、接口追踪与光色微台实机图"><figcaption>图 6：配套白昼实验微台——A/B/C 显隐三态、羽脉疏密 DRC 报警、图 15-4 接口四步追踪与日夜照度盲测。</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">四、真实 1:1 课堂试装与制板直出</div>
+    <h2>下载等大纸模与可编辑 KiCad 工程</h2>
+    <p>在花钱打样之前，先用普通打印机以 <strong>“实际大小 100%”</strong> 打印下方 1:1 SVG 剪出纸模，用直尺核对左下 <code>20.0 mm</code> 校验尺，再套入胡桃木壳实测孔位与插头空间。</p>
+    <div class="downloads">
+      <a href="./exports/lingfu_wing_pcb_1to1.svg" download>↓ lingfu_wing_pcb_1to1.svg（1:1 纸模）</a>
+      <a href="./exports/lingfu_wing_pcb.kicad_sch" download>↓ lingfu_wing_pcb.kicad_sch（原理图）</a>
+      <a href="./exports/lingfu_wing_pcb.kicad_pcb" download>↓ lingfu_wing_pcb.kicad_pcb（异形 PCB）</a>
+      <a href="./exports/lingfu_wing_bom.csv" download>↓ lingfu_wing_bom.csv（BOM 与成本）</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>格物工坊 Pack-S3 R1 · 离线零外链运行 · 单元测试与无头 Chrome 回归通过</span>
+  <span><a href="./CREDITS.md">制作与 GB 45438—2025 披露</a> · <a href="./README.md">README</a></span>
+</footer>
+</body>
+</html>
