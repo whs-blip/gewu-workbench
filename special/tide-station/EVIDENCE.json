@@ -1,0 +1,1091 @@
+{
+  "project": "格物工坊 · G-I 子夜水闸 · 观澜守夜 / 倍率与回弹临界台",
+  "version": "R2",
+  "variant": "无字闸徽 · 中一左二右三",
+  "release": "independent",
+  "pass": true,
+  "groupStartUTC": {
+    "mount": "2026-12-26T09:21:36.490Z",
+    "engine": "2026-12-26T09:23:55.301Z",
+    "test": "2026-12-26T09:22:25.807Z",
+    "shots": "2026-12-26T09:22:24.100Z"
+  },
+  "errors": [],
+  "warnings": {
+    "mount": [],
+    "engine": [
+      "[.WebGL-0x3974003bee00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3974003bee00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ],
+    "test": [
+      "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+    ],
+    "shots": [
+      "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+      "[.WebGL-0x174c00c45200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x174c00c45200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ]
+  },
+  "hardwareValidation": false,
+  "projectIntegrationTest": false,
+  "notes": [
+    "Chromium 通过 SwiftShader 进行真实光栅化。WebGL2 与 WebGPU 均为软件后端。未在物理显卡或课堂展机上测帧率。",
+    "固定步验机按 120 Hz 推进，测试接口指定目标位置并触发稳控。记录 PNG 时视窗、主缓冲与导出像素均为 3840×2160。",
+    "X 剖面以 4 个同步渲染样本计算时间。其他静态截图中的 samples=0 表示未计时。分档测试每档各 12 次。",
+    "重挂检查使用 WebGL2 低档，覆盖渲染器资源计数、画布、事件和动画帧。未进行浏览器堆或驱动层泄漏诊断。",
+    "仅验证独立包的清单与两条入口，未取得总工程底座。"
+  ],
+  "assets": {
+    "parts": 159,
+    "vertices": 816229,
+    "three": "0.187.0",
+    "glb": "guanlan.glb",
+    "codec": "KHR_draco_mesh_compression"
+  },
+  "captures": {
+    "dissolve.png": {
+      "bytes": 11061363,
+      "sha256": "5d83439722989e55afd830f295a05abdac49917bd1a0e966eef0254a6e7de13e",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    "game.png": {
+      "bytes": 11321853,
+      "sha256": "25ec7a6b476bb5d6b9fcca625ef9173260d6bf5e7237f130c5241e08312fc62a",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "export": "GI_R2_实战守夜_4K.png"
+    },
+    "landing.png": {
+      "bytes": 9868303,
+      "sha256": "be6790f1a8e7529034d1fcff5547e81aadf146dc9ca55fd6520e3ab934b21f93",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "export": "GI_R2_首帧入口_4K.png"
+    },
+    "portrait.png": {
+      "bytes": 409418,
+      "sha256": "082764acfaa7157c87551326c55a8046f80855d7fd045b3cfca21115e2a52c8a",
+      "pixels": [
+        390,
+        844
+      ]
+    },
+    "webgl2.png": {
+      "bytes": 598809,
+      "sha256": "d27a9e61f1f705efea756bb3fe9f3b5a834694fee3f5eedde63b334f606ba184",
+      "pixels": [
+        800,
+        450
+      ]
+    },
+    "webgpu.png": {
+      "bytes": 594671,
+      "sha256": "df2a53803a92bdf0cabec0949cbe58f46610945975427d9ea1504ba8e4758b01",
+      "pixels": [
+        800,
+        450
+      ]
+    },
+    "xray.png": {
+      "bytes": 10001058,
+      "sha256": "94abe279f2617de98e25d18cf75f154b041735ba20836caa34398d3e64fadcf7",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "export": "GI_R2_X白盒剖面_4K.png"
+    }
+  },
+  "releaseFiles": {
+    "labs/recoil-risk/CREDITS.md": {
+      "bytes": 693,
+      "sha256": "6e3a95af4a42974419cde04f29d609013ac58d890718896cbad5f226447efd3b"
+    },
+    "labs/recoil-risk/bench.js": {
+      "bytes": 12270,
+      "sha256": "427fa8789937e3b0e811703f45f607471a53316adb506dd7f6141dcefbcb4f84"
+    },
+    "labs/recoil-risk/index.html": {
+      "bytes": 2369,
+      "sha256": "90d2459d2b9475222a9c5d768f8e4fc8f077e9c10533fa9112fbe74d14e946dd"
+    },
+    "labs/recoil-risk/lab.css": {
+      "bytes": 4373,
+      "sha256": "418e1f66531e173ec73c6dba4cd8a42c048160c8e9707db4ea35e0e78bb26718"
+    },
+    "labs/recoil-risk/main.js": {
+      "bytes": 8738,
+      "sha256": "7b0195e908ed6d06784c36a0d665058e473443612cd594989a305d3904293e58"
+    },
+    "labs/recoil-risk/package.json": {
+      "bytes": 33,
+      "sha256": "a90fc33418afa2b9cbf4768524b021135b965ecdf993457505bfae3ac44a8428"
+    },
+    "labs/recoil-risk/preview.webp": {
+      "bytes": 214044,
+      "sha256": "2110c17a0518f9be169e5d0b9dbee3a1466d5411c5623f8784fbc3e0e61c34a6"
+    },
+    "labs/recoil-risk/sim.js": {
+      "bytes": 2915,
+      "sha256": "28fcc97a38e7f3fd063934ac66c4a6d1d20e329e4c0af0f05e5ce6328a77cc26"
+    },
+    "special/tide-station/CREDITS.md": {
+      "bytes": 1759,
+      "sha256": "a11ae96f91eba821049f34d31067d61d8ae90a12408d740837f02e9da4155268"
+    },
+    "special/tide-station/KNOBS.json": {
+      "bytes": 491,
+      "sha256": "523e7ce4fd83e1a3f76a3fdc3788aec750df21d704b7ae42848940d11af012c6"
+    },
+    "special/tide-station/README.md": {
+      "bytes": 7851,
+      "sha256": "2a4c272ff1b6ba270f3e506e3bcb25b505d521ccf421c49987d5a5d70148ee4c"
+    },
+    "special/tide-station/SKILL.md": {
+      "bytes": 1242,
+      "sha256": "9132db1f231a7224ec7381ed7bca4c63910465926c622d02d52280550749ab9b"
+    },
+    "special/tide-station/assets/Guanlan.blend": {
+      "bytes": 11474038,
+      "sha256": "0d8541c3fa81d6db2e6bc82c078147d2acdca354ebecfac24702889a9230646a"
+    },
+    "special/tide-station/assets/REBUILD.md": {
+      "bytes": 2852,
+      "sha256": "f725d21f714274a1fb2880fafd7a340df8ab9157d35ff9436f2a7f59bb32a199"
+    },
+    "special/tide-station/assets/ao-index.json": {
+      "bytes": 4633,
+      "sha256": "bf1f81f373122e11eec88f64072d8c492ccab08785f12470d7937622d084d25a"
+    },
+    "special/tide-station/assets/asset-manifest.json": {
+      "bytes": 7043,
+      "sha256": "372a39738e38dc26974ceaf183e6656e4d13fe901afb971435e520027a447c15"
+    },
+    "special/tide-station/assets/build_assets.py": {
+      "bytes": 19340,
+      "sha256": "19620bea42c9b3c8d2704142144e3a6c48caaf92b35b242bfc14899f6310ba37"
+    },
+    "special/tide-station/assets/compress.mjs": {
+      "bytes": 1402,
+      "sha256": "572baaf99f5a11ab91f5a364083e010ae0923a4dc178122392122ddc26514246"
+    },
+    "special/tide-station/assets/forge_wave.py": {
+      "bytes": 3182,
+      "sha256": "84a800a9d367be0e1935c0445182eef1aca03f77285e966d34ad5312635b77c1"
+    },
+    "special/tide-station/assets/guanlan.glb": {
+      "bytes": 5071320,
+      "sha256": "e7a3f48472f1112023a7f9ab9454bfaba52b2f0aa2501e8388f661305ae03bef"
+    },
+    "special/tide-station/assets/patterns.json": {
+      "bytes": 4425491,
+      "sha256": "7d07d3b47d80ba773f1aa087c91317af4318e550b46207944f1f70c792b5d1f1"
+    },
+    "special/tide-station/assets/pbr/bronze-albedo.webp": {
+      "bytes": 379070,
+      "sha256": "87bba13ebf11464ce43b8e704b67630f853c5bc1e1bf42871f9f89113e1ac937"
+    },
+    "special/tide-station/assets/pbr/bronze-metallic.webp": {
+      "bytes": 164042,
+      "sha256": "40b0aef90c353533dfb7fd6c754fe4796388daf851770bc98dc5699e2228f335"
+    },
+    "special/tide-station/assets/pbr/bronze-normal.webp": {
+      "bytes": 275248,
+      "sha256": "35fad0802e28caf399c40ebe364ac36d53f5b1e2096a96f569031ab85788f628"
+    },
+    "special/tide-station/assets/pbr/bronze-patina-weather.webp": {
+      "bytes": 346778,
+      "sha256": "848b48f21c68af62e392beb54da1d755889dc30b3a752e16c9d4c3a0d1f4df5e"
+    },
+    "special/tide-station/assets/pbr/bronze-roughness.webp": {
+      "bytes": 349868,
+      "sha256": "e34a86941c16ca51bcb7577f60740f4662176f17cc67e5f3ae9414f6139c0a17"
+    },
+    "special/tide-station/assets/pbr/steel-albedo.webp": {
+      "bytes": 223644,
+      "sha256": "8837820b7ba97cc8d6436f68b64b7df363234b2ae92e92aebcbb9b4f1e5bcc85"
+    },
+    "special/tide-station/assets/pbr/steel-metallic.webp": {
+      "bytes": 196110,
+      "sha256": "3ebb471294468285a9300332d4b4b4f74806600caa8366d98f8e07707786dfbb"
+    },
+    "special/tide-station/assets/pbr/steel-normal.webp": {
+      "bytes": 274588,
+      "sha256": "d454823c41f4fe86f8130f2e0a4400e565f6796fbe5e046889323ab3ee70d24d"
+    },
+    "special/tide-station/assets/pbr/steel-patina-weather.webp": {
+      "bytes": 376658,
+      "sha256": "512eae1a4c1504a9688fda85ad8b51509db2475df167bc92cf0884d8996e1b5a"
+    },
+    "special/tide-station/assets/pbr/steel-roughness.webp": {
+      "bytes": 356634,
+      "sha256": "26ee632f253caf5966743583b8aa9619f6d7d57cfbe3986fbbf68e8be9d306eb"
+    },
+    "special/tide-station/assets/pbr/stone-albedo.webp": {
+      "bytes": 208056,
+      "sha256": "edaceb3a2392f4c6ef478f24012828d5991af3ea64fe29e75c200072007d2836"
+    },
+    "special/tide-station/assets/pbr/stone-metallic.webp": {
+      "bytes": 1926,
+      "sha256": "fa00cdbbaa5103a72ab97cb8c24cbe9f8284c0d6ee846e3bb32aa63cdf4bacf3"
+    },
+    "special/tide-station/assets/pbr/stone-normal.webp": {
+      "bytes": 557860,
+      "sha256": "0d9de1a6d4475ba90500b18b55720d33e9267ba297cb956a7df747015ef3066c"
+    },
+    "special/tide-station/assets/pbr/stone-patina-weather.webp": {
+      "bytes": 310754,
+      "sha256": "444832ad8f64bbe4a433324bac51a0c8b5465dc02f12acf3d5e3ba0a3b4f94aa"
+    },
+    "special/tide-station/assets/pbr/stone-roughness.webp": {
+      "bytes": 338686,
+      "sha256": "fcdf1bbb9b89ea2bfc49705edb55e53fc12174e5d7a943d45bc5c4e5db08c878"
+    },
+    "special/tide-station/assets/pbr/timber-albedo.webp": {
+      "bytes": 301762,
+      "sha256": "f5bcbc53f0d0343c506b4e91d9b2f2a878e2a643f7861bf4eccd6f8f1600c0f4"
+    },
+    "special/tide-station/assets/pbr/timber-metallic.webp": {
+      "bytes": 1926,
+      "sha256": "fa00cdbbaa5103a72ab97cb8c24cbe9f8284c0d6ee846e3bb32aa63cdf4bacf3"
+    },
+    "special/tide-station/assets/pbr/timber-normal.webp": {
+      "bytes": 283292,
+      "sha256": "601b84e9f24d3444b8e1925f8832bc47cecd38e580ae6f1cbb7b8b9dc3b22314"
+    },
+    "special/tide-station/assets/pbr/timber-patina-weather.webp": {
+      "bytes": 370762,
+      "sha256": "6690a6a6d9e451fa0d1d885af6bff47adae47c65ad5851e594d5cea0a3ccc4bf"
+    },
+    "special/tide-station/assets/pbr/timber-roughness.webp": {
+      "bytes": 351290,
+      "sha256": "23f04145e056aa5707b5d01b0b254bbf73e9a94048cc030b97d044c28089c463"
+    },
+    "special/tide-station/assets/previews/book.webp": {
+      "bytes": 1693732,
+      "sha256": "ad9f5d8f2db6c951de75f12675af4a6613615a34e08d8ed9905a42b248984b57"
+    },
+    "special/tide-station/assets/previews/dissolve.webp": {
+      "bytes": 659792,
+      "sha256": "38b662c24665786fc13e53ce256e2cb0e52a068ae1e9fe6d1729494e35cd1950"
+    },
+    "special/tide-station/assets/previews/game.webp": {
+      "bytes": 635608,
+      "sha256": "dbd1e3fc1626a330fbd1080ead5b235500ab32e30e1f37c50ddb3503875b5f02"
+    },
+    "special/tide-station/assets/previews/gate-emblems.webp": {
+      "bytes": 806022,
+      "sha256": "e15bc9ddf8c54c8602107162847b5faac67c83e5cdf4584571dfb055dd16a46e"
+    },
+    "special/tide-station/assets/previews/instrument.webp": {
+      "bytes": 934972,
+      "sha256": "418e9495b9629aa0f43eb98b149bb78cd859c272c772fed945eb09a653e9a924"
+    },
+    "special/tide-station/assets/previews/lab.webp": {
+      "bytes": 1104260,
+      "sha256": "e6b33436d4b1df5855ec7ed36cdd3edf1d06220f0a2f1900c2e99113bdbf20fc"
+    },
+    "special/tide-station/assets/previews/landing.webp": {
+      "bytes": 475296,
+      "sha256": "b475a3bc43c2cb9aadd88f1e038f9fc68d2d25c0bf70d3fc522c51d22f95aca8"
+    },
+    "special/tide-station/assets/previews/opening.webp": {
+      "bytes": 2200104,
+      "sha256": "179225d91066ba383063e39ea415245aee8feb4ebe60e28abbc6676db5f2276b"
+    },
+    "special/tide-station/assets/previews/xray.webp": {
+      "bytes": 574284,
+      "sha256": "c47bf898bc8bc7509ad3fbfcef8a4527ffa51e87a2e1dc7ba3e1a98c80c78df1"
+    },
+    "special/tide-station/assets/revision.py": {
+      "bytes": 18312,
+      "sha256": "db968d6359f96ae550a6c144c0e3b127d65a0adfbd60ba5b06955ddb9101c836"
+    },
+    "special/tide-station/assets/textures.py": {
+      "bytes": 1788,
+      "sha256": "bf263b456c0ba45c98f67e2b1c2960f195e2c045e3d5db8faf08695cb9791c28"
+    },
+    "special/tide-station/assets/tide-relief.json": {
+      "bytes": 124965,
+      "sha256": "95718e51ba125426702c5fc7882c05b3f7b4f99318120d4c2aa8d9686d52e88b"
+    },
+    "special/tide-station/assets/tide-relief.svg": {
+      "bytes": 1768,
+      "sha256": "75afa00a01495ed5f8fc7a7c13071ac91e118954e24c4e5326f7bf1d63876909"
+    },
+    "special/tide-station/assets/title.svg": {
+      "bytes": 2263,
+      "sha256": "6896c37670c75c1942a95a54f92b55b5a6c3cbbefbd7ae53e30c20009f5a84e5"
+    },
+    "special/tide-station/assets/vertex-ao.bin": {
+      "bytes": 816229,
+      "sha256": "73e9c27f9353832f2ccaf4844b67db6e1e33325cfe97ad245f4aaeb4de4eea07"
+    },
+    "special/tide-station/evidence/dissolve.png": {
+      "bytes": 11061363,
+      "sha256": "5d83439722989e55afd830f295a05abdac49917bd1a0e966eef0254a6e7de13e"
+    },
+    "special/tide-station/evidence/game.png": {
+      "bytes": 11321853,
+      "sha256": "25ec7a6b476bb5d6b9fcca625ef9173260d6bf5e7237f130c5241e08312fc62a"
+    },
+    "special/tide-station/evidence/landing.png": {
+      "bytes": 9868303,
+      "sha256": "be6790f1a8e7529034d1fcff5547e81aadf146dc9ca55fd6520e3ab934b21f93"
+    },
+    "special/tide-station/evidence/portrait.png": {
+      "bytes": 409418,
+      "sha256": "082764acfaa7157c87551326c55a8046f80855d7fd045b3cfca21115e2a52c8a"
+    },
+    "special/tide-station/evidence/webgl2.png": {
+      "bytes": 598809,
+      "sha256": "d27a9e61f1f705efea756bb3fe9f3b5a834694fee3f5eedde63b334f606ba184"
+    },
+    "special/tide-station/evidence/webgpu.png": {
+      "bytes": 594671,
+      "sha256": "df2a53803a92bdf0cabec0949cbe58f46610945975427d9ea1504ba8e4758b01"
+    },
+    "special/tide-station/evidence/xray.png": {
+      "bytes": 10001058,
+      "sha256": "94abe279f2617de98e25d18cf75f154b041735ba20836caa34398d3e64fadcf7"
+    },
+    "special/tide-station/examples/preset.json": {
+      "bytes": 311,
+      "sha256": "4894cc9f2f711312cbf8c92566ba74bed5bd6672f2a523961ce1eacab2fd2bb1"
+    },
+    "special/tide-station/examples/replay.json": {
+      "bytes": 262,
+      "sha256": "09e34914c5358cad8865b4335531b9f47f5a14d700bd6466affbc212c0358253"
+    },
+    "special/tide-station/explainer.html": {
+      "bytes": 4178,
+      "sha256": "2811bcdd31fd29a84768de5e6147e72bca962323a3c0ec895bf253fc926ed86a"
+    },
+    "special/tide-station/index.html": {
+      "bytes": 4204,
+      "sha256": "756f282fd98405d3a39e632aff033148f24827af0856543ec0265f4692f1518c"
+    },
+    "special/tide-station/live.html": {
+      "bytes": 209,
+      "sha256": "ad08816d195ac5234d5bc84e2b233aac8ca309f052e78fc65b76260a70450b42"
+    },
+    "special/tide-station/package.json": {
+      "bytes": 33,
+      "sha256": "a90fc33418afa2b9cbf4768524b021135b965ecdf993457505bfae3ac44a8428"
+    },
+    "special/tide-station/runtime/portal/brand.js": {
+      "bytes": 64,
+      "sha256": "c64222fcc073844b97da53a06551059819e19097ed9a301ff8a56d30933fe928"
+    },
+    "special/tide-station/runtime/portal/manifest.mjs": {
+      "bytes": 2638,
+      "sha256": "8e585a3e57861e416225eb69e7fc975189e1ad70b4557c4cfd1426775d118087"
+    },
+    "special/tide-station/runtime/shared/ext/device-tier.js": {
+      "bytes": 638,
+      "sha256": "22c569494c0717e4ab03d46f20eeb031d7d86e072df1e85bf9fce4696c483200"
+    },
+    "special/tide-station/runtime/shared/ext/input-resilience.js": {
+      "bytes": 495,
+      "sha256": "6e8aed1292f5ccbee7a345ebb81909203bf188ea49b9e5990bbeca407627e4e9"
+    },
+    "special/tide-station/runtime/shared/ext/watch-takeover.js": {
+      "bytes": 426,
+      "sha256": "4123df62fd596ae63ec5edcd485d9beb81464f3e347e1ff8cb87cf89a516f619"
+    },
+    "special/tide-station/runtime/vendor/three/LICENSE": {
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    "special/tide-station/runtime/vendor/three/build/three.core.js": {
+      "bytes": 395824,
+      "sha256": "9802c2314f06e6b2d21450e42065cda2c5d2a6a078bccbfa3deaebbab62e65b0"
+    },
+    "special/tide-station/runtime/vendor/three/build/three.module.js": {
+      "bytes": 369550,
+      "sha256": "7a56449a119bf4062a141628e04a30f4842d212b7119f8375803f5060f122bc5"
+    },
+    "special/tide-station/runtime/vendor/three/build/three.tsl.js": {
+      "bytes": 314893,
+      "sha256": "0989b6593ee4906f30394a5516f6997772ba777330c05784f3ec72547a2b10d5"
+    },
+    "special/tide-station/runtime/vendor/three/build/three.webgpu.js": {
+      "bytes": 450327,
+      "sha256": "d5df6227af07ece22525da04d8f67271f6ab35e910780ac3be0eb118c5eb6c9f"
+    },
+    "special/tide-station/runtime/vendor/three/examples/jsm/libs/draco/LICENSE": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "special/tide-station/runtime/vendor/three/examples/jsm/libs/draco/gltf/draco_decoder.wasm": {
+      "bytes": 192420,
+      "sha256": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac"
+    },
+    "special/tide-station/runtime/vendor/three/examples/jsm/libs/draco/gltf/draco_wasm_wrapper.js": {
+      "bytes": 58456,
+      "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6"
+    },
+    "special/tide-station/runtime/vendor/three/examples/jsm/loaders/DRACOLoader.js": {
+      "bytes": 7620,
+      "sha256": "a50001bfb719c2bb3b3db5e6e537b16a2bc5162c437ebd568fa6bf6fef5d4c14"
+    },
+    "special/tide-station/runtime/vendor/three/examples/jsm/loaders/GLTFLoader.js": {
+      "bytes": 46620,
+      "sha256": "2310aea77c9b02b862a56c7044491d066ae777feb7e026b38a02332c44de4cfa"
+    },
+    "special/tide-station/runtime/vendor/three/examples/jsm/utils/BufferGeometryUtils.js": {
+      "bytes": 14204,
+      "sha256": "cad1ed8eb5ae4e48ca1cdc0291ba59cd1f3b551ba645d2494a72247ecfb7a51f"
+    },
+    "special/tide-station/runtime/vendor/three/examples/jsm/utils/SkeletonUtils.js": {
+      "bytes": 4123,
+      "sha256": "b74a53e241d9c4850359456426e0697a9da0d64555171a7e13ca88218b8a100c"
+    },
+    "special/tide-station/serve.mjs": {
+      "bytes": 1799,
+      "sha256": "b3c9caa6cbedca0f8ed843895d2e9578c0a11fd8584467a4cb9b8fe56ffca28b"
+    },
+    "special/tide-station/src/assets.js": {
+      "bytes": 9360,
+      "sha256": "76e6255e7d1d1bb92f629cdc9bb2d25535f9a5bcf7abb421137d0ecb642b6880"
+    },
+    "special/tide-station/src/bootstrap.js": {
+      "bytes": 732,
+      "sha256": "c95040c78c2405653e083120b4a5ce7e6d5e54640435b2e6eb5f831cfb3674fb"
+    },
+    "special/tide-station/src/bridge.js": {
+      "bytes": 870,
+      "sha256": "66fb3b5409c3a30a636b97a4fbca8253ef22819cd0bcfd1f6335fef3c065cece"
+    },
+    "special/tide-station/src/effects.js": {
+      "bytes": 12417,
+      "sha256": "30b31f467b5afa66d9d73307f93072814473c9c52990005633cb8dc7fa7cc867"
+    },
+    "special/tide-station/src/folio.js": {
+      "bytes": 12698,
+      "sha256": "9503cefabec76f2049bd8f88f6fad3ca59c18e7f54e7b464f484738544168b7b"
+    },
+    "special/tide-station/src/foundry.js": {
+      "bytes": 2655,
+      "sha256": "9a691881b265d81eac0af9d1cb1820e23780627d5539c82841b25520ad2c4b93"
+    },
+    "special/tide-station/src/game.js": {
+      "bytes": 11854,
+      "sha256": "9783fcdb5a315101f73ccc9cc3189a72575b611638bd90e7427d0a25d191604f"
+    },
+    "special/tide-station/src/main.js": {
+      "bytes": 19398,
+      "sha256": "c9f16796bdf7eb12a88a3ae8d729ce18a398af0946a4ec8017dfebcdffc816ac"
+    },
+    "special/tide-station/src/optics.js": {
+      "bytes": 16738,
+      "sha256": "6289afaf91fa360ae210f0d99638f9fc833be0c7019ad049c3523624e92d5e4d"
+    },
+    "special/tide-station/src/sound.js": {
+      "bytes": 5313,
+      "sha256": "364ee128ac500e102eed31aa15f3eab92f21fe9a3c32217e2afd91d6c7c76cc9"
+    },
+    "special/tide-station/src/studio.js": {
+      "bytes": 6300,
+      "sha256": "c8c02d02e0f2bea0dbc135a785bd5913cb05124336ae72cef94b9dd5a8d7a3d4"
+    },
+    "special/tide-station/src/torrent.js": {
+      "bytes": 5034,
+      "sha256": "5c0e0497d338b0a18f399999e150654c787c1ed04f56f9bbf954f37ae72a65b2"
+    },
+    "special/tide-station/src/world.js": {
+      "bytes": 19954,
+      "sha256": "fc9e8c30c0f922f49a78e87a76955d3e1f90dc757d95b59175666352713087ae"
+    },
+    "special/tide-station/style.css": {
+      "bytes": 14240,
+      "sha256": "63f4c47e61d4878004f200d8bee737e925dfc0b93db17b1ec9a4b7a0c6fa6a30"
+    },
+    "special/tide-station/tests/unit.mjs": {
+      "bytes": 2544,
+      "sha256": "87ac184bf76e96590b7ff366c8c686fbdc20a95a3c7842e659cb4f881701b9d4"
+    },
+    "special/tide-station/verify.mjs": {
+      "bytes": 13990,
+      "sha256": "941ecbf031f5cd34556acbfedd504dd04a753c288f828bdfacb7694b91778e8e"
+    }
+  },
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "threads": 9,
+  "node": "v24.24.0",
+  "os": "linux 6.18.64",
+  "browser": "158.0.8127.0",
+  "software": true,
+  "units": {
+    "checks": 21,
+    "passed": true
+  },
+  "remount": [
+    {
+      "iteration": 1,
+      "calls": 235,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "rafCancelled": true,
+      "eventsAborted": true
+    },
+    {
+      "iteration": 2,
+      "calls": 235,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "rafCancelled": true,
+      "eventsAborted": true
+    },
+    {
+      "iteration": 3,
+      "calls": 235,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "rafCancelled": true,
+      "eventsAborted": true
+    },
+    {
+      "iteration": 4,
+      "calls": 235,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "rafCancelled": true,
+      "eventsAborted": true
+    },
+    {
+      "iteration": 5,
+      "calls": 235,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "rafCancelled": true,
+      "eventsAborted": true
+    },
+    {
+      "iteration": 6,
+      "calls": 235,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "rafCancelled": true,
+      "eventsAborted": true
+    },
+    {
+      "iteration": 7,
+      "calls": 235,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "rafCancelled": true,
+      "eventsAborted": true
+    },
+    {
+      "iteration": 8,
+      "calls": 235,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "rafCancelled": true,
+      "eventsAborted": true
+    },
+    {
+      "iteration": 9,
+      "calls": 235,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "rafCancelled": true,
+      "eventsAborted": true
+    },
+    {
+      "iteration": 10,
+      "calls": 235,
+      "memory": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "ownedCanvases": 0,
+      "rafCancelled": true,
+      "eventsAborted": true
+    }
+  ],
+  "webgl2Med": {
+    "drawCalls": 584,
+    "triangles": 698249,
+    "activeOpticsPasses": 5,
+    "mirrorPasses": 1,
+    "rainCount": 2150,
+    "samples": 12,
+    "fps": 0.3308929974769409,
+    "p50": 3023.7000000001863,
+    "p95": 4755.899999999441,
+    "backend": "WebGL2 / GLSL",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "assets": "Draco + AO",
+    "tier": "med",
+    "scale": 0.9,
+    "css": [
+      800,
+      450
+    ],
+    "buffer": [
+      720,
+      405
+    ],
+    "input": "无锁",
+    "takeovers": 0,
+    "blocked": 0
+  },
+  "webgl2Low": {
+    "drawCalls": 584,
+    "triangles": 698249,
+    "activeOpticsPasses": 0,
+    "mirrorPasses": 0,
+    "rainCount": 680,
+    "samples": 12,
+    "fps": 1.1684973124563296,
+    "p50": 827.0999999996275,
+    "p95": 1135.7000000001863,
+    "backend": "WebGL2 / GLSL",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "assets": "Draco + AO",
+    "tier": "low",
+    "scale": 0.72,
+    "css": [
+      800,
+      450
+    ],
+    "buffer": [
+      576,
+      324
+    ],
+    "input": "无锁",
+    "takeovers": 0,
+    "blocked": 0
+  },
+  "webgpuMed": {
+    "drawCalls": 584,
+    "triangles": 698249,
+    "activeOpticsPasses": 5,
+    "mirrorPasses": 1,
+    "rainCount": 2150,
+    "samples": 12,
+    "fps": 0.6078688624240625,
+    "p50": 1528.3999999994412,
+    "p95": 2780.100000000559,
+    "backend": "WebGPU / TSL",
+    "device": "google swiftshader ",
+    "assets": "Draco + AO",
+    "tier": "med",
+    "scale": 0.9,
+    "css": [
+      800,
+      450
+    ],
+    "buffer": [
+      720,
+      405
+    ],
+    "input": "无锁",
+    "takeovers": 0,
+    "blocked": 0
+  },
+  "webgpuLow": {
+    "drawCalls": 584,
+    "triangles": 698249,
+    "activeOpticsPasses": 0,
+    "mirrorPasses": 0,
+    "rainCount": 680,
+    "samples": 12,
+    "fps": 1.3053126223732963,
+    "p50": 747.6000000005588,
+    "p95": 906,
+    "backend": "WebGPU / TSL",
+    "device": "google swiftshader ",
+    "assets": "Draco + AO",
+    "tier": "low",
+    "scale": 0.72,
+    "css": [
+      800,
+      450
+    ],
+    "buffer": [
+      576,
+      324
+    ],
+    "input": "无锁",
+    "takeovers": 0,
+    "blocked": 0
+  },
+  "fallback": {
+    "drawCalls": 337,
+    "triangles": 577977,
+    "activeOpticsPasses": 0,
+    "mirrorPasses": 0,
+    "rainCount": 680,
+    "samples": 0,
+    "fps": 0,
+    "p50": 0,
+    "p95": 0,
+    "backend": "WebGL2 / GLSL",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "assets": "procedural",
+    "tier": "low",
+    "scale": 0.71875,
+    "css": [
+      640,
+      360
+    ],
+    "buffer": [
+      460,
+      259
+    ],
+    "input": "无锁",
+    "takeovers": 0,
+    "blocked": 0
+  },
+  "lab": {
+    "assets": "Draco + AO",
+    "hits": 0,
+    "banked": 600,
+    "pending": 0,
+    "multiplier": 1,
+    "charge": 0,
+    "overdrive": 0,
+    "slope": 1.1,
+    "deposits": 1,
+    "tasks": [
+      true,
+      true,
+      true
+    ],
+    "zeta": 0.36,
+    "replay": null,
+    "height": 720,
+    "width": 1280
+  },
+  "checks": {
+    "initial": [
+      false,
+      1,
+      "single-gate",
+      6,
+      "Draco + AO"
+    ],
+    "safe": true,
+    "auto": true,
+    "single": {
+      "hits": 0,
+      "banked": 600,
+      "pending": 0,
+      "multiplier": 1,
+      "charge": 0,
+      "overdrive": 0,
+      "slope": 1,
+      "deposits": 1
+    },
+    "saved": {
+      "hits": 0,
+      "banked": 7600,
+      "pending": 0,
+      "multiplier": 1,
+      "charge": 1,
+      "overdrive": 0,
+      "slope": 1,
+      "deposits": 1
+    },
+    "boost": true,
+    "duration": 7.5,
+    "tool": 2,
+    "anchor": 3.711666666666622,
+    "beacon": true,
+    "paused": true,
+    "demo": {
+      "hits": 1,
+      "banked": 0,
+      "pending": 200,
+      "multiplier": 1,
+      "charge": 0,
+      "overdrive": 0,
+      "slope": 1,
+      "deposits": 0
+    },
+    "take": [
+      "play",
+      0,
+      0
+    ],
+    "explore": [
+      0,
+      false
+    ],
+    "off": {
+      "drawCalls": 136,
+      "triangles": 515399,
+      "activeOpticsPasses": 0,
+      "mirrorPasses": 1,
+      "rainCount": 2150,
+      "samples": 0,
+      "fps": 0,
+      "p50": 0,
+      "p95": 0,
+      "backend": "WebGL2 / GLSL",
+      "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "assets": "Draco + AO",
+      "tier": "med",
+      "scale": 0.9,
+      "css": [
+        800,
+        450
+      ],
+      "buffer": [
+        720,
+        405
+      ],
+      "input": "无锁",
+      "takeovers": 1,
+      "blocked": 0
+    },
+    "drops": 1,
+    "bloom": 4,
+    "volume": 2,
+    "low": {
+      "drawCalls": 136,
+      "triangles": 515399,
+      "activeOpticsPasses": 0,
+      "mirrorPasses": 0,
+      "rainCount": 680,
+      "samples": 0,
+      "fps": 0,
+      "p50": 0,
+      "p95": 0,
+      "backend": "WebGL2 / GLSL",
+      "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "assets": "Draco + AO",
+      "tier": "low",
+      "scale": 0.72,
+      "css": [
+        800,
+        450
+      ],
+      "buffer": [
+        576,
+        324
+      ],
+      "input": "无锁",
+      "takeovers": 1,
+      "blocked": 0
+    }
+  },
+  "resize": [
+    [
+      [
+        390,
+        844
+      ],
+      [
+        280,
+        607
+      ]
+    ],
+    [
+      [
+        1440,
+        700
+      ],
+      [
+        1036,
+        504
+      ]
+    ],
+    [
+      [
+        844,
+        390
+      ],
+      [
+        607,
+        280
+      ]
+    ]
+  ],
+  "landing": {
+    "drawCalls": 98,
+    "triangles": 422911,
+    "activeOpticsPasses": 5,
+    "mirrorPasses": 1,
+    "rainCount": 4100,
+    "samples": 0,
+    "fps": 0,
+    "p50": 0,
+    "p95": 0,
+    "backend": "WebGL2 / GLSL",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "assets": "Draco + AO",
+    "tier": "high",
+    "scale": 1,
+    "css": [
+      3840,
+      2160
+    ],
+    "buffer": [
+      3840,
+      2160
+    ],
+    "input": "无锁",
+    "takeovers": 0,
+    "blocked": 0,
+    "sha256": "be6790f1a8e7529034d1fcff5547e81aadf146dc9ca55fd6520e3ab934b21f93",
+    "bytes": 9868303
+  },
+  "round": {
+    "mode": "play",
+    "stage": "multi-gate",
+    "armed": true,
+    "targets": 4,
+    "seed": 1503,
+    "ledger": {
+      "hits": 2,
+      "banked": 1000,
+      "pending": 1200,
+      "multiplier": 2,
+      "charge": 0,
+      "overdrive": 0,
+      "slope": 1,
+      "deposits": 1
+    }
+  },
+  "game": {
+    "drawCalls": 606,
+    "triangles": 715027,
+    "activeOpticsPasses": 5,
+    "mirrorPasses": 1,
+    "rainCount": 4100,
+    "samples": 0,
+    "fps": 0,
+    "p50": 0,
+    "p95": 0,
+    "backend": "WebGL2 / GLSL",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "assets": "Draco + AO",
+    "tier": "high",
+    "scale": 1,
+    "css": [
+      3840,
+      2160
+    ],
+    "buffer": [
+      3840,
+      2160
+    ],
+    "input": "无锁",
+    "takeovers": 0,
+    "blocked": 0,
+    "sha256": "25ec7a6b476bb5d6b9fcca625ef9173260d6bf5e7237f130c5241e08312fc62a",
+    "bytes": 11321853
+  },
+  "section": {
+    "zeta": 0.36,
+    "panelWidth": 1022.625,
+    "scrollHeight": 704,
+    "clientHeight": 704
+  },
+  "xray": {
+    "drawCalls": 636,
+    "triangles": 743283,
+    "activeOpticsPasses": 5,
+    "mirrorPasses": 1,
+    "rainCount": 4100,
+    "samples": 4,
+    "fps": 0.05017574053121068,
+    "p50": 20819.799999999814,
+    "p95": 21774,
+    "backend": "WebGL2 / GLSL",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "assets": "Draco + AO",
+    "tier": "high",
+    "scale": 1,
+    "css": [
+      3840,
+      2160
+    ],
+    "buffer": [
+      3840,
+      2160
+    ],
+    "input": "无锁",
+    "takeovers": 0,
+    "blocked": 0,
+    "sha256": "94abe279f2617de98e25d18cf75f154b041735ba20836caa34398d3e64fadcf7",
+    "bytes": 10001058
+  },
+  "hit": {
+    "hits": 1,
+    "banked": 0,
+    "pending": 200,
+    "multiplier": 1,
+    "charge": 0,
+    "overdrive": 0,
+    "slope": 1,
+    "deposits": 0
+  },
+  "dissolve": {
+    "drawCalls": 368,
+    "triangles": 594609,
+    "activeOpticsPasses": 5,
+    "mirrorPasses": 1,
+    "rainCount": 4100,
+    "samples": 0,
+    "fps": 0,
+    "p50": 0,
+    "p95": 0,
+    "backend": "WebGL2 / GLSL",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "assets": "Draco + AO",
+    "tier": "high",
+    "scale": 1,
+    "css": [
+      3840,
+      2160
+    ],
+    "buffer": [
+      3840,
+      2160
+    ],
+    "input": "无锁",
+    "takeovers": 0,
+    "blocked": 0,
+    "sha256": "5d83439722989e55afd830f295a05abdac49917bd1a0e966eef0254a6e7de13e",
+    "bytes": 11061363
+  }
+}
