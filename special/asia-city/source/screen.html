@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#191814"><title>ASIA CITY · 亚洲城市文化国际海报展 · 穿屏入展 R2.2</title>
+<style>
+*{box-sizing:border-box}body{background:#161512;margin:0;display:grid;place-items:center;height:100vh;height:100dvh;overflow:hidden;color:#fff;text-rendering:optimizeLegibility;font:500 13px/1.3 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(100vw,177.7778vh);width:min(100vw,177.7778dvh);aspect-ratio:16/9;overflow:hidden;position:relative;background:#fcf8ed;user-select:none}
+canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+footer{display:flex;align-items:center;justify-content:space-between;padding:40px 2.2% max(1.2%,env(safe-area-inset-bottom));position:absolute;bottom:0;left:0;right:0;gap:14px;background:linear-gradient(transparent,#100e0985);transition:opacity .35s}
+main.clean footer{opacity:0;pointer-events:none}main.clean canvas{cursor:none}
+button{border:none;letter-spacing:.06em;color:#fff;font:inherit;cursor:pointer;background:transparent;min-height:40px;padding:0 7px;font-weight:600;white-space:nowrap}
+button:hover,button:focus-visible{color:#fff5a6}button:focus-visible,input:focus-visible{outline:2px solid #fa5}
+#play{font-size:15px;min-width:64px}output{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12px;font-weight:650}input{appearance:none;height:26px;width:100%;background:transparent;cursor:pointer;margin:0;min-width:24px;touch-action:none}
+input::-webkit-slider-runnable-track{background:linear-gradient(to right,#e74429 var(--done,0%),#ffffffad var(--done,0%));height:2px}input::-webkit-slider-thumb{appearance:none;background:white;width:9px;height:9px;border-radius:50%;margin-top:-3.5px}
+input::-moz-range-track{height:2px;background:#ffffffab}input::-moz-range-thumb{border:none;width:9px;height:9px;background:white}
+#status{position:absolute;top:0;left:0;inset:0;display:grid;place-items:center;pointer-events:none;font:bold 17px/1.5 system-ui;letter-spacing:.06em;color:#222;background:#faf6eb}
+#status[hidden]{display:none}
+@media(max-width:660px){footer{gap:4px;padding:13px 6px 3px}button,#play{font-size:11px}output{display:none}#play{min-width:0}}
+
+[hidden]{display:none!important}
+#nav{position:absolute;top:3%;right:2%;display:flex;gap:6px;transition:.26s}
+#nav button{background:#1d1b18e6;border-radius:24px;min-height:38px;padding:0 16px;font-size:13px}
+main.clean #nav{opacity:0;pointer-events:none}
+#page{position:fixed;inset:0;z-index:40;background:#f7f5f0;color:#21201c;display:grid;grid-template-columns:1.12fr 1fr;align-items:center;padding:5vh 7vw;gap:6vw;overflow:auto}
+#artwork{max-height:87dvh;max-width:100%;margin:auto;display:block;object-fit:contain;box-shadow:4px 9px 32px #2915051f;cursor:zoom-in}
+#page.zoom #artwork{position:fixed;inset:0;z-index:2;width:100%;height:100%;max-height:100%;background:#28241fee;object-fit:contain;cursor:zoom-out}
+#page button,#chapter button{color:inherit;font-weight:600;padding:0}
+#list{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;max-width:490px;margin-top:3.2vh}
+#list button{min-height:0;display:block;opacity:.55}
+#list button.active,#list button:hover{opacity:1}
+#list button.active{outline:2px solid #f34824;outline-offset:1px}
+#list img{width:100%;display:block;aspect-ratio:568/812}
+h1{font-weight:800;font-size:clamp(27px,4.1vw,72px);line-height:1.17;letter-spacing:-.045em;margin:.28em 0}
+#idline,#caption{font-size:12px;letter-spacing:.09em}
+#idline{color:#a12610;font-weight:750}
+#note{font-size:clamp(15px,1.17vw,21px);line-height:1.74;margin:2.2vh 0;max-width:27em}
+#back{position:absolute;right:4%;top:3%}
+#chapter{position:absolute;top:calc(3% + 46px);right:2%;padding:9px 19px;background:#fffdf7f7;color:#201e19;border-radius:14px;width:min(75%,307px);box-shadow:0 9px 45px #26130422;z-index:15;max-height:68%;overflow:auto}
+#chapter button{text-align:left;display:flex;align-items:center;gap:16px;border-bottom:1px solid #251f161a;width:100%}
+#chapter b{color:#a12610;font:500 12px monospace}
+#page .navp{display:flex;justify-content:space-between;max-width:490px;border-top:1px solid #a9998559}
+#page #back{z-index:3;background:#22211e;color:white;padding:0 16px;border-radius:50px}
+#page #origin{display:inline-block;color:#8d2410;margin-top:1.4em;text-decoration:none}
+a{color:inherit}
+#backup{position:absolute;inset:0;height:100%;width:100%;background:#171511}
+main.fallback footer{display:none}main.fallback #nav{opacity:1;pointer-events:auto}
+@media(orientation:portrait) and (max-width:680px){#page{grid-template-columns:1fr;gap:2vh;display:block;padding-bottom:8vh}#artwork{max-height:51dvh;position:static;margin-bottom:2vh}#page #back{position:fixed}}
+@media(max-width:680px),(max-height:480px){#nav button{min-height:29px;padding:0 9px;font-size:11px}#chapter{top:calc(3% + 33px)}#list{grid-template-columns:repeat(6,1fr);max-width:290px}#page{align-items:start;padding-top:50px}#artwork{max-height:80dvh;position:relative;top:0}#back{top:4px}#note{font-size:13px}}
+@media(max-aspect-ratio:4/5){#page{display:flex;flex-direction:column;align-items:center;gap:17px}#artwork{height:47dvh;position:static}#details{width:94%;max-width:420px}#note{margin:.8em 0}#list{max-width:none}}
+</style></head><body><main id="show">
+<canvas id="stage" aria-label="亚洲城市文化国际海报展。点击播放，水平拖动检查动作，鼠标移动调整星环视角，空格暂停，左右方向键逐帧，H 隐藏控制条。" tabindex="0"></canvas>
+<video id="backup" controls playsinline preload="none" hidden></video>
+<nav id="nav"><button id="chap" aria-expanded="false">展线</button><button id="slow">看原作 ↗</button></nav>
+<div id="chapter" hidden></div>
+<section id="page" role="dialog" aria-modal="true" aria-label="画册慢看" hidden>
+<button id="back">返回展厅 ×</button><img id="artwork" alt=""><section id="details">
+<div id="idline"></div><h1 id="artTitle"></h1><b id="caption"></b><p id="note"></p>
+<div class="navp"><button id="prev">← 上一幅</button><button id="next">下一幅 →</button></div>
+<div id="list"></div><a href="film/ASIA-CITY_R2.2_35s.mp4" target="_blank" rel="noopener" style="margin-right:1.4em">独立放映 ↗</a><a id="origin" href="original/Asia-City.html" target="_blank" rel="noopener">打开原始互动研究 ↗</a></section></section>
+<footer><button id="play">▶ 放映</button><input type="range" id="seek" aria-label="镜头时间" min="0" max="35" step=".001" value="0"><output id="clock">00.00 / 35.00</output><button id="audio">声音 开</button><button id="full">全屏</button></footer>
+<aside id="status">ASIA CITY　·　展开纸页</aside></main>
+<script>
+'use strict'
+/* R2.2 · 本地 WebGL 2 演绎。字形依展览题签量取。展览与海报著作权归相应权利人。
+   原件采用所附 Asia-City.html 内的 12 幅海报、图层、展览声音及骆驼曲面运动。 */
+%%CODE%%
+const $=id=>document.getElementById(id), cv=$('stage'),show=$('show'),seek=$('seek'),clock=$('clock'),play=$('play'),statusText=$('status')
+const works=%%WORKS%%;const audio=new Audio('%%SOUND%%')
+audio.preload='auto'
+const sources=%%ART%%;const imgs=sources.map(s=>{const a=new Image();a.src=s;return a})
+let pending=true,draw,playing=false,t=0,px=0,py=0,ux=0,uy=0,anchor=0,base=0,drag,request=0,dirty=true,quality=1,speed=0,lastDraw=0,hideTimer,showcase=true
+function resize(){
+ let w=Math.min(1920,Math.max(480,cv.clientWidth*Math.min(window.devicePixelRatio||1,2)*quality))
+ cv.width=Math.round(w/16)*16;cv.height=cv.width/16*9;dirty=true;ask()
+}
+function ask(){if(!pending&&!request)request=requestAnimationFrame(loop)}
+function reveal(){
+ clearTimeout(hideTimer);show.classList.remove('clean')
+ if(playing)hideTimer=setTimeout(()=>show.classList.add('clean'),900)
+}
+function resetClock(){base=t;anchor=performance.now()}
+function jump(q){
+ showcase=false;t=Math.min(35,Math.max(0,q));dirty=true
+ if(playing){audio.currentTime=t;resetClock()}
+ ask()
+}
+function pause(){
+ playing=false;audio.pause();play.innerText=t>=34.999?'↻ 重放':'▶ 放映';reveal()
+}
+function run(){
+ if(pending)return
+ menu(false)
+ if(t>=34.999||showcase){t=0;px=py=ux=uy=0;showcase=false}
+ resetClock();audio.currentTime=t
+ playing=true;play.innerText='Ⅱ 暂停';lastDraw=0;speed=0
+ audio.play().catch(()=>{});reveal();ask()
+}
+function toggle(){playing?pause():run()}
+function loop(now){
+ request=0
+ if(pending)return
+ if(playing)t=Math.min(35,Math.max(0,base+(now-anchor)*.001))
+ if(playing&&t<34.99&&audio.readyState>=2&&!audio.paused&&Math.abs(audio.currentTime-t)>.13){t=audio.currentTime;resetClock()}
+ let animate=Math.abs(ux-px)+Math.abs(uy-py)>.001
+ if(animate){ux+=(px-ux)*.16;uy+=(py-uy)*.16}
+ if(dirty||playing||animate){
+   try{draw(0,showcase?2.29:t,ux,uy,true)}catch(error){fallback(error);return}
+   seek.value=t;seek.style.setProperty('--done',t/35*100+'%')
+   clock.textContent=t.toFixed(2).padStart(5,'0')+' / 35.00'
+   dirty=false
+ }
+ if(playing&&lastDraw&&now-lastDraw>43)speed++
+ else speed=Math.max(0,speed-1)
+ lastDraw=now
+ if(playing&&speed>6&&quality>.46){quality=Math.max(.46,quality*.76);speed=0;resize()}
+ if(t>=35&&playing)pause()
+ if(playing||animate||dirty)ask()
+}
+play.onclick=toggle;seek.oninput=()=>{pause();jump(+seek.value)}
+$('audio').onclick=()=>{audio.muted=!audio.muted;$('audio').innerText=audio.muted?'声音 关':'声音 开';reveal()}
+$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await show.requestFullscreen()}catch{}reveal()}
+cv.onpointerdown=e=>{
+ if(pending||drag)return
+ cv.setPointerCapture(e.pointerId)
+ drag=[e.clientX,t,e.pointerId,0]
+}
+cv.onpointermove=e=>{
+ if(drag){
+  if(e.pointerId!==drag[2])return
+  let dx=e.clientX-drag[0];if(Math.abs(dx)>4||drag[3]){drag[3]=1;pause();jump(drag[1]+35*dx/cv.clientWidth)}
+ }else{
+  let b=cv.getBoundingClientRect()
+  px=((e.clientX-b.left)/b.width-.5)*.93;py=(.5-(e.clientY-b.top)/b.height)*.58
+  ask();reveal()
+ }
+}
+cv.onpointerup=e=>{if(drag&&e.pointerId===drag[2]){if(!drag[3])toggle();drag=null}}
+cv.onpointercancel=cv.onlostpointercapture=()=>{drag=null}
+cv.onpointerleave=()=>{px=py=0;ask()}
+cv.onwheel=e=>{e.preventDefault();pause();jump(t+Math.max(-.6,Math.min(.6,e.deltaY*.003)))}
+const page=$('page'),chapter=$('chapter'),backup=$('backup')
+let wasPlaying=false,selected=0
+function pick(i){
+ selected=(i+12)%12
+ const [title,author,note]=works[selected]
+ $('artwork').src=sources[selected];$('artwork').alt=title
+ $('idline').textContent='ASIA CITY   /   '+String(selected+1).padStart(2,'0')+'   /   12'
+ $('artTitle').textContent=title;$('caption').textContent=author+([2,3,7,8,10,11].includes(selected)?'　·　画面索引':'　·　画册选页');$('note').textContent=note
+ Array.from($('list').children).forEach((a,j)=>{a.classList.toggle('active',j===selected);a.setAttribute('aria-pressed',j===selected?'true':'false')})
+}
+works.forEach(([title],i)=>{
+ let b=document.createElement('button'),a=new Image();a.alt=title;a.src=sources[i];b.onclick=()=>pick(i);b.appendChild(a);$('list').appendChild(b)
+})
+function menu(on){chapter.hidden=!on;$('chap').setAttribute('aria-expanded',String(on))}
+$('chap').onclick=()=>{if(!pending)pause();else backup.pause();menu(chapter.hidden)}
+const cues=[[0,'动态视觉入画'],[3.75,'字形与海报星环'],[9.4,'骆驼破纸'],[15,'叶脉移光'],[20.78,'折页成馆'],[27.1,'穿屏入展']]
+function cue(i){
+ if(pending){if(backup.src){menu(false);backup.currentTime=cues[i][0];backup.play().catch(()=>{})}return}
+ menu(false);pause();jump(cues[i][0]);resetClock();run()
+}
+cues.forEach(([time,label],i)=>{let b=document.createElement('button');let n=document.createElement('b');n.textContent=time.toFixed(2).padStart(5,'0');b.appendChild(n);b.appendChild(document.createTextNode(label));b.onclick=()=>cue(i);chapter.appendChild(b)})
+$('slow').onclick=()=>{
+ menu(false);wasPlaying=pending?!backup.paused:playing
+ if(pending)backup.pause();else pause()
+ let q=pending?backup.currentTime:t
+ pick(q<7?4:q<14.15?0:q<22.36?1:q<27.07?2:q<28.68?5:q<30.96?0:8)
+ page.hidden=false;$('back').focus()
+}
+$('artwork').onclick=()=>page.classList.toggle('zoom')
+$('back').onclick=()=>{if(page.classList.contains('zoom')){page.classList.remove('zoom');return}page.hidden=true;$('slow').focus();if(wasPlaying){if(pending)backup.play().catch(()=>{});else run()}}
+$('prev').onclick=()=>pick(selected-1);$('next').onclick=()=>pick(selected+1)
+window.onkeydown=e=>{
+ if(!page.hidden){
+   if(e.key==='Escape')$('back').onclick()
+   if(e.key==='ArrowLeft')pick(selected-1)
+   if(e.key==='ArrowRight')pick(selected+1)
+   return
+ }
+ if(e.key==='Escape')menu(false)
+ if(e.key>='1'&&e.key<='6'&&e.key.length===1){cue(+e.key-1);return}
+ if(e.code==='Space'&&e.target?.tagName==='BUTTON'&&e.target!==play)return
+ if(pending)return
+ if(e.code==='Space'){toggle();e.preventDefault()}
+ if(e.key.startsWith('Arrow')){e.preventDefault();pause();jump(t+(e.key==='ArrowLeft'||e.key==='ArrowDown'?-1:1)/30)}
+ if(e.key.toLowerCase()==='h'){clearTimeout(hideTimer);show.classList.toggle('clean')}
+ if(e.key.toLowerCase()==='r'){pause();jump(0)}
+}
+for(const panel of [document.querySelector('footer'),$('nav')]){panel.onpointerenter=()=>{reveal();clearTimeout(hideTimer)};panel.onpointerleave=reveal}
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)pause()})
+cv.addEventListener('webglcontextlost',()=>fallback(new Error('图形上下文已断开')))
+const sp=new URLSearchParams(location.search)
+if(sp.has('film'))fallback()
+else Promise.all(imgs.map(i=>i.decode())).then(()=>{
+ draw=gpu(cv,imgs);pending=false;resize()
+ if(sp.has('clean'))show.classList.add('clean')
+ const initT=sp.has('t')?Math.min(35,Math.max(0,+sp.get('t')||0)):2.29
+ if(sp.has('t')){showcase=false;t=initT}
+ draw(0,initT,0,0,true);statusText.hidden=true;new ResizeObserver(resize).observe(show)
+}).catch(fallback)
+function fallback(err){if(backup.src)return;pause();pending=true;statusText.hidden=true;show.classList.add('fallback');cv.hidden=true;backup.hidden=false;backup.src='film/ASIA-CITY_R2.2_35s.mp4';backup.onerror=()=>{statusText.hidden=false;statusText.textContent='请将完整展包解压后再打开，或直接播放 film 目录里的影片。'};if(err)console.warn('切换至包内影片',err);backup.onloadedmetadata=()=>{backup.currentTime=t}}
+</script></body></html>
