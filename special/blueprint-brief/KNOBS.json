@@ -1,0 +1,24 @@
+{
+  "schema": "gewu.c201.knobs/1",
+  "scope": "初值为深夜独居书桌伴读。切换情境使用场景预设。视角不写入立项单。",
+  "knobs": [
+    {"key":"scene","label":"生活情境","min":0,"max":3,"step":1,"default":0,"unit":"索引","options":["深夜独居书桌伴读","家宴团圆共读","茶席候水静伴","旅途随身减压"]},
+    {"key":"memory","label":"动态记忆与情境回应程度","min":0,"max":100,"step":1,"default":82,"unit":"分","breaks":[30,70]},
+    {"key":"morph","label":"骨线转译","min":0,"max":100,"step":1,"default":100,"unit":"%"},
+    {"key":"force","label":"强加芯片与屏幕","min":0,"max":1,"step":1,"default":false,"unit":"布尔"},
+    {"key":"sensor","label":"感官","min":0,"max":5,"step":1,"default":0,"unit":"索引","options":["抚摸","趋近","环境光","声响包络","倾角","磁吸"]},
+    {"key":"out","label":"表达多选","min":0,"max":4,"step":1,"default":[0,1],"unit":"索引组","options":["双圆屏眼神","轻摆耳","呼吸微光","木腔轻声","静默"],"exclusive":4,"overloadAt":4},
+    {"key":"price","label":"目标单价","min":35,"max":299,"step":1,"default":199,"unit":"CNY"},
+    {"key":"power","label":"续航与供电","min":0,"max":2,"step":1,"default":2,"unit":"索引","options":["无电","有线供电","充电供电"]},
+    {"key":"cloud","label":"强制云端录音风险模拟","min":0,"max":1,"step":1,"default":false,"unit":"布尔"},
+    {"key":"yaw","label":"方位角","min":-180,"max":180,"step":0.35,"default":-27,"unit":"度","keyboardStep":6},
+    {"key":"pitch","label":"俯仰角","min":-18,"max":44,"step":0.24,"default":14,"unit":"度","keyboardStep":4},
+    {"key":"sound","label":"绘图纸声","min":0,"max":1,"step":1,"default":false,"unit":"布尔"}
+  ],
+  "presets":[
+    {"scene":0,"memory":82,"price":199,"power":2,"out":[0,1]},
+    {"scene":1,"memory":12,"price":49,"power":0,"out":[4]},
+    {"scene":2,"memory":43,"price":129,"power":1,"out":[1]},
+    {"scene":3,"memory":54,"price":129,"power":2,"out":[1]}
+  ]
+}
