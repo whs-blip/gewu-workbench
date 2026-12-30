@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><head><script>if(location.protocol==='file:')location.replace('../../labs/impasto-hotel/00-START.html#stills')</script><meta charset="utf-8"><title>午夜前的七扇门 · 图版放映室</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><style>
+@font-face{font-family:Hotel;src:url(runtime/hotel.woff2)}
+@font-face{font-family:Song;src:url(runtime/song.woff)}
+body{margin:4vh 6vw;background:#151813;color:#ffedba;font-family:Song,serif}
+h1{font:italic 42px Hotel}nav{display:flex;gap:15px;flex-wrap:wrap}button,a{background:none;border:none;color:inherit;font:16px Song,serif;cursor:pointer;text-decoration:none}button:hover,a:hover{color:white}#out{width:100%;height:auto;margin-top:2vh;display:block}
+</style></head><body><h1>Hôtel de l’An 2000　/　Planches</h1><nav><a href="./">← 旅馆</a><a href="../../labs/impasto-hotel/">06 微台</a></nav><canvas id="out" width="3840" height="2160"></canvas><p id="status">正在准备画室</p>
+<script type="module">if(location.protocol!=="file:"){
+const {theatre}=await import('./runtime/film/theatre.js')
+const {sample}=await import('./runtime/film/reel.mjs')
+const files=['01-lobby-1999','02-atelier-204','03-nouvelle-308','04-riviera-501','05-cutaway-shader','06-lab','07-caveau','08-jardin','09-pullman','10-minuit','11-CRT-R8']
+const frames=[10,1000,1354,1878,0,0,407,734,1589,2098,94]
+const out=document.querySelector('#out'),g=out.getContext('2d',{alpha:false}),v=await theatre(document.createElement('canvas'))
+await document.fonts.load('64px Hotel');await document.fonts.load('38px Song')
+function render(i){
+ const frame=(k,x=0,y=0,w=3840,h=2160,mode=0,cut=false,all=false)=>{
+    const {s,cam}=sample(k/24)
+    if(all)s.d.fill(1)
+    g.drawImage(v.render(s,w,h,{cam,passage:true,mode,cut}),x,y)
+ }
+ if(i!==4)frame(frames[i]);else{
+   g.fillStyle='#151914';g.fillRect(0,0,3840,2160)
+   frame(1000,72,178,1728,1814,0,true,true)
+   frame(12,1854,178,1906,855,2)
+   frame(12,1854,1137,1906,855)
+   g.font='italic 68px Hotel';g.fillStyle='#e3bd80';g.fillText('Hôtel de l’An 2000     /     Coupe',72,107)
+   g.font='38px Song, serif';g.fillText('01　原始几何　/　白模',1854,115)
+   g.fillText('02　油画贴图　/　沿边缘取样与高光扩散',1854,1101)
+   g.fillText('七层纵剖　　　金线　镜头轨迹　　　　青圈　门前声场示意',72,2081)
+   g.fillText('格 物 工 坊　　 ×　　 千 禧 旅 馆　1 9 9 9',1854,2081)
+ }
+ document.getElementById('status').textContent=files[i]+'　·　3840 × 2160　·　点画面保存 PNG'
+ out.onclick=()=>out.toBlob(b=>{let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=files[i]+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)})
+}
+for(let [i,label] of ['总台','阁楼','百叶','白纱','剖面','','爵士','花房','舷窗','零点','总台特写'].entries())if(label){
+ let b=document.createElement('button');b.textContent=files[i].slice(0,2)+' '+label;b.onclick=()=>render(i);document.querySelector('nav').append(b)
+}
+window.plates={render,files}
+if(!location.search)render(0)
+}</script></body></html>

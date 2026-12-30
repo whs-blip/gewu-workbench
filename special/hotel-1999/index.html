@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN"><head><script>if(location.protocol==='file:')location.replace('Hotel-1999-R9.html')</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="格物工坊 · AI 辅助制作的原创交互影像。巴黎，一九九九年最后的夜晚。"><link rel="icon" href="data:,"><title>千禧旅馆 1999 · Hôtel de l’An 2000</title>
+<link rel="stylesheet" href="runtime/film/night.css"></head><body>
+<canvas id="world" tabindex="0" aria-label="拖动环视，方向键移动，E 取钥匙、进电梯或推门"></canvas>
+<div class="shade"></div>
+<div id="frame">
+<header><div><h1>Hôtel de l’An 2000</h1><span>千 禧 旅 馆　 1 9 9 9</span></div>
+<div class="links"><button id="listen" title="声音 C" aria-label="开关声音"><i class="bars"><b></b><b></b><b></b><b></b><b></b></i><span>声音</span></button><button id="book">登记簿　<span>☰</span></button></div></header>
+<div class="entry">
+<div class="card"><small>PARIS　　 31 XII　1999　　 ·　　 23 h 58</small><h2>午夜前的七扇门</h2>
+<div class="choices"><a class="portalJump" href="passage.html">◯　穿门漫游</a><button id="start" disabled><em>▷</em><b id="enterText">点灯中</b></button><button id="explore" disabled>自由漫步　⟶</button></div></div>
+<aside>PLAN-SÉQUENCE<br><strong>01<span>:</span>30</strong></aside></div>
+<section class="playing">
+<div class="place"><small id="room"></small><span id="time"></span></div>
+<nav id="plate" aria-label="电梯"><div class="arc"><i></i></div></nav>
+<div class="console"><div class="dock">
+<div><button id="run">Ⅱ</button><button id="mode">自由漫步</button><small id="stamp"></small></div>
+<div><button id="lens">16 ∶ 9</button><button id="hide" title="H 再次显示">隐去界面</button><button id="screen" aria-label="全屏">⛶</button></div></div>
+<div class="track"><div id="ink"></div><div id="marks"></div><input type="range" id="seek" min="0" max="90" step="0.01" aria-label="电影时间轴" value="0"></div>
+</div>
+<div id="walk">
+<div id="pad"><i></i></div><button id="act">E</button>
+</div>
+</section>
+</div>
+<div id="caption"></div><div id="tip" role="status"></div>
+<dialog id="diary"><header><div><small>REGISTRE DES VOYAGEURS　·　N° 1999</small><h2>夜班登记簿</h2></div><button id="close" aria-label="关闭">×</button></header>
+<div id="leaves"></div><p>点房间可从到站开始放映。自由漫步时，拖动环视，点地面或用 WASD 行走，按 E 取钥匙、进电梯、开门。点黄铜楼钮可自动乘梯。</p>
+<div class="tools">
+<button id="long">七层长镜 90″</button><button id="short">四层长镜 60″</button>
+<button id="styleB">油画剥层 B</button><button id="xray">建筑剖面 X</button><button id="sub">字幕 关</button>
+<button id="still">4K 留影</button><a href="../../labs/impasto-hotel/">着色微台 ↗</a><a href="passage.html">传送门漫游 ↗</a><a href="../../labs/impasto-hotel/points/">云上点彩 ↗</a>
+</div>
+<footer>格物工坊　 /　AI 辅助创作　　　空格 暂停　·　H 隐藏　·　C 声音</footer>
+</dialog>
+<script type="module">if(location.protocol!=='file:')await import('./runtime/film/night.js')</script>
+</body></html>
