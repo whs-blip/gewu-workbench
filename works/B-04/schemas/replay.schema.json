@@ -1,0 +1,307 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "百窗复廊 · R2 操作时间轴",
+  "description": "步号 t 的输入按 seq 排序，在 t 和 t+1 子步之间生效。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "caseId",
+    "rate",
+    "camera",
+    "timeline"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "caseId": {
+      "const": "B-04"
+    },
+    "rate": {
+      "enum": [
+        0.1,
+        0.5,
+        1
+      ]
+    },
+    "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pos",
+        "target",
+        "ortho",
+        "zoom"
+      ],
+      "properties": {
+        "pos": {
+          "$ref": "#/$defs/vector"
+        },
+        "target": {
+          "$ref": "#/$defs/vector"
+        },
+        "ortho": {
+          "type": "boolean"
+        },
+        "zoom": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 12
+        }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "initial",
+        "events",
+        "end"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "initial": {
+          "$ref": "preset.schema.json"
+        },
+        "end": {
+          "$ref": "#/$defs/tick"
+        },
+        "events": {
+          "description": "src/timeline.js 验证 seq、tick 单调次序和时间上界。",
+          "type": "array",
+          "maxItems": 199999,
+          "items": {
+            "$ref": "#/$defs/event"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "vector": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": -200,
+        "exclusiveMaximum": 200
+      }
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4320000
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seq",
+        "tick",
+        "key",
+        "value"
+      ],
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 199998
+        },
+        "tick": {
+          "$ref": "#/$defs/tick"
+        },
+        "key": {
+          "type": "string",
+          "enum": [
+            "sunAzimuth",
+            "sunElevation",
+            "tileDensity",
+            "bambooLeaves",
+            "breezeStrength",
+            "wallWeathering",
+            "windowPattern",
+            "volume",
+            "cx",
+            "cy",
+            "cz",
+            "radius",
+            "azimuth",
+            "elevation",
+            "noise",
+            "burn"
+          ]
+        },
+        "value": {
+          "type": "number"
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "key": {
+              "const": "sunAzimuth"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/sunAzimuth"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "sunElevation"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/sunElevation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "tileDensity"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/tileDensity"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "bambooLeaves"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/bambooLeaves"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "breezeStrength"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/breezeStrength"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "wallWeathering"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/wallWeathering"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "windowPattern"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/windowPattern"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "volume"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/volume"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cx"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cx"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cy"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cy"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "cz"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/cz"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "radius"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/radius"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "azimuth"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/azimuth"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "elevation"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/elevation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "noise"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/noise"
+            }
+          }
+        },
+        {
+          "properties": {
+            "key": {
+              "const": "burn"
+            },
+            "value": {
+              "$ref": "preset.schema.json#/properties/knobs/properties/burn"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,4688 @@
+{
+  "caseId": "C-01",
+  "revision": "R2",
+  "environment": {
+    "browser": "Chromium 149.0.7827.0",
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "renderer": "WebGL2 · GLSL",
+    "asset": "Draco GLB",
+    "stage": "lab",
+    "three": "r187",
+    "playbackHz": 120
+  },
+  "probes": {
+    "P1": {
+      "title": "混光腔匀光临界",
+      "origin": "simulated",
+      "samples": 141,
+      "redBelow": 4,
+      "cyan": [
+        7,
+        10
+      ],
+      "at7": {
+        "d": 7,
+        "t": 0.55,
+        "low": 130.68423757772482,
+        "peak": 158.18314044967718,
+        "avg": 144.22727913814379,
+        "contrast": 0.09519559826981855,
+        "uniform": 0.9060993063077396,
+        "glare": 1.096762979894852,
+        "zone": "cyan"
+      },
+      "tested": [
+        [
+          0,
+          "red",
+          0.17044575591258543,
+          0.8850902991911314,
+          "亮斑刺眼"
+        ],
+        [
+          3.9,
+          "red",
+          0.6165930420335979,
+          0.40674362733904795,
+          "亮斑刺眼"
+        ],
+        [
+          4,
+          "amber",
+          0.6308993691304379,
+          0.39081773621772553,
+          "再远一点"
+        ],
+        [
+          6.9,
+          "amber",
+          0.9012209414282882,
+          0.1002207863082455,
+          "再远一点"
+        ],
+        [
+          7,
+          "cyan",
+          0.9060993063077396,
+          0.09519559826981855,
+          "匀而柔和"
+        ],
+        [
+          10,
+          "cyan",
+          0.9811049623135186,
+          0.018938041431532483,
+          "匀而柔和"
+        ],
+        [
+          10.1,
+          "deep",
+          0.9821255687754241,
+          0.017912688567918608,
+          "更匀，也更暗"
+        ],
+        [
+          14,
+          "deep",
+          0.9980741873813254,
+          0.0019269092758574344,
+          "更匀，也更暗"
+        ]
+      ],
+      "status": "pass"
+    },
+    "P2": {
+      "title": "减法过载红线",
+      "origin": "simulated",
+      "routes": 48,
+      "firstBlocked": 4,
+      "tested": [
+        {
+          "n": 1,
+          "amps": 0.391,
+          "demandV": 4.92571,
+          "db": 37.073822192736294,
+          "blocked": false,
+          "enabled": 1,
+          "label": "已接 1 路 · 点左侧动作试试。"
+        },
+        {
+          "n": 2,
+          "amps": 0.696,
+          "demandV": 4.86776,
+          "db": 39.806681374637336,
+          "blocked": false,
+          "enabled": 2,
+          "label": "已接 2 路 · 点左侧动作试试。"
+        },
+        {
+          "n": 3,
+          "amps": 1.0010000000000001,
+          "demandV": 4.80981,
+          "db": 41.471030206746555,
+          "blocked": false,
+          "enabled": 3,
+          "label": "已接 3 路 · 到这里刚好。"
+        },
+        {
+          "n": 4,
+          "amps": 1.306,
+          "demandV": 4.48518,
+          "db": 42.671318426217425,
+          "blocked": true,
+          "enabled": 0,
+          "label": "已拦下 · 供电跌落，估计超过 42 dB(A)。请拆到三路以内。"
+        }
+      ],
+      "status": "pass"
+    },
+    "P3": {
+      "title": "宋尊比例",
+      "origin": "derived",
+      "mm": [
+        132,
+        58,
+        112
+      ],
+      "ref": 0.8492753623188406,
+      "ratio": 0.8484848484848485,
+      "errorPercent": 0.09308098045299751,
+      "errorVs085": 0.17825311942958333,
+      "referenceCm": [
+        34.5,
+        15,
+        29.3
+      ],
+      "decodedXYZmm": [
+        131.9996109008789,
+        112,
+        58.00128364562988
+      ],
+      "status": "pass"
+    },
+    "P4": {
+      "title": "切景、深链接与重排",
+      "origin": "measured",
+      "sizes": [
+        [
+          1360,
+          810
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          844,
+          390
+        ],
+        [
+          1920,
+          1080
+        ],
+        [
+          360,
+          740
+        ]
+      ],
+      "layouts": 13,
+      "outOfBounds": 0,
+      "errors": 0,
+      "transition": [
+        0,
+        0.15625,
+        0.5,
+        0.84375,
+        1
+      ],
+      "toggle": [
+        [
+          "lab",
+          0
+        ],
+        [
+          "world",
+          1
+        ]
+      ],
+      "interactions": {
+        "light": [
+          "天光尚好",
+          "灯已自明"
+        ],
+        "nod": 0.20751611351911864,
+        "silk": [
+          0,
+          0
+        ],
+        "heard": 1,
+        "caption": "〔 茶席轻响，木音散开 〕",
+        "rippleAge": 0.05
+      },
+      "renderers": [
+        "WebGL2 · GLSL",
+        "WebGL2 · GLSL",
+        "WebGL2 · TSL",
+        "WebGPU · TSL",
+        "WebGL2 · GLSL"
+      ],
+      "shortcut": {
+        "size": [
+          3840,
+          2160
+        ],
+        "filename": "game.png",
+        "clean": true,
+        "captions": false
+      },
+      "status": "pass"
+    },
+    "P5": {
+      "title": "固定步长与回放",
+      "origin": "measured",
+      "hz": 120,
+      "tick": 1010,
+      "error": 0,
+      "identical": true,
+      "heardBefore": 1,
+      "oldAudio": 0,
+      "seekPoints": 1441,
+      "status": "pass"
+    },
+    "P6": {
+      "title": "资源释放与离线",
+      "origin": "measured",
+      "cycles": 10,
+      "backend": "WebGL2 · GLSL",
+      "external": 0,
+      "retained": 0,
+      "scope": "同一渲染器反复装卸，检查几何、纹理、音源与音频上下文。未采集浏览器进程总内存。",
+      "status": "pass"
+    }
+  },
+  "shots": [
+    {
+      "mode": "game",
+      "width": 3840,
+      "height": 2160,
+      "tick": 360,
+      "camera": {
+        "position": [
+          115.30208976454512,
+          445.18276967649973,
+          1043.2030522717328
+        ],
+        "quaternion": [
+          -0.16398087615963916,
+          0.05668780603594097,
+          0.00943930557422594,
+          0.9847881317374947
+        ],
+        "fov": 27,
+        "aspect": 1.7777777777777777
+      },
+      "draws": 117,
+      "triangles": 265704,
+      "backend": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "file": "evidence/game.png",
+      "sha256": "cef2dfa3186f2d7d298abc8d80e4c6017e8b3c531a1f39f73aac9315f9632190"
+    },
+    {
+      "mode": "dissolve",
+      "width": 3840,
+      "height": 2160,
+      "tick": 360,
+      "camera": {
+        "position": [
+          115.30208976454512,
+          445.18276967649973,
+          1043.2030522717328
+        ],
+        "quaternion": [
+          -0.16398087615963916,
+          0.05668780603594097,
+          0.00943930557422594,
+          0.9847881317374947
+        ],
+        "fov": 27,
+        "aspect": 1.7777777777777777
+      },
+      "draws": 169,
+      "triangles": 167154,
+      "backend": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "file": "evidence/dissolve.png",
+      "sha256": "52f6e279f7048ae3bbcb0b48bc5be088bd259fd217672a41bcb18dd1e1dc3f9a"
+    },
+    {
+      "mode": "xray",
+      "width": 3840,
+      "height": 2160,
+      "tick": 360,
+      "camera": {
+        "position": [
+          115.30208976454512,
+          445.18276967649973,
+          1043.2030522717328
+        ],
+        "quaternion": [
+          -0.16398087615963916,
+          0.05668780603594097,
+          0.00943930557422594,
+          0.9847881317374947
+        ],
+        "fov": 27,
+        "aspect": 1.7777777777777777
+      },
+      "draws": 205,
+      "triangles": 159190,
+      "backend": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "file": "evidence/xray.png",
+      "sha256": "426a3c53637b8deb33ce400b932ae4980234af05eae895ae5560f166011b7f07"
+    }
+  ],
+  "study": {
+    "mode": "world",
+    "width": 3840,
+    "height": 2160,
+    "tick": 360,
+    "stage": 1,
+    "camera": {
+      "position": [
+        133.529993661146,
+        488.5940163532993,
+        1171.007211270573
+      ],
+      "quaternion": [
+        -0.16398087615963913,
+        0.05668780603594097,
+        0.009439305574225938,
+        0.9847881317374945
+      ],
+      "fov": 27,
+      "aspect": 1.7777777777777777
+    },
+    "draws": 126,
+    "triangles": 281778,
+    "backend": "WebGL2 · GLSL",
+    "asset": "Draco GLB",
+    "file": "evidence/world.png",
+    "sha256": "0f6ebdaf51c5e54b4d415917e39d5fd1536109d8a654ee04dfa19e3c57847db3"
+  },
+  "details": {
+    "studies": [
+      {
+        "pose": "duck",
+        "camera": {
+          "position": [
+            -212.75557536761374,
+            187.39432130542292,
+            347.9239416995864
+          ],
+          "quaternion": [
+            -0.06141917384937756,
+            -0.03692162479665068,
+            -0.002273547022419285,
+            0.9974263429897828
+          ],
+          "fov": 27,
+          "aspect": 1.44
+        },
+        "file": "evidence/detail-duck.png",
+        "sha256": "6f75863278aa6faf7a26a065eba155709b8850cf37bc7fd473f5ef15685e12ba"
+      },
+      {
+        "pose": "lamp",
+        "camera": {
+          "position": [
+            214.7901690572039,
+            273.26916552883495,
+            609.0870752552112
+          ],
+          "quaternion": [
+            -0.10311387201127584,
+            0.17804357928401818,
+            0.01876358272740317,
+            0.9784252353848042
+          ],
+          "fov": 27,
+          "aspect": 1.44
+        },
+        "file": "evidence/detail-lamp.png",
+        "sha256": "525856d388fb953688662b6615d73fcb33184fafa1b14c907659ac639df07664"
+      },
+      {
+        "pose": "silk",
+        "camera": {
+          "position": [
+            -187.5329564705293,
+            409.44075440679603,
+            369.2504192270354
+          ],
+          "quaternion": [
+            -0.5077775766206856,
+            -0.07731969631977667,
+            -0.045823772945457135,
+            0.8567868924506749
+          ],
+          "fov": 27,
+          "aspect": 1.44
+        },
+        "file": "evidence/detail-silk.png",
+        "sha256": "a5130e3a85443225d30800311d33b50e8722b3a05927d5f9a0d14ad2e0f76870"
+      },
+      {
+        "pose": "opera",
+        "camera": {
+          "position": [
+            188.2896064636579,
+            214.8176802830966,
+            408.0096089118546
+          ],
+          "quaternion": [
+            -0.05845494583355299,
+            0.019964456232852836,
+            0.001169254821471433,
+            0.9980897117183831
+          ],
+          "fov": 27,
+          "aspect": 1.44
+        },
+        "file": "evidence/detail-opera.png",
+        "sha256": "1d364b242f591b5545c9a43b3875a8c1739434a7047bc64ca2b9d1ad172338d6"
+      },
+      {
+        "pose": "bowl",
+        "camera": {
+          "position": [
+            175.10716738227217,
+            192.81970544031256,
+            368.29849784584405
+          ],
+          "quaternion": [
+            -0.29058268359578093,
+            0.24060351432510255,
+            0.07574757469077507,
+            0.9230026857041912
+          ],
+          "fov": 27,
+          "aspect": 1.44
+        },
+        "file": "evidence/detail-bowl.png",
+        "sha256": "79c67dcd560997a10c5ed0dfa2ead26f23c4d4ab56e60c7e69c43eafba960bad"
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "browser": "149.0.7827.0"
+  },
+  "values": {
+    "C01_P1_U7": 0.9060993063077396,
+    "C01_P1_CONTRAST7": 0.09519559826981855,
+    "C01_P1_GLARE7": 1.096762979894852,
+    "C01_P2_SOUND2": 39.806681374637336,
+    "C01_P2_SOUND4": 42.671318426217425,
+    "C01_P2_V4": 4.48518,
+    "C01_P3_RATIO_ERROR": 0.09308098045299751,
+    "C01_P4_SPILLS": 0,
+    "C01_P5_SEEK": 0,
+    "C01_P5_AUDIO": 0,
+    "C01_P6_RETAINED": 0,
+    "C01_P6_EXTERNAL": 0
+  },
+  "metrics": [
+    {
+      "caseId": "C-01",
+      "revision": "R2",
+      "metricId": "C01_P1_U7",
+      "value": 0.9060993063077396,
+      "unit": "1",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/values/C01_P1_U7"
+      },
+      "formulaOrSource": "Emin / Emean",
+      "precision": 5,
+      "samplingWindow": "d = 7 mm, t = 0.55, 中央灯距取 96 点",
+      "tolerance": 0,
+      "environment": {
+        "browser": "Chromium 149.0.7827.0",
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "renderer": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "stage": "lab",
+        "three": "r187",
+        "playbackHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-01",
+      "revision": "R2",
+      "metricId": "C01_P1_CONTRAST7",
+      "value": 0.09519559826981855,
+      "unit": "1",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/values/C01_P1_CONTRAST7"
+      },
+      "formulaOrSource": "(Emax − Emin) / (Emax + Emin)",
+      "precision": 5,
+      "samplingWindow": "d = 7 mm, t = 0.55, 中央灯距取 96 点",
+      "tolerance": 0,
+      "environment": {
+        "browser": "Chromium 149.0.7827.0",
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "renderer": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "stage": "lab",
+        "three": "r187",
+        "playbackHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-01",
+      "revision": "R2",
+      "metricId": "C01_P1_GLARE7",
+      "value": 1.096762979894852,
+      "unit": "1",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/values/C01_P1_GLARE7"
+      },
+      "formulaOrSource": "Emax / Emean",
+      "precision": 5,
+      "samplingWindow": "d = 7 mm, t = 0.55, 中央灯距取 96 点",
+      "tolerance": 0,
+      "environment": {
+        "browser": "Chromium 149.0.7827.0",
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "renderer": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "stage": "lab",
+        "three": "r187",
+        "playbackHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-01",
+      "revision": "R2",
+      "metricId": "C01_P2_SOUND2",
+      "value": 39.806681374637336,
+      "unit": "dB(A)",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/values/C01_P2_SOUND2"
+      },
+      "formulaOrSource": "10 log10(10^2.8 + n × 10^3.65)",
+      "precision": 2,
+      "samplingWindow": "两路同时接通",
+      "tolerance": 0,
+      "environment": {
+        "browser": "Chromium 149.0.7827.0",
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "renderer": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "stage": "lab",
+        "three": "r187",
+        "playbackHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-01",
+      "revision": "R2",
+      "metricId": "C01_P2_SOUND4",
+      "value": 42.671318426217425,
+      "unit": "dB(A)",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/values/C01_P2_SOUND4"
+      },
+      "formulaOrSource": "10 log10(10^2.8 + n × 10^3.65)",
+      "precision": 2,
+      "samplingWindow": "四路保护前",
+      "tolerance": 0,
+      "environment": {
+        "browser": "Chromium 149.0.7827.0",
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "renderer": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "stage": "lab",
+        "three": "r187",
+        "playbackHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-01",
+      "revision": "R2",
+      "metricId": "C01_P2_V4",
+      "value": 4.48518,
+      "unit": "V",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/values/C01_P2_V4"
+      },
+      "formulaOrSource": "max(0,5 − 0.19I − 1.18 max(0,I − 1.08))",
+      "precision": 3,
+      "samplingWindow": "四路保护前",
+      "tolerance": 0,
+      "environment": {
+        "browser": "Chromium 149.0.7827.0",
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "renderer": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "stage": "lab",
+        "three": "r187",
+        "playbackHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-01",
+      "revision": "R2",
+      "metricId": "C01_P3_RATIO_ERROR",
+      "value": 0.09308098045299751,
+      "unit": "%",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/values/C01_P3_RATIO_ERROR"
+      },
+      "formulaOrSource": "100 × |(112 / 132) / (29.3 / 34.5) − 1|",
+      "precision": 5,
+      "samplingWindow": "静止时外包盒",
+      "tolerance": 0.5,
+      "environment": {
+        "browser": "Chromium 149.0.7827.0",
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "renderer": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "stage": "lab",
+        "three": "r187",
+        "playbackHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-01",
+      "revision": "R2",
+      "metricId": "C01_P4_SPILLS",
+      "value": 0,
+      "unit": "个",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/values/C01_P4_SPILLS"
+      },
+      "formulaOrSource": "控件边界及五器顶点投影越界数",
+      "precision": 0,
+      "samplingWindow": "13 次布局采样",
+      "tolerance": 0,
+      "environment": {
+        "browser": "Chromium 149.0.7827.0",
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "renderer": "WebGL2 · GLSL / WebGL2 · TSL / WebGPU · TSL",
+        "asset": "GLB / procedural",
+        "stage": "lab / world",
+        "three": "r187",
+        "playbackHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-01",
+      "revision": "R2",
+      "metricId": "C01_P5_SEEK",
+      "value": 0,
+      "unit": "tick",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/values/C01_P5_SEEK"
+      },
+      "formulaOrSource": "两次定位第 1010 步的绝对差",
+      "precision": 0,
+      "samplingWindow": "1010 → 1320 → 50 → 1010",
+      "tolerance": 0,
+      "environment": {
+        "browser": "Chromium 149.0.7827.0",
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "renderer": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "stage": "lab",
+        "three": "r187",
+        "playbackHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-01",
+      "revision": "R2",
+      "metricId": "C01_P5_AUDIO",
+      "value": 0,
+      "unit": "次",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/values/C01_P5_AUDIO"
+      },
+      "formulaOrSource": "跳转前后累计启动音源之差",
+      "precision": 0,
+      "samplingWindow": "回拖与前跳",
+      "tolerance": 0,
+      "environment": {
+        "browser": "Chromium 149.0.7827.0",
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "renderer": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "stage": "lab",
+        "three": "r187",
+        "playbackHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-01",
+      "revision": "R2",
+      "metricId": "C01_P6_RETAINED",
+      "value": 0,
+      "unit": "个",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/values/C01_P6_RETAINED"
+      },
+      "formulaOrSource": "逐轮销毁后四项计数之和的最大值",
+      "precision": 0,
+      "samplingWindow": "10 次卸载",
+      "tolerance": 0,
+      "environment": {
+        "browser": "Chromium 149.0.7827.0",
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "renderer": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "stage": "lab",
+        "three": "r187",
+        "playbackHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-01",
+      "revision": "R2",
+      "metricId": "C01_P6_EXTERNAL",
+      "value": 0,
+      "unit": "次",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/values/C01_P6_EXTERNAL"
+      },
+      "formulaOrSource": "浏览器同源以外的请求计数",
+      "precision": 0,
+      "samplingWindow": "装卸、截帧、交互及深链接全程",
+      "tolerance": 0,
+      "environment": {
+        "browser": "Chromium 149.0.7827.0",
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "renderer": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "stage": "lab",
+        "three": "r187",
+        "playbackHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-01/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    }
+  ],
+  "units": {
+    "stepHz": 120,
+    "redEndsExclusive": 4,
+    "cyanStarts": 7,
+    "cyanEnds": 10,
+    "sweep": [
+      {
+        "d": 0,
+        "t": 0.55,
+        "low": 82.07777467504279,
+        "peak": 1346.4835060050664,
+        "avg": 481.54777592196007,
+        "contrast": 0.8850902991911314,
+        "uniform": 0.17044575591258543,
+        "glare": 2.7961576676937625,
+        "zone": "red"
+      },
+      {
+        "d": 0.1,
+        "t": 0.55,
+        "low": 82.18980301945949,
+        "peak": 1343.7294660128318,
+        "avg": 481.04994851611076,
+        "contrast": 0.8847202575847957,
+        "uniform": 0.17085502923966508,
+        "glare": 2.7933262858832406,
+        "zone": "red"
+      },
+      {
+        "d": 0.2,
+        "t": 0.55,
+        "low": 82.52482629101593,
+        "peak": 1335.5355237512974,
+        "avg": 479.56567931248964,
+        "contrast": 0.8836088657460123,
+        "uniform": 0.17208242760266826,
+        "glare": 2.784885535732947,
+        "zone": "red"
+      },
+      {
+        "d": 0.3,
+        "t": 0.55,
+        "low": 83.07967689768397,
+        "peak": 1322.1020525379042,
+        "avg": 477.1221382403625,
+        "contrast": 0.8817524094466355,
+        "uniform": 0.17412664439357967,
+        "glare": 2.7709928896065215,
+        "zone": "red"
+      },
+      {
+        "d": 0.4,
+        "t": 0.55,
+        "low": 83.84913401674038,
+        "peak": 1303.749608751002,
+        "avg": 473.7630909974496,
+        "contrast": 0.8791449841623629,
+        "uniform": 0.17698536591401917,
+        "glare": 2.7519020234482987,
+        "zone": "red"
+      },
+      {
+        "d": 0.5,
+        "t": 0.55,
+        "low": 84.82600968180516,
+        "peak": 1280.9003846613161,
+        "avg": 469.5467770510093,
+        "contrast": 0.875778911452313,
+        "uniform": 0.1806550781043697,
+        "glare": 2.7279505413837932,
+        "zone": "red"
+      },
+      {
+        "d": 0.6,
+        "t": 0.55,
+        "low": 86.0012660554458,
+        "peak": 1254.0550686865165,
+        "avg": 464.5432225213605,
+        "contrast": 0.8716452975508587,
+        "uniform": 0.18513081643655085,
+        "glare": 2.699544429644225,
+        "zone": "red"
+      },
+      {
+        "d": 0.7,
+        "t": 0.55,
+        "low": 87.36416079434191,
+        "peak": 1223.7673634107541,
+        "avg": 458.83121938215896,
+        "contrast": 0.8667347109248885,
+        "uniform": 0.1904058771588875,
+        "glare": 2.667140577440705,
+        "zone": "red"
+      },
+      {
+        "d": 0.8,
+        "t": 0.55,
+        "low": 88.90241674369422,
+        "peak": 1190.6183882281157,
+        "avg": 452.49520696314556,
+        "contrast": 0.8610379504604415,
+        "uniform": 0.19647151036217508,
+        "glare": 2.6312287288494707,
+        "zone": "red"
+      },
+      {
+        "d": 0.9,
+        "t": 0.55,
+        "low": 90.60241167094695,
+        "peak": 1155.1928890278753,
+        "avg": 445.62226870807876,
+        "contrast": 0.8545468719939397,
+        "uniform": 0.203316615961801,
+        "glare": 2.5923140968177845,
+        "zone": "red"
+      },
+      {
+        "d": 1,
+        "t": 0.55,
+        "low": 92.44938338122039,
+        "peak": 1118.0586871455123,
+        "avg": 438.2994142717342,
+        "contrast": 0.8472552383050326,
+        "uniform": 0.21092746275929128,
+        "glare": 2.5509016228170114,
+        "zone": "red"
+      },
+      {
+        "d": 1.1,
+        "t": 0.55,
+        "low": 94.4276453552955,
+        "peak": 1079.7502338214333,
+        "avg": 430.61126390194767,
+        "contrast": 0.839159556605677,
+        "uniform": 0.21928744849739262,
+        "glare": 2.507482558717502,
+        "zone": "red"
+      },
+      {
+        "d": 1.2,
+        "t": 0.55,
+        "low": 96.52080801469086,
+        "peak": 1040.7565928182653,
+        "avg": 422.6381977654528,
+        "contrast": 0.8302598680955099,
+        "uniform": 0.22837691558645162,
+        "glare": 2.4625237338245594,
+        "zone": "red"
+      },
+      {
+        "d": 1.3,
+        "t": 0.55,
+        "low": 98.71200083895316,
+        "peak": 1001.5137221988582,
+        "avg": 414.4549845163258,
+        "contrast": 0.8205604563281771,
+        "uniform": 0.23817303332508188,
+        "glare": 2.4164595905816824,
+        "zone": "red"
+      },
+      {
+        "d": 1.4,
+        "t": 0.55,
+        "low": 100.98409082284522,
+        "peak": 962.4006020573203,
+        "avg": 406.1298652919056,
+        "contrast": 0.8100704448747876,
+        "uniform": 0.24864975332523984,
+        "glare": 2.3696868521737384,
+        "zone": "red"
+      },
+      {
+        "d": 1.5,
+        "t": 0.55,
+        "low": 103.31989314551454,
+        "peak": 923.7385634386775,
+        "avg": 397.72404308220615,
+        "contrast": 0.7988042599071964,
+        "uniform": 0.25977784079842314,
+        "glare": 2.32256153357002,
+        "zone": "red"
+      },
+      {
+        "d": 1.6,
+        "t": 0.55,
+        "low": 105.70237040606385,
+        "peak": 885.7930986149357,
+        "avg": 389.2915125700208,
+        "contrast": 0.7867819395878144,
+        "uniform": 0.2715249806198933,
+        "glare": 2.2753979216426163,
+        "zone": "red"
+      },
+      {
+        "d": 1.7,
+        "t": 0.55,
+        "low": 108.1148173341539,
+        "peak": 848.7774468402749,
+        "avg": 380.87916025718846,
+        "contrast": 0.7740292791949125,
+        "uniform": 0.2838559538441258,
+        "glare": 2.2284691193583246,
+        "zone": "red"
+      },
+      {
+        "d": 1.8,
+        "t": 0.55,
+        "low": 110.54102848366932,
+        "peak": 812.8573224442821,
+        "avg": 372.52706655560263,
+        "contrast": 0.7605778083259879,
+        "uniform": 0.2967328777093575,
+        "glare": 2.1820087596855373,
+        "zone": "red"
+      },
+      {
+        "d": 1.9,
+        "t": 0.55,
+        "low": 112.96544703615385,
+        "peak": 778.1562563792431,
+        "avg": 364.2689480733067,
+        "contrast": 0.746464603873541,
+        "uniform": 0.3101155001919634,
+        "glare": 2.1362135325974707,
+        "zone": "red"
+      },
+      {
+        "d": 2,
+        "t": 0.55,
+        "low": 115.37329345477357,
+        "peak": 744.7611367775907,
+        "avg": 356.132687429252,
+        "contrast": 0.7317319493335347,
+        "uniform": 0.323961538851143,
+        "glare": 2.091246221046593,
+        "zone": "red"
+      },
+      {
+        "d": 2.1,
+        "t": 0.55,
+        "low": 117.75067331799542,
+        "peak": 712.7276440237096,
+        "avg": 348.14090792948224,
+        "contrast": 0.716426857007162,
+        "uniform": 0.33822705300075345,
+        "glare": 2.0472389994687905,
+        "zone": "red"
+      },
+      {
+        "d": 2.2,
+        "t": 0.55,
+        "low": 120.08466420755337,
+        "peak": 682.0853726461145,
+        "avg": 340.3115601829465,
+        "contrast": 0.7006004744865352,
+        "uniform": 0.3528668380909471,
+        "glare": 2.0042968046087983,
+        "zone": "red"
+      },
+      {
+        "d": 2.3,
+        "t": 0.55,
+        "low": 122.36338201414458,
+        "peak": 652.8425120588404,
+        "avg": 332.65849652459724,
+        "contrast": 0.6843074002669434,
+        "uniform": 0.3678348314939157,
+        "glare": 1.9625006391819855,
+        "zone": "red"
+      },
+      {
+        "d": 2.4,
+        "t": 0.55,
+        "low": 124.57602744717441,
+        "peak": 624.9900201779477,
+        "avg": 325.1920165963352,
+        "contrast": 0.6676049353039049,
+        "uniform": 0.38308451957420636,
+        "glare": 1.9219107120755534,
+        "zone": "red"
+      },
+      {
+        "d": 2.5,
+        "t": 0.55,
+        "low": 126.71291388619093,
+        "peak": 598.5052695738964,
+        "avg": 317.919373512431,
+        "contrast": 0.6505522978433025,
+        "uniform": 0.3985693368926959,
+        "glare": 1.8825693538632184,
+        "zone": "red"
+      },
+      {
+        "d": 2.6,
+        "t": 0.55,
+        "low": 128.7654779894076,
+        "peak": 573.3551774791415,
+        "avg": 310.84523476540693,
+        "contrast": 0.6332098280074726,
+        "uniform": 0.414243049556755,
+        "glare": 1.8445036737071079,
+        "zone": "red"
+      },
+      {
+        "d": 2.7,
+        "t": 0.55,
+        "low": 130.7262746799962,
+        "peak": 549.4988513760208,
+        "avg": 303.9720955608762,
+        "contrast": 0.6156382066097605,
+        "uniform": 0.43006011600764116,
+        "glare": 1.8077279441131238,
+        "zone": "red"
+      },
+      {
+        "d": 2.8,
+        "t": 0.55,
+        "low": 132.58895826731435,
+        "peak": 526.889793679111,
+        "avg": 297.30064479440915,
+        "contrast": 0.5978977097412668,
+        "uniform": 0.4459760198603099,
+        "glare": 1.7722457145811725,
+        "zone": "red"
+      },
+      {
+        "d": 2.9,
+        "t": 0.55,
+        "low": 134.34825153354572,
+        "peak": 505.47771452151613,
+        "avg": 290.8300855948534,
+        "contrast": 0.5800475171025365,
+        "uniform": 0.4619475707224534,
+        "glare": 1.7380516650731996,
+        "zone": "red"
+      },
+      {
+        "d": 3,
+        "t": 0.55,
+        "low": 135.99990463346074,
+        "peak": 485.210002774016,
+        "avg": 284.5584134376192,
+        "contrast": 0.5621450881199391,
+        "uniform": 0.47793317017236814,
+        "glare": 1.7051332164542854,
+        "zone": "red"
+      },
+      {
+        "d": 3.1,
+        "t": 0.55,
+        "low": 137.54064562405475,
+        "peak": 466.0329036758964,
+        "avg": 278.48265543569056,
+        "contrast": 0.5442456158538427,
+        "uniform": 0.49389304123400507,
+        "glare": 1.6734719185537086,
+        "zone": "red"
+      },
+      {
+        "d": 3.2,
+        "t": 0.55,
+        "low": 138.96812437003553,
+        "peak": 447.8924479694746,
+        "avg": 272.5990746760347,
+        "contrast": 0.5264015648008474,
+        "uniform": 0.5097894207278202,
+        "glare": 1.6430446379972639,
+        "zone": "red"
+      },
+      {
+        "d": 3.3,
+        "t": 0.55,
+        "low": 140.28085146879985,
+        "peak": 430.73517302530286,
+        "avg": 266.9033434888773,
+        "contrast": 0.5086622950972942,
+        "uniform": 0.5255867147825587,
+        "glare": 1.613824568080965,
+        "zone": "red"
+      },
+      {
+        "d": 3.4,
+        "t": 0.55,
+        "low": 141.47813371261856,
+        "peak": 414.508671688646,
+        "avg": 261.3906893975655,
+        "contrast": 0.4910737724773468,
+        "uniform": 0.5412516185587452,
+        "glare": 1.5857820821544022,
+        "zone": "red"
+      },
+      {
+        "d": 3.5,
+        "t": 0.55,
+        "low": 142.5600074635949,
+        "peak": 399.1619998442758,
+        "avg": 256.0560172579466,
+        "contrast": 0.47367836070733826,
+        "uniform": 0.5567532018588819,
+        "glare": 1.5588854506089054,
+        "zone": "red"
+      },
+      {
+        "d": 3.6,
+        "t": 0.55,
+        "low": 143.52717116516553,
+        "peak": 384.6459692174232,
+        "avg": 250.89401080243144,
+        "contrast": 0.4565146911438933,
+        "uniform": 0.5720629627870518,
+        "glare": 1.5331014398758043,
+        "zone": "red"
+      },
+      {
+        "d": 3.7,
+        "t": 0.55,
+        "low": 144.38091805817893,
+        "peak": 370.91334783377476,
+        "avg": 245.89921648644784,
+        "contrast": 0.4396176025430387,
+        "uniform": 0.5871548519803281,
+        "glare": 1.5083958100135582,
+        "zone": "red"
+      },
+      {
+        "d": 3.8,
+        "t": 0.55,
+        "low": 145.12307001473303,
+        "peak": 357.91898691028786,
+        "avg": 241.06611221503377,
+        "contrast": 0.42301814324696185,
+        "uniform": 0.6020052701778406,
+        "glare": 1.484733725622206,
+        "zone": "red"
+      },
+      {
+        "d": 3.9,
+        "t": 0.55,
+        "low": 145.75591325284742,
+        "peak": 345.619889754826,
+        "avg": 236.38916321878514,
+        "contrast": 0.40674362733904795,
+        "uniform": 0.6165930420335979,
+        "glare": 1.4620800930495472,
+        "zone": "red"
+      },
+      {
+        "d": 4,
+        "t": 0.55,
+        "low": 146.282136552726,
+        "peak": 333.9752355004044,
+        "avg": 231.8628670596789,
+        "contrast": 0.39081773621772553,
+        "uniform": 0.6308993691304379,
+        "glare": 1.440399835194149,
+        "zone": "amber"
+      },
+      {
+        "d": 4.1,
+        "t": 0.55,
+        "low": 146.70477246303554,
+        "peak": 322.94636815683197,
+        "avg": 227.48178948302473,
+        "contrast": 0.37526065722141017,
+        "uniform": 0.6449077651289666,
+        "glare": 1.4196581136923536,
+        "zone": "amber"
+      },
+      {
+        "d": 4.2,
+        "t": 0.55,
+        "low": 147.0271418647945,
+        "peak": 312.496759487771,
+        "avg": 223.24059259385885,
+        "contrast": 0.36008925136632114,
+        "uniform": 0.658603975900927,
+        "glare": 1.399820506910657,
+        "zone": "amber"
+      },
+      {
+        "d": 4.3,
+        "t": 0.55,
+        "low": 147.25280215201667,
+        "peak": 302.59195257094757,
+        "avg": 219.1340566245943,
+        "contrast": 0.34531724286658877,
+        "uniform": 0.6719758873641455,
+        "glare": 1.3808531509519202,
+        "zone": "amber"
+      },
+      {
+        "d": 4.4,
+        "t": 0.55,
+        "low": 147.3854991925381,
+        "peak": 293.1994915301974,
+        "avg": 215.15709637467467,
+        "contrast": 0.3309554238297271,
+        "uniform": 0.6850134235678703,
+        "glare": 1.3627228498176964,
+        "zone": "amber"
+      },
+      {
+        "d": 4.5,
+        "t": 0.55,
+        "low": 147.42912314942686,
+        "peak": 284.28884179963836,
+        "avg": 211.30477324060612,
+        "contrast": 0.3170118683070287,
+        "uniform": 0.6977084373837307,
+        "glare": 1.3453971599398162,
+        "zone": "amber"
+      },
+      {
+        "d": 4.6,
+        "t": 0.55,
+        "low": 147.3876681726161,
+        "peak": 275.83130435565573,
+        "avg": 207.57230361402995,
+        "contrast": 0.3034921506843821,
+        "uniform": 0.7100545959478096,
+        "glare": 1.328844453490047,
+        "zone": "amber"
+      },
+      {
+        "d": 4.7,
+        "t": 0.55,
+        "low": 147.265195911279,
+        "peak": 267.7999265989047,
+        "avg": 203.95506430422617,
+        "contrast": 0.2903995641904804,
+        "uniform": 0.7220472627814395,
+        "glare": 1.3130339641846078,
+        "zone": "amber"
+      },
+      {
+        "d": 4.8,
+        "t": 0.55,
+        "low": 147.06580274914722,
+        "peak": 260.16941195766475,
+        "avg": 200.4485955374172,
+        "contrast": 0.2777353360512946,
+        "uniform": 0.733683378298826,
+        "glare": 1.2979358187076928,
+        "zone": "amber"
+      },
+      {
+        "d": 4.9,
+        "t": 0.55,
+        "low": 146.79359062651966,
+        "peak": 252.91602979117692,
+        "avg": 197.04860199637838,
+        "contrast": 0.2654988365147662,
+        "uniform": 0.7449613401937134,
+        "glare": 1.2835210563728097,
+        "zone": "amber"
+      },
+      {
+        "d": 5,
+        "t": 0.55,
+        "low": 146.4526412831225,
+        "peak": 246.01752677626092,
+        "avg": 193.75095228820408,
+        "contrast": 0.2536877795972345,
+        "uniform": 0.755880884989275,
+        "glare": 1.2697616392115092,
+        "zone": "amber"
+      },
+      {
+        "d": 5.1,
+        "t": 0.55,
+        "low": 146.04699373422523,
+        "peak": 239.4530406450024,
+        "avg": 190.55167716385958,
+        "contrast": 0.2422984139578336,
+        "uniform": 0.766442971838218,
+        "glare": 1.2566304543155056,
+        "zone": "amber"
+      },
+      {
+        "d": 5.2,
+        "t": 0.55,
+        "low": 145.58062477750713,
+        "peak": 233.2030168909958,
+        "avg": 187.44696675878444,
+        "contrast": 0.23132570278780007,
+        "uniform": 0.7766496694760984,
+        "glare": 1.2441013099512694,
+        "zone": "amber"
+      },
+      {
+        "d": 5.3,
+        "t": 0.55,
+        "low": 145.057432319104,
+        "peak": 227.249128864324,
+        "avg": 184.4331670778919,
+        "contrast": 0.22076349201035378,
+        "uniform": 0.7865040470613494,
+        "glare": 1.2321489267076868,
+        "zone": "amber"
+      },
+      {
+        "d": 5.4,
+        "t": 0.55,
+        "low": 144.48122130316705,
+        "peak": 221.5742015210916,
+        "avg": 181.50677590961504,
+        "contrast": 0.21060466642762043,
+        "uniform": 0.7960100694814523,
+        "glare": 1.220748924720193,
+        "zone": "amber"
+      },
+      {
+        "d": 5.5,
+        "t": 0.55,
+        "low": 143.85569202926337,
+        "peak": 216.16213897360595,
+        "avg": 178.6644383211005,
+        "contrast": 0.20084129372960502,
+        "uniform": 0.8051724975662032,
+        "glare": 1.2098778078327685,
+        "zone": "amber"
+      },
+      {
+        "d": 5.6,
+        "t": 0.55,
+        "low": 143.18443064529868,
+        "peak": 210.9978558954207,
+        "avg": 175.90294185932905,
+        "contrast": 0.1914647565027951,
+        "uniform": 0.813996793526082,
+        "glare": 1.19951294540689,
+        "zone": "amber"
+      },
+      {
+        "d": 5.7,
+        "t": 0.55,
+        "low": 142.4709016096489,
+        "peak": 206.06721276587385,
+        "avg": 173.21921156004396,
+        "contrast": 0.1824658725493214,
+        "uniform": 0.8224890318257996,
+        "glare": 1.1896325523594915,
+        "zone": "amber"
+      },
+      {
+        "d": 5.8,
+        "t": 0.55,
+        "low": 141.71844192424817,
+        "peak": 201.35695488692224,
+        "avg": 170.61030484722286,
+        "contrast": 0.173835003958326,
+        "uniform": 0.830655815609458,
+        "glare": 1.1802156679060636,
+        "zone": "amber"
+      },
+      {
+        "d": 5.9,
+        "t": 0.55,
+        "low": 140.93025694997493,
+        "peak": 196.85465506734522,
+        "avg": 168.07340638984064,
+        "contrast": 0.16556215546567316,
+        "uniform": 0.8385041987135783,
+        "glare": 1.1712421333970433,
+        "zone": "amber"
+      },
+      {
+        "d": 6,
+        "t": 0.55,
+        "low": 140.10941762634394,
+        "peak": 192.5486598427755,
+        "avg": 165.60582296935362,
+        "contrast": 0.15763706270231623,
+        "uniform": 0.8460416132364624,
+        "glare": 1.1626925695626524,
+        "zone": "amber"
+      },
+      {
+        "d": 6.1,
+        "t": 0.55,
+        "low": 139.2588589288772,
+        "peak": 188.42803908210882,
+        "avg": 163.2049784002638,
+        "contrast": 0.15004927097080084,
+        "uniform": 0.8532758025759594,
+        "glare": 1.1545483534208432,
+        "zone": "amber"
+      },
+      {
+        "d": 6.2,
+        "t": 0.55,
+        "low": 138.3813794092647,
+        "peak": 184.48253881973883,
+        "avg": 160.86840853693508,
+        "contrast": 0.14278820520840962,
+        "uniform": 0.8602147598015965,
+        "glare": 1.1467915950531828,
+        "zone": "amber"
+      },
+      {
+        "d": 6.3,
+        "t": 0.55,
+        "low": 137.47964167527294,
+        "peak": 180.70253714717325,
+        "avg": 158.59375639223978,
+        "contrast": 0.13584323179840874,
+        "uniform": 0.8668666711900899,
+        "glare": 1.13940511441228,
+        "zone": "amber"
+      },
+      {
+        "d": 6.4,
+        "t": 0.55,
+        "low": 136.556173679112,
+        "peak": 177.0790029957079,
+        "avg": 156.37876738734067,
+        "contrast": 0.12920371288138505,
+        "uniform": 0.8732398647245421,
+        "glare": 1.132372418290611,
+        "zone": "amber"
+      },
+      {
+        "d": 6.5,
+        "t": 0.55,
+        "low": 135.61337069444707,
+        "peak": 173.6034576429525,
+        "avg": 154.22128474676495,
+        "contrast": 0.12285905379979137,
+        "uniform": 0.8793427633359914,
+        "glare": 1.1256776775528328,
+        "zone": "amber"
+      },
+      {
+        "d": 6.6,
+        "t": 0.55,
+        "low": 134.6534978733267,
+        "peak": 170.26793877934978,
+        "avg": 152.11924504870325,
+        "contrast": 0.1167987442830726,
+        "uniform": 0.885183842650648,
+        "glare": 1.1193057047110373,
+        "zone": "amber"
+      },
+      {
+        "d": 6.7,
+        "t": 0.55,
+        "low": 133.67869328488615,
+        "peak": 167.06496697577603,
+        "avg": 150.07067393702667,
+        "contrast": 0.11101239395022706,
+        "uniform": 0.8907715929961173,
+        "glare": 1.1132419319039013,
+        "zone": "amber"
+      },
+      {
+        "d": 6.8,
+        "t": 0.55,
+        "low": 132.69097134770948,
+        "peak": 163.98751439937845,
+        "avg": 148.07368199872292,
+        "contrast": 0.10548976267307973,
+        "uniform": 0.8961144854144566,
+        "glare": 1.1074723893256926,
+        "zone": "amber"
+      },
+      {
+        "d": 6.9,
+        "t": 0.55,
+        "low": 131.6922265771538,
+        "peak": 161.02897563161116,
+        "avg": 146.12646080820437,
+        "contrast": 0.1002207863082455,
+        "uniform": 0.9012209414282882,
+        "glare": 1.1019836841389514,
+        "zone": "amber"
+      },
+      {
+        "d": 7,
+        "t": 0.55,
+        "low": 130.68423757772482,
+        "peak": 158.18314044967718,
+        "avg": 144.22727913814379,
+        "contrast": 0.09519559826981855,
+        "uniform": 0.9060993063077396,
+        "glare": 1.096762979894852,
+        "zone": "cyan"
+      },
+      {
+        "d": 7.1,
+        "t": 0.55,
+        "low": 129.66867121873616,
+        "peak": 155.44416844005326,
+        "avg": 142.3744793350666,
+        "contrast": 0.0904045473790801,
+        "uniform": 0.910757825590158,
+        "glare": 1.091797976477429,
+        "zone": "cyan"
+      },
+      {
+        "d": 7.2,
+        "t": 0.55,
+        "low": 128.64708693899192,
+        "peak": 152.80656532028308,
+        "avg": 140.56647385681927,
+        "contrast": 0.08583821239255215,
+        "uniform": 0.9152046246107843,
+        "glare": 1.0870768905815447,
+        "zone": "cyan"
+      },
+      {
+        "d": 7.3,
+        "t": 0.55,
+        "low": 127.62094113310604,
+        "peak": 150.26516085265743,
+        "avg": 138.8017419681733,
+        "contrast": 0.08148741357605384,
+        "uniform": 0.9194476908104585,
+        "glare": 1.082588436729509,
+        "zone": "cyan"
+      },
+      {
+        "d": 7.4,
+        "t": 0.55,
+        "low": 126.59159157835145,
+        "peak": 147.81508824065216,
+        "avg": 137.07882659018023,
+        "contrast": 0.0773432216602728,
+        "uniform": 0.923494858595616,
+        "glare": 1.078321808827338,
+        "zone": "cyan"
+      },
+      {
+        "d": 7.5,
+        "t": 0.55,
+        "low": 125.56030186661744,
+        "peak": 145.4517649060091,
+        "avg": 135.39633129842125,
+        "contrast": 0.07339696448306184,
+        "uniform": 0.9273537965358556,
+        "glare": 1.0742666622585593,
+        "zone": "cyan"
+      },
+      {
+        "d": 7.6,
+        "t": 0.55,
+        "low": 124.52824581120109,
+        "peak": 143.17087455106176,
+        "avg": 133.7529174649635,
+        "contrast": 0.06964023159520509,
+        "uniform": 0.931031996695109,
+        "glare": 1.0704130965110745,
+        "zone": "cyan"
+      },
+      {
+        "d": 7.7,
+        "t": 0.55,
+        "low": 123.49651180278308,
+        "peak": 140.9683504173195,
+        "avg": 132.14730153862482,
+        "contrast": 0.06606487707994786,
+        "uniform": 0.9345367659035153,
+        "glare": 1.0667516383307791,
+        "zone": "cyan"
+      },
+      {
+        "d": 7.8,
+        "t": 0.55,
+        "low": 122.4661070930772,
+        "peak": 138.84035965738664,
+        "avg": 130.57825245802522,
+        "contrast": 0.06266302081205717,
+        "uniform": 0.937875218788399,
+        "glare": 1.063273225394231,
+        "zone": "cyan"
+      },
+      {
+        "d": 7.9,
+        "t": 0.55,
+        "low": 121.43796198833854,
+        "peak": 136.78328874302247,
+        "avg": 129.04458919186013,
+        "contrast": 0.05942704835958039,
+        "uniform": 0.9410542723940774,
+        "glare": 1.059969190491642,
+        "zone": "cyan"
+      },
+      {
+        "d": 8,
+        "t": 0.55,
+        "low": 120.4129339381927,
+        "peak": 134.79372983753265,
+        "avg": 127.54517840084792,
+        "contrast": 0.05634960971073132,
+        "uniform": 0.9440806422314134,
+        "glare": 1.0568312462106881,
+        "zone": "cyan"
+      },
+      {
+        "d": 8.1,
+        "t": 0.55,
+        "low": 119.39181150814244,
+        "peak": 132.86846806573112,
+        "avg": 126.07893221586636,
+        "contrast": 0.053423616989380564,
+        "uniform": 0.9469608396089955,
+        "glare": 1.0538514701111208,
+        "zone": "cyan"
+      },
+      {
+        "d": 8.2,
+        "t": 0.55,
+        "low": 118.3753182266636,
+        "peak": 131.0044696194324,
+        "avg": 124.6448061268933,
+        "contrast": 0.050642241305309185,
+        "uniform": 0.9497011701085473,
+        "glare": 1.051022290379791,
+        "zone": "cyan"
+      },
+      {
+        "d": 8.3,
+        "t": 0.55,
+        "low": 117.36411630002652,
+        "peak": 129.19887064084082,
+        "avg": 123.24179697749787,
+        "contrast": 0.047998908869694226,
+        "uniform": 0.9523077330774029,
+        "glare": 1.048336471955457,
+        "zone": "cyan"
+      },
+      {
+        "d": 8.4,
+        "t": 0.55,
+        "low": 116.35881018993192,
+        "peak": 127.44896683031027,
+        "avg": 121.86894105978008,
+        "contrast": 0.04548729649201301,
+        "uniform": 0.954786422020806,
+        "glare": 1.0457871031126218,
+        "zone": "cyan"
+      },
+      {
+        "d": 8.5,
+        "t": 0.55,
+        "low": 115.35995005072805,
+        "peak": 125.75220372876663,
+        "avg": 120.52531230481958,
+        "contrast": 0.043101326561674105,
+        "uniform": 0.9571429257861797,
+        "glare": 1.0433675824936073,
+        "zone": "cyan"
+      },
+      {
+        "d": 8.6,
+        "t": 0.55,
+        "low": 114.36803502443661,
+        "peak": 124.10616762863965,
+        "avg": 119.21002056387844,
+        "contrast": 0.04083516160601125,
+        "uniform": 0.959382730440456,
+        "glare": 1.041071606578053,
+        "zone": "cyan"
+      },
+      {
+        "d": 8.7,
+        "t": 0.55,
+        "low": 113.38351639304885,
+        "peak": 122.50857707044382,
+        "avg": 117.92220997577988,
+        "contrast": 0.038683198505791334,
+        "uniform": 0.9615111217499804,
+        "glare": 1.0388931575791018,
+        "zone": "cyan"
+      },
+      {
+        "d": 8.8,
+        "t": 0.55,
+        "low": 112.40680058861834,
+        "peak": 120.95727488521209,
+        "avg": 116.66105741608038,
+        "contrast": 0.036640062439913135,
+        "uniform": 0.963533188180449,
+        "glare": 1.03682649175559,
+        "zone": "cyan"
+      },
+      {
+        "d": 8.9,
+        "t": 0.55,
+        "low": 111.43825206256216,
+        "peak": 119.45022074582009,
+        "avg": 115.42577102383615,
+        "contrast": 0.03470060062247969,
+        "uniform": 0.9654538243417881,
+        "glare": 1.034866128129678,
+        "zone": "cyan"
+      },
+      {
+        "d": 9,
+        "t": 0.55,
+        "low": 110.47819601632548,
+        "peak": 117.98548419287098,
+        "avg": 114.21558880195686,
+        "contrast": 0.03285987588780558,
+        "uniform": 0.9672777348098096,
+        "glare": 1.0330068375994708,
+        "zone": "cyan"
+      },
+      {
+        "d": 9.1,
+        "t": 0.55,
+        "low": 109.52692099618208,
+        "peak": 116.56123810324786,
+        "avg": 113.02977728732593,
+        "contrast": 0.03111316017205569,
+        "uniform": 0.9690094382629858,
+        "glare": 1.0312436324362988,
+        "zone": "cyan"
+      },
+      {
+        "d": 9.2,
+        "t": 0.55,
+        "low": 108.58468135543461,
+        "peak": 115.1757525716975,
+        "avg": 111.86763028704814,
+        "contrast": 0.029455927934110466,
+        "uniform": 0.9706532718786515,
+        "glare": 1.0295717561564577,
+        "zone": "cyan"
+      },
+      {
+        "d": 9.3,
+        "t": 0.55,
+        "low": 107.65169958768413,
+        "peak": 113.82738917790279,
+        "avg": 110.7284676773623,
+        "contrast": 0.02788384955274487,
+        "uniform": 0.972213395938584,
+        "glare": 1.027986673757376,
+        "zone": "cyan"
+      },
+      {
+        "d": 9.4,
+        "t": 0.55,
+        "low": 106.72816853514199,
+        "peak": 112.51459561343671,
+        "avg": 109.61163426193421,
+        "contrast": 0.026392784732331306,
+        "uniform": 0.9736937985989541,
+        "glare": 1.026484062308253,
+        "zone": "cyan"
+      },
+      {
+        "d": 9.5,
+        "t": 0.55,
+        "low": 105.81425347619697,
+        "peak": 111.23590064478826,
+        "avg": 108.51649868640413,
+        "contrast": 0.02497877594488705,
+        "uniform": 0.975098300784508,
+        "glare": 1.0250598018854513,
+        "zone": "cyan"
+      },
+      {
+        "d": 9.6,
+        "t": 0.55,
+        "low": 104.91009409661376,
+        "peak": 109.98990939030851,
+        "avg": 107.44245240623269,
+        "contrast": 0.023638041932390576,
+        "uniform": 0.97643056117107,
+        "glare": 1.023709966842939,
+        "zone": "cyan"
+      },
+      {
+        "d": 9.7,
+        "t": 0.55,
+        "low": 104.01580634885322,
+        "peak": 108.77529889047322,
+        "avg": 106.38890870503623,
+        "contrast": 0.022366971289833747,
+        "uniform": 0.9776940812245527,
+        "glare": 1.0224308174083567,
+        "zone": "cyan"
+      },
+      {
+        "d": 9.8,
+        "t": 0.55,
+        "low": 103.13148420406709,
+        "peak": 107.59081395227523,
+        "avg": 105.35530176075343,
+        "contrast": 0.021162116146339668,
+        "uniform": 0.9788922102682948,
+        "glare": 1.021218791595304,
+        "zone": "cyan"
+      },
+      {
+        "d": 9.9,
+        "t": 0.55,
+        "low": 102.25720130133838,
+        "peak": 106.4352632498947,
+        "avg": 104.34108575712669,
+        "contrast": 0.020020185958993374,
+        "uniform": 0.9800281505538582,
+        "glare": 1.0200704974226797,
+        "zone": "cyan"
+      },
+      {
+        "d": 10,
+        "t": 0.55,
+        "low": 101.39301249872678,
+        "peak": 105.3075156650113,
+        "avg": 103.34573403811402,
+        "contrast": 0.018938041431532483,
+        "uniform": 0.9811049623135186,
+        "glare": 1.01898270543198,
+        "zone": "cyan"
+      },
+      {
+        "d": 10.1,
+        "t": 0.55,
+        "low": 100.53895533063543,
+        "peak": 104.20649685126753,
+        "avg": 102.36873830297863,
+        "contrast": 0.017912688567918608,
+        "uniform": 0.9821255687754241,
+        "glare": 1.0179523414936476,
+        "zone": "deep"
+      },
+      {
+        "d": 10.2,
+        "t": 0.55,
+        "low": 99.6950513759438,
+        "peak": 103.13118600844284,
+        "avg": 101.40960783992199,
+        "contrast": 0.016941272868889416,
+        "uniform": 0.9830927611249157,
+        "glare": 1.0169764798936844,
+        "zone": "deep"
+      },
+      {
+        "d": 10.3,
+        "t": 0.55,
+        "low": 98.86130754126845,
+        "peak": 102.08061285287991,
+        "avg": 100.4678687962442,
+        "contrast": 0.01602107367789053,
+        "uniform": 0.984009203397815,
+        "glare": 1.0160523366919076,
+        "zone": "deep"
+      },
+      {
+        "d": 10.4,
+        "t": 0.55,
+        "low": 98.03771726360424,
+        "peak": 101.05385477161147,
+        "avg": 99.54306348312504,
+        "contrast": 0.015149498681308986,
+        "uniform": 0.9848774372934986,
+        "glare": 1.0151772633433422,
+        "zone": "deep"
+      },
+      {
+        "d": 10.5,
+        "t": 0.55,
+        "low": 97.2242616364857,
+        "peak": 100.05003414848139,
+        "avg": 98.63474971322147,
+        "contrast": 0.0143240785666057,
+        "uniform": 0.9856998868975009,
+        "glare": 1.014348740574441,
+        "zone": "deep"
+      },
+      {
+        "d": 10.6,
+        "t": 0.55,
+        "low": 96.42091046367705,
+        "peak": 99.06831585133526,
+        "avg": 97.74250016937856,
+        "contrast": 0.013542461840798164,
+        "uniform": 0.9864788633049971,
+        "glare": 1.013564372505913,
+        "zone": "deep"
+      },
+      {
+        "d": 10.7,
+        "t": 0.55,
+        "low": 95.62762324426794,
+        "peak": 98.10790487008698,
+        "avg": 96.86590180284304,
+        "contrast": 0.012802409810734496,
+        "uniform": 0.9872165691380704,
+        "glare": 1.0128218810141454,
+        "zone": "deep"
+      },
+      {
+        "d": 10.8,
+        "t": 0.55,
+        "low": 94.84435009291028,
+        "peak": 97.16804409614218,
+        "avg": 96.00455525945448,
+        "contrast": 0.012101791725715546,
+        "uniform": 0.9879151029510139,
+        "glare": 1.0121191003233476,
+        "zone": "deep"
+      },
+      {
+        "d": 10.9,
+        "t": 0.55,
+        "low": 94.07103259878777,
+        "peak": 96.24801223428966,
+        "avg": 95.15807433237849,
+        "contrast": 0.011438580082257406,
+        "uniform": 0.9885764635190727,
+        "glare": 1.0114539718206583,
+        "zone": "deep"
+      },
+      {
+        "d": 11,
+        "t": 0.55,
+        "low": 93.30760462676497,
+        "peak": 95.34712183875742,
+        "avg": 94.32608544001802,
+        "contrast": 0.010810846090119978,
+        "uniform": 0.9892025540071765,
+        "glare": 1.0108245390866843,
+        "zone": "deep"
+      },
+      {
+        "d": 11.1,
+        "t": 0.55,
+        "low": 92.55399306401661,
+        "peak": 94.46471746567518,
+        "avg": 93.50822712781932,
+        "contrast": 0.010216755298156202,
+        "uniform": 0.9897951860161102,
+        "glare": 1.0102289431340452,
+        "zone": "deep"
+      },
+      {
+        "d": 11.2,
+        "t": 0.55,
+        "low": 91.81011851529121,
+        "peak": 93.60017393469136,
+        "avg": 92.70414959275558,
+        "contrast": 0.009654563378044635,
+        "uniform": 0.9903560835044407,
+        "glare": 1.009665417846687,
+        "zone": "deep"
+      },
+      {
+        "d": 11.3,
+        "t": 0.55,
+        "low": 91.07589594982042,
+        "peak": 92.75289469296506,
+        "avg": 91.91351422934007,
+        "contrast": 0.009122612063544314,
+        "uniform": 0.9908868865852561,
+        "glare": 1.0091322856128708,
+        "zone": "deep"
+      },
+      {
+        "d": 11.4,
+        "t": 0.55,
+        "low": 90.35123530274267,
+        "peak": 91.92231027519388,
+        "avg": 91.13599319608146,
+        "contrast": 0.008619325242562167,
+        "uniform": 0.9913891551974381,
+        "glare": 1.0086279531449296,
+        "zone": "deep"
+      },
+      {
+        "d": 11.5,
+        "t": 0.55,
+        "low": 89.63604203377008,
+        "peak": 91.10787685374775,
+        "avg": 90.37126900135439,
+        "contrast": 0.008143205199028787,
+        "uniform": 0.9918643726517408,
+        "glare": 1.0081509074790387,
+        "zone": "deep"
+      },
+      {
+        "d": 11.6,
+        "t": 0.55,
+        "low": 88.93021764569467,
+        "peak": 90.3090748733608,
+        "avg": 89.61903410771383,
+        "contrast": 0.007692829001317,
+        "uniform": 0.9923139490524829,
+        "glare": 1.0076997121483993,
+        "zone": "deep"
+      },
+      {
+        "d": 11.7,
+        "t": 0.55,
+        "low": 88.23366016519378,
+        "peak": 89.52540776519041,
+        "avg": 88.8789905537342,
+        "contrast": 0.007266845033765102,
+        "uniform": 0.9927392245960505,
+        "glare": 1.00727300352343,
+        "zone": "deep"
+      },
+      {
+        "d": 11.8,
+        "t": 0.55,
+        "low": 87.54626458827104,
+        "peak": 88.75640073538354,
+        "avg": 88.15084959250349,
+        "contrast": 0.006863969667678806,
+        "uniform": 0.9931414727478264,
+        "glare": 1.006869487312707,
+        "zone": "deep"
+      },
+      {
+        "d": 11.9,
+        "t": 0.55,
+        "low": 86.86792329254321,
+        "peak": 88.00159962360144,
+        "avg": 87.43433134595149,
+        "contrast": 0.006482984068080625,
+        "uniform": 0.9935219032994353,
+        "glare": 1.006487935218552,
+        "zone": "deep"
+      },
+      {
+        "d": 12,
+        "t": 0.55,
+        "low": 86.19852641846485,
+        "peak": 87.26056982724273,
+        "avg": 86.72916447423216,
+        "contrast": 0.006122731132378784,
+        "uniform": 0.9938816653085022,
+        "glare": 1.0061271817413675,
+        "zone": "deep"
+      },
+      {
+        "d": 12.1,
+        "t": 0.55,
+        "low": 85.53796222146954,
+        "peak": 86.5328952873751,
+        "avg": 86.03508585942467,
+        "contrast": 0.00578211255705758,
+        "uniform": 0.9942218499233278,
+        "glare": 1.005786121126953,
+        "zone": "deep"
+      },
+      {
+        "d": 12.2,
+        "t": 0.55,
+        "low": 84.88611739689388,
+        "peak": 85.81817753263732,
+        "avg": 85.3518403028557,
+        "contrast": 0.0054600860284634714,
+        "uniform": 0.9945434930950605,
+        "glare": 1.0054637044512094,
+        "zone": "deep"
+      },
+      {
+        "d": 12.3,
+        "t": 0.55,
+        "low": 84.2428773794503,
+        "peak": 85.11603477761089,
+        "avg": 84.67918023538334,
+        "contrast": 0.005155662533725015,
+        "uniform": 0.9948475781801354,
+        "glare": 1.0051589368368141,
+        "zone": "deep"
+      },
+      {
+        "d": 12.4,
+        "t": 0.55,
+        "low": 83.60812661890796,
+        "peak": 84.42610107237755,
+        "avg": 84.01686544001653,
+        "contrast": 0.0048679037878662495,
+        "uniform": 0.99513503843582,
+        "glare": 1.0048708747965989,
+        "zone": "deep"
+      },
+      {
+        "d": 12.5,
+        "t": 0.55,
+        "low": 82.9817488335508,
+        "peak": 83.74802550018771,
+        "avg": 83.36466278627921,
+        "contrast": 0.004595919773171869,
+        "uniform": 0.9954067594118375,
+        "glare": 1.0045986236985247,
+        "zone": "deep"
+      },
+      {
+        "d": 12.6,
+        "t": 0.55,
+        "low": 82.36362724288828,
+        "peak": 83.08147142035621,
+        "avg": 82.7223459757575,
+        "contrast": 0.004338866386903739,
+        "uniform": 0.9956635812411032,
+        "glare": 1.004341335347331,
+        "zone": "deep"
+      },
+      {
+        "d": 12.7,
+        "t": 0.55,
+        "low": 81.7536447810056,
+        "peak": 82.42611575367947,
+        "avg": 82.08969529829857,
+        "contrast": 0.004095943193508287,
+        "uniform": 0.995906300832622,
+        "glare": 1.0040982056780503,
+        "zone": "deep"
+      },
+      {
+        "d": 12.8,
+        "t": 0.55,
+        "low": 81.15168429186141,
+        "peak": 81.78164830784053,
+        "avg": 81.46649739835827,
+        "contrast": 0.0038663912775099333,
+        "uniform": 0.996135673969663,
+        "glare": 1.0038684725567766,
+        "zone": "deep"
+      },
+      {
+        "d": 12.9,
+        "t": 0.55,
+        "low": 80.55762870776012,
+        "peak": 81.1477711404216,
+        "avg": 80.85254505101902,
+        "contrast": 0.003649491193340109,
+        "uniform": 0.9963524173163281,
+        "glare": 1.003651413684211,
+        "zone": "deep"
+      },
+      {
+        "d": 13,
+        "t": 0.55,
+        "low": 79.9713612121511,
+        "peak": 80.52419795729365,
+        "avg": 80.24763694722566,
+        "contrast": 0.003444561008438208,
+        "uniform": 0.9965572103355984,
+        "glare": 1.0034463445976594,
+        "zone": "deep"
+      },
+      {
+        "d": 13.1,
+        "t": 0.55,
+        "low": 79.39276538783899,
+        "peak": 79.9106535442892,
+        "avg": 79.65157748781037,
+        "contrast": 0.0032509544360178498,
+        "uniform": 0.9967506971219624,
+        "glare": 1.003252616767301,
+        "zone": "deep"
+      },
+      {
+        "d": 13.2,
+        "t": 0.55,
+        "low": 78.82172535162057,
+        "peak": 79.30687323019417,
+        "avg": 79.06417658589861,
+        "contrast": 0.003068059053989445,
+        "uniform": 0.9969334881516836,
+        "glare": 1.0030696157827166,
+        "zone": "deep"
+      },
+      {
+        "d": 13.3,
+        "t": 0.55,
+        "low": 78.25812587630095,
+        "peak": 78.71260237921376,
+        "avg": 78.48524947731015,
+        "contrast": 0.0028952946066034754,
+        "uniform": 0.9971061619537203,
+        "glare": 1.0028967596257605,
+        "zone": "deep"
+      },
+      {
+        "d": 13.4,
+        "t": 0.55,
+        "low": 77.70185250098378,
+        "peak": 78.1275959111835,
+        "avg": 77.91461653858825,
+        "contrast": 0.002732111385478579,
+        "uniform": 0.9972692667042891,
+        "glare": 1.0027334970260653,
+        "zone": "deep"
+      },
+      {
+        "d": 13.5,
+        "t": 0.55,
+        "low": 77.15279163047104,
+        "peak": 77.5516178478984,
+        "avg": 77.352103112309,
+        "contrast": 0.0025779886867615055,
+        "uniform": 0.9974233217479741,
+        "glare": 1.0025793058955323,
+        "zone": "deep"
+      },
+      {
+        "d": 13.6,
+        "t": 0.55,
+        "low": 76.61083062455808,
+        "peak": 76.98444088403636,
+        "avg": 76.79753933933983,
+        "contrast": 0.0024324333412658354,
+        "uniform": 0.9975688190482671,
+        "glare": 1.0024336918383632,
+        "zone": "deep"
+      },
+      {
+        "d": 13.7,
+        "t": 0.55,
+        "low": 76.07585787795708,
+        "peak": 76.42584598124203,
+        "avg": 76.25075999773424,
+        "contrast": 0.0022949783145248806,
+        "uniform": 0.997706224570321,
+        "glare": 1.00229618673326,
+        "zone": "deep"
+      },
+      {
+        "d": 13.8,
+        "t": 0.55,
+        "low": 75.54776289153604,
+        "peak": 75.87562198402601,
+        "avg": 75.7116043479631,
+        "contrast": 0.0021651813737977384,
+        "uniform": 0.9978359795986614,
+        "glare": 1.0021663473845976,
+        "zone": "deep"
+      },
+      {
+        "d": 13.9,
+        "t": 0.55,
+        "low": 75.02643633551584,
+        "peak": 75.33356525621491,
+        "avg": 75.17991598420069,
+        "contrast": 0.002042623819152462,
+        "uniform": 0.9979585019925121,
+        "glare": 1.0020437542394502,
+        "zone": "deep"
+      },
+      {
+        "d": 14,
+        "t": 0.55,
+        "low": 74.51177010522598,
+        "peak": 74.79947933676561,
+        "avg": 74.65554269139507,
+        "contrast": 0.0019269092758574344,
+        "uniform": 0.9980741873813254,
+        "glare": 1.0019280101675174,
+        "zone": "deep"
+      }
+    ],
+    "power": [
+      {
+        "n": 0,
+        "amps": 0.086,
+        "demandV": 4.98366,
+        "db": 28,
+        "blocked": false,
+        "enabled": 0
+      },
+      {
+        "n": 1,
+        "amps": 0.391,
+        "demandV": 4.92571,
+        "db": 37.073822192736294,
+        "blocked": false,
+        "enabled": 1
+      },
+      {
+        "n": 2,
+        "amps": 0.696,
+        "demandV": 4.86776,
+        "db": 39.806681374637336,
+        "blocked": false,
+        "enabled": 2
+      },
+      {
+        "n": 3,
+        "amps": 1.0010000000000001,
+        "demandV": 4.80981,
+        "db": 41.471030206746555,
+        "blocked": false,
+        "enabled": 3
+      },
+      {
+        "n": 4,
+        "amps": 1.306,
+        "demandV": 4.48518,
+        "db": 42.671318426217425,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 5,
+        "amps": 1.611,
+        "demandV": 4.06733,
+        "db": 43.61069039666106,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 6,
+        "amps": 1.9160000000000001,
+        "demandV": 3.6494799999999996,
+        "db": 44.382570426493714,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 7,
+        "amps": 2.2209999999999996,
+        "demandV": 3.2316300000000004,
+        "db": 45.03774465395834,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 8,
+        "amps": 2.526,
+        "demandV": 2.8137800000000004,
+        "db": 45.606912914636524,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 9,
+        "amps": 2.831,
+        "demandV": 2.3959300000000003,
+        "db": 46.1100576480418,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 10,
+        "amps": 3.1359999999999997,
+        "demandV": 1.9780800000000007,
+        "db": 46.56091649769042,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 11,
+        "amps": 3.441,
+        "demandV": 1.5602300000000007,
+        "db": 46.96934065883181,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 12,
+        "amps": 3.746,
+        "demandV": 1.1423800000000006,
+        "db": 47.342635360415535,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 13,
+        "amps": 4.051,
+        "demandV": 0.7245300000000001,
+        "db": 47.686368014999864,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 14,
+        "amps": 4.356,
+        "demandV": 0.3066800000000005,
+        "db": 48.00487915437293,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 15,
+        "amps": 4.6610000000000005,
+        "demandV": 0,
+        "db": 48.301618379183935,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 16,
+        "amps": 4.966,
+        "demandV": 0,
+        "db": 48.579372650513186,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 17,
+        "amps": 5.271,
+        "demandV": 0,
+        "db": 48.840425841409214,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 18,
+        "amps": 5.5760000000000005,
+        "demandV": 0,
+        "db": 49.08667298150143,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 19,
+        "amps": 5.881,
+        "demandV": 0,
+        "db": 49.31970380714173,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 20,
+        "amps": 6.186,
+        "demandV": 0,
+        "db": 49.54086501058576,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 21,
+        "amps": 6.4910000000000005,
+        "demandV": 0,
+        "db": 49.751307390025765,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 22,
+        "amps": 6.796,
+        "demandV": 0,
+        "db": 49.95202209281103,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 23,
+        "amps": 7.101,
+        "demandV": 0,
+        "db": 50.14386884602522,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 24,
+        "amps": 7.406000000000001,
+        "demandV": 0,
+        "db": 50.32759821043243,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 25,
+        "amps": 7.711,
+        "demandV": 0,
+        "db": 50.50386931467193,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 26,
+        "amps": 8.016,
+        "demandV": 0,
+        "db": 50.67326412838525,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 27,
+        "amps": 8.321,
+        "demandV": 0,
+        "db": 50.83629905448561,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 28,
+        "amps": 8.626,
+        "demandV": 0,
+        "db": 50.99343442299691,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 29,
+        "amps": 8.931000000000001,
+        "demandV": 0,
+        "db": 51.14508232640951,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 30,
+        "amps": 9.236,
+        "demandV": 0,
+        "db": 51.291613132513405,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 31,
+        "amps": 9.541,
+        "demandV": 0,
+        "db": 51.433360933857195,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 32,
+        "amps": 9.846,
+        "demandV": 0,
+        "db": 51.57062813560639,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 33,
+        "amps": 10.151,
+        "demandV": 0,
+        "db": 51.70368934027347,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 34,
+        "amps": 10.456,
+        "demandV": 0,
+        "db": 51.832794654795585,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 35,
+        "amps": 10.761,
+        "demandV": 0,
+        "db": 51.95817252006496,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 36,
+        "amps": 11.066,
+        "demandV": 0,
+        "db": 52.080032143344894,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 37,
+        "amps": 11.371,
+        "demandV": 0,
+        "db": 52.198565598629536,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 38,
+        "amps": 11.676,
+        "demandV": 0,
+        "db": 52.31394964790095,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 39,
+        "amps": 11.981,
+        "demandV": 0,
+        "db": 52.42634732663934,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 40,
+        "amps": 12.286,
+        "demandV": 0,
+        "db": 52.53590932928279,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 41,
+        "amps": 12.591,
+        "demandV": 0,
+        "db": 52.642775224182074,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 42,
+        "amps": 12.896,
+        "demandV": 0,
+        "db": 52.74707452262703,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 43,
+        "amps": 13.201,
+        "demandV": 0,
+        "db": 52.84892762248504,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 44,
+        "amps": 13.506,
+        "demandV": 0,
+        "db": 52.94844664369628,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 45,
+        "amps": 13.811,
+        "demandV": 0,
+        "db": 53.04573617016513,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 46,
+        "amps": 14.116,
+        "demandV": 0,
+        "db": 53.14089391035681,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 47,
+        "amps": 14.421,
+        "demandV": 0,
+        "db": 53.23401128705995,
+        "blocked": true,
+        "enabled": 0
+      },
+      {
+        "n": 48,
+        "amps": 14.726,
+        "demandV": 0,
+        "db": 53.325173965238534,
+        "blocked": true,
+        "enabled": 0
+      }
+    ],
+    "duck": {
+      "mm": [
+        132,
+        58,
+        112
+      ],
+      "ref": 0.8492753623188406,
+      "ratio": 0.8484848484848485,
+      "errorPercent": 0.09308098045299751,
+      "errorVs085": 0.17825311942958333
+    },
+    "routes": 48,
+    "seekPoints": 1441,
+    "seekError": 0
+  },
+  "browser": {
+    "cases": [
+      {
+        "stage": 0,
+        "asset": "Draco GLB",
+        "backend": "WebGL2 · GLSL",
+        "layout": [
+          {
+            "width": 1360,
+            "height": 810,
+            "canvas": [
+              1070,
+              700
+            ],
+            "spills": [],
+            "geometry": {
+              "shelf": {
+                "lo": [
+                  -0.8861565047584775,
+                  -0.8140440002002696
+                ],
+                "hi": [
+                  0.8378658716435596,
+                  0.7592867056519631
+                ],
+                "mm": [
+                  682,
+                  349.9962158203125,
+                  392.5510711669922
+                ],
+                "inside": true
+              },
+              "duck": {
+                "lo": [
+                  -0.5463506259108858,
+                  0.012887863809316695
+                ],
+                "hi": [
+                  -0.25990158170913125,
+                  0.38519965107410803
+                ],
+                "mm": [
+                  131.9996109008789,
+                  112,
+                  58.00128364562988
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.16644386658742077,
+                  -0.31089900022612604
+                ],
+                "hi": [
+                  0.1028299702961849,
+                  0.6617255560465157
+                ],
+                "mm": [
+                  122.00275039672852,
+                  282,
+                  122.00275039672852
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.12127015651695039,
+                  -0.059187281699135945
+                ],
+                "hi": [
+                  0.6825565578531849,
+                  0.547164517009217
+                ],
+                "mm": [
+                  242,
+                  174.00201416015625,
+                  77.53267669677734
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.7096409237123747,
+                  -0.565346551278697
+                ],
+                "hi": [
+                  -0.05985494126365938,
+                  -0.3232663705787655
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960229396820068,
+                  124.0008544921875
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  -0.05877145935341445,
+                  -0.5529722306014924
+                ],
+                "hi": [
+                  0.25526881536835405,
+                  -0.297682518166128
+                ],
+                "mm": [
+                  130,
+                  27.288562774658203,
+                  130
+                ],
+                "inside": true
+              },
+              "bench": {
+                "lo": [
+                  0.28693927567186767,
+                  -0.6172341326755886
+                ],
+                "hi": [
+                  0.7591481472314177,
+                  -0.2972925720843411
+                ],
+                "mm": [
+                  180,
+                  42.975955963134766,
+                  101.00040435791016
+                ],
+                "inside": true
+              }
+            }
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "canvas": [
+              390,
+              403
+            ],
+            "spills": [],
+            "geometry": {
+              "shelf": {
+                "lo": [
+                  -0.8568116445556068,
+                  -0.4923597270062244
+                ],
+                "hi": [
+                  0.788289792228161,
+                  0.4932430315565872
+                ],
+                "mm": [
+                  682,
+                  349.9962158203125,
+                  392.5510711669922
+                ],
+                "inside": true
+              },
+              "duck": {
+                "lo": [
+                  -0.5513516010614669,
+                  0.008259280725599989
+                ],
+                "hi": [
+                  -0.2617615234488177,
+                  0.2450707187478096
+                ],
+                "mm": [
+                  131.9996109008789,
+                  112,
+                  58.00128364562988
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.16766066856247652,
+                  -0.19913759091906882
+                ],
+                "hi": [
+                  0.1036022105903557,
+                  0.41955142794699285
+                ],
+                "mm": [
+                  122.00275039672852,
+                  282,
+                  122.00275039672852
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.1233067801288453,
+                  -0.037728974282992926
+                ],
+                "hi": [
+                  0.6773053626144719,
+                  0.3512156356186126
+                ],
+                "mm": [
+                  242,
+                  174.00201416015625,
+                  77.53267669677734
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.6890309480393293,
+                  -0.34365509357405
+                ],
+                "hi": [
+                  -0.059663962310976495,
+                  -0.20571849160845046
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960229396820068,
+                  124.0008544921875
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  -0.05730098344711615,
+                  -0.3372988211041579
+                ],
+                "hi": [
+                  0.248367629513585,
+                  -0.18731331395501916
+                ],
+                "mm": [
+                  130,
+                  27.288562774658203,
+                  130
+                ],
+                "inside": true
+              },
+              "bench": {
+                "lo": [
+                  0.27460585315956265,
+                  -0.3713501168845912
+                ],
+                "hi": [
+                  0.7180422411004136,
+                  -0.18496640530336114
+                ],
+                "mm": [
+                  180,
+                  42.975955963134766,
+                  101.00040435791016
+                ],
+                "inside": true
+              }
+            }
+          },
+          {
+            "width": 844,
+            "height": 390,
+            "canvas": [
+              589,
+              286
+            ],
+            "spills": [],
+            "geometry": {
+              "shelf": {
+                "lo": [
+                  -0.7591826983192471,
+                  -0.9439939113054002
+                ],
+                "hi": [
+                  0.7256840482189296,
+                  0.8566397881658921
+                ],
+                "mm": [
+                  682,
+                  349.9962158203125,
+                  392.5510711669922
+                ],
+                "inside": true
+              },
+              "duck": {
+                "lo": [
+                  -0.46033523059642306,
+                  0.014613366312270462
+                ],
+                "hi": [
+                  -0.21914632857584113,
+                  0.43796313045530627
+                ],
+                "mm": [
+                  131.9996109008789,
+                  112,
+                  58.00128364562988
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.14033568161847826,
+                  -0.35259280767641826
+                ],
+                "hi": [
+                  0.0866937487364839,
+                  0.7533469901643881
+                ],
+                "mm": [
+                  122.00275039672852,
+                  282,
+                  122.00275039672852
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.10189120142591376,
+                  -0.06724558747830371
+                ],
+                "hi": [
+                  0.5787759705740071,
+                  0.6200526833296323
+                ],
+                "mm": [
+                  242,
+                  174.00201416015625,
+                  77.53267669677734
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.6068548885317502,
+                  -0.6542762488608268
+                ],
+                "hi": [
+                  -0.05066649300107368,
+                  -0.3675000925850483
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960229396820068,
+                  124.0008544921875
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  -0.050177110750375786,
+                  -0.6392570251309767
+                ],
+                "hi": [
+                  0.21817636727118783,
+                  -0.33987754006415516
+                ],
+                "mm": [
+                  130,
+                  27.288562774658203,
+                  130
+                ],
+                "inside": true
+              },
+              "bench": {
+                "lo": [
+                  0.2467227879367126,
+                  -0.7173056462402478
+                ],
+                "hi": [
+                  0.6560679713688014,
+                  -0.340885351791365
+                ],
+                "mm": [
+                  180,
+                  42.975955963134766,
+                  101.00040435791016
+                ],
+                "inside": true
+              }
+            }
+          },
+          {
+            "width": 1920,
+            "height": 1080,
+            "canvas": [
+              1630,
+              968
+            ],
+            "spills": [],
+            "geometry": {
+              "shelf": {
+                "lo": [
+                  -0.8947420650703438,
+                  -0.9085161675051158
+                ],
+                "hi": [
+                  0.8527172903695462,
+                  0.8305887414717553
+                ],
+                "mm": [
+                  682,
+                  349.9962158203125,
+                  392.5510711669922
+                ],
+                "inside": true
+              },
+              "duck": {
+                "lo": [
+                  -0.5449816854433995,
+                  0.014149936082555513
+                ],
+                "hi": [
+                  -0.2593911645010064,
+                  0.42376383937605905
+                ],
+                "mm": [
+                  131.9996109008789,
+                  112,
+                  58.00128364562988
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.1661100091065292,
+                  -0.3413932121403111
+                ],
+                "hi": [
+                  0.10261814189866343,
+                  0.7286670811828592
+                ],
+                "mm": [
+                  122.00275039672852,
+                  282,
+                  122.00275039672852
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.12071798703484397,
+                  -0.06507815389123672
+                ],
+                "hi": [
+                  0.6840252215658225,
+                  0.60048512757227
+                ],
+                "mm": [
+                  242,
+                  174.00201416015625,
+                  77.53267669677734
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.7155683542580872,
+                  -0.6300330122468246
+                ],
+                "hi": [
+                  -0.05990804623388529,
+                  -0.3555973590876551
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960229396820068,
+                  124.0008544921875
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  -0.05919212433598054,
+                  -0.6157497986907265
+                ],
+                "hi": [
+                  0.25729903817580757,
+                  -0.32848758344528967
+                ],
+                "mm": [
+                  130,
+                  27.288562774658203,
+                  130
+                ],
+                "inside": true
+              },
+              "bench": {
+                "lo": [
+                  0.2904888205119462,
+                  -0.6899423408174457
+                ],
+                "hi": [
+                  0.7713773376014206,
+                  -0.3290813569821752
+                ],
+                "mm": [
+                  180,
+                  42.975955963134766,
+                  101.00040435791016
+                ],
+                "inside": true
+              }
+            }
+          },
+          {
+            "width": 360,
+            "height": 740,
+            "canvas": [
+              360,
+              339
+            ],
+            "spills": [],
+            "geometry": {
+              "shelf": {
+                "lo": [
+                  -0.8615899564642161,
+                  -0.5443717071557971
+                ],
+                "hi": [
+                  0.7962032185822266,
+                  0.5388970305376979
+                ],
+                "mm": [
+                  682,
+                  349.9962158203125,
+                  392.5510711669922
+                ],
+                "inside": true
+              },
+              "duck": {
+                "lo": [
+                  -0.5505051777460119,
+                  0.00904467154254495
+                ],
+                "hi": [
+                  -0.26144724294350885,
+                  0.26870506978893466
+                ],
+                "mm": [
+                  131.9996109008789,
+                  112,
+                  58.00128364562988
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.16745503534102824,
+                  -0.2180933347272813
+                ],
+                "hi": [
+                  0.10347168453120956,
+                  0.4602798612103166
+                ],
+                "mm": [
+                  122.00275039672852,
+                  282,
+                  122.00275039672852
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.12295991284365636,
+                  -0.041353994446814896
+                ],
+                "hi": [
+                  0.6781817751786277,
+                  0.3845089648615741
+                ],
+                "mm": [
+                  242,
+                  174.00201416015625,
+                  77.53267669677734
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.6924088293219758,
+                  -0.37965022528288217
+                ],
+                "hi": [
+                  -0.059695956666987814,
+                  -0.22555029886963318
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960229396820068,
+                  124.0008544921875
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  -0.05754282200981979,
+                  -0.37241848974248326
+                ],
+                "hi": [
+                  0.2494446643655165,
+                  -0.20575827694064128
+                ],
+                "mm": [
+                  130,
+                  27.288562774658203,
+                  130
+                ],
+                "inside": true
+              },
+              "bench": {
+                "lo": [
+                  0.27677830024329997,
+                  -0.41092995938155596
+                ],
+                "hi": [
+                  0.7246330510177704,
+                  -0.20356372189496763
+                ],
+                "mm": [
+                  180,
+                  42.975955963134766,
+                  101.00040435791016
+                ],
+                "inside": true
+              }
+            }
+          }
+        ],
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "optical": [
+          [
+            0,
+            "red",
+            0.17044575591258543,
+            0.8850902991911314,
+            "亮斑刺眼"
+          ],
+          [
+            3.9,
+            "red",
+            0.6165930420335979,
+            0.40674362733904795,
+            "亮斑刺眼"
+          ],
+          [
+            4,
+            "amber",
+            0.6308993691304379,
+            0.39081773621772553,
+            "再远一点"
+          ],
+          [
+            6.9,
+            "amber",
+            0.9012209414282882,
+            0.1002207863082455,
+            "再远一点"
+          ],
+          [
+            7,
+            "cyan",
+            0.9060993063077396,
+            0.09519559826981855,
+            "匀而柔和"
+          ],
+          [
+            10,
+            "cyan",
+            0.9811049623135186,
+            0.018938041431532483,
+            "匀而柔和"
+          ],
+          [
+            10.1,
+            "deep",
+            0.9821255687754241,
+            0.017912688567918608,
+            "更匀，也更暗"
+          ],
+          [
+            14,
+            "deep",
+            0.9980741873813254,
+            0.0019269092758574344,
+            "更匀，也更暗"
+          ]
+        ],
+        "power": [
+          {
+            "n": 1,
+            "amps": 0.391,
+            "demandV": 4.92571,
+            "db": 37.073822192736294,
+            "blocked": false,
+            "enabled": 1,
+            "label": "已接 1 路 · 点左侧动作试试。"
+          },
+          {
+            "n": 2,
+            "amps": 0.696,
+            "demandV": 4.86776,
+            "db": 39.806681374637336,
+            "blocked": false,
+            "enabled": 2,
+            "label": "已接 2 路 · 点左侧动作试试。"
+          },
+          {
+            "n": 3,
+            "amps": 1.0010000000000001,
+            "demandV": 4.80981,
+            "db": 41.471030206746555,
+            "blocked": false,
+            "enabled": 3,
+            "label": "已接 3 路 · 到这里刚好。"
+          },
+          {
+            "n": 4,
+            "amps": 1.306,
+            "demandV": 4.48518,
+            "db": 42.671318426217425,
+            "blocked": true,
+            "enabled": 0,
+            "label": "已拦下 · 供电跌落，估计超过 42 dB(A)。请拆到三路以内。"
+          }
+        ],
+        "replay": {
+          "hz": 120,
+          "tick": 1010,
+          "error": 0,
+          "identical": true,
+          "heardBefore": 1,
+          "oldAudio": 0
+        },
+        "transition": [
+          0,
+          0.15625,
+          0.5,
+          0.84375,
+          1
+        ]
+      },
+      {
+        "stage": 1,
+        "asset": "Draco GLB",
+        "backend": "WebGL2 · GLSL",
+        "layout": [
+          {
+            "width": 1360,
+            "height": 810,
+            "canvas": [
+              1070,
+              700
+            ],
+            "spills": [],
+            "geometry": {
+              "duck": {
+                "lo": [
+                  -0.5160800708418298,
+                  -0.25686333073570267
+                ],
+                "hi": [
+                  -0.268731454064473,
+                  0.05953929415195593
+                ],
+                "mm": [
+                  131.9996109008789,
+                  112,
+                  58.00128364562988
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.18222019802769124,
+                  -0.1414507840043809
+                ],
+                "hi": [
+                  0.03374003447961562,
+                  0.6398705032695926
+                ],
+                "mm": [
+                  122.00275039672852,
+                  282,
+                  122.00275039672852
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.15115535717647618,
+                  -0.17198896310823245
+                ],
+                "hi": [
+                  0.5981972669635816,
+                  0.3166475769795129
+                ],
+                "mm": [
+                  242,
+                  174.00201416015625,
+                  77.53267669677734
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.5612049917008319,
+                  -0.47325158103688725
+                ],
+                "hi": [
+                  -0.01006617205299851,
+                  -0.27316242019263437
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960229396820068,
+                  124.0008544921875
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  0.09262353763511788,
+                  -0.4166634901615659
+                ],
+                "hi": [
+                  0.35501825052450936,
+                  -0.21106020259223318
+                ],
+                "mm": [
+                  130,
+                  27.288562774658203,
+                  130
+                ],
+                "inside": true
+              }
+            }
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "canvas": [
+              390,
+              403
+            ],
+            "spills": [],
+            "geometry": {
+              "duck": {
+                "lo": [
+                  -0.5168469774657378,
+                  -0.16326642962967014
+                ],
+                "hi": [
+                  -0.2686648655732569,
+                  0.03761376567518554
+                ],
+                "mm": [
+                  131.9996109008789,
+                  112,
+                  58.00128364562988
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.18706340264725296,
+                  -0.09224525480278278
+                ],
+                "hi": [
+                  0.034642116503508014,
+                  0.4140022992405793
+                ],
+                "mm": [
+                  122.00275039672852,
+                  282,
+                  122.00275039672852
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.15642351076520927,
+                  -0.11182800940712159
+                ],
+                "hi": [
+                  0.6075309026145364,
+                  0.20699310777564367
+                ],
+                "mm": [
+                  242,
+                  174.00201416015625,
+                  77.53267669677734
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.5431275953846371,
+                  -0.2872030190971936
+                ],
+                "hi": [
+                  -0.009965727852268557,
+                  -0.17246025237527218
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960229396820068,
+                  124.0008544921875
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  0.09080185993810112,
+                  -0.25608749304559436
+                ],
+                "hi": [
+                  0.34724517786126413,
+                  -0.1330949417577405
+                ],
+                "mm": [
+                  130,
+                  27.288562774658203,
+                  130
+                ],
+                "inside": true
+              }
+            }
+          },
+          {
+            "width": 844,
+            "height": 390,
+            "canvas": [
+              589,
+              286
+            ],
+            "spills": [],
+            "geometry": {
+              "duck": {
+                "lo": [
+                  -0.45177025888424577,
+                  -0.30257958166352794
+                ],
+                "hi": [
+                  -0.23544444301617315,
+                  0.07034646300025334
+                ],
+                "mm": [
+                  131.9996109008789,
+                  112,
+                  58.00128364562988
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.15770779655601694,
+                  -0.1645894477869146
+                ],
+                "hi": [
+                  0.029183766943871384,
+                  0.7473260626178652
+                ],
+                "mm": [
+                  122.00275039672852,
+                  282,
+                  122.00275039672852
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.13026056749878986,
+                  -0.20040313812534896
+                ],
+                "hi": [
+                  0.520110419369932,
+                  0.36803075750520137
+                ],
+                "mm": [
+                  242,
+                  174.00201416015625,
+                  77.53267669677734
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.4998037016012998,
+                  -0.5706829025920751
+                ],
+                "hi": [
+                  -0.008862115634644493,
+                  -0.32282917929078175
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960229396820068,
+                  124.0008544921875
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  0.0819484129815753,
+                  -0.49915155211778184
+                ],
+                "hi": [
+                  0.31446385918784736,
+                  -0.2495840891064493
+                ],
+                "mm": [
+                  130,
+                  27.288562774658203,
+                  130
+                ],
+                "inside": true
+              }
+            }
+          },
+          {
+            "width": 1920,
+            "height": 1080,
+            "canvas": [
+              1630,
+              968
+            ],
+            "spills": [],
+            "geometry": {
+              "duck": {
+                "lo": [
+                  -0.5158680904109118,
+                  -0.2826527590461039
+                ],
+                "hi": [
+                  -0.2687499005318813,
+                  0.06562786622077858
+                ],
+                "mm": [
+                  131.9996109008789,
+                  112,
+                  58.00128364562988
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.1809596354948648,
+                  -0.15457366822014015
+                ],
+                "hi": [
+                  0.03349846441935302,
+                  0.7007144428116159
+                ],
+                "mm": [
+                  122.00275039672852,
+                  282,
+                  122.00275039672852
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.14975858771060246,
+                  -0.1880940506020268
+                ],
+                "hi": [
+                  0.5956629574074118,
+                  0.34580327661878313
+                ],
+                "mm": [
+                  242,
+                  174.00201416015625,
+                  77.53267669677734
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.5664259927731553,
+                  -0.5276529178948833
+                ],
+                "hi": [
+                  -0.0100943474920872,
+                  -0.3011417327520815
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960229396820068,
+                  124.0008544921875
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  0.09314101859801638,
+                  -0.4628548785254422
+                ],
+                "hi": [
+                  0.35723279508470596,
+                  -0.23275577762274316
+                ],
+                "mm": [
+                  130,
+                  27.288562774658203,
+                  130
+                ],
+                "inside": true
+              }
+            }
+          },
+          {
+            "width": 360,
+            "height": 740,
+            "canvas": [
+              360,
+              339
+            ],
+            "spills": [],
+            "geometry": {
+              "duck": {
+                "lo": [
+                  -0.5167179975921113,
+                  -0.17904021169434087
+                ],
+                "hi": [
+                  -0.26867604842540543,
+                  0.041290129895905504
+                ],
+                "mm": [
+                  131.9996109008789,
+                  112,
+                  58.00128364562988
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.18623195775335794,
+                  -0.100716240480639
+                ],
+                "hi": [
+                  0.034487234188685746,
+                  0.45263324593156573
+                ],
+                "mm": [
+                  122.00275039672852,
+                  282,
+                  122.00275039672852
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.1555130845013236,
+                  -0.12215961146503748
+                ],
+                "hi": [
+                  0.605942791078749,
+                  0.22590818066476034
+                ],
+                "mm": [
+                  242,
+                  174.00201416015625,
+                  77.53267669677734
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.5460823091783795,
+                  -0.31736955179308834
+                ],
+                "hi": [
+                  -0.009982459589562264,
+                  -0.1893365945658628
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960229396820068,
+                  124.0008544921875
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  0.09110283118589559,
+                  -0.28240157265913174
+                ],
+                "hi": [
+                  0.34852698123658055,
+                  -0.14615124912943211
+                ],
+                "mm": [
+                  130,
+                  27.288562774658203,
+                  130
+                ],
+                "inside": true
+              }
+            }
+          }
+        ],
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "world": {
+          "light": [
+            "天光尚好",
+            "灯已自明"
+          ],
+          "nod": 0.20751611351911864,
+          "silk": [
+            0,
+            0
+          ],
+          "heard": 1,
+          "caption": "〔 茶席轻响，木音散开 〕",
+          "rippleAge": 0.05
+        },
+        "toggle": [
+          [
+            "lab",
+            0
+          ],
+          [
+            "world",
+            1
+          ]
+        ]
+      },
+      {
+        "stage": 0,
+        "asset": "Draco GLB",
+        "backend": "WebGL2 · TSL",
+        "layout": [
+          {
+            "width": 1360,
+            "height": 810,
+            "canvas": [
+              1070,
+              700
+            ],
+            "spills": [],
+            "geometry": {
+              "shelf": {
+                "lo": [
+                  -0.8861565047584775,
+                  -0.8140440002002696
+                ],
+                "hi": [
+                  0.8378658716435596,
+                  0.7592867056519631
+                ],
+                "mm": [
+                  682,
+                  349.9962158203125,
+                  392.5510711669922
+                ],
+                "inside": true
+              },
+              "duck": {
+                "lo": [
+                  -0.5463506259108858,
+                  0.012887863809316695
+                ],
+                "hi": [
+                  -0.25990158170913125,
+                  0.38519965107410803
+                ],
+                "mm": [
+                  131.9996109008789,
+                  112,
+                  58.00128364562988
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.16644386658742077,
+                  -0.31089900022612604
+                ],
+                "hi": [
+                  0.1028299702961849,
+                  0.6617255560465157
+                ],
+                "mm": [
+                  122.00275039672852,
+                  282,
+                  122.00275039672852
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.12127015651695039,
+                  -0.059187281699135945
+                ],
+                "hi": [
+                  0.6825565578531849,
+                  0.547164517009217
+                ],
+                "mm": [
+                  242,
+                  174.00201416015625,
+                  77.53267669677734
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.7096409237123747,
+                  -0.565346551278697
+                ],
+                "hi": [
+                  -0.05985494126365938,
+                  -0.3232663705787655
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960229396820068,
+                  124.0008544921875
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  -0.05877145935341445,
+                  -0.5529722306014924
+                ],
+                "hi": [
+                  0.25526881536835405,
+                  -0.297682518166128
+                ],
+                "mm": [
+                  130,
+                  27.288562774658203,
+                  130
+                ],
+                "inside": true
+              },
+              "bench": {
+                "lo": [
+                  0.28693927567186767,
+                  -0.6172341326755886
+                ],
+                "hi": [
+                  0.7591481472314177,
+                  -0.2972925720843411
+                ],
+                "mm": [
+                  180,
+                  42.975955963134766,
+                  101.00040435791016
+                ],
+                "inside": true
+              }
+            }
+          }
+        ]
+      },
+      {
+        "stage": 0,
+        "asset": "Draco GLB",
+        "backend": "WebGPU · TSL",
+        "layout": [
+          {
+            "width": 1360,
+            "height": 810,
+            "canvas": [
+              1070,
+              700
+            ],
+            "spills": [],
+            "geometry": {
+              "shelf": {
+                "lo": [
+                  -0.8861565047584775,
+                  -0.8140440002002696
+                ],
+                "hi": [
+                  0.8378658716435596,
+                  0.7592867056519631
+                ],
+                "mm": [
+                  682,
+                  349.9962158203125,
+                  392.5510711669922
+                ],
+                "inside": true
+              },
+              "duck": {
+                "lo": [
+                  -0.5463506259108858,
+                  0.012887863809316695
+                ],
+                "hi": [
+                  -0.25990158170913125,
+                  0.38519965107410803
+                ],
+                "mm": [
+                  131.9996109008789,
+                  112,
+                  58.00128364562988
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.16644386658742077,
+                  -0.31089900022612604
+                ],
+                "hi": [
+                  0.1028299702961849,
+                  0.6617255560465157
+                ],
+                "mm": [
+                  122.00275039672852,
+                  282,
+                  122.00275039672852
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.12127015651695039,
+                  -0.059187281699135945
+                ],
+                "hi": [
+                  0.6825565578531849,
+                  0.547164517009217
+                ],
+                "mm": [
+                  242,
+                  174.00201416015625,
+                  77.53267669677734
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.7096409237123747,
+                  -0.565346551278697
+                ],
+                "hi": [
+                  -0.05985494126365938,
+                  -0.3232663705787655
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960229396820068,
+                  124.0008544921875
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  -0.05877145935341445,
+                  -0.5529722306014924
+                ],
+                "hi": [
+                  0.25526881536835405,
+                  -0.297682518166128
+                ],
+                "mm": [
+                  130,
+                  27.288562774658203,
+                  130
+                ],
+                "inside": true
+              },
+              "bench": {
+                "lo": [
+                  0.28693927567186767,
+                  -0.6172341326755886
+                ],
+                "hi": [
+                  0.7591481472314177,
+                  -0.2972925720843411
+                ],
+                "mm": [
+                  180,
+                  42.975955963134766,
+                  101.00040435791016
+                ],
+                "inside": true
+              }
+            }
+          }
+        ]
+      },
+      {
+        "stage": 1,
+        "asset": "程序几何",
+        "backend": "WebGL2 · GLSL",
+        "layout": [
+          {
+            "width": 1360,
+            "height": 810,
+            "canvas": [
+              1070,
+              700
+            ],
+            "spills": [],
+            "geometry": {
+              "duck": {
+                "lo": [
+                  -0.516079537338208,
+                  -0.25686056160927806
+                ],
+                "hi": [
+                  -0.26872856530631467,
+                  0.05954076491395375
+                ],
+                "mm": [
+                  132,
+                  112,
+                  58
+                ],
+                "inside": true
+              },
+              "lamp": {
+                "lo": [
+                  -0.18222503047377253,
+                  -0.14145299717111856
+                ],
+                "hi": [
+                  0.033739206418068525,
+                  0.6398691443675698
+                ],
+                "mm": [
+                  122,
+                  282,
+                  122
+                ],
+                "inside": true
+              },
+              "opera": {
+                "lo": [
+                  0.15115564482834348,
+                  -0.17198595996309762
+                ],
+                "hi": [
+                  0.598196843118415,
+                  0.31665391970576107
+                ],
+                "mm": [
+                  242,
+                  174,
+                  77.53160095214844
+                ],
+                "inside": true
+              },
+              "silk": {
+                "lo": [
+                  -0.5612098401956114,
+                  -0.47324050373579957
+                ],
+                "hi": [
+                  -0.010071909144493183,
+                  -0.27315535458857226
+                ],
+                "mm": [
+                  253.99020385742188,
+                  4.960000038146973,
+                  124
+                ],
+                "inside": true
+              },
+              "bowl": {
+                "lo": [
+                  0.09262247594191791,
+                  -0.4166656475558602
+                ],
+                "hi": [
+                  0.3550183552704752,
+                  -0.211054277269722
+                ],
+                "mm": [
+                  130,
+                  27.290000915527344,
+                  130
+                ],
+                "inside": true
+              }
+            }
+          }
+        ],
+        "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "shortcut": {
+          "size": [
+            3840,
+            2160
+          ],
+          "filename": "game.png",
+          "clean": true,
+          "captions": false
+        },
+        "still": true
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "browser": "149.0.7827.0",
+    "requests": [
+      "/vendor/addons/loaders/DRACOLoader.js",
+      "/vendor/addons/loaders/GLTFLoader.js",
+      "/vendor/addons/utils/BufferGeometryUtils.js",
+      "/vendor/addons/utils/SkeletonUtils.js",
+      "/vendor/three/three.core.js",
+      "/vendor/three/three.module.js",
+      "/vendor/three/three.tsl.js",
+      "/vendor/three/three.webgpu.js",
+      "/works/C-01/assets/atelier.webp",
+      "/works/C-01/assets/fan.webp",
+      "/works/C-01/assets/five.glb",
+      "/works/C-01/assets/garden.webp",
+      "/works/C-01/assets/grain.webp",
+      "/works/C-01/assets/interior.hdr",
+      "/works/C-01/assets/npm-1935.png",
+      "/works/C-01/assets/paper.webp",
+      "/works/C-01/assets/patina.webp",
+      "/works/C-01/assets/plaster.webp",
+      "/works/C-01/assets/previews/game.webp",
+      "/works/C-01/assets/previews/world.webp",
+      "/works/C-01/assets/receiver-ao.bin",
+      "/works/C-01/assets/rough.webp",
+      "/works/C-01/assets/silk-weave.webp",
+      "/works/C-01/assets/silk.wav",
+      "/works/C-01/assets/vertex-ao.bin",
+      "/works/C-01/assets/wood.webp",
+      "/works/C-01/desk.css",
+      "/works/C-01/finish.mjs",
+      "/works/C-01/forms.mjs",
+      "/works/C-01/ink.mjs",
+      "/works/C-01/live.html",
+      "/works/C-01/main.mjs",
+      "/works/C-01/mark.svg",
+      "/works/C-01/physics.mjs",
+      "/works/C-01/runtime/addons/geometries/RoundedBoxGeometry.js",
+      "/works/C-01/runtime/addons/loaders/HDRLoader.js",
+      "/works/C-01/runtime/addons/utils/BufferGeometryUtils.js",
+      "/works/C-01/runtime/draco/draco_decoder.wasm",
+      "/works/C-01/runtime/draco/draco_wasm_wrapper.js",
+      "/works/C-01/scene.mjs"
+    ]
+  },
+  "resources": {
+    "rows": [
+      {
+        "before": {
+          "geometries": 195,
+          "textures": 34,
+          "sources": 1,
+          "audioContexts": 1
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0,
+          "sources": 0,
+          "audioContexts": 0
+        }
+      },
+      {
+        "before": {
+          "geometries": 195,
+          "textures": 34,
+          "sources": 1,
+          "audioContexts": 1
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0,
+          "sources": 0,
+          "audioContexts": 0
+        }
+      },
+      {
+        "before": {
+          "geometries": 195,
+          "textures": 34,
+          "sources": 1,
+          "audioContexts": 1
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0,
+          "sources": 0,
+          "audioContexts": 0
+        }
+      },
+      {
+        "before": {
+          "geometries": 195,
+          "textures": 34,
+          "sources": 1,
+          "audioContexts": 1
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0,
+          "sources": 0,
+          "audioContexts": 0
+        }
+      },
+      {
+        "before": {
+          "geometries": 195,
+          "textures": 34,
+          "sources": 1,
+          "audioContexts": 1
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0,
+          "sources": 0,
+          "audioContexts": 0
+        }
+      },
+      {
+        "before": {
+          "geometries": 195,
+          "textures": 34,
+          "sources": 1,
+          "audioContexts": 1
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0,
+          "sources": 0,
+          "audioContexts": 0
+        }
+      },
+      {
+        "before": {
+          "geometries": 195,
+          "textures": 34,
+          "sources": 1,
+          "audioContexts": 1
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0,
+          "sources": 0,
+          "audioContexts": 0
+        }
+      },
+      {
+        "before": {
+          "geometries": 195,
+          "textures": 34,
+          "sources": 1,
+          "audioContexts": 1
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0,
+          "sources": 0,
+          "audioContexts": 0
+        }
+      },
+      {
+        "before": {
+          "geometries": 195,
+          "textures": 34,
+          "sources": 1,
+          "audioContexts": 1
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0,
+          "sources": 0,
+          "audioContexts": 0
+        }
+      },
+      {
+        "before": {
+          "geometries": 195,
+          "textures": 34,
+          "sources": 1,
+          "audioContexts": 1
+        },
+        "after": {
+          "geometries": 0,
+          "textures": 0,
+          "sources": 0,
+          "audioContexts": 0
+        }
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "browser": "149.0.7827.0",
+    "backend": "WebGL2 · GLSL"
+  },
+  "limits": [
+    "色温、光场、声级和电压均为演示模型，无实物仪表采样。",
+    "声级估算与设备音量无关。",
+    "水纹测试使用点按，麦克风未在实物设备上验证。",
+    "浏览器为无头软件渲染，未测试独立显卡。"
+  ],
+  "files": {
+    "CREDITS.md": "a3292d63edca88396b2c868095e8b8a8c0445e0a6d4b88b2a6ee548a195c5642",
+    "KNOBS.json": "9f0aa50c62e1a1f5316f158a626239c06f5ca3c0c573f572af00c76c998bbd7c",
+    "README.md": "3d076f73c4a2af546aaf2d8946d857e9ddad923522009d55608fc77d0b1dee25",
+    "SKILL.md": "3de11a9f615a0768c47e9ddf5672c3eb312e65343797e17b60e97f6414f560d1",
+    "assets/REBUILD.md": "cda1f2b1dc6d0919ec6cf770c158fa22eaed0356de18fef237d2207cb5984284",
+    "assets/asset-manifest.json": "c471c83f53e95c84df2b7ba4dd6647cda7add34c7b64a98f61cf5b64bbfebddc",
+    "assets/atelier.webp": "4b13bb0d271644c29bb4b19f4f64d48e544b4741f29fd7fee7e8ad3a48fe9e4d",
+    "assets/build_assets.py": "b00d70a018ece79a9808442c2bc0f4e28bf7d69f030c3f115817cd020d2fe629",
+    "assets/contact.py": "d20d235a3abe01182a21ca8327ee09005a8efae0032e94399dfa74a33468137e",
+    "assets/fan.webp": "eb083a2f379f1eb787bf6228681319ff855afd5db472c35c8bd06f0b095a4265",
+    "assets/five.blend": "891150bed92223e48dd9397fb82d8558a9e87a05c73dd07671af95525b63a4d8",
+    "assets/five.glb": "0e72fdb498eb37232f664490deb2bdcc93fd2df4eec53df7c638157768a96a67",
+    "assets/garden.webp": "a0f562fc4a9663e39cab1543ae05a78c5a4c00a20dcdbee16427ca4685e54c88",
+    "assets/grain.webp": "394cffd10261d538197aa90c3acdc8acf4291194494065034a56245d0c792f90",
+    "assets/interior.hdr": "a258676673c09f07e26f4a62ff6695d2424b9bd33606feaca21cd4135c62f8d3",
+    "assets/met-48487.webp": "5e218507842e9000f2cf42bdf28efd1426c474c0e6c58363ee462a5f1ff1c8f0",
+    "assets/npm-1935.png": "0170536b5c2017d71cdda6c4edf2a7a1e15815fc7a3db5664eb6bbb07f976e3f",
+    "assets/paper.webp": "dc4086c5b6c14924ee0ee1cab9d27d81172eaaed88b5f3e67c6628a353aa1b2f",
+    "assets/patina.webp": "c9ecf216121e87bd2cdbd785f3c3910b59ba7ac0104e9a95c53e93f054f7de67",
+    "assets/plaster.webp": "f81a46b79d99e2bd5594be09e5d524084b13d369f842cc549490adf9ede64884",
+    "assets/preview.mjs": "e3f93d1ef3ead5621b81f422aef9ee065c1d507ccfd28edee3c924831a8359bb",
+    "assets/previews/bowl.webp": "d7cc948b1b9841dede22f9b9b3f2ac409904e6f37f8e9c68fef83c03feb5c602",
+    "assets/previews/dissolve.webp": "921f7ede245ce93a3bd5b6a5a2ffc3af27c775533c0dc063ece85443ec35427c",
+    "assets/previews/duck.webp": "5bd727b713dfec47a2fca98d9076762a340b1e9f6919fbe18edf7e444197e286",
+    "assets/previews/game.webp": "b8125f6886cf8e4d33a85732aafc219218b7cc36e27712891829d65c3b98ee26",
+    "assets/previews/lamp.webp": "5af27f1a9fd94fdceed06cbbe82178c39dab78676a0b7264c6deb4e0d808b2ff",
+    "assets/previews/opera.webp": "38cf64d840f502630c27dd95ca2d3e1181c65421eff1183374c17c400c304702",
+    "assets/previews/silk.webp": "e8b1d5d7ee357447b15f10fa6ff9ac18ebe3d480edf0725639337d7c51d9490a",
+    "assets/previews/world.webp": "c452d0f8d14ff486299e3790045f4fda7230d58f67a82d21c24f2beb1a998168",
+    "assets/previews/xray.webp": "ba9cae703bed6cb446ef4e47d3bc1ada620947ebab96720ad5d54758a43b9ea5",
+    "assets/receiver-ao.bin": "7f0c825624b869907ce80f22538a9c7bb3cd7bbca8e6e71560830114bfc76e2e",
+    "assets/rough.webp": "9ab103b82d3503c0fbf5c7608b5924a23ae5a2308b1023e19b770d484cab3be7",
+    "assets/silk-weave.webp": "731435485614a26fa13ae3f3bbd2332003e88d5eb35950c8553ad2e512419330",
+    "assets/silk.wav": "b80e39e81c75d8b946f453d88761d10b512587a855e73b0a187cab429014e9fb",
+    "assets/source.mjs": "030c1ee30ae39ea6d36cc99deb6ffe877e6dbad9fa63e8387e2595019d97b230",
+    "assets/studio.py": "5869078d18872ce819a6b516fc058dafac627b09ec1990574e7ef99bb4c86c2a",
+    "assets/textures.py": "cb591b5a1be935fe92ab2480e7bff77f3e9c6e306bbf440aa841f618a2ce1f23",
+    "assets/vertex-ao.bin": "17ef82cd66d6fa5fd4528be56391bb55ba332d6046b69e6eacd8c488d99a3192",
+    "assets/wood.webp": "48631e04596cd7407a6166d1cd3b5a09a1984ca6240104e19afe518d66c0260e",
+    "browser-test.mjs": "e5d6157ce213955445172a5dc5a688a8c9e15cd091241af2796a3a9fb2daf3d3",
+    "collect.mjs": "7ef01e10098fb3bd17ac671bd3ffa116e65f06d3cac66e56575fa344999c1d48",
+    "desk.css": "9df1dc871d61c7dd2e2bd7bc896a7b99c289414022fd71e9b0854d5fe9523969",
+    "evidence/browser.json": "301f915ce099401db0b3f0c2a969af982c787f4b27c9f395a84705f064dfd108",
+    "evidence/capture.json": "745e9dc9f14ae6666e5792adc62cefb168347cc7bc76d865d4caf923b3d08b4a",
+    "evidence/detail-bowl.png": "79c67dcd560997a10c5ed0dfa2ead26f23c4d4ab56e60c7e69c43eafba960bad",
+    "evidence/detail-duck.png": "6f75863278aa6faf7a26a065eba155709b8850cf37bc7fd473f5ef15685e12ba",
+    "evidence/detail-lamp.png": "525856d388fb953688662b6615d73fcb33184fafa1b14c907659ac639df07664",
+    "evidence/detail-opera.png": "1d364b242f591b5545c9a43b3875a8c1739434a7047bc64ca2b9d1ad172338d6",
+    "evidence/detail-silk.png": "a5130e3a85443225d30800311d33b50e8722b3a05927d5f9a0d14ad2e0f76870",
+    "evidence/dissolve.png": "52f6e279f7048ae3bbcb0b48bc5be088bd259fd217672a41bcb18dd1e1dc3f9a",
+    "evidence/game.png": "cef2dfa3186f2d7d298abc8d80e4c6017e8b3c531a1f39f73aac9315f9632190",
+    "evidence/resources.json": "b49c4e3027d9cb3cd4476f9a4a747c7e427770711cfb704b1bbfca1387214ab6",
+    "evidence/studies.json": "8a1ec020ee6634d9b3deaae2f015ce9ed69969ec767926796d80985bf0f9701c",
+    "evidence/studio.png": "d68e4345b188f986668b085b3038743299f591408294148afc4334e4bf0384c0",
+    "evidence/world.png": "0f6ebdaf51c5e54b4d415917e39d5fd1536109d8a654ee04dfa19e3c57847db3",
+    "evidence/xray.png": "426a3c53637b8deb33ce400b932ae4980234af05eae895ae5560f166011b7f07",
+    "examples/preset.json": "3277e40f6be230fabffbd921f26a8de87e67679953b0cc9d23acc223b2bdb154",
+    "examples/replay.json": "9faa13b460986bb1ed74c89d31cd19633b10cd857c28cb9627e34330415a7813",
+    "explainer.html": "38f953b0013f9d27357c69e3dd13c9827147bbf6bd2dd95e2351c745d6c383c8",
+    "finish.mjs": "78ce4db1dd809101942a41f6d5f51722f0148d133ba1afa6182db3b948849c79",
+    "forms.mjs": "c3cd1c6b4d7cb55d1e43753544ddb111a725aeb8f43b9b2b4c99e374db84a674",
+    "ink.mjs": "8df94feeff6b28dc4bc3d1d468caea710b408fa9038e968fcd76b609053836c6",
+    "live.html": "ee56e06149e3f6b5e5beab8a4362e90283d8acf1e6b8870e11d08d12eb990c5c",
+    "main.mjs": "4f93f0fa8cc0560f8d42e48df08a25075655edd55d0ee2c2c973d37efc3d492a",
+    "mark.svg": "489b9c5ee2926a24ec23d28ffda60d73ca537aedba254f80a70e1e3cb207d9b3",
+    "physics.mjs": "ea33fd3a596116eaff5f0d5c4c3eaf4afd86f3eec19a359901e72d782568bc73",
+    "records.html": "f871df59dbc78996f6a43eebd0c6535150eff0fda845c20b8dd9874306750f04",
+    "register.mjs": "633287cadf35b9007320de65239a033545245f4a0de2242c8cd2aaca1a7acaac",
+    "runtime/DRACO-LICENSE": "d3709b0fb4b8a94bbb1d02b8a2e484f258b0d9c5c5a01f940391f3fe662cd1a4",
+    "runtime/THREE-LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "runtime/addons/geometries/RoundedBoxGeometry.js": "c5feab96123858ed8823c889b238dc8734adab7e760e3cfd21e7f3f2f3e348e3",
+    "runtime/addons/loaders/DRACOLoader.js": "344684542690b7381d86970bbc428a87c89293730f9e9ec8be592b9e5b3263a9",
+    "runtime/addons/loaders/GLTFLoader.js": "11e7b7fc8d31b9f2de87c4355f97b2667205ed008e3f3930d90d0ce6706b2d61",
+    "runtime/addons/loaders/HDRLoader.js": "0986b578f9acd14cec74e5ee85e07f45e681b40bcd229a601a0391201f9b5ff1",
+    "runtime/addons/utils/BufferGeometryUtils.js": "7bda2a8ba836b2bcf67cb938d4b9e1bb5d1b1bc616817103ed858c0b58296ce7",
+    "runtime/addons/utils/SkeletonUtils.js": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f",
+    "runtime/draco/draco_decoder.wasm": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac",
+    "runtime/draco/draco_wasm_wrapper.js": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+    "runtime/package.json": "b197f56a2ae5569930527a167efd1f1fba42a467ebde7b96571a5104667d6dbf",
+    "runtime/three/package.json": "1239d4d885dcad42201a27ed9324f8f0f760b78700d8db9ced39a511cffe7eae",
+    "runtime/three/three.core.js": "3d935b361c9c4177172497470b071d19f6beafdd739a4034252ae6f5ed6b0759",
+    "runtime/three/three.module.js": "c796598144481aca80c432a2aadd3d6dbfa1eb8869dc1e3fb66ed7af154dfb26",
+    "runtime/three/three.tsl.js": "2bb43a480fd8cfe641a5e13197238ba7da838aff9621498e37a07bce55f487b9",
+    "runtime/three/three.webgpu.js": "18abdbf1d68de5f138b0665b8a1a0036bc8b9fbec519de0cbb260f8030f7f61a",
+    "scene.mjs": "d6b284725e879d0c6f25c99589103194c32bddeae522463227d6a2832e983e6a",
+    "schemas/evidence.schema.json": "9b5adc0a4a22620addf2616ecf5ef4441470d34c387c4363c74a4f3260cac038",
+    "schemas/knobs.schema.json": "e671ce348015fbdd1946e666a26298231b64baaf4838940a25baa73d8415bfdd",
+    "schemas/metric.schema.json": "e0ce9fc328b38b4f4e6e72a8a915b806cbc31684f2ca797480c8e5936d49a1ab",
+    "schemas/preset.schema.json": "dfdc1d8755477746172174136a6b2649098ebe42d5761421e62feba8a49a8172",
+    "schemas/replay.schema.json": "846e8096c777eb12f65bc074582c8415aff0d81154e2bbcd515366d5b1c9e8ba",
+    "serve.mjs": "287f5dfc912d39637a5bb0011434b4fd369389786c7773f74749aa262006d547",
+    "unit.mjs": "c28c7370e2301451a9bb0f3d115d3bcab905be8dfa3d9c0ef54f038b2f455f96",
+    "verify.mjs": "d844535bbb4d4da45e7e90d2413168c079dd51e6e6af8cd02bdc3b949b74fd07"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "B-04",
+  "seed": 240412,
+  "units": {
+    "sunAzimuth": "°",
+    "sunElevation": "°",
+    "tileDensity": "×",
+    "bambooLeaves": "片",
+    "breezeStrength": "m/s",
+    "wallWeathering": "1",
+    "windowPattern": "号",
+    "volume": "%",
+    "cx": "m",
+    "cy": "m",
+    "cz": "m",
+    "radius": "m",
+    "azimuth": "°",
+    "elevation": "°",
+    "noise": "mm",
+    "burn": "mm"
+  },
+  "knobs": {
+    "sunAzimuth": 32,
+    "sunElevation": 30,
+    "tileDensity": 1,
+    "bambooLeaves": 24000,
+    "breezeStrength": 0.75,
+    "wallWeathering": 0.48,
+    "windowPattern": 4,
+    "volume": 50,
+    "cx": -0.8,
+    "cy": 1.46,
+    "cz": 0.34,
+    "radius": 3.8,
+    "azimuth": 0,
+    "elevation": 0,
+    "noise": 27,
+    "burn": 2
+  }
+}

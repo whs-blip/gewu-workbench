@@ -1,0 +1,450 @@
+{
+  "authoring": "5.0.1",
+  "unit": "m",
+  "codec": "KHR_draco_mesh_compression",
+  "meshes": 82,
+  "triangleCount": 154840,
+  "ao": "R8 procedural vertices before Draco reordering. COLOR_0 includes ambient and diffuse transfer",
+  "aoSpans": {
+    "shelf__walnut": [
+      0,
+      13401
+    ],
+    "shelf__gold": [
+      13401,
+      4145
+    ],
+    "shelf__sable": [
+      17546,
+      4968
+    ],
+    "shelf__bronze": [
+      22514,
+      8265
+    ],
+    "shelf__oak": [
+      30779,
+      1296
+    ],
+    "shelf__honey": [
+      32075,
+      384
+    ],
+    "shelf__pale": [
+      32459,
+      873
+    ],
+    "duck__bronze": [
+      33332,
+      11768
+    ],
+    "duck__gold": [
+      45100,
+      10368
+    ],
+    "duck__walnut": [
+      55468,
+      2516
+    ],
+    "duck__pale": [
+      57984,
+      8609
+    ],
+    "duck__oak": [
+      66593,
+      2148
+    ],
+    "duck__black": [
+      68741,
+      316
+    ],
+    "head__walnut": [
+      69057,
+      352
+    ],
+    "head__bronze": [
+      69409,
+      2365
+    ],
+    "head__pale": [
+      71774,
+      1047
+    ],
+    "head__black": [
+      72821,
+      1000
+    ],
+    "head__gold": [
+      73821,
+      304
+    ],
+    "lamp__sable": [
+      74125,
+      632
+    ],
+    "lamp__gold": [
+      74757,
+      4996
+    ],
+    "lamp__walnut": [
+      79753,
+      6408
+    ],
+    "lamp__oak": [
+      86161,
+      2844
+    ],
+    "lamp__bronze": [
+      89005,
+      5850
+    ],
+    "diffuser__paper": [
+      94855,
+      316
+    ],
+    "opera__sable": [
+      95171,
+      1392
+    ],
+    "opera__walnut": [
+      96563,
+      1296
+    ],
+    "opera__gold": [
+      97859,
+      3250
+    ],
+    "opera__oak": [
+      101109,
+      324
+    ],
+    "opera__bronze": [
+      101433,
+      2160
+    ],
+    "opera__lacquer": [
+      103593,
+      96
+    ],
+    "opera__cord": [
+      103689,
+      200
+    ],
+    "silk__sable": [
+      103889,
+      324
+    ],
+    "silk__fabric": [
+      104213,
+      324
+    ],
+    "silk__pale": [
+      104537,
+      1928
+    ],
+    "silk__honey": [
+      106465,
+      5236
+    ],
+    "silk__bronze": [
+      111701,
+      160
+    ],
+    "bowl__jade": [
+      111861,
+      3439
+    ],
+    "bowl__rim": [
+      115300,
+      585
+    ],
+    "bowl__blue": [
+      115885,
+      585
+    ],
+    "bench__sable": [
+      116470,
+      420
+    ],
+    "bench__bronze": [
+      116890,
+      1944
+    ],
+    "bench__ebony": [
+      118834,
+      324
+    ],
+    "bench__gold": [
+      119158,
+      256
+    ],
+    "duckCore__board": [
+      119414,
+      324
+    ],
+    "duckCore__black": [
+      119738,
+      1296
+    ],
+    "duckCore__gold": [
+      121034,
+      1035
+    ],
+    "duckCore__mint": [
+      122069,
+      1155
+    ],
+    "duckCore__bronze": [
+      123224,
+      1764
+    ],
+    "duckCore__copper": [
+      124988,
+      412
+    ],
+    "lampCore__board": [
+      125400,
+      324
+    ],
+    "lampCore__black": [
+      125724,
+      1296
+    ],
+    "lampCore__gold": [
+      127020,
+      676
+    ],
+    "lampCore__mint": [
+      127696,
+      1155
+    ],
+    "lampCore__bronze": [
+      128851,
+      740
+    ],
+    "lampCore__copper": [
+      129591,
+      184
+    ],
+    "operaCore__board": [
+      129775,
+      324
+    ],
+    "operaCore__black": [
+      130099,
+      1296
+    ],
+    "operaCore__gold": [
+      131395,
+      360
+    ],
+    "operaCore__mint": [
+      131755,
+      1155
+    ],
+    "operaCore__bronze": [
+      132910,
+      324
+    ],
+    "operaCore__copper": [
+      133234,
+      184
+    ],
+    "benchCore__board": [
+      133418,
+      324
+    ],
+    "benchCore__black": [
+      133742,
+      1296
+    ],
+    "benchCore__gold": [
+      135038,
+      360
+    ],
+    "benchCore__mint": [
+      135398,
+      1155
+    ],
+    "benchCore__bronze": [
+      136553,
+      324
+    ],
+    "benchCore__copper": [
+      136877,
+      184
+    ],
+    "bowlCore__board": [
+      137061,
+      324
+    ],
+    "bowlCore__black": [
+      137385,
+      1296
+    ],
+    "bowlCore__gold": [
+      138681,
+      360
+    ],
+    "bowlCore__mint": [
+      139041,
+      1155
+    ],
+    "bowlCore__bronze": [
+      140196,
+      324
+    ],
+    "bowlCore__copper": [
+      140520,
+      184
+    ],
+    "silkCore__board": [
+      140704,
+      324
+    ],
+    "silkCore__black": [
+      141028,
+      1296
+    ],
+    "silkCore__gold": [
+      142324,
+      360
+    ],
+    "silkCore__mint": [
+      142684,
+      1155
+    ],
+    "silkCore__bronze": [
+      143839,
+      324
+    ],
+    "silkCore__copper": [
+      144163,
+      184
+    ],
+    "lampCore__signal": [
+      144347,
+      6048
+    ],
+    "lampCore__pale": [
+      150395,
+      816
+    ],
+    "duckCore__honey": [
+      151211,
+      1620
+    ]
+  },
+  "samples": 20,
+  "textureSeed": 1301,
+  "files": {
+    "atelier.webp": {
+      "size": 851016,
+      "sha256": "4b13bb0d271644c29bb4b19f4f64d48e544b4741f29fd7fee7e8ad3a48fe9e4d"
+    },
+    "fan.webp": {
+      "size": 592146,
+      "sha256": "eb083a2f379f1eb787bf6228681319ff855afd5db472c35c8bd06f0b095a4265"
+    },
+    "five.blend": {
+      "size": 11097672,
+      "sha256": "891150bed92223e48dd9397fb82d8558a9e87a05c73dd07671af95525b63a4d8"
+    },
+    "five.glb": {
+      "size": 1723076,
+      "sha256": "0e72fdb498eb37232f664490deb2bdcc93fd2df4eec53df7c638157768a96a67"
+    },
+    "garden.webp": {
+      "size": 590204,
+      "sha256": "a0f562fc4a9663e39cab1543ae05a78c5a4c00a20dcdbee16427ca4685e54c88"
+    },
+    "grain.webp": {
+      "size": 441190,
+      "sha256": "394cffd10261d538197aa90c3acdc8acf4291194494065034a56245d0c792f90"
+    },
+    "interior.hdr": {
+      "size": 1624482,
+      "sha256": "a258676673c09f07e26f4a62ff6695d2424b9bd33606feaca21cd4135c62f8d3"
+    },
+    "met-48487.webp": {
+      "size": 207484,
+      "sha256": "5e218507842e9000f2cf42bdf28efd1426c474c0e6c58363ee462a5f1ff1c8f0"
+    },
+    "npm-1935.png": {
+      "size": 181277,
+      "sha256": "0170536b5c2017d71cdda6c4edf2a7a1e15815fc7a3db5664eb6bbb07f976e3f"
+    },
+    "paper.webp": {
+      "size": 199028,
+      "sha256": "dc4086c5b6c14924ee0ee1cab9d27d81172eaaed88b5f3e67c6628a353aa1b2f"
+    },
+    "patina.webp": {
+      "size": 89960,
+      "sha256": "c9ecf216121e87bd2cdbd785f3c3910b59ba7ac0104e9a95c53e93f054f7de67"
+    },
+    "plaster.webp": {
+      "size": 46610,
+      "sha256": "f81a46b79d99e2bd5594be09e5d524084b13d369f842cc549490adf9ede64884"
+    },
+    "receiver-ao.bin": {
+      "size": 683660,
+      "sha256": "7f0c825624b869907ce80f22538a9c7bb3cd7bbca8e6e71560830114bfc76e2e"
+    },
+    "rough.webp": {
+      "size": 1288510,
+      "sha256": "9ab103b82d3503c0fbf5c7608b5924a23ae5a2308b1023e19b770d484cab3be7"
+    },
+    "silk-weave.webp": {
+      "size": 485828,
+      "sha256": "731435485614a26fa13ae3f3bbd2332003e88d5eb35950c8553ad2e512419330"
+    },
+    "silk.wav": {
+      "size": 441644,
+      "sha256": "b80e39e81c75d8b946f453d88761d10b512587a855e73b0a187cab429014e9fb"
+    },
+    "vertex-ao.bin": {
+      "size": 152831,
+      "sha256": "17ef82cd66d6fa5fd4528be56391bb55ba332d6046b69e6eacd8c488d99a3192"
+    },
+    "wood.webp": {
+      "size": 902062,
+      "sha256": "48631e04596cd7407a6166d1cd3b5a09a1984ca6240104e19afe518d66c0260e"
+    },
+    "previews/game.webp": {
+      "size": 156486,
+      "sha256": "b8125f6886cf8e4d33a85732aafc219218b7cc36e27712891829d65c3b98ee26"
+    },
+    "previews/dissolve.webp": {
+      "size": 161448,
+      "sha256": "921f7ede245ce93a3bd5b6a5a2ffc3af27c775533c0dc063ece85443ec35427c"
+    },
+    "previews/xray.webp": {
+      "size": 130552,
+      "sha256": "ba9cae703bed6cb446ef4e47d3bc1ada620947ebab96720ad5d54758a43b9ea5"
+    },
+    "previews/world.webp": {
+      "size": 141422,
+      "sha256": "c452d0f8d14ff486299e3790045f4fda7230d58f67a82d21c24f2beb1a998168"
+    },
+    "previews/duck.webp": {
+      "size": 236264,
+      "sha256": "5bd727b713dfec47a2fca98d9076762a340b1e9f6919fbe18edf7e444197e286"
+    },
+    "previews/lamp.webp": {
+      "size": 258608,
+      "sha256": "5af27f1a9fd94fdceed06cbbe82178c39dab78676a0b7264c6deb4e0d808b2ff"
+    },
+    "previews/silk.webp": {
+      "size": 343704,
+      "sha256": "e8b1d5d7ee357447b15f10fa6ff9ac18ebe3d480edf0725639337d7c51d9490a"
+    },
+    "previews/opera.webp": {
+      "size": 208290,
+      "sha256": "38cf64d840f502630c27dd95ca2d3e1181c65421eff1183374c17c400c304702"
+    },
+    "previews/bowl.webp": {
+      "size": 169046,
+      "sha256": "d7cc948b1b9841dede22f9b9b3f2ac409904e6f37f8e9c68fef83c03feb5c602"
+    }
+  }
+}
