@@ -1,0 +1,204 @@
+{
+  "pack": "格物工坊 Pack-S4 · 一拉就开席",
+  "revision": "R2",
+  "date": "2026-12-28",
+  "roots": [
+    "special/banquet-popup/",
+    "labs/paper-fold/"
+  ],
+  "AI": "插画由 OpenAI 图像生成工具制作，程序、结构创作与文字由 AI 辅助。参阅 CREDITS.md。",
+  "renderer": "Three.js r187 WebGL 2, Chromium + SwiftShader, Playwright capture 1920 × 1080 CSS px at DPR 2",
+  "browser": {
+    "version": "138.0.7204.0",
+    "errors": [],
+    "outgoing": [],
+    "checks": [
+      "render",
+      "seat by pointer drag",
+      "paper edge navigation",
+      "service by pointer drag",
+      "turntable quarter turn",
+      "dish note",
+      "three camera views",
+      "tour and escape",
+      "X modes, layer and misregister",
+      "Tab diary & physical log",
+      "SVG download",
+      "lab link",
+      "closure fault & correction",
+      "stock threshold",
+      "first read stop",
+      "observation csv",
+      "3 mechanism playback",
+      "mobile lab width",
+      "backlink"
+    ]
+  },
+  "captures": [
+    {
+      "name": "spread-1-empty",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "49640127f87f65da567923e795e3cb65b4d4c88ff9b5e4cb62c43594aa4af258",
+      "view": "index.html · 第一跨 180°，未拉片"
+    },
+    {
+      "name": "spread-3-full",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "e68f4336018fba64634d98b58e40c5fb54c24027fcb2ba9599ce10559a4683d6",
+      "view": "index.html · 第三跨 180°，纸轮 100%"
+    },
+    {
+      "name": "prepress-layers",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "0fb91f6422580d6ec810993330aebc42f76b25e72349b59b905d4b0ba9959593",
+      "view": "index.html · 第三跨 180°，印前教学分层视图"
+    },
+    {
+      "name": "lab",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "dd5c8f3c4a3a795e3a0a15b5637c29b35174ff80095fc6a370f4b5ae4a378767",
+      "view": "../../labs/paper-fold/index.html · 四实验初始视图"
+    },
+    {
+      "name": "white-mechanisms",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "0c77cf71f2e958c539b15dad7d8a32432c3be648561616c777720c4245a1e95b",
+      "view": "plates.html?view=white-mechanisms · 数学投影与错折示意"
+    },
+    {
+      "name": "wear-packaging",
+      "width": 3840,
+      "height": 2160,
+      "sha256": "b82f9549b185928f54ea9ca5988a8f282fa7d3e7619201a8c3290f35930c461b",
+      "view": "plates.html?view=wear-packaging · 第二跨渲染图与包装操作图解，标出待检位置"
+    }
+  ],
+  "source": "郭平德《与百岁老妈吃年夜饭》，2015-02-26《人民日报海外版》第8版，江西永丰。公开亲历转述。六人造型与菜序为绘本改编。",
+  "unit": {
+    "ok": true,
+    "timelineFrames": 288,
+    "servedAcrossTurn": 3,
+    "angleSamples": 1801,
+    "maxResidual": 2.2737367544323206e-13,
+    "lift": 20.932490161072383,
+    "closedPoses": 303,
+    "testedVertices": 474700,
+    "boxes": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          150
+        ],
+        [
+          -105,
+          105
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          150
+        ],
+        [
+          -105,
+          105
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          150
+        ],
+        [
+          -105,
+          105
+        ]
+      ]
+    ],
+    "faultOverflow": 8,
+    "svg": {
+      "cut": 182,
+      "fold": 71,
+      "glue": 149
+    },
+    "cutSegmentPairs": 5938867,
+    "verifiedSheets": 9
+  },
+  "engineering": {
+    "mm": "300 × 210 / 闭本 150 × 210，胶位与折脚净尺寸见 print",
+    "pathContract": "刀线与粘区均以 Z 闭合，单程折线仅检验端点落在裁切轮廓上。另验刀线严格相交、有限数值、图层一致性与边界。",
+    "tested": "恒长双三角、0° 自动收片后的设计包络、错折越边、槽余量阈值。非全角度接触碰撞分析。",
+    "print": "print/banquet_popup_1to1.svg 为等大白样，1260 × 891 mm，另有九张 420 × 297 mm 的单版。",
+    "masterSHA256": "17691f17b230cc3b774461bb8c602bcd8baa0be40710af1d6b714524f7c29a26"
+  },
+  "physical": {
+    "laserCut": false,
+    "printed": false,
+    "bound": false,
+    "wearActualCycles": 0,
+    "realReaderTrials": 0,
+    "cost": "教学假设，未向印厂询价",
+    "limitations": [
+      "单拉片联动按数字阅读节奏编排。实物白样需手动辅助收放纸偶、复位轮盘，未验证全桌单拉片传动。",
+      "白样纸偶与背景按外包矩形出坯。需自绘或手裁轮廓。",
+      "未模拟全部纸张接触、回弹、胶厚及刀缝。刚度与余量仅为教学估算。",
+      "试阅与磨损数据默认为空。本地交互测试不作为学生试读证据。"
+    ]
+  },
+  "colourSHA256": "e7100c14a608cb719a5c1ef42b2d27abb763318548a324c125f5128a1a5457db",
+  "extra": {
+    "film": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "24/1",
+        "duration": "12.000000",
+        "nb_frames": "288",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "12.000000",
+        "nb_frames": "518"
+      }
+    ],
+    "motion": "runtime/tour.mjs 同一相机轨迹与动作，离线逐帧渲染，另配章节签与立体声拟音。影片单独交付。",
+    "colour": "2 × A3，第一版景片纸偶，第二版桌面拉片及年菜。手剪贴面，未试印。",
+    "hero": "另附席间俯角 32°，4K 近景，隐藏操作条。"
+  },
+  "software": {
+    "ok": true,
+    "filesServed": 55,
+    "bidirectional": true,
+    "restrictedRoots": [
+      "special/banquet-popup",
+      "labs/paper-fold"
+    ],
+    "images4k": 6,
+    "previewWebP": 4,
+    "three": 187
+  }
+}
