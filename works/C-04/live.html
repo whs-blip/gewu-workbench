@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><link rel="icon" href="../../mark.svg"><meta name="viewport" content="width=device-width, initial-scale=1"><script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/webgpu":"../../vendor/three/three.webgpu.js","three/tsl":"../../vendor/three/three.tsl.js","three/addons/":"../../vendor/addons/"}}</script>
+<title>试榫 · 不倒翁手感与真机开料 ｜ 格物工坊</title>
+<link rel="stylesheet" href="atelier.css">
+<body>
+<div id="load"><div>试榫　<span id="pct">0%</span><i><b></b></i><small>先试一榫　再开整板</small></div></div>
+<header class="lab chrome ui"><a href="../../portal/index.html" id="brand">格物工坊</a><span class="wide">试榫　／　重心与切缝</span><button id="desk">桌面拨推</button><div id="modes"><button data-mode="game">Game</button><button data-mode="dissolve">Dissolve</button><button data-mode="xray">透视 X</button></div><button class="wide" id="guide">图鉴</button><a class="wide" href="explainer.html" target="_blank">原理 ↗</a><button id="inspect">检视</button></header>
+<main id="stage">
+<canvas id="view" aria-label="按住木鸟左右轻推，拖动空处转台"></canvas>
+<canvas id="grade"></canvas><div id="silhouette" class="world ui"></div>
+<section id="states" class="world ui">
+<button id="compass" aria-label="倾角仪，向左拨推二十五度"><i></i><output id="angle"></output><small>±25°</small></button>
+<button data-stamp="t">板厚<small></small></button><button data-stamp="k">切缝<small></small></button><button data-stamp="slot">卯槽<small></small></button></section>
+<section id="door" class="world ui">
+<div id="title"><div>试榫</div><em>案上灵凫</em><a href="../../portal/index.html">格物工坊</a></div>
+<div id="slips"><button data-visit="0" aria-pressed="true">桌面拨推</button><button data-visit="1">料单图鉴</button><button id="lab" data-visit="2">重心试梳</button></div>
+</section>
+<section class="world ui" id="touch"><button id="hint">按住轻推　拨它一把</button></section>
+<div class="world ui" id="key"><button class="brass" id="export">导出 1:1 上机刀模 (.svg)</button><div><button id="sound">开声</button><button id="book"><kbd>Tab</kbd> 料单图鉴</button><span><kbd>L</kbd> 重心试梳　<kbd>H</kbd> 隐显　<kbd>C</kbd> 声音字幕　<kbd>⇧ P</kbd> 4K 留影</span></div></div>
+<div id="motto">重为轻根，静为躁君　《道德经·二十六章》</div>
+<div id="caption"></div><div id="toast"></div>
+<nav class="lab ui" id="poses"><button data-pose="0">全台</button><button data-pose="1">看重心</button><button data-pose="2">看试梳</button><button data-pose="3">俯看</button></nav>
+<div class="lab ui" id="watch"></div><canvas id="gizmo" class="lab ui" width="192" height="192"></canvas>
+</main>
+<aside class="lab ui" id="inspector">
+<div class="cap">Hierarchy　工件</div>
+<nav id="parts"><button data-pose="1">灵凫与钢饼</button><button data-pose="2">试梳与活页</button></nav>
+<div class="cap">Inspector　动手试</div>
+<nav id="tabs"><button data-tab="wave">重心</button><button data-tab="power">试梳</button><button data-tab="section">溶解</button></nav>
+<section id="wave">
+<div id="weight"></div>
+<nav><button id="baseline">装回 42 g</button><button id="zero">取下钢饼</button></nav>
+<button id="paired"></button><p class="help" id="setupNote"></p>
+<nav><button id="left">← 推 25°</button><button id="home">扶正</button><button id="right">推 25° →</button></nav>
+<p id="status"></p><p id="compare"></p><p id="clear"></p>
+</section>
+<section id="power" hidden>
+<div id="adjust"></div>
+<div id="teeth"></div><p id="compareFit"></p><p id="keep"></p>
+<button id="sphere"></button><p id="strain"></p>
+<nav><button id="coupon">只出试梳</button><button id="nominal">恢复默认</button></nav>
+<p class="help">试梳六档为固定刀路。整板按实厚减切缝出图。保持力是估算，请先试插。</p>
+</section>
+<section id="section" hidden><div id="knobs"></div><button id="resetCut">回到底舱</button></section>
+<button id="machine" class="brass">导出 1:1 上机刀模 (.svg)</button>
+<div class="cap">配方与留影</div><nav><button id="preset">存配方</button><button id="replay">存回放</button><button id="read">读入</button><input id="file" hidden type="file" accept=".json"></nav>
+<nav><button id="mute">开声</button><button id="cc">字幕</button><button id="still">Still</button><button id="snap">留影</button></nav>
+<nav><button id="atlas">图鉴</button><a href="explainer.html" target="_blank">原理 ↗</a><button id="full">全屏</button><button id="hide">隐藏 H</button></nav>
+<select id="path" aria-label="渲染路径"><option value="gl">WebGL2 · GLSL</option><option value="gpu">WebGPU · TSL</option><option value="tsl">WebGL2 · TSL</option></select>
+</aside>
+<footer class="lab chrome ui"><nav><button data-foot="Console">Console</button><button data-foot="Timeline">Timeline · 120 Hz</button><button data-foot="Profiler">Profiler</button><button id="demo">演示回放</button></nav>
+<div id="Console" hidden></div><div id="Timeline"><button id="play">Ⅱ</button><button id="step">单步</button><button id="rate">1×</button><div id="scrub"></div></div><div id="Profiler" hidden></div></footer>
+<button class="ui" id="restoreUI" hidden>显</button>
+<dialog id="folio"><div id="scroll">
+<header><b>开料、成本与安规图鉴</b><button id="close">合卷 ×</button></header>
+<nav><button id="prev">‹ Q</button><button data-leaf="0">活页与折展</button><button data-leaf="1">两本实在账</button><button data-leaf="2">四条护命铁律</button><button id="next">E ›</button></nav>
+<div id="plate"></div>
+<div id="settings"></div>
+<div id="seal"><a href="explainer.html" target="_blank">详读做法 ↗</a><button id="trial" class="brass">先出试梳 (.svg)</button><button id="resume">回到案前</button></div>
+</div></dialog>
+<script type="module" src="app.mjs"></script></body></html>
