@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一秒戳穿数据谎言台 · 格物工坊</title><link rel="stylesheet" href="./lab.css">
+<body>
+<main>
+<header><span class="stamp">格物<br>工坊</span><div><small>智能媒体　 /　 M–III　 ·　 实验 01</small><h1>一秒戳穿数据谎言台</h1></div>
+<div id="tasks" aria-live="polite"><small>一拱一月，亲手复算</small><div><b>面积</b><b>两月与投影</b><b>还原原表</b></div></div>
+<a id="walk" href="../../special/scutari-walk/?mode=play">步入 1855 长廊　↗</a></header>
+<section id="deck">
+<div class="shelf"><strong>壹　等角扇面</strong><button id="classic">复算 9 与 16</button><button id="months">换成所选两月</button>
+<span id="pair"></span><em>同为 30°　 ·　 每组共用一把尺</em></div>
+<div class="twins">
+<article><canvas id="root" aria-label="开方半径的两扇面"></canvas><div><h2>开方半径　<span>如实</span></h2><p>r ∝ √v　　面积随数值变</p><div id="truth"></div></div></article>
+<article class="red"><canvas id="linear" aria-label="线性半径的两扇面"></canvas><div><h2>线性半径　<span>失真</span></h2><p>r ∝ v　　面积随平方变</p><div id="lie"></div></div></article>
+</div>
+<div class="measure"><strong>贰　疫病年化率</strong><label><select id="left" aria-label="月份甲"></select><output id="a"></output></label><label><select id="right" aria-label="月份乙"></select><output id="b"></output></label><button id="june">看六月反弹</button></div>
+<div class="twins lower">
+<article><canvas id="projection" aria-label="两根等高柱的透视投影"></canvas><div>
+<h3>两柱等高，投影差多少？</h3>
+<label>俯仰角<input id="pitch" type="range" min="0" max="50" value="20" step="1"><output id="p"></output></label>
+<label>相机距离<input id="dist" type="range" min="3" max="13" value="6" step=".1"><output id="d"></output></label>
+<div id="error"></div></div></article>
+<article><canvas id="bars" aria-label="两月疫病年化率的截断柱形图"></canvas><div>
+<h3>截去零点，柱高会骗人吗？</h3>
+<label>纵轴截断<input id="cut" type="range" min="0" max="65" value="35" step=".5"><output id="c"></output></label>
+<div id="cutLF"></div><small>截取较小值的 0–65%，比较乙、甲柱高</small></div></article>
+</div>
+</section>
+<footer><strong>叁　原档验真</strong><div><div id="seal" role="status">读取原表中</div><code id="finger"></code></div><button id="damage">改坏 1855-01 一条记录</button><button id="restore">还原原表</button></footer>
+<aside id="warning" hidden>原表指纹不符，已停用图表。<button id="undo">还原原表</button></aside>
+<div class="note">英军东方军各医院合并月表　 ·　 年化每千人率 = 月死亡人数 × 12000 ÷ 当月平均兵力 <span>LF =（视觉比 − 1）÷（数据比 − 1）</span></div>
+</main><script type="module" src="./main.js"></script>
+</body></html>

@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><head><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1"><title>折纸机关与闭合微台 · 格物工坊</title><link rel="stylesheet" href="../../special/banquet-popup/book.css"><link rel="stylesheet" href="lab.css"></head>
+<body>
+<header><span class="stamp">格物<br>工坊</span><div><div class="eyebrow">一折立起　/　三机关与闭合干涉</div><h1>折纸机关与闭合微台</h1></div><div class="key">━　刀线　 <b>┄　折痕</b>　<i>▨　粘接</i></div><a class="tape" href="../../special/banquet-popup/">翻开《一拉就开席》 ↗</a></header>
+<main>
+<section class="paper"><h2><em>壹</em>多折一道，纸就站住了？<small>14A</small></h2>
+<div id="a" class="graph"></div><label>起折角<input id="crease" type="range" min="0" max="180" value="107"><output id="a1"></output></label>
+<label>指压力<input id="press" type="range" min="0" max="2" value=".6" step=".1"><output id="a2"></output></label>
+<div class="note" id="load"></div></section>
+<section class="paper"><h2><em>贰</em>合到最后，哪里顶住了？<small>14C</small></h2>
+<div class="three" id="b"></div>
+<label>合书角<input id="fold" type="range" min="0" max="180" value="150"><output id="b1"></output></label>
+<div class="controls"><button id="wrong">故意错折</button><button id="fix" class="on">移回折线</button><button id="open">完全打开</button><button id="demo">▷ 试动</button></div>
+<div class="note" id="report"></div></section>
+<section class="paper"><h2><em>叁</em>第一次读，会停在哪？<small>15C</small></h2>
+<div class="controls"><button id="hide">隐藏拉片</button><button id="show" class="on">半月缺口</button><button id="retry">重试</button><button id="csv">记录 ↓</button></div>
+<div id="trial"><div class="leaf"><div id="sign" class="ma">团圆</div><span id="tab">➜</span></div></div>
+<div class="note" id="log"></div></section>
+<section class="paper"><h2><em>肆</em>加厚一层，还拉得动吗？<small>16B</small></h2>
+<div class="stock"><div id="d" class="graph"></div><div class="setting">
+<div id="grams" class="controls"><button>180 g</button><button class="on">250 g</button><button>350 g</button></div>
+<label>拉片层数<input type="range" id="layers" min="1" max="3" value="2"><output id="d1"></output></label>
+<label>纸厚 mm<input type="range" id="cal" min=".15" max=".55" value=".31" step=".01"><output id="d2"></output></label>
+</div></div>
+<div class="note" id="gap"></div></section>
+</main>
+<footer><span>数字纸样　·　AI 辅助图解　 /　纸厚与弯曲为教学估算，须用纸样复核</span><a href="../../special/banquet-popup/plates.html">三机关白样图版 ↗</a>　<a href="../../special/banquet-popup/explainer.html">查看估算条件 ↗</a></footer>
+<script type=module src="lab.mjs"></script></body></html>

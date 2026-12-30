@@ -1,0 +1,14 @@
+AFTERMATH IV · 余烬之境
+
+解压后双击 Aftermath.html 即可离线运行。index.html 是构建模板。
+点「巡航」出发，W/S 前进或倒车，H 隐藏界面，M 开关声音。
+场景有闪光和突发音效，请先调低音量。
+默认优先使用 WebGPU。可在地址末尾追加 ?gl&lite 使用 WebGL 2 并关闭多重采样。
+
+开发请安装 Node.js 22 或更高版本，在本目录执行
+npm ci
+npm run build
+
+模型与贴图已包含，无需 Blender 即可构建。重新生成美术素材请参阅 README.md。
+源码版本 https://github.com/whs-blip/aftermath-diorama/commit/fed7dd0c935c863f7671a762ae6c3646ace4dec6
+在线体验 https://aftermath-iv-whs.whsnb88.chatgpt.site/

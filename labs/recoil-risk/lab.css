@@ -1,0 +1,244 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #efe6ce;
+  background: radial-gradient(ellipse at 24% 0, #27312d55, transparent 58%), #090f11;
+  font:
+    14px system-ui,
+    'Noto Sans CJK SC',
+    sans-serif;
+}
+main {
+  max-width: 1580px;
+  margin: auto;
+  padding: 2.2vh 3vw;
+  height: 100dvh;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 1.7vh;
+}
+header,
+footer,
+.caption,
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+h1,
+strong,
+.seal {
+  font-family: STSong, 'Noto Serif CJK SC', serif;
+}
+h1 {
+  font-size: clamp(22px, 3.4vh, 34px);
+  margin: 3px 0;
+  letter-spacing: 3px;
+}
+.seal {
+  border: 1px solid #d7684a;
+  color: #fa8a64;
+  padding: 5px 8px;
+  line-height: 1.14;
+  font-size: 19px;
+}
+small,
+em {
+  font-size: 12px;
+  letter-spacing: 0.6px;
+  color: #abae9e;
+  font-style: normal;
+}
+header small,
+output,
+strong {
+  color: #e0b880;
+}
+strong {
+  font-size: 16px;
+  letter-spacing: 1.6px;
+}
+a,
+button {
+  font: inherit;
+  text-decoration: none;
+  border: 1px solid #987849;
+  color: #f1ce96;
+  cursor: pointer;
+  padding: 8px 15px;
+  background: linear-gradient(#57422a66, #191d19);
+  border-radius: 3px;
+}
+a {
+  margin-left: auto;
+}
+button:hover,
+a:hover,
+#shot,
+.done {
+  color: #8ff2dd;
+  border-color: #5aa99d;
+}
+section {
+  border: 1px solid #394540;
+  background: #10191af0;
+  min-height: 0;
+  border-radius: 4px;
+  padding: 14px 18px;
+}
+#controls,
+article,
+aside {
+  display: grid;
+  gap: 1.3vw;
+  min-height: 0;
+}
+#controls {
+  grid-template-columns: 1fr 1fr 1.08fr;
+  align-items: center;
+}
+label {
+  display: block;
+  padding-right: 2vw;
+  border-right: 1px solid #313e39;
+}
+input {
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  margin: 14px 0 7px;
+  background: repeating-linear-gradient(to right, #b68754 0 9%, transparent 9% 10%);
+  cursor: pointer;
+}
+#zeta {
+  background: linear-gradient(
+    to right,
+    #c85a48 22%,
+    #615143 22% 37%,
+    #59c9b8 37% 58%,
+    #615143 58% 75%,
+    #da9f51 75%
+  );
+  mask-image: repeating-linear-gradient(to right, #000 0 9.5%, transparent 9.5% 10%);
+  height: 14px;
+}
+input::-webkit-slider-thumb {
+  appearance: none;
+  width: 13px;
+  height: 20px;
+  border: 1px solid #77583a;
+  background: #ffe3a4;
+}
+output {
+  float: right;
+}
+.compare small {
+  display: block;
+  margin-bottom: 8px;
+}
+.compare button {
+  margin-right: 6px;
+  padding: 7px 11px;
+}
+#bad {
+  color: #f28e77;
+  border-color: #81473b;
+}
+#safe,
+#score,
+.caption small {
+  color: #81deca;
+}
+article {
+  grid-template-columns: 1.1fr 1fr;
+}
+aside {
+  grid-template-rows: 1fr 1.1fr;
+  gap: 1.7vh;
+}
+article section {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+canvas {
+  width: 100%;
+  height: 0;
+  min-height: 0;
+  flex: 1;
+}
+#tank {
+  cursor: crosshair;
+}
+#bay {
+  background: radial-gradient(ellipse at 50% 60%, #132e31, transparent 75%), #0c1415;
+}
+.caption {
+  justify-content: space-between;
+}
+#score {
+  font: 17px monospace;
+  text-align: center;
+  padding: 6px;
+}
+.buttons,
+footer {
+  justify-content: center;
+}
+footer {
+  border-top: 1px solid #6d583a;
+  padding: 1.8vh 0 0.6vh;
+  gap: 4vw;
+}
+footer span:before {
+  content: '○';
+  margin-right: 10px;
+}
+.done:before {
+  content: '✓';
+}
+@media (max-width: 980px) {
+  main {
+    height: auto;
+  }
+  #controls,
+  article {
+    grid-template-columns: 1fr;
+  }
+  aside section {
+    height: 220px;
+  }
+  #bay {
+    height: 410px;
+  }
+  footer,
+  header,
+  .buttons {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  button,
+  a {
+    padding: 7px;
+  }
+  #score {
+    font-size: 14px;
+  }
+  label {
+    border: 0;
+  }
+  .caption small {
+    font-size: 11px;
+  }
+}
+#machine{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:min(100vw,177.77778vh);height:auto;display:block;cursor:pointer;touch-action:none}
+body.bench{background:#050c0f;overflow:hidden}
+.bench main{position:absolute;left:-300vw;width:100vw}
+@media (max-aspect-ratio:5/4){#machine{display:none}.bench main{position:relative;left:auto}body.bench{overflow:auto}}
+@media (aspect-ratio > 5/4){
+.bench main{pointer-events:none;position:fixed;left:0;top:0;opacity:0;max-height:100vh;overflow:hidden}
+.bench .compare{display:contents}
+.bench #pair{pointer-events:auto;position:fixed;left:calc(50% + min(26.5625vw,47.2222vh));top:calc(50% - min(25.344vw,45.056vh));width:min(6.53vw,11.61vh);height:min(3.094vw,5.5vh);padding:0;z-index:100}
+}

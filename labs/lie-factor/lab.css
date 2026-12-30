@@ -1,0 +1,410 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --muted: #c8ad85;
+  --hair: #a7814a70;
+  --gold: #e3ba7c;
+  --teal: #8fdac6;
+  --red: #ffa086;
+  --accent: var(--teal);
+}
+body {
+  margin: 0;
+  color: #f4e4c7;
+  font:
+    clamp(13px, min(1.075vw, 1.92vh), 32px) / 1.5 'Noto Serif CJK SC',
+    'Songti SC',
+    serif;
+  background:
+    radial-gradient(ellipse at 35% -15%, #402d1caa, transparent 60%), linear-gradient(#070604de, #080806e8),
+    url(../../special/scutari-walk/assets/pbr/iron-albedo.webp);
+}
+main {
+  width: min(94vw, 168vh);
+  margin: auto;
+  display: grid;
+  grid-template-rows: 12.8vh 71vh 10.5vh 4vh;
+  align-items: stretch;
+  position: relative;
+}
+header,
+footer,
+.note,
+.shelf,
+.measure,
+article,
+label,
+#tasks div {
+  display: flex;
+  align-items: center;
+}
+header,
+footer,
+.shelf,
+.measure {
+  gap: 1.35em;
+}
+.stamp {
+  font-weight: 700;
+  line-height: 1.26;
+  padding: 0.34em;
+  font-size: 1.19em;
+  color: #ffdfad;
+  background: #823123;
+  border: 3px double #c88a58;
+  box-shadow: 0 0.18em 0.4em #0008;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  font-weight: 500;
+}
+h1 {
+  font-size: 1.88em;
+  letter-spacing: 0.13em;
+  color: #ffdfac;
+}
+small,
+.note,
+em {
+  font-style: normal;
+  color: var(--muted);
+  font-size: 0.91em;
+}
+small {
+  letter-spacing: 0.04em;
+}
+#tasks {
+  margin: 0 auto;
+}
+#tasks div {
+  gap: 1.9em;
+  margin-top: 0.37em;
+}
+b {
+  font-weight: 400;
+}
+b:before {
+  display: inline-grid;
+  place-items: center;
+  width: 1em;
+  height: 1em;
+  line-height: 1;
+  content: '';
+  background: #191612;
+  box-shadow:
+    0 0 0 1px #725839,
+    inset 0 2px 5px #050403;
+  border-radius: 100%;
+  margin-right: 0.5em;
+}
+b.done:before {
+  content: '✓';
+  color: #002820;
+  font-weight: bold;
+  box-shadow: 0 0 0.7em #88d0ad82;
+  background: var(--teal);
+}
+button,
+a,
+select {
+  cursor: pointer;
+  border: 1px solid #927347;
+  color: #eacf9e;
+  background: linear-gradient(165deg, #493927, #201b15 60%, #30251c);
+  font: inherit;
+  padding: 0.37em 0.95em;
+  text-decoration: none;
+  box-shadow:
+    0 2px 4px #050403ac,
+    inset 0 0 0 2px #130e0985;
+  border-radius: 2px;
+}
+option {
+  background: #191811;
+}
+a,
+button[aria-pressed='true'],
+#undo,
+.finished #restore {
+  color: #271704;
+  background: linear-gradient(135deg, #926637, #f4d89f 46%, #bc884c);
+  font-weight: bold;
+  border-color: #d4b376;
+}
+button:hover,
+a:hover,
+select:hover {
+  filter: brightness(1.24);
+}
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid #eab86f;
+}
+a {
+  padding: 0.7em 1.3em;
+  letter-spacing: 0.08em;
+}
+a.ready {
+  box-shadow: 0 0 1.2em #ce884065;
+}
+#deck {
+  display: grid;
+  grid-template-rows: 10.7% 41% 12.3% 36%;
+  box-shadow:
+    0 1em 2em #0008,
+    inset 0 0 0 3px #140f0a;
+  outline: 1px solid #987847;
+  border: 4px double #715533;
+  background:
+    linear-gradient(98deg, #1b1814b8, #100f0de6),
+    url(../../special/scutari-walk/assets/pbr/iron-albedo.webp);
+}
+.shelf,
+.measure {
+  padding: 0 1.4em;
+  border-bottom: 1px solid var(--hair);
+}
+strong {
+  color: var(--gold);
+  letter-spacing: 0.095em;
+  font-size: 1.1em;
+}
+.shelf em,
+.measure button {
+  margin-left: auto;
+}
+#pair {
+  color: #e5c697;
+}
+.twins {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 0;
+  background: linear-gradient(#090c0acb, #100e0cb0);
+  box-shadow: inset 0 0.22em 0.9em #000a;
+}
+article {
+  min-height: 0;
+  padding: 0.45em 1.05em 0.55em 0.55em;
+  gap: 0.28em;
+}
+article + article {
+  border-left: 1px solid var(--hair);
+}
+article > div {
+  flex: 1;
+  min-width: 0;
+}
+canvas {
+  width: 48%;
+  height: 100%;
+  min-height: 0;
+}
+.red {
+  --accent: var(--red);
+}
+h2 {
+  color: var(--accent);
+  font-size: 1.48em;
+  letter-spacing: 0.07em;
+}
+h2 span {
+  font-size: 0.63em;
+  border: 1px solid;
+  padding: 0.08em 0.4em;
+  vertical-align: middle;
+}
+p {
+  color: var(--muted);
+  margin: 0.2em 0 0.62em;
+}
+article i {
+  font-style: normal;
+  display: block;
+  font-variant-numeric: tabular-nums;
+  margin: 0.24em 0;
+}
+article data {
+  font:
+    1.9em/1.3 Georgia,
+    serif;
+  margin-left: 0.3em;
+  color: var(--accent);
+}
+.measure {
+  border-top: 1px solid var(--hair);
+}
+.measure label {
+  gap: 0.75em;
+  color: #e9d6b3;
+}
+.measure select {
+  padding: 0.28em 0.45em;
+}
+.lower canvas {
+  width: 42%;
+}
+h3 {
+  font-size: 1.18em;
+  color: #f0d6a5;
+  margin-bottom: 0.43em;
+}
+.lower label {
+  justify-content: space-between;
+  color: var(--muted);
+  height: 2.02em;
+}
+.lower output {
+  text-align: right;
+  width: 3.45em;
+  color: #f3d6a2;
+}
+input {
+  width: 54%;
+  cursor: ew-resize;
+  appearance: none;
+  height: 0.7em;
+  margin: 0;
+  background:
+    repeating-linear-gradient(90deg, #110e0b 0 2px, transparent 2px 10%),
+    linear-gradient(90deg, #af7b41 var(--v), #473521 var(--v));
+  border: 1px solid #92754c;
+  font: inherit;
+}
+input::-webkit-slider-thumb {
+  appearance: none;
+  width: 1.05em;
+  height: 1.44em;
+  box-shadow: 1px 2px 4px #080503;
+  border: 1px solid #835623;
+  background: linear-gradient(90deg, #754518, #ffe9bb 38%, #af773b 67%, #623c1f);
+}
+#cutLF,
+#error {
+  margin: 0.37em 0;
+}
+.lower small {
+  letter-spacing: 0;
+}
+.negative,
+#damage,
+.bad #seal {
+  color: var(--red);
+}
+.positive,
+#seal {
+  color: var(--teal);
+}
+footer {
+  padding: 0 1em;
+  border-bottom: 1px solid #9067354a;
+}
+#damage {
+  margin-left: auto;
+}
+code {
+  font-size: 0.84em;
+  color: #c3a782;
+  overflow-wrap: anywhere;
+}
+.note {
+  justify-content: space-between;
+  padding: 0 0.6em;
+}
+aside {
+  position: absolute;
+  top: 12.8vh;
+  left: 0;
+  width: 100%;
+  height: 71vh;
+  display: grid;
+  place-content: center;
+  gap: 1.4em;
+  text-align: center;
+  background: #190d08fa;
+  color: var(--red);
+  font-size: 1.65em;
+  border: 3px double #a54c32;
+}
+[hidden] {
+  display: none;
+}
+.bad #deck {
+  visibility: hidden;
+}
+.bad a {
+  pointer-events: none;
+  opacity: 0.36;
+}
+@media (max-aspect-ratio: 1.53), (max-width: 1120px), (max-height: 640px) {
+  main {
+    width: 95vw;
+    display: block;
+  }
+  header,
+  footer,
+  .shelf,
+  .measure,
+  .note {
+    flex-wrap: wrap;
+    gap: 1em;
+    padding: 1em 0;
+  }
+  #deck,
+  .twins {
+    display: block;
+  }
+  .shelf,
+  .measure {
+    padding: 1em;
+  }
+  article {
+    height: 17em;
+    border-bottom: 1px solid var(--hair);
+  }
+  article + article {
+    border-left: 0;
+  }
+  aside {
+    position: fixed;
+    top: 15%;
+    height: 70%;
+    font-size: 1.2em;
+  }
+}
+@media (max-width: 590px) {
+  article {
+    height: auto;
+    display: block;
+    padding: 1em;
+  }
+  canvas,
+  .lower canvas {
+    width: 100%;
+    height: 14em;
+  }
+  #tasks div {
+    gap: 0.8em;
+  }
+  .measure label {
+    flex-wrap: wrap;
+  }
+  h1 {
+    font-size: 1.44em;
+  }
+  #damage {
+    margin: 0;
+  }
+  #tasks {
+    margin: 0;
+  }
+  code {
+    font-size: 0.74em;
+  }
+}

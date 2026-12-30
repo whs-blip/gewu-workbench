@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="lab.css">
+<title>滑行、容错与惯性微台 · 格物工坊</title>
+<body><main>
+<header><i>格物<br>工坊</i><div><small>跑堂小课　／　第五章　050–056</small><h1>滑行、容错与惯性微台</h1></div>
+<nav><b>松手滑行</b><b>起手容错</b><b>去分盲测</b></nav>
+<a href="../../special/steady-tray/index.html?level=1">步入三关实玩 ↗</a></header>
+<section>
+<article>
+<h2><em>壹</em> 松开手，还能滑多远？</h2>
+<div class="tag">实验 05A　·　图 5-5 <span class="pair"><button id="ball">纸上小球</button><button id="soup" class="active">汤碗</button></span></div>
+<canvas id="track" aria-label="按一下松手位置，再揭开两条真实轨迹" tabindex="0"></canvas>
+<div class="cap" id="distance"></div>
+<label>惯性阻尼 <span>松手滑行距离</span><output id="dVal"></output></label><input id="drag" aria-label="惯性阻尼" type="range" min="1.5" max="6" step=".1" value="2.7">
+<label>急停反向力<output id="bVal"></output></label><input id="brake" aria-label="急停反向力" type="range" min="4" max="18" step=".5" value="12">
+<button id="reveal" class="go">先在尺上点选松手位置</button></article>
+<article><h2><em>贰</em> 晚一点，还接得住吗？</h2>
+<div class="tag">实验 05B <span class="pair"><button id="ten">83.3 ms</button><button id="eleven">91.7 ms</button></span></div>
+<canvas id="axis"></canvas>
+<div class="cap" id="result"></div>
+<label>输入宽容窗<output id="gVal"></output></label><input id="grace" aria-label="输入宽容窗" type="range" min="0" max="180" step="5" value="90">
+<label>按键晚了多久<output id="kVal"></output></label><input id="late" aria-label="按键晚了多久" type="range" min="0" max="220" step="5" value="125">
+<button id="boundary" class="go alt">试试刚好踩线的那一刻</button></article>
+<article><h2><em>叁</em> 不看分，能看懂吗？</h2>
+<div class="tag">实验 05C　·　第八章静音检验</div>
+<canvas id="mini"></canvas>
+<div class="cap" id="clue">汤往前扑时，看肩膀和手腕。</div>
+<div class="switch"><button role="switch" aria-checked="true" id="blind">隐藏数字计分</button>
+<button role="switch" aria-checked="true" id="mute">完全静音</button></div>
+<button id="try" class="go">端起来试一次</button></article>
+</section>
+<footer><span>小满饭庄　·　端稳了！</span><span>一碗汤，三件事　／　位移　·　时间　·　动作</span></footer>
+</main><script>/*LAB*/</script></body></html>

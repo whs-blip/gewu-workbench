@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>翼下显隐、接口追踪与光色微台 · 格物工坊</title>
+<link rel="stylesheet" href="./lab.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="seal">格物<br>工坊</span>
+    <div class="brand-copy">
+      <div class="kicker">PACK-S3 · LAB-01　/　第 15 章 164–165 · 改稿 38–39 页 · 5200K 白昼实验垫</div>
+      <h1>翼下显隐、接口追踪与光色微台</h1>
+    </div>
+  </div>
+  <div class="progress-rail" aria-label="四项微实验完成度">
+    <span class="dot-pill" id="dotReveal"><i></i>壹 显隐三态</span>
+    <span class="dot-pill" id="dotSilk"><i></i>贰 羽脉留白</span>
+    <span class="dot-pill" id="dotTrace"><i></i>叁 四步追踪</span>
+    <span class="dot-pill" id="dotLight"><i></i>肆 日夜光色</span>
+  </div>
+  <div class="top-actions">
+    <a class="btn-ghost" href="../../special/lingfu-pcb/explainer.html">制板与考据</a>
+    <a class="btn-primary" href="../../special/lingfu-pcb/index.html">进入三维白昼工作台 ↗</a>
+  </div>
+</header>
+
+<main class="bench-grid">
+  <!-- 壹：显隐三态 -->
+  <section class="card" id="cardReveal">
+    <div class="card-head">
+      <div>
+        <span class="tag">壹 · 实试对照 01</span>
+        <h2>板面显隐三态：A 全藏 / B 半露 / C 开翼</h2>
+      </div>
+      <div class="seg" role="group" aria-label="显隐三态切换">
+        <button type="button" data-reveal="A">A 全藏</button>
+        <button type="button" data-reveal="B" class="is-on">B 半露(优先)</button>
+        <button type="button" data-reveal="C">C 开翼 75°</button>
+      </div>
+    </div>
+    <div class="canvas-frame">
+      <canvas id="cvReveal" width="840" height="360"></canvas>
+      <div class="hud-chip top-left" id="revealBadge">宋尊侧影 0.85 · 半露一线 2.2 mm</div>
+      <div class="hud-chip bottom-right">2.4× 光学放大镜</div>
+    </div>
+    <div class="card-foot">
+      <div class="controls-inline">
+        <button type="button" class="mini-btn" id="btnNod">触发 13.8° 点头掠光</button>
+        <label class="toggle-chip"><input type="checkbox" id="chkLoupe" checked> 翼缝放大镜</label>
+      </div>
+      <p class="verdict" id="revealNote">B 半露试样在闭翼时仅于背脊露出 2.2 mm 深青沉金弧边，点头瞬间翼底掠过一线 2200 K 暖光，不破宋尊整体剪影。</p>
+    </div>
+  </section>
+
+  <!-- 贰：羽脉丝印与留白 DRC -->
+  <section class="card" id="cardSilk">
+    <div class="card-head">
+      <div>
+        <span class="tag">贰 · 丝印留白 DRC</span>
+        <h2>羽脉丝印疏密与接口文字防压字检查</h2>
+      </div>
+      <div class="seg" role="group" aria-label="阻焊配色">
+        <button type="button" data-mask="teal" class="is-on">深青沉金</button>
+        <button type="button" data-mask="ivory">象牙白</button>
+        <button type="button" data-mask="black">哑黑沉金</button>
+      </div>
+    </div>
+    <div class="canvas-frame">
+      <canvas id="cvSilk" width="840" height="360"></canvas>
+      <div class="hud-chip top-left" id="silkDrcBadge">DRC 通过 · 0 处压字</div>
+      <div class="hud-chip bottom-right">70.0 × 38.5 mm · 当代演绎</div>
+    </div>
+    <div class="card-foot">
+      <div class="slider-row">
+        <label for="rngDensity">羽脉丝印疏密</label>
+        <input id="rngDensity" type="range" min="0.25" max="1.00" step="0.01" value="0.58">
+        <output id="outDensity">58%</output>
+        <button type="button" class="mini-btn warn-btn" id="btnOverflow">试拉过密(90%)</button>
+        <button type="button" class="mini-btn" id="btnSafe">退回安全区</button>
+      </div>
+      <p class="verdict" id="silkNote">疏密 ≤ 72% 时，羽脉丝印由前疏至后密自然收束，四组接口字框（J1_TOF / J2_SRV / J3_LED / J4_USB）四周保持干净留白。</p>
+    </div>
+  </section>
+
+  <!-- 叁：同一接口四步追踪（图 15-4） -->
+  <section class="card" id="cardTrace">
+    <div class="card-head">
+      <div>
+        <span class="tag">叁 · 图 15-4 四步追踪</span>
+        <h2>点选接口代号：面包板 → 原理图 → 封装 → 异形板框</h2>
+      </div>
+      <div class="seg" role="group" aria-label="接口选择">
+        <button type="button" data-iface="J1_TOF" class="is-on">J1 测距</button>
+        <button type="button" data-iface="J2_SRV">J2 舵机</button>
+        <button type="button" data-iface="J3_LED">J3 翼灯</button>
+        <button type="button" data-iface="J4_USB">J4 供电</button>
+      </div>
+    </div>
+    <div class="canvas-frame">
+      <canvas id="cvTrace" width="840" height="360"></canvas>
+      <div class="hud-chip top-left" id="traceBadge">J1_TOF · GPIO6/7 (避开启动脚 2/8/9)</div>
+    </div>
+    <div class="card-foot">
+      <div class="trace-meta" id="traceMeta"></div>
+    </div>
+  </section>
+
+  <!-- 肆：光与动作日夜对照 -->
+  <section class="card" id="cardLight">
+    <div class="card-head">
+      <div>
+        <span class="tag">肆 · 照度与专注力实试</span>
+        <h2>固定 13.8° 点头：5200K 白日书桌 ⇄ 暗夜书斋</h2>
+      </div>
+      <div class="seg" role="group" aria-label="翼灯模式">
+        <button type="button" data-light="off">无光</button>
+        <button type="button" data-light="glint" class="is-on">掠过微光(推荐)</button>
+        <button type="button" data-light="always">持续常亮</button>
+      </div>
+    </div>
+    <div class="canvas-frame">
+      <canvas id="cvLight" width="840" height="360"></canvas>
+      <div class="hud-chip top-left" id="lightBadge">5200K 北窗白日 · 2200 K 短时微光</div>
+      <div class="hud-chip bottom-right" id="lightMetric">挡光檐 3.2 mm · 14° 出光</div>
+    </div>
+    <div class="card-foot">
+      <div class="slider-row">
+        <label for="rngBlinds">北窗百叶帘</label>
+        <input id="rngBlinds" type="range" min="0" max="1" step="0.01" value="0.15">
+        <output id="outBlinds">5200K 白日</output>
+        <button type="button" class="mini-btn" id="btnNight">一键拉帘暗室</button>
+        <button type="button" class="mini-btn" id="btnDay">拉开北窗</button>
+      </div>
+      <p class="verdict" id="lightNote">点头动作起落间掠过 1.6 s 温润微光：白日下如木缝映日，暗夜中不刺眼、不打断桌面阅读，随后静默收回。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footbar">
+  <span>参考原器：台北故宫博物院宋《错金银凫尊》（中銅001540N000000000 · 高长比 0.85 → 木样 132×58×112 mm）；羽脉异形板框属当代演绎。</span>
+  <span>可制造参考设计 · 实板须按选定板厂工艺与教师安全复核后通电 · <a href="./CREDITS.md">署名与说明</a></span>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>

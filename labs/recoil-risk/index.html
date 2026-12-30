@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>倍率与回弹临界台 · 格物工坊</title><link rel="stylesheet" href="lab.css"><link rel="icon" href="data:,">
+<main>
+<header><span class="seal">格<br>物</span><div><small>格物工坊　/　游戏方向　·　G–I　　L3</small><h1>倍率与回弹临界台</h1></div><a id="go" href="../../special/tide-station/?mode=play">进入子夜水闸　↗</a></header>
+<section id="controls">
+<label><b>准星回弹阻尼 ζ</b><output id="damp"></output><input type="range" id="zeta" min=".15" max="1.35" value=".72" step=".01"><em>乱颤　　　　　利落回中　　　　　发沉</em></label>
+<label><b>倍率阶梯陡度</b><output id="steep"></output><input type="range" id="slope" min=".55" max="1.8" value="1" step=".05"><em id="steps"></em></label>
+<div class="compare"><small>开局对照　/　假定第 3 秒准备好</small><button id="bad">0 秒撞闸</button><button id="safe">6 秒缓冲</button><button id="pair">对比重放</button></div>
+</section>
+<article><section id="bay"><div class="caption"><strong>壹号闸实验槽</strong><small id="status"></small></div><canvas id="tank" aria-label="点按金核稳控"></canvas><div id="score"></div><div class="buttons"><button id="shot">空格　稳控金核</button><button id="save">B　存分入库</button><button id="reset">复位</button></div></section>
+<aside><section><div class="caption"><strong>回弹轨迹</strong><small id="peak"></small></div><canvas id="osc"></canvas></section>
+<section><div class="caption"><strong>此刻存分 vs 再搏 k 击</strong><small id="stop"></small></div><canvas id="ev"></canvas><small>按普通命中估算。首击失守率 9%，每多搏一击加 1.6 个百分点。</small></section></aside></article>
+<footer><strong>一道闸，第一次存分</strong><span>对比两种开局</span><span>试调两个旋钮</span><span>攒到 ×2 再按 B</span></footer>
+</main><script>window.vendorRoot="../../special/tide-station/runtime/vendor/three/"</script><script type="importmap">{"imports":{"three":"../../special/tide-station/runtime/vendor/three/build/three.module.js","three/addons/":"../../special/tide-station/runtime/vendor/three/examples/jsm/"}}</script><script type="module" src="main.js"></script></html>

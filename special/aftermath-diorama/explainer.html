@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../../mark.svg">
+<title>流动沙盘 · 12.2 米流式空间、TSL 压草物理与跨端管线解剖卷</title>
+<style>
+:root{
+  --bg:#09131d;
+  --card:#101e2b;
+  --ink:#eef2f5;
+  --sub:#9fb3c2;
+  --amber:#ffc077;
+  --cyan:#7dd3e8;
+  --line:rgba(186,208,224,.16);
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:radial-gradient(circle at 50% 0%,#1c3144 0%,var(--bg) 56%,#060b12 100%);
+  color:var(--ink);
+  font:16px/1.85 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+a{color:var(--amber);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1120px,92vw);margin:0 auto;padding:32px 0 72px}
+.topbar{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;
+  padding-bottom:20px;border-bottom:1px solid var(--line);
+}
+.brand{font-weight:700;font-size:20px;letter-spacing:.04em}
+.brand small{display:block;font:12px/1.4 var(--mono);color:var(--sub);letter-spacing:.14em;font-weight:400}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:999px;
+  border:1px solid var(--line);background:rgba(16,30,43,.84);color:var(--ink);
+  font-size:14px;text-decoration:none!important;transition:all .2s;
+}
+.btn:hover{background:#1b3145;border-color:rgba(255,192,119,.55)}
+.btn.primary{background:var(--amber);color:#141b22;font-weight:600;border-color:transparent}
+.btn.primary:hover{background:#ffd39e}
+.btn.cyan{border-color:rgba(125,211,232,.48);color:#bceeff}
+
+.hero{
+  display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center;
+  padding:34px 0 26px;
+}
+.eyebrow{
+  display:inline-block;font:12px/1.4 var(--mono);letter-spacing:.16em;
+  color:var(--cyan);text-transform:uppercase;margin-bottom:10px;
+}
+h1{font-size:clamp(28px,3.4vw,42px);line-height:1.28;margin:0 0 14px;letter-spacing:-.01em}
+.lead{font-size:16.5px;color:#d6e2eb;margin:0 0 18px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+.metric{padding:12px 14px;border-radius:14px;background:rgba(16,30,43,.86);border:1px solid var(--line)}
+.metric b{display:block;font:700 20px/1.25 var(--mono);color:var(--amber)}
+.metric span{font-size:12.5px;color:var(--sub)}
+
+.hero-shot{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;
+  box-shadow:0 22px 58px rgba(0,0,0,.42);
+}
+.hero-shot img{width:100%;height:auto;border-radius:11px;display:block}
+.hero-shot figcaption{margin-top:10px;font-size:13px;color:var(--sub);display:flex;justify-content:space-between}
+
+section{margin-top:40px;padding-top:30px;border-top:1px solid var(--line)}
+h2{font-size:24px;line-height:1.38;margin:0 0 12px;color:#fff}
+h3{font-size:17.5px;line-height:1.45;margin:0 0 8px;color:var(--amber)}
+p{margin:0 0 14px;color:#d2dfe8}
+
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}
+.shot-card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.shot-card img{width:100%;height:220px;object-fit:cover;display:block}
+.shot-card div{padding:14px 16px;font-size:14.5px;color:#cddbe5}
+
+.box{background:rgba(16,30,43,.82);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.box ul{margin:8px 0 0;padding-left:20px;color:#d2dfe8}
+.box li{margin-bottom:8px;font-size:15px}
+
+pre{
+  margin:14px 0;padding:16px 18px;border-radius:14px;background:#071018;
+  border:1px solid var(--line);overflow-x:auto;font:13.5px/1.65 var(--mono);color:#d9edf7;
+}
+code{
+  font:13px/1.4 var(--mono);background:rgba(255,255,255,.08);
+  padding:2px 6px;border-radius:5px;color:#ffe2b8;
+}
+table{
+  width:100%;border-collapse:collapse;margin-top:14px;font-size:14.5px;
+  background:rgba(14,26,38,.82);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:rgba(255,255,255,.05);color:var(--amber);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+.safe-banner{
+  margin-top:18px;padding:14px 18px;border-radius:14px;
+  background:rgba(255,192,119,.1);border-left:3px solid var(--amber);font-size:14.5px;color:#f3e6d3;
+}
+footer{
+  margin-top:44px;padding-top:20px;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--sub);
+}
+@media(max-width:860px){
+  .hero,.duo{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand">
+      流动沙盘 · 白盒源码与跨端管线解剖卷
+      <small>GEWU WORKBENCH · CH.06 STREAMING SPACE × CH.04 PIPELINE CASE (G-S2)</small>
+    </div>
+    <nav class="actions" aria-label="快捷入口">
+      <a class="btn" href="../../portal/index.html">← 返回格物门户</a>
+      <a class="btn primary" href="./index.html">进入 WebGPU 完整沙盘 ↗</a>
+      <a class="btn cyan" href="./minitool/index.html">对比 959KB 移动端轻量版 ↗</a>
+      <a class="btn" href="./index.html?gl=1">强制 WebGL 2 对照 ↗</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <span class="eyebrow">第一篇 · 第 6 章动态空间生成 ⇄ 导论第 4 章跨工具打包</span>
+      <h1>这条路只有 12.2 米，为什么永远开不到尽头，倒车却还认得刚才那颗碎石？</h1>
+      <p class="lead">《流动沙盘（AFTERMATH IV）》用极精悍的 6 个白盒 ES 模块（总源码不足千行），把一套完整的现代三维技术美术基本功摊开在桌面上：悬浮地质剖面双平面裁剪、确定性种子路段记忆、<code>68 行</code> WebGPU TSL 实时压草回弹，以及从无头 Blender Python 建模到 <code>959 KB</code> 移动端轻量包的跨端交付。</p>
+      <div class="metrics">
+        <div class="metric"><b>12.6 × 12.2 m</b><span>固定悬浮地质剖面 · 最多同屏 2 段</span></div>
+        <div class="metric"><b>6 街区 × 5 天气</b><span>旧城/路口/厂区/废站/钢拱桥/松林</span></div>
+        <div class="metric"><b>68 行 TSL</b><span>风浪 + 履带挤压 + 车尾唤醒回弹</span></div>
+        <div class="metric"><b>959 KB</b><span>移动端 WebGL 2 预解码瘦身包对照</span></div>
+      </div>
+    </div>
+    <figure class="hero-shot">
+      <img src="docs/preview.webp" alt="《流动沙盘》暴雨夜旧城废墟与地下沥青、垫层、管沟、基岩立体剖面实机图">
+      <figcaption>
+        <span>暴雨夜旧城 · 向下旋转镜头可见沥青、碎石垫层、埋地管线与基岩剖面</span>
+        <span>Three.js r187 · WebGPU + TSL</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="safe-banner">
+    <strong>生理舒适与课堂演示提示（对应第 4 章与第 8 章准出规范）</strong>：场景内含闪电亮斑与突发撞击声效，因此启动<strong>默认关闭声音</strong>。初次体验推荐先选「暴雨夜 + 贴地跟拍」点「巡航」，再切「履带微距」观察草叶受压回弹与泥水飞溅；如需开启合成声景（<code>M</code> 键），请先调低扬声器或耳机音量。
+  </div>
+
+  <section>
+    <h2>一、第 6 章空间生成对照：封闭箱庭 vs 12.2 米传送带式流式沙盘</h2>
+    <p>在第 6 章主案 <code>G-02《沉眠圣所》</code> 中，整座垂直高塔一次性摆放在场景里；但如果想表现一段望不到头的公路旅途，真铺出几公里网格不仅浪费显存，还会让阴影贴图精度彻底崩塌。《流动沙盘》展示了游戏工业最经典的<strong>「传送带式流式剖面（Treadmill Cutaway Streaming）」</strong>解法：</p>
+    <div class="duo">
+      <div class="shot-card">
+        <img src="docs/bridge.webp" alt="风雪天气下的钢拱桥街区模块">
+        <div><strong>模块 04 · 风雪钢拱桥</strong>：抛物线钢拱肋与吊杆完全由 <code>blocks.js</code> 仅 16 行循环实例化拼成，滑入 <code>±6.1 m</code> 裁剪平面即自动显影。</div>
+      </div>
+      <div class="shot-card">
+        <img src="docs/forest.webp" alt="黄昏光影下的松林公路模块">
+        <div><strong>模块 05 · 黄昏松林公路</strong>：固定种子 <code>seed = 352</code> 派生两侧辐射状枝层松林，车灯体积光锥随 24 秒天气周期平滑过渡。</div>
+      </div>
+    </div>
+    <div class="box">
+      <h3>动手验证“确定性空间记忆”的三步小实验</h3>
+      <ul>
+        <li><strong>第一步（看剖面裁剪）</strong>：点「巡航」并拖动鼠标侧看沙盘边缘——<code>THREE.ClippingGroup</code> 用两道位于 <code>z = ±6.1 m</code> 的裁剪平面连同实时阴影一起齐整切开（<code>clipShadows = true</code>），<code>stream()</code> 永远只激活与当前 <code>12.2 m</code> 窗口相交的最多 <strong>2 个</strong>街区模块。</li>
+        <li><strong>第二步（倒车验种子）</strong>：先向前开过两段街区，记住路边某一簇碎石和草丛旁压出的深色履带车辙；松手改按住 <code>S</code> 键倒车退回负位移——碎石与车辙分毫不差留在原位，因为每段碎石排布都由路段编号驱动线性同余随机种子（<code>Math.imul(1664525, seed) + 1013904223</code>），绝非滚过去就丢的野随机。</li>
+        <li><strong>第三步（下探地下五层）</strong>：把镜头压到路面以下，观察沥青面层 → 混凝土垫层 → 碎石基层 → 圆形市政管沟 → 底部破碎基岩的完整微缩建筑剖面叙事。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>二、第 1 章与第 5 章活系统对照：68 行 TSL 写出“压弯又自己站起来的草”</h2>
+    <p>第 1 章开篇讲到：与其让 AI 画一张死草地图片，不如立一条小规则让每片草叶对风和脚步做出真实回应。打开同目录仅 68 行的 <a href="./grass.js"><code>grass.js</code></a>，切换到<strong>「履带微距」</strong>镜头，就能在显卡顶点着色器里亲眼看到这三股力如何叠加：</p>
+<pre><code>// grass.js（第 58–65 行）· Three.js r187 TSL 节点材质实时顶点形变
+const gust  = sin(positionLocal.z.mul(1.73).add(clock.mul(2.48))).mul(.078)
+               .add(sin(clock.mul(.84)).mul(.063)).add(.14);          // ① 自然阵风摇曳
+const dz    = positionLocal.z.add(modelPosition.z).sub(vehicleZ);
+const under = smoothstep(.27, .57, positionLocal.x.add(.25).abs().sub(1.46).abs()).oneMinus(); // 锁定左右两条履带轨迹带
+const press = smoothstep(2.72, 3.26, dz.abs()).oneMinus();            // ② 车体正下方的即时压伏
+const after = smoothstep(2.6, 5.8, dz.abs()).oneMinus()
+               .mul(wake.mul(dz).negate().clamp(0, 1));               // ③ 驶过后的尾流余波与渐进回弹
+const bend  = under.mul(press.max(after));
+const lay   = vec3(bend.mul(.26), bend.mul(-.86), bend.mul(.55)).mul(attribute('flex', 'float').sqrt()).mul(.51);
+m.positionNode = positionLocal.add(lay)
+  .add(vec3(gust.negate(), 0, positionLocal.x.add(clock.mul(2)).sin().mul(.047)).mul(attribute('flex', 'float')));</code></pre>
+    <p>每片草叶只用折脊三角带生成，根部柔度属性 <code>flex = 0</code> 钉死在土里，叶尖随高度平方递增（<code>flex = t² · h</code>）。CPU 每一帧只传 <code>clock</code>、<code>vehicleZ</code> 和行驶方向 <code>wake</code> 三个极简数字，成千上万片野草的压弯与缓慢抬头全部在 GPU 上零开销并行完成。</p>
+  </section>
+
+  <section>
+    <h2>三、第 4 章工程桥接对照：无头 Blender 代码造物与三态跨端打包</h2>
+    <p>很多同学好奇：不打开庞大笨重的商业软件界面，智能编程工具怎样生成带真实磨损细节的三维硬表面资产，又怎样同时兼顾桌面高画质展映与手机秒开？本目录完整保留了从资产生成脚本到多端构建的全部源码：</p>
+    <table>
+      <thead>
+        <tr>
+          <th>管线环节 / 交付形态</th>
+          <th>对应白盒文件</th>
+          <th>解决的工程痛点（对应第 4 章 4.1–4.2）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. 程序化路面与无头 Blender 建模</strong></td>
+          <td><a href="./surface.py"><code>surface.py</code></a> · <a href="./armor.py"><code>armor.py</code></a> · <a href="./pack.mjs"><code>pack.mjs</code></a></td>
+          <td>Python 合成无缝沥青/法线/水膜贴图；Blender 后台无头运行 <code>armor.py</code> 建模、将环境光遮蔽烘焙进顶点色并分离棱边磨损材质，Draco 压缩为 <code>1.1 MB</code> 的 <code>Leopard.glb</code>。</td>
+        </tr>
+        <tr>
+          <td><strong>2. 格物工坊共享白盒模块版（当前主入口）</strong></td>
+          <td><a href="./index.html"><code>index.html</code></a> · <a href="./scene.js"><code>scene.js</code></a> · <a href="./blocks.js"><code>blocks.js</code></a> · <a href="./sound.js"><code>sound.js</code></a></td>
+          <td>直接复用工坊公共底座 <code>vendor/three/three.webgpu.js</code> 与本地 Draco 解码器，源码完全未压缩，方便师生随时按 <code>F12</code> 阅读调试或追加自定义街区。</td>
+        </tr>
+        <tr>
+          <td><strong>3. 桌面单文件免服离线版（归档包内）</strong></td>
+          <td><a href="./build.mjs"><code>build.mjs</code></a> → <code>Aftermath.html</code></td>
+          <td>通过 <code>esbuild</code> 将脚本、模型、贴图与解码器封入单个自包含 HTML，拷进 U 盘双击 <code>file://</code> 即可免服务器离线放映（归档于 <code>案例新增物料/流动沙盘_Aftermath_IV_全套归档/</code>）。</td>
+        </tr>
+        <tr>
+          <td><strong>4. 959 KB 移动端 WebGL 2 极速轻量版</strong></td>
+          <td><a href="./minitool/index.html"><code>minitool/index.html</code></a>（点上方按钮直接实测）</td>
+          <td>针对手机内置 WebView 与低带宽场景，改用 WebGL 2、预解码顶点贴图（<code>vertices.png</code>）与降采样 WebP，整包压缩至不足 <code>1 MB</code> 仍完整保留五种天气与流式剖面。</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <span>操作速查：<code>巡航</code> 持续行驶 · <code>W / S</code> 前进或倒车验种子 · 拖动旋转下探剖面 · 右上角切换 <code>5 种天气 × 5 组镜头</code> · <code>M</code> 声音 · <code>H</code> 净屏</span>
+    <span><a href="./CREDITS.md">查看开源许可与 GB 45438—2025 制作披露（CREDITS.md）→</a></span>
+  </footer>
+</div>
+</body>
+</html>
