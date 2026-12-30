@@ -1,0 +1,2334 @@
+{
+  "caseId": "C-04",
+  "revision": "R1",
+  "environment": {
+    "browser": "149.0.7827.0",
+    "renderer": "Chromium headless · SwiftShader",
+    "node": "v24.24.0",
+    "platform": "linux x64",
+    "three": "r182",
+    "blender": "5.0.1",
+    "stepHz": 120
+  },
+  "probes": {
+    "P1": {
+      "mass": 168,
+      "z": 21.599857,
+      "zeroFixed": 25.966476,
+      "zeroRaised": 54.79581,
+      "shift": 45.52,
+      "arc": 41.80046,
+      "push": 25,
+      "residual": 0,
+      "falls": [
+        -57.29623,
+        67.34015
+      ],
+      "torqueNmm": 21.166733,
+      "best": 3.6,
+      "at": 270,
+      "samples": 3601,
+      "bound": 3.5934550153050213,
+      "layers": [
+        [
+          "硬椴木",
+          7.128,
+          34,
+          21
+        ],
+        [
+          "硬椴木",
+          8.976,
+          48,
+          21
+        ],
+        [
+          "硬椴木",
+          5.808,
+          63,
+          21
+        ],
+        [
+          "硬椴木",
+          3.168,
+          95,
+          21
+        ],
+        [
+          "黑胡桃",
+          2.464,
+          5,
+          18
+        ],
+        [
+          "黑胡桃",
+          3.872,
+          8,
+          18
+        ],
+        [
+          "黑胡桃",
+          7.392,
+          11,
+          18
+        ],
+        [
+          "黑胡桃",
+          5.632,
+          14,
+          18
+        ],
+        [
+          "黑胡桃",
+          1.76,
+          15.8,
+          18
+        ],
+        [
+          "舵机",
+          13.4,
+          34,
+          10
+        ],
+        [
+          "控制板",
+          8,
+          25,
+          14
+        ],
+        [
+          "电池",
+          24,
+          20,
+          13
+        ],
+        [
+          "托架与铆件",
+          34.4,
+          16.42,
+          21
+        ],
+        [
+          "碳钢饼",
+          42,
+          8.5,
+          8.227275558769762
+        ]
+      ]
+    },
+    "P2": {
+      "k": 0.15,
+      "slot": 2.85,
+      "gap": 0,
+      "free": 0.2999999999999998,
+      "finished": 3,
+      "force": 20.833333,
+      "stiffness": 277.77777777777777,
+      "ok": true,
+      "loose": false,
+      "nominal": 2.85,
+      "count": 27,
+      "pitch": 2.8,
+      "min": 27.999999999999996,
+      "r": 34,
+      "strain": 1.730104,
+      "membrane": 0,
+      "K": 0,
+      "turn": 127.39885091732422,
+      "table": [
+        {
+          "k": 0.15,
+          "slot": 2.75,
+          "gap": -0.10000000000000009,
+          "free": 0.2999999999999998,
+          "finished": 2.9,
+          "force": 34.722222222222236,
+          "stiffness": 277.77777777777777,
+          "ok": false,
+          "loose": false,
+          "nominal": 2.85
+        },
+        {
+          "k": 0.15,
+          "slot": 2.8,
+          "gap": -0.050000000000000266,
+          "free": 0.2999999999999998,
+          "finished": 2.9499999999999997,
+          "force": 27.777777777777814,
+          "stiffness": 277.77777777777777,
+          "ok": false,
+          "loose": false,
+          "nominal": 2.85
+        },
+        {
+          "k": 0.15,
+          "slot": 2.85,
+          "gap": 0,
+          "free": 0.2999999999999998,
+          "finished": 3,
+          "force": 20.833333333333332,
+          "stiffness": 277.77777777777777,
+          "ok": true,
+          "loose": false,
+          "nominal": 2.85
+        },
+        {
+          "k": 0.15,
+          "slot": 2.9,
+          "gap": 0.04999999999999982,
+          "free": 0.2999999999999998,
+          "finished": 3.05,
+          "force": 13.888888888888912,
+          "stiffness": 277.77777777777777,
+          "ok": false,
+          "loose": true,
+          "nominal": 2.85
+        },
+        {
+          "k": 0.15,
+          "slot": 2.95,
+          "gap": 0.10000000000000009,
+          "free": 0.2999999999999998,
+          "finished": 3.1,
+          "force": 6.944444444444431,
+          "stiffness": 277.77777777777777,
+          "ok": false,
+          "loose": true,
+          "nominal": 2.85
+        },
+        {
+          "k": 0.15,
+          "slot": 3,
+          "gap": 0.1499999999999999,
+          "free": 0.2999999999999998,
+          "finished": 3.15,
+          "force": 1.1564823173178713e-14,
+          "stiffness": 277.77777777777777,
+          "ok": false,
+          "loose": true,
+          "nominal": 2.85
+        }
+      ],
+      "double": {
+        "count": 27,
+        "pitch": 2.8,
+        "min": 27.999999999999996,
+        "r": 34,
+        "strain": 1.7301038062283738,
+        "membrane": 5.668055451168852,
+        "K": 0.0008650519031141869,
+        "ok": false,
+        "turn": 127.39885091732422
+      }
+    },
+    "P3": {
+      "closed": 85,
+      "outer": 23,
+      "mortise": 2.85,
+      "minRadius": 2.2,
+      "slots": 27,
+      "kerfOffset": 0.075,
+      "intersections": 0,
+      "comb": [
+        2.75,
+        2.8,
+        2.85,
+        2.9,
+        2.95,
+        3
+      ]
+    },
+    "P4": {
+      "diy": 86.5,
+      "batch": 129,
+      "gates": 4,
+      "negative": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "accounts": [
+        [
+          [
+            "椴木板",
+            14
+          ],
+          [
+            "胡桃木底料",
+            12
+          ],
+          [
+            "钢饼",
+            6
+          ],
+          [
+            "铆钉与衬套",
+            4.5
+          ],
+          [
+            "舵机",
+            12
+          ],
+          [
+            "控制板",
+            17
+          ],
+          [
+            "保护电池",
+            14
+          ],
+          [
+            "木蜡与耗材",
+            7
+          ]
+        ],
+        [
+          [
+            "批采材料",
+            68
+          ],
+          [
+            "机时",
+            18
+          ],
+          [
+            "损耗",
+            6
+          ],
+          [
+            "装配人工",
+            22
+          ],
+          [
+            "安规摊销",
+            8
+          ],
+          [
+            "包装与检验",
+            7
+          ]
+        ]
+      ]
+    },
+    "P5": {
+      "Hz": 120,
+      "checks": 37,
+      "ticks": 1450,
+      "events": 15
+    },
+    "P5live": {
+      "layouts": 20,
+      "spills": 0,
+      "resumeError": 0,
+      "oldAudio": 0,
+      "drift": 0,
+      "tipped": true,
+      "fixed": true,
+      "peak": 25,
+      "exportBytes": 29307
+    },
+    "P6": {
+      "cycles": 30,
+      "retained": 0,
+      "external": 0
+    }
+  },
+  "metrics": [
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P1_M",
+      "value": 168,
+      "unit": "g",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/mass"
+      },
+      "formulaOrSource": "逐层面积×厚度×密度，加器件及钢饼",
+      "precision": 2,
+      "samplingWindow": "42 g 钢饼，机芯原位",
+      "tolerance": 0.01,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P1_Z",
+      "value": 21.599857,
+      "unit": "mm",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/z"
+      },
+      "formulaOrSource": "各层质量与高度乘积之和除以总质量",
+      "precision": 2,
+      "samplingWindow": "42 g 钢饼，机芯原位",
+      "tolerance": 0.01,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P1_FIXED",
+      "value": 25.966476,
+      "unit": "mm",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/zeroFixed"
+      },
+      "formulaOrSource": "仅移除钢饼，质量矩除以剩余质量",
+      "precision": 2,
+      "samplingWindow": "0 g，机芯原位",
+      "tolerance": 0.01,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P1_HIGH",
+      "value": 54.79581,
+      "unit": "mm",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/zeroRaised"
+      },
+      "formulaOrSource": "同时把 79.8 g 机芯抬高 45.52 mm，重算质量矩",
+      "precision": 2,
+      "samplingWindow": "0 g，高置反例",
+      "tolerance": 0.01,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P1_ARC",
+      "value": 41.80046,
+      "unit": "°",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/arc"
+      },
+      "formulaOrSource": "asin(34.66/52)，圆弧接触的终点",
+      "precision": 2,
+      "samplingWindow": "42 g 钢饼，机芯原位",
+      "tolerance": 0.01,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P1_MIN",
+      "value": 3.6,
+      "unit": "mm",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/best"
+      },
+      "formulaOrSource": "解连杆圆交点，求轴心到矩形内壁距离减去包络半径 2.4 mm 的最小值",
+      "precision": 2,
+      "samplingWindow": "3601 个位置，间隔 0.1°",
+      "tolerance": 0.01,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P1_RETURN",
+      "value": 0,
+      "unit": "°",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P1/residual"
+      },
+      "formulaOrSource": "±25° 静止松手，取两次绝对残角最大值",
+      "precision": 3,
+      "samplingWindow": "各 720 步，含静止阈值",
+      "tolerance": 0.5,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P2_GRIP",
+      "value": 20.833333,
+      "unit": "N",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P2/force"
+      },
+      "formulaOrSource": "四触点摩擦模型，4μ(3EI/L³) max(0,(0.15−间隙)/2)，未做拉力计试验",
+      "precision": 2,
+      "samplingWindow": "默认 3.00 mm 板厚，0.15 mm 切缝",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P2_R",
+      "value": 27.999999999999996,
+      "unit": "mm",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P2/min"
+      },
+      "formulaOrSource": "取单节铰转角与纤维应变两种半径约束的上界",
+      "precision": 2,
+      "samplingWindow": "27 道，节距 2.8 mm",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P2_STRAIN",
+      "value": 1.730104,
+      "unit": "%",
+      "origin": "simulated",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P2/strain"
+      },
+      "formulaOrSource": "100×1.5×2.8/(34×7.14)，等效弯曲长度取 7.14 mm",
+      "precision": 2,
+      "samplingWindow": "柱面半径 34 mm",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P3_CUT",
+      "value": 85,
+      "unit": "条",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P3/closed"
+      },
+      "formulaOrSource": "解析 SVG 两层切线并确认闭合",
+      "precision": 0,
+      "samplingWindow": "默认 3.00 mm 板厚，0.15 mm 切缝",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P3_SLOT",
+      "value": 2.85,
+      "unit": "mm",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P3/mortise"
+      },
+      "formulaOrSource": "五处卯槽首段长度加上两段转角半径，由独立路径包围盒复核",
+      "precision": 3,
+      "samplingWindow": "默认 3.00 mm 板厚，0.15 mm 切缝",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P3_RADIUS",
+      "value": 2.2,
+      "unit": "mm",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P3/minRadius"
+      },
+      "formulaOrSource": "外凸弧半径最小值减去半切缝",
+      "precision": 3,
+      "samplingWindow": "默认 3.00 mm 板厚，0.15 mm 切缝",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P4_DIY",
+      "value": 86.5,
+      "unit": "元",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P4/diy"
+      },
+      "formulaOrSource": "逐项以分求和后除以 100",
+      "precision": 1,
+      "samplingWindow": "课堂单套 8 项预算",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P4_COST",
+      "value": 129,
+      "unit": "元",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P4/batch"
+      },
+      "formulaOrSource": "批采、机时、损耗、人工、安规及包装检验合计",
+      "precision": 1,
+      "samplingWindow": "百套的单位预算",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P4_GATES",
+      "value": 4,
+      "unit": "项",
+      "origin": "derived",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P4/gates"
+      },
+      "formulaOrSource": "检查设计条件并分别注入不满足条件的反例",
+      "precision": 0,
+      "samplingWindow": "四项规则",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P5_SPILL",
+      "value": 0,
+      "unit": "项",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P5live/spills"
+      },
+      "formulaOrSource": "检查视口内的工具栏、折页、横向越界与切签",
+      "precision": 0,
+      "samplingWindow": "20 个布局状态",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P5_SEEK",
+      "value": 0,
+      "unit": "tick",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P5live/resumeError"
+      },
+      "formulaOrSource": "在浏览器回到 89 步，重新求到 491 步，比较完整动力状态",
+      "precision": 0,
+      "samplingWindow": "491 → 89 → 491",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P5_AUDIO",
+      "value": 0,
+      "unit": "次",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P5live/oldAudio"
+      },
+      "formulaOrSource": "重算前后 AudioBufferSource 节点启动增量",
+      "precision": 0,
+      "samplingWindow": "两次定位",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P6_RETAIN",
+      "value": 0,
+      "unit": "个",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P6/retained"
+      },
+      "formulaOrSource": "逐轮核对渲染器和应用计数、声源及音频上下文",
+      "precision": 0,
+      "samplingWindow": "三条路径各十轮",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    },
+    {
+      "caseId": "C-04",
+      "revision": "R1",
+      "metricId": "C04_P6_NET",
+      "value": 0,
+      "unit": "次",
+      "origin": "measured",
+      "inputs": {
+        "source": "EVIDENCE.json#/probes/P6/external"
+      },
+      "formulaOrSource": "浏览器请求事件中非本机 HTTP 与 HTTPS 请求数",
+      "precision": 0,
+      "samplingWindow": "深链接、换页、重挂",
+      "tolerance": 0,
+      "environment": {
+        "browser": "149.0.7827.0",
+        "renderer": "Chromium headless · SwiftShader",
+        "node": "v24.24.0",
+        "platform": "linux x64",
+        "three": "r182",
+        "blender": "5.0.1",
+        "stepHz": 120
+      },
+      "status": "pending-review",
+      "evidencePath": "works/C-04/EVIDENCE.json",
+      "reviewedBy": null,
+      "reason": null
+    }
+  ],
+  "shots": [
+    {
+      "mode": "game",
+      "stage": "lab",
+      "tick": 244,
+      "phase": 122,
+      "path": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "pose": {
+        "angle": 0,
+        "w": 0,
+        "weight": 42,
+        "z": 21.599857142857143,
+        "slot": 2.85,
+        "k": 0.15,
+        "r": 34,
+        "phase": 122
+      },
+      "counts": {
+        "calls": 294,
+        "triangles": 303254,
+        "geo": 294,
+        "tex": 25
+      },
+      "matrix": [
+        0.9992780868764849,
+        0,
+        0.03799085532693704,
+        0,
+        0.017374678782221733,
+        0.8892927216231682,
+        -0.4570082885520489,
+        0,
+        -0.033784991130483874,
+        0.45733844717895544,
+        0.888650729536782,
+        0,
+        -22.184244048031047,
+        344.3022166139073,
+        585.5148685215138,
+        1
+      ],
+      "projection": [
+        3.551485227004713,
+        0,
+        0,
+        0,
+        0,
+        6.313751514675044,
+        0,
+        0,
+        0,
+        0,
+        -1.0008336807002918,
+        -1,
+        0,
+        0,
+        -2.0008336807002918,
+        0
+      ],
+      "size": 9332059,
+      "file": "evidence/game.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "da8bdf68c1797c20716fcc35dbd7bc24b283ecda833f1b5cd4a46b09f6aedc9c"
+    },
+    {
+      "mode": "dissolve",
+      "stage": "lab",
+      "tick": 244,
+      "phase": 122,
+      "path": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "pose": {
+        "angle": 0,
+        "w": 0,
+        "weight": 42,
+        "z": 21.599857142857143,
+        "slot": 2.85,
+        "k": 0.15,
+        "r": 34,
+        "phase": 122
+      },
+      "counts": {
+        "calls": 323,
+        "triangles": 325398,
+        "geo": 325,
+        "tex": 26
+      },
+      "matrix": [
+        0.9992780868764849,
+        0,
+        0.03799085532693704,
+        0,
+        0.017374678782221733,
+        0.8892927216231682,
+        -0.4570082885520489,
+        0,
+        -0.033784991130483874,
+        0.45733844717895544,
+        0.888650729536782,
+        0,
+        -22.184244048031047,
+        344.3022166139073,
+        585.5148685215138,
+        1
+      ],
+      "projection": [
+        3.551485227004713,
+        0,
+        0,
+        0,
+        0,
+        6.313751514675044,
+        0,
+        0,
+        0,
+        0,
+        -1.0008336807002918,
+        -1,
+        0,
+        0,
+        -2.0008336807002918,
+        0
+      ],
+      "size": 9094161,
+      "file": "evidence/dissolve.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "eb2405c7ea93e65db401659ff9b0fe649e9cd1c7249fd2d8369c0163a7446a9a"
+    },
+    {
+      "mode": "xray",
+      "stage": "lab",
+      "tick": 244,
+      "phase": 122,
+      "path": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "pose": {
+        "angle": 0,
+        "w": 0,
+        "weight": 42,
+        "z": 21.599857142857143,
+        "slot": 2.85,
+        "k": 0.15,
+        "r": 34,
+        "phase": 122
+      },
+      "counts": {
+        "calls": 337,
+        "triangles": 325398,
+        "geo": 339,
+        "tex": 26
+      },
+      "matrix": [
+        0.9992780868764849,
+        0,
+        0.03799085532693704,
+        0,
+        0.017374678782221733,
+        0.8892927216231682,
+        -0.4570082885520489,
+        0,
+        -0.033784991130483874,
+        0.45733844717895544,
+        0.888650729536782,
+        0,
+        -22.184244048031047,
+        344.3022166139073,
+        585.5148685215138,
+        1
+      ],
+      "projection": [
+        3.551485227004713,
+        0,
+        0,
+        0,
+        0,
+        6.313751514675044,
+        0,
+        0,
+        0,
+        0,
+        -1.0008336807002918,
+        -1,
+        0,
+        0,
+        -2.0008336807002918,
+        0
+      ],
+      "size": 8357769,
+      "file": "evidence/xray.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "5b424e76856c91d7087a36b0d85a358dba783b5de188a3b039bd876373f7ec51"
+    },
+    {
+      "mode": "world",
+      "stage": "world",
+      "tick": 244,
+      "phase": 122,
+      "path": "WebGL2 · GLSL",
+      "asset": "Draco GLB",
+      "pose": {
+        "angle": 0,
+        "w": 0,
+        "weight": 42,
+        "z": 21.599857142857143,
+        "slot": 2.85,
+        "k": 0.15,
+        "r": 34,
+        "phase": 122
+      },
+      "counts": {
+        "calls": 442,
+        "triangles": 322400,
+        "geo": 456,
+        "tex": 29
+      },
+      "matrix": [
+        0.9498626523140478,
+        -6.938893903907228e-18,
+        0.3126674619126884,
+        0,
+        0.10013371721962558,
+        0.9473309438568531,
+        -0.3041994764740135,
+        0,
+        -0.2961995618070738,
+        0.3202562767710944,
+        0.8998342829510407,
+        0,
+        -135.71476200576015,
+        204.22454147662626,
+        430.5198848879093,
+        1
+      ],
+      "projection": [
+        2.8938116339833,
+        0,
+        0,
+        0,
+        0,
+        5.144554015970311,
+        0,
+        0,
+        -0.15,
+        0,
+        -1.0008336807002918,
+        -1,
+        0,
+        0,
+        -2.0008336807002918,
+        0
+      ],
+      "size": 12955279,
+      "file": "evidence/world.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "07cf2e1cfdc1ffe93dc7ead583dfd180241f419ea938a276ed3cf469ad69eea2"
+    }
+  ],
+  "browser": {
+    "browser": "149.0.7827.0",
+    "args": [
+      "--disable-dev-shm-usage",
+      "--autoplay-policy=no-user-gesture-required",
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader",
+      "--enable-unsafe-webgpu",
+      "--enable-features=Vulkan",
+      "--use-vulkan=swiftshader"
+    ],
+    "layout": [
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 1440,
+        "h": 810,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 844,
+        "h": 390,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 360,
+        "h": 740,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": null,
+        "w": 1024,
+        "h": 768,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 0,
+        "w": 1280,
+        "h": 760,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 1,
+        "w": 1280,
+        "h": 760,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 2,
+        "w": 1280,
+        "h": 760,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 0,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 1,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 2,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 0,
+        "w": 844,
+        "h": 390,
+        "scroll": 127,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 1,
+        "w": 844,
+        "h": 390,
+        "scroll": 146,
+        "fail": []
+      },
+      {
+        "stage": "world",
+        "leaf": 2,
+        "w": 844,
+        "h": 390,
+        "scroll": 127,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 844,
+        "h": 390,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 390,
+        "h": 844,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 844,
+        "h": 390,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 1280,
+        "h": 768,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 320,
+        "h": 660,
+        "scroll": 0,
+        "fail": []
+      },
+      {
+        "stage": "lab",
+        "leaf": null,
+        "w": 1024,
+        "h": 680,
+        "scroll": 0,
+        "fail": []
+      }
+    ],
+    "routes": [
+      {
+        "actual": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "bounds": [
+          132,
+          111.99954223632812,
+          58.00026321411133
+        ],
+        "hits": 190057,
+        "stage": "world",
+        "mode": "game",
+        "render": {
+          "calls": 442,
+          "triangles": 322400,
+          "geo": 456,
+          "tex": 29
+        },
+        "levels": 226,
+        "query": "stage=world"
+      },
+      {
+        "actual": "WebGL2 · GLSL",
+        "asset": "Draco GLB",
+        "bounds": [
+          132,
+          111.99954223632812,
+          58.00026321411133
+        ],
+        "hits": 190057,
+        "stage": "lab",
+        "mode": "game",
+        "render": {
+          "calls": 294,
+          "triangles": 303254,
+          "geo": 294,
+          "tex": 25
+        },
+        "levels": 217,
+        "query": "stage=lab"
+      },
+      {
+        "actual": "WebGPU · TSL",
+        "asset": "Draco GLB",
+        "bounds": [
+          132,
+          111.99954223632812,
+          58.00026321411133
+        ],
+        "hits": 190057,
+        "stage": "lab",
+        "mode": "dissolve",
+        "render": {
+          "calls": 591,
+          "triangles": 392051,
+          "geo": 335,
+          "tex": 32
+        },
+        "levels": 222,
+        "query": "stage=lab&path=gpu&mode=dissolve"
+      },
+      {
+        "actual": "WebGL2 · TSL",
+        "asset": "Draco GLB",
+        "bounds": [
+          132,
+          111.99954223632812,
+          58.00026321411133
+        ],
+        "hits": 190057,
+        "stage": "world",
+        "mode": "dissolve",
+        "render": {
+          "calls": 825,
+          "triangles": 396209,
+          "geo": 496,
+          "tex": 38
+        },
+        "levels": 229,
+        "query": "stage=world&path=tsl&mode=dissolve"
+      },
+      {
+        "actual": "WebGL2 · GLSL",
+        "asset": "procedural",
+        "bounds": [
+          132,
+          112,
+          58
+        ],
+        "hits": 194541,
+        "stage": "world",
+        "mode": "game",
+        "render": {
+          "calls": 442,
+          "triangles": 322400,
+          "geo": 456,
+          "tex": 29
+        },
+        "levels": 230,
+        "query": "stage=world&asset=procedural"
+      }
+    ],
+    "test": {
+      "before": {
+        "tick": 491,
+        "weight": 0,
+        "paired": true,
+        "k": 0.15,
+        "slot": 2.85,
+        "t": 3,
+        "double": false,
+        "r": 34,
+        "theta": -0.5164503789116937,
+        "w": -0.8703348604555489,
+        "held": false,
+        "fallen": false,
+        "sound": 164,
+        "count": 7,
+        "phase": 245.5
+      },
+      "after": {
+        "tick": 491,
+        "weight": 0,
+        "paired": true,
+        "k": 0.15,
+        "slot": 2.85,
+        "t": 3,
+        "double": false,
+        "r": 34,
+        "theta": -0.5164503789116937,
+        "w": -0.8703348604555489,
+        "held": false,
+        "fallen": false,
+        "sound": 164,
+        "count": 7,
+        "phase": 245.5
+      },
+      "delta": 0,
+      "events": 7,
+      "changed": true
+    },
+    "time": {
+      "drift": 0,
+      "tipped": true,
+      "fixed": true,
+      "peak": 25,
+      "exportBytes": 29307
+    },
+    "clean": [
+      true,
+      true
+    ],
+    "errors": [],
+    "external": [],
+    "warnings": []
+  },
+  "lifecycle": {
+    "gl": {
+      "rows": [
+        {
+          "i": 1,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 442,
+            "triangles": 322400,
+            "geo": 456,
+            "tex": 29,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 2,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 337,
+            "triangles": 325398,
+            "geo": 337,
+            "tex": 26,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 3,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 470,
+            "triangles": 343080,
+            "geo": 484,
+            "tex": 30,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 4,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 294,
+            "triangles": 303254,
+            "geo": 294,
+            "tex": 25,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 5,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 484,
+            "triangles": 343080,
+            "geo": 498,
+            "tex": 30,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 6,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 323,
+            "triangles": 325398,
+            "geo": 323,
+            "tex": 26,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 7,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 442,
+            "triangles": 322400,
+            "geo": 456,
+            "tex": 29,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 8,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 337,
+            "triangles": 325398,
+            "geo": 337,
+            "tex": 26,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 9,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 470,
+            "triangles": 343080,
+            "geo": 484,
+            "tex": 30,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 10,
+          "actual": "WebGL2 · GLSL",
+          "before": {
+            "calls": 294,
+            "triangles": 303254,
+            "geo": 294,
+            "tex": 25,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        }
+      ],
+      "external": [],
+      "errors": []
+    },
+    "gpu": {
+      "rows": [
+        {
+          "i": 1,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 828,
+            "triangles": 605937,
+            "geo": 468,
+            "tex": 37,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 2,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 626,
+            "triangles": 392303,
+            "geo": 349,
+            "tex": 32,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 3,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 846,
+            "triangles": 396461,
+            "geo": 496,
+            "tex": 38,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 4,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 593,
+            "triangles": 600315,
+            "geo": 306,
+            "tex": 31,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 5,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 860,
+            "triangles": 396461,
+            "geo": 510,
+            "tex": 38,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 6,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 612,
+            "triangles": 392303,
+            "geo": 335,
+            "tex": 32,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 7,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 828,
+            "triangles": 605937,
+            "geo": 468,
+            "tex": 37,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 8,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 626,
+            "triangles": 392303,
+            "geo": 349,
+            "tex": 32,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 9,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 846,
+            "triangles": 396461,
+            "geo": 496,
+            "tex": 38,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 10,
+          "actual": "WebGPU · TSL",
+          "before": {
+            "calls": 593,
+            "triangles": 600315,
+            "geo": 306,
+            "tex": 31,
+            "audio": 1,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        }
+      ],
+      "external": [],
+      "errors": []
+    },
+    "tsl": {
+      "rows": [
+        {
+          "i": 1,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 828,
+            "triangles": 605937,
+            "geo": 468,
+            "tex": 37,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 2,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 626,
+            "triangles": 392303,
+            "geo": 349,
+            "tex": 32,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 3,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 846,
+            "triangles": 396461,
+            "geo": 496,
+            "tex": 38,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 4,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 593,
+            "triangles": 600315,
+            "geo": 306,
+            "tex": 31,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 5,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 860,
+            "triangles": 396461,
+            "geo": 510,
+            "tex": 38,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 6,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 612,
+            "triangles": 392303,
+            "geo": 335,
+            "tex": 32,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 7,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 828,
+            "triangles": 605937,
+            "geo": 468,
+            "tex": 37,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 8,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 626,
+            "triangles": 392303,
+            "geo": 349,
+            "tex": 32,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 9,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 846,
+            "triangles": 396461,
+            "geo": 496,
+            "tex": 38,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        },
+        {
+          "i": 10,
+          "actual": "WebGL2 · TSL",
+          "before": {
+            "calls": 593,
+            "triangles": 600315,
+            "geo": 306,
+            "tex": 31,
+            "audio": 2,
+            "contexts": 1
+          },
+          "after": {
+            "geometry": 0,
+            "texture": 0,
+            "material": 0,
+            "audio": 0,
+            "contexts": 0
+          },
+          "renderer": {
+            "geometries": 0,
+            "textures": 0
+          }
+        }
+      ],
+      "external": [],
+      "errors": []
+    }
+  },
+  "limits": [
+    "质量采用等效净料分层与器件设计质量。单独取饼不能倾倒，0 g 失稳反例额外抬升机芯。",
+    "41.8° 是接触弧端角，25° 是本案手拨上限。内腔扫描限于平面连杆和矩形通道。",
+    "保持力、应变与单价为教学参数。刀模仅含椴木平件，未试切、未做实物或合规检测。",
+    "浏览器使用软件后端。归零只覆盖追踪的对象、渲染器计数与音频资源，不包括进程堆与独立显卡驱动。"
+  ],
+  "files": {
+    "CREDITS.md": "f0406093853661b10a8993f5f9e2c06abcdedea25b277e2fcd1e0637726450cd",
+    "KNOBS.json": "91c7f5b2c45419a8bb2bcb4a3b6d80c847aa9ed991a3a886e85df875e2536f63",
+    "README.md": "12e5979a4531912658f0fda576639b7f52147eb870d471e1a3ed45254a8d3bcb",
+    "SKILL.md": "4770238205b87fd301cf6de64a6300ee06d489ecaaf85f20c6078640cfec22b5",
+    "app.mjs": "f05a3850db740f28137c0cb32a55ead163f9ffa5c878692507bd39cbce92831e",
+    "assets/Brush-License.txt": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08",
+    "assets/REBUILD.md": "60703d8e8ee23480744ad63dc70c5a5e35514e1b3c6b68c223aa0bb2c6de4a95",
+    "assets/asset-manifest.json": "83dbe60a83d4e47184004db486fd19935c038a5ada3c02bf15cac314ccc693e7",
+    "assets/brush.woff": "955dc251fe35950e5c17beafe53e657ffe040a4aa7834907c7c4ae38a1991979",
+    "assets/build_assets.py": "80dd94e2cce66b742009ac75586176924388c8458a0de100493bcd2acf5a1c84",
+    "assets/char.webp": "4b5879f753c95fe95cc2e1c33e1130eec781a76f6cae59810eb7efc30abb1920",
+    "assets/diff.webp": "daf8c841c6046f985fd6291d982a13db12ef01fbeee1cacbd5ec5a393f0eeb82",
+    "assets/export.mjs": "ecf132a19a6f0a0449adae67c9e5a1b3d0348e453b97074efeb5e21203238f43",
+    "assets/form.mjs": "1090ca2bf848b186432d1516a0f47e6bef8a4756f04cf88b78c207ceefe6a2dd",
+    "assets/lime.webp": "a9eba3e0efb6ca380e5d4e3f3cf3d9af0b058c87b20289a6fd67bc34a0b0327d",
+    "assets/mask.webp": "036db9e97247e05c87f9d78fa7afeb5c768215cea74917278a80edc91f640772",
+    "assets/nickel.webp": "d72858e374922af919bd5ea4ac7f99db4dafafdbc1b8dcc1c2497a0017c512f6",
+    "assets/nor_gl.webp": "67cb56cbe8235d6df0ed3605da1c405ddbe7ce28b88408ede676371acc7a3158",
+    "assets/oxide.webp": "60ad19854fb05d787b93878af1f1982b1828162e7103111572499e703ccffafe",
+    "assets/paper.webp": "6359f184ca028ae2d79938eb420151c649751377fd04bd4d2f5d8711ab4f979c",
+    "assets/previews/dissolve.webp": "978dd3b31abf068bedd1a9b56f63db5440452c895337da7ec251ad5948e6a6d2",
+    "assets/previews/game.webp": "39ccd603c3a7eb5f4f8216071846a909a595d4b10bf33f89aa1d36cbc08ac076",
+    "assets/previews/labUI.webp": "8a8d3c588c44c62f17f740064846860e2c9c0d43a36f78e48c3cbc0951b3a30f",
+    "assets/previews/leaf.webp": "12dc072759639ea6a9dd29172d3c648bc3ab6c90b4bf9039a33ef3bd86a5be68",
+    "assets/previews/phone.webp": "353f1dc24b35ca630b33c702559ed2f4eb617f241336a76ffebac2913b0ab21c",
+    "assets/previews/world.webp": "c67a72c34a2d6328f1bc006fc5bc1838571ee1273620709850a7157bda169fb0",
+    "assets/previews/worldUI.webp": "fde5d679e6d20b1dded2f76aa6cd78911e48a54380ba9329d752687fbef00660",
+    "assets/previews/xray.webp": "510ef2bfc07bcd9c2203c4de66aa2133d43a15fa58ab8e153ede6894cb74a164",
+    "assets/resolve.mjs": "7990b1aab85ee42154ecf231dda1a0e94b1122660325ebeadaffa8b955e40b15",
+    "assets/roll.wav": "ae635e11a1526f7fb49d792f695d29b4430706d4b14ea69933e70f7bfcbac08e",
+    "assets/room.hdr": "a258676673c09f07e26f4a62ff6695d2424b9bd33606feaca21cd4135c62f8d3",
+    "assets/rough.webp": "a6f3da6aee5f95142cc6d3567c8a7be5f0c1bfe71c92f07e6cec9f962b9414e5",
+    "assets/sfx.mjs": "ada896255742af9988563c85464013939493d8982aecfd986162c74c69c7d007",
+    "assets/shisun.blend": "2e9d01ae54da2d8a00a9e0493d97f78478d507f48721cd71c66baafb59ef3efc",
+    "assets/shisun.glb": "c4a3a4d7009f6e292b5ba5e445f3ca999df4fb11466759cefe87df030b097755",
+    "assets/shop.mjs": "b38cea052db8b79b13ee7228d5ad5c616b23995eb3aee1bebf23461c2f30dfac",
+    "assets/tap.wav": "a931d431f9b4bc036586caebb3b4484b2a5e4313592ed2a7c75ac67ca383ec51",
+    "assets/textures.py": "45b554201c252c69f0147b4d934e2338ecc092ced8b2be32a2bd50b940d60e3f",
+    "assets/vertex-ao.bin": "5ee0da294fd1957a52d4c5bfc2804d7f6f9691e2d3645d7725bf4c2e0c735b6d",
+    "atelier.css": "daa7fd25352e93a2c42e63b610c344308e3f0c4a90dec73dd78e232d606a6e51",
+    "atlas.mjs": "5d282d75a0729a26841495d2e27f5e2bf0f3831d18101a7d4d697819033fc06f",
+    "browser-test.mjs": "b790a92a87eaa8095ff9b1d383ce1e291a84e1b033f0182e8831ce40df2219ac",
+    "checks.mjs": "bdd0d51a7b2bddca4c576a17504acde29f22670d24d5b3cf2446fb7baaf52209",
+    "collect.mjs": "55b6afee3775056b4121b93c25dea096b363b93c141b4728a50bff5d81bb5795",
+    "cut/C-04_1to1.svg": "0e8934f67137a08140703c89cfdc72c4f00788d1c7acc2002184166a3a277a2d",
+    "cut/C-04_comb.svg": "f06154488d3adcc3d9cea251cdcebd98bc52d372d16f6f819d70d6a20b5c7960",
+    "cut/README.md": "7676dfaf8d279c96a49f92d6f3eb2d3bd8bf51ad002663b67afc9353241f06e5",
+    "cut/audit.json": "a2151d8534de70f811e7613283fa48f5a3c6c282e8339e998c9cca0dc2586814",
+    "cut/bounds.json": "d0e68fcd2e06ded58c90b2d4c5951dd396a55db1bb27b59c7c7676a55c53714b",
+    "cut/write.mjs": "9f08dee3b18bba4b020057388284002a339a790d3c5986bfb2d856fb48e7be01",
+    "die.mjs": "8426d575ac1def3f3afba12e2052b509f6ad824acc97c786f899e74a98d58cae",
+    "engine.mjs": "01c28b7a1555d3159a16139da7b3f64253cc93964f4d2831c872aaed096ab01c",
+    "evidence/dissolve.png": "eb2405c7ea93e65db401659ff9b0fe649e9cd1c7249fd2d8369c0163a7446a9a",
+    "evidence/game.png": "da8bdf68c1797c20716fcc35dbd7bc24b283ecda833f1b5cd4a46b09f6aedc9c",
+    "evidence/world.png": "07cf2e1cfdc1ffe93dc7ead583dfd180241f419ea938a276ed3cf469ad69eea2",
+    "evidence/xray.png": "5b424e76856c91d7087a36b0d85a358dba783b5de188a3b039bd876373f7ec51",
+    "examples/preset.json": "745a9709af766bafb35018c08a8a8c736275b494d2b105beeafd077da6bf4f1b",
+    "examples/replay.json": "824efbe9a09bd76fe76f0173be5e8134a587d984c6ee8adc3c39091f654b2f42",
+    "explainer.html": "b46ca7a502da8f7bbf8bbbfe347407423d04c5aca1895016cd573a67c91bd42a",
+    "lifecycle.mjs": "7682cfa86d1ad70d8bcd6ca3833f07da9283da5cdecfc11f3b91582c9c79bfa7",
+    "live.html": "677e9212be687b150cbf2a57397faab2d647e6e9506b4b18615865662c5104e0",
+    "mark.svg": "895a9ef7f74daa3eca5de9cf4553d2a2efc1a5c1e229f2b904db5c7a83782e0a",
+    "physics.mjs": "ef5f454db9744a45c2959ce72c167151598c6fb0342d3af0923a84bf06324c90",
+    "register.mjs": "d2690ccf63ad8a16c69489f9b990e5f228054631001e08929eaab332cb346581",
+    "room.mjs": "f7d5d66fa12550e45a7b774f7d03175b74294db67eaf2ee68f53004117a502bb",
+    "runtime/LICENSE": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "runtime/addons/geometries/RoundedBoxGeometry.js": "c1b7c9bd2cddff2e3f3a0723f618a3d364a47450e3d25771d21faed88410bec8",
+    "runtime/addons/libs/draco/LICENSE": "d3709b0fb4b8a94bbb1d02b8a2e484f258b0d9c5c5a01f940391f3fe662cd1a4",
+    "runtime/addons/libs/draco/gltf/draco_decoder.wasm": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac",
+    "runtime/addons/libs/draco/gltf/draco_wasm_wrapper.js": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+    "runtime/addons/loaders/DRACOLoader.js": "18ed04342c7bc7d282157b566f22992329623ab3230030c913d0353d0880b216",
+    "runtime/addons/loaders/GLTFLoader.js": "a2d45c28c56774cc789b99154e914c34db3197f9ea2b89fee27600cc2509b14f",
+    "runtime/addons/loaders/HDRLoader.js": "6479a34109d0091e1ae61e4d9b8325b0fa79cac3f5c88a36360916b9fca5abe8",
+    "runtime/addons/utils/BufferGeometryUtils.js": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751",
+    "runtime/three/three.core.js": "283be43b2229e15f46dac84cd19354ede5f06cac7ffb185e765cfcfb2c1eec90",
+    "runtime/three/three.module.js": "d835eab0b3bca3fdfd51e2ce7d06911f4a089b08db73cc3cd70fe5e3005a623f",
+    "runtime/three/three.tsl.js": "6022b7041e43bccec80df0bc7de4c9bd33b013e215bb53b068f75422503034e7",
+    "runtime/three/three.webgpu.js": "7c563f76bb2a95a2d15bda8c8a70181974715973667b24ae53adf166ab143384",
+    "schemas/evidence.schema.json": "0d1037c49cb2acc52c6d3a4e0ef2de73fed85572bfce345c411616da33d9e4f6",
+    "schemas/knobs.schema.json": "acc9a6411d4288e60e5356e73aea6003d8b6987051fd69d5f377bb35bdc4d545",
+    "schemas/metric.schema.json": "8f84a07642f7b49a6087667919395e21ee2ec5747f558406a2abd10f8d335e26",
+    "schemas/preset.schema.json": "99ce9a919373f35dceaf4e6dcb2fbfb28f48f2424a60c2edb82a98ab3458708c",
+    "schemas/replay.schema.json": "41692c61cacf19e5e35469b350ef77a2096d338ab2b52d579901b3895b635c0f",
+    "serve.mjs": "440f20003a0400a93a422238fe718112ac48f95f297cbb74d47512f224730ab2",
+    "sound.mjs": "cfb59d4a0a689616e11748761d3b153cd04493f23a84e280d884e0a0c1e15a22",
+    "studio.mjs": "b040bba027769aa90b9ab7930b0d09edf11365d70d57b5316c6e9b96e3665593",
+    "tests/outline.py": "7f7428e6fff5b498f6efbc8231d454daad06968849a2d3dad697d076683036c8",
+    "unit.mjs": "6592c7d435c6a9f072febe3c5c7f5fa54208fcdbb134828e03b4fbb7f6865ef4",
+    "verify.mjs": "b5e835823fbca0cadf99c438acc1f0b5d6fec30c9b3ee2ef27e6907198a5075d"
+  }
+}
