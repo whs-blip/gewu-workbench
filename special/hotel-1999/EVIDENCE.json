@@ -1,0 +1,461 @@
+{
+  "title": "千禧旅馆 1999 · 午夜前的七扇门",
+  "edition": 9,
+  "renderBackend": "Three.js r187 / WebGL2",
+  "projection": "First person, camera and mesh scene sampled at k / 24. Each frame rendered in an offscreen browser using theatre.render. R8 redraws frames 0 through 215, then retains the original real-time samples from R7 and the stereo mix. No interpolated frames or playback retiming.",
+  "frames": [
+    0,
+    2159
+  ],
+  "levels": [
+    "0F",
+    "SS",
+    "1F",
+    "2F",
+    "3F",
+    "4F",
+    "5F"
+  ],
+  "elevations": [
+    0,
+    -4.4,
+    4.4,
+    8.8,
+    13.2,
+    17.6,
+    22
+  ],
+  "seconds": [
+    0,
+    10.7,
+    23,
+    35.48,
+    48,
+    61.48,
+    73.88,
+    90
+  ],
+  "interactive": {
+    "default": "WebGL2",
+    "directorSeconds": [
+      90,
+      60
+    ],
+    "engine": "Three.js r187",
+    "audio": "Web Audio; 21 assets; 2 convolution returns; stereo; offline control rate 60 Hz",
+    "htmlOfflinePlaywright": [
+      "booted",
+      "started 0.35 119 WebGL2",
+      "free true -0.17991989817670012",
+      "route checks 67",
+      "return to lobby 千禧旅馆 1999 · Hôtel de l’An 2000 []"
+    ],
+    "webGL": [
+      "max m/frame 0.21997850638027328 walk exceptions 0",
+      "max m/frame 0.2631601222494354 walk exceptions 0",
+      "navigation OK",
+      "Seven stops, gated travel, deterministic poses and door cutoff OK",
+      "RGB cloud points 343615 Y range -0.8344378471374512 4.724674224853516",
+      "RGB cloud points 249650 Y range -0.8349146842956543 4.324145317077637",
+      "render backend WebGL2",
+      "Scenes, layers, offline links, three audio disposals OK"
+    ],
+    "webGPU": "Seven poses checked using Chromium with SwiftShader Vulkan software adapter. Node material post and simpler water and port effects on optional path.",
+    "webGPUSmoke": true,
+    "notes": "Hardware not benchmarked. No external portal/gate.js execution. The disposal check concerns registered audio sources and nodes, not a browser heap proof. Window views and some architectural surfaces are painted scenery.",
+    "gpuRun": [
+      "max m/frame 0.21997850638027328 walk exceptions 0",
+      "max m/frame 0.2631601222494354 walk exceptions 0",
+      "navigation OK",
+      "Seven stops, gated travel, deterministic poses and door cutoff OK",
+      "RGB cloud points 343615 Y range -0.8344378471374512 4.724674224853516",
+      "RGB cloud points 249650 Y range -0.8349146842956543 4.324145317077637",
+      "render backend WebGPU",
+      "Scenes, layers, offline links, three audio disposals OK"
+    ]
+  },
+  "movie": {
+    "file": "hotel_1999_director_cut.mp4",
+    "sha256": "31802684ad181a58cc3aee5c347f9a1997c4d45a31e375e30eca1bf96ede0c5a",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "90.000000",
+        "nb_frames": "2160",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "90.000000",
+        "nb_frames": "4220"
+      }
+    ],
+    "check": {
+      "frames": 2160,
+      "inspection": "FFmpeg decoded luma, downsampled to 160 x 90 for mean luma and exact adjacent equality. Stereo decoded to signed 16-bit for level checks.",
+      "countSilentlyRepeated": 0,
+      "blackFrames": [],
+      "meanLumaRange": [
+        31.37125,
+        104.99583333333334
+      ],
+      "highestAdjacentLumaChanges": [
+        [
+          1245,
+          27.72
+        ],
+        [
+          1207,
+          27.45
+        ],
+        [
+          1249,
+          27.07
+        ],
+        [
+          1246,
+          26.79
+        ],
+        [
+          1862,
+          26.71
+        ],
+        [
+          1861,
+          26.63
+        ],
+        [
+          1250,
+          26.62
+        ],
+        [
+          1248,
+          26.14
+        ]
+      ],
+      "audio": {
+        "secondsChecked": 90,
+        "stereoDifference": 1818.531936070455,
+        "oneSecondRmsRangeDb": [
+          -34.55,
+          -16.95
+        ],
+        "fullScaleSamplePairs": 0
+      }
+    },
+    "loudness": "Integrated loudness:\n    I:         -20.0 LUFS\n    Threshold: -30.1 LUFS\n\n  Loudness range:\n    LRA:         7.8 LU\n    Threshold: -40.1 LUFS\n    LRA low:   -24.8 LUFS\n    LRA high:  -17.0 LUFS\n\n  True peak:\n    Peak:       -3.2 dBFS"
+  },
+  "plates": [
+    {
+      "file": "01-lobby-1999.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "1936a90760bde274f1177b8068d8f73eec3f78cc8cf460283b3e66dceb30b481"
+    },
+    {
+      "file": "02-atelier-204.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "4b60347bb065087c698a20680122a217814471538501c12e8482413a38d8dbf3"
+    },
+    {
+      "file": "03-nouvelle-308.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "6c6ed3b2171e4552dcd01f76d3232147a82f7533ff9c50e74cec14abf81795e7"
+    },
+    {
+      "file": "04-riviera-501.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "038f841d52af000c13630f55ea88cfb84454c854e41932b6b07b360e28f6f57e"
+    },
+    {
+      "file": "05-cutaway-shader.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "59a3a2e0bcc907842267dac50a555d041a685b13e20e825e831f2e4dc3f1892e"
+    },
+    {
+      "file": "06-lab.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "21e85dd875c0526a7e573982c77c220ae3f80dbef23001bf3e4349f92eef9d1d"
+    },
+    {
+      "file": "07-caveau.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "6b959735d300d76ff71a9f16134c303ab932dd21bc9380edb64cc0fae1483847"
+    },
+    {
+      "file": "08-jardin.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "ac42c0c0ca0e70ca1b406888f72ad72427b99e06e49d07ef4a3b97f5c61098b6"
+    },
+    {
+      "file": "09-pullman.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "b7aeeff654aa967c89033db9dcdfebf3dbd03b4d4b54853c412d8b630c838fd6"
+    },
+    {
+      "file": "10-minuit.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "de455746cbfdc1e9b969507b173d19d635cc13dae899b79ee9d5871dca07d7e7"
+    },
+    {
+      "file": "11-CRT-R8.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "23a9e4eff50e974ed580ee3970eacd7dcc1d2976b06b00e2f9683fa17ac861d2"
+    }
+  ],
+  "pointillism": {
+    "web": "../../labs/impasto-hotel/points/",
+    "model": "procedural 3D terrain and surface sampling, Y up",
+    "runs": [
+      "Minuit {",
+      "  progress: 1,",
+      "  angle: -0.425,",
+      "  height: 0.39,",
+      "  zoom: 1.015,",
+      "  day: 0,",
+      "  play: false,",
+      "  rotation: false,",
+      "  count: 343615,",
+      "  glError: 0",
+      "}",
+      "PLY Minuit 343615 OK",
+      "Dimanche {",
+      "  progress: 1,",
+      "  angle: 0.32,",
+      "  height: 0.517,",
+      "  zoom: 1.03,",
+      "  day: 1,",
+      "  play: false,",
+      "  rotation: false,",
+      "  count: 249650,",
+      "  glError: 0",
+      "}",
+      "PLY Dimanche 249650 OK",
+      "touch viewport, drag, replay, scrub OK []"
+    ],
+    "standaloneIntegration": [
+      "passage audio, return OK",
+      "points {",
+      "  progress: 0.8,",
+      "  angle: 0.4,",
+      "  height: 0.4,",
+      "  zoom: 1,",
+      "  day: 1,",
+      "  play: false,",
+      "  rotation: false,",
+      "  count: 249650,",
+      "  glError: 0",
+      "}",
+      "points return OK []"
+    ],
+    "geometry": [
+      {
+        "title": "Minuit",
+        "staticPoints": 343615,
+        "ply": "c93e65b4469cff230fdcd6fcaa28c2cbfc2e2f633f2385d27321dfa17b02eca8",
+        "print": "eddf060829b02fc3b8143b731389075c001180567e4e1f0b4d9b3d6e8ee8e1e0"
+      },
+      {
+        "title": "Dimanche",
+        "staticPoints": 249650,
+        "ply": "dd8bc0a931d1f36b86c6a86974c42583f82f079349c0997fbb2a97a4897fc6ad",
+        "print": "8bacc44258be454fa2d31d5e440aa9769e37792af7dea0f3baef094ef09dce17"
+      }
+    ]
+  },
+  "crt": {
+    "surface": "rounded bezel and convex glass",
+    "clock": "1024 by 768 pixel phosphor display",
+    "plate": 11,
+    "frame": 94
+  },
+  "repack": {
+    "entry": "../../labs/impasto-hotel/00-START.html",
+    "offlineApp": "Hotel-1999-R9.html",
+    "portal": "Hotel-1999-R9.html#passage",
+    "points": "../../labs/impasto-hotel/points/Cloud-Atelier.html",
+    "originalHtmlSha256": "705a70eb1f1c60a9ae719ee32da4cd7b9c61556a08ba6ac0829db73d8dafe423",
+    "scope": "R9 revises the portal, point transition, distribution, catalogue and input. R8 movie, 11 film plates, cloud prints, animation preview, audio sources and models are carried forward. The movie uses the lift, the two new real-time transitions run in the interactive pages.",
+    "history": "Original production checks and readings above concern R8. R9 test output follows. Optical checks sampled views from the running scene. Timing tests use fixed simulation steps, not a GPU benchmark.",
+    "portalRoute": [
+      "SS",
+      "5F",
+      "1F",
+      "2F",
+      "3F",
+      "4F",
+      "0F"
+    ],
+    "software": "Chromium headless / SwiftShader. Optional GPU path tested for main film and lab, portal and clouds run on WebGL 2.",
+    "unit": [
+      "max m/frame 0.21997850638027328 walk exceptions 0",
+      "max m/frame 0.2631601222494354 walk exceptions 0",
+      "navigation OK",
+      "Seven stops, gated travel, deterministic poses and door cutoff OK",
+      "RGB cloud points 343615 Y range -0.8344378471374512 4.724674224853516",
+      "RGB cloud points 249650 Y range -0.8349146842956543 4.324145317077637",
+      "Portal 20 Hz 63.70 s max FOV delta 0.1071 degrees, threshold displacement 0.0660 m",
+      "Portal 30 Hz 63.43 s max FOV delta 0.0712 degrees, threshold displacement 0.0440 m",
+      "Portal 60 Hz 63.40 s max FOV delta 0.0356 degrees, threshold displacement 0.0220 m",
+      "Portal 120 Hz 63.30 s max FOV delta 0.0178 degrees, threshold displacement 0.0110 m"
+    ],
+    "offlineCheck": [
+      "Local gallery assets and links 50",
+      "{",
+      "  rooms: [",
+      "    1, 6, 2, 3,",
+      "    4, 5, 0",
+      "  ],",
+      "  framesSampled: 14,",
+      "  stats: { through: 1, subviews: 8, allocations: 1, culled: 7 },",
+      "  audio: 'running'",
+      "}",
+      "Points { day: 0, count: 343615, size: 5154464, err: 0 }",
+      "Points { day: 1, count: 249650, size: 3744989, err: 0 }",
+      "Offline round trip and 4K export OK"
+    ],
+    "manualWalkTest": [
+      "gate [",
+      "  1,",
+      "  2.1333333333333284,",
+      "  'running',",
+      "  { through: 0, subviews: 3, allocations: 1, culled: 0 }",
+      "]",
+      "gate [",
+      "  6,",
+      "  5.9166666666667505,",
+      "  'running',",
+      "  { through: 0, subviews: 3, allocations: 1, culled: 0 }",
+      "]",
+      "gate [",
+      "  2,",
+      "  18.716666666666246,",
+      "  'running',",
+      "  { through: 0, subviews: 3, allocations: 1, culled: 1 }",
+      "]",
+      "gate [",
+      "  3,",
+      "  29.299999999998978,",
+      "  'running',",
+      "  { through: 0, subviews: 3, allocations: 1, culled: 2 }",
+      "]",
+      "gate [",
+      "  4,",
+      "  39.93333333333171,",
+      "  'running',",
+      "  { through: 0, subviews: 3, allocations: 1, culled: 3 }",
+      "]",
+      "gate [",
+      "  5,",
+      "  50.499999999997776,",
+      "  'running',",
+      "  { through: 0, subviews: 3, allocations: 1, culled: 4 }",
+      "]",
+      "gate [",
+      "  0,",
+      "  61.016666666663845,",
+      "  'running',",
+      "  { through: 0, subviews: 3, allocations: 1, culled: 5 }",
+      "]",
+      "through and back [ 1, 2 ]",
+      "errors []"
+    ],
+    "islandTest": [
+      "day {",
+      "  travel: 0,",
+      "  subset: 1,",
+      "  progress: 1,",
+      "  angle: 0.37,",
+      "  height: 0.47,",
+      "  zoom: 1,",
+      "  day: 1,",
+      "  play: false,",
+      "  rotation: false,",
+      "  count: 249650,",
+      "  glError: 0",
+      "}",
+      "night {",
+      "  travel: 0,",
+      "  subset: 1,",
+      "  progress: 1,",
+      "  angle: -0.43,",
+      "  height: 0.383,",
+      "  zoom: 1,",
+      "  day: 0,",
+      "  play: false,",
+      "  rotation: false,",
+      "  count: 343615,",
+      "  glError: 0",
+      "}",
+      "manual [",
+      "  5154464,",
+      "  17501086,",
+      "  {",
+      "    travel: 0,",
+      "    subset: 1,",
+      "    progress: 0.021945833333333515,",
+      "    angle: -0.43,",
+      "    height: 0.383,",
+      "    zoom: 1,",
+      "    day: 0,",
+      "    play: false,",
+      "    rotation: false,",
+      "    count: 343615,",
+      "    glError: 0",
+      "  }",
+      "]",
+      "errors []"
+    ],
+    "servedFilmAndLab": {
+      "GL2": [
+        "render backend WebGL2",
+        "Scenes, layers, offline links, three audio disposals OK"
+      ],
+      "GPU": [
+        "render backend WebGPU",
+        "Scenes, layers, offline links, three audio disposals OK"
+      ]
+    },
+    "limits": "Adaptive detail while moving. No hardware frame-rate certification. The separate project portal/gate.js was not supplied. Case file is silent. The GL2 crossing uses a rendered destination, not a screenshot."
+  }
+}
