@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>檐兽 · R2 五块青釉雕塑工业资产包（Blender + Unity）</title>
+<style>
+  :root{--bg:#F6F3EC;--card:#FFFFFF;--ink:#181B24;--muted:#525A6D;--accent:#1F5A54;--rust:#A13C20;--line:#DED7CA}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.68 system-ui,-apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+  .wrap{max-width:1120px;margin:0 auto;padding:36px 24px 72px}
+  .top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1.5px solid var(--line)}
+  .badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#E6F2EF;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.06em}
+  h1{margin:10px 0 6px;font-size:30px;line-height:1.25}
+  .lead{margin:0;color:var(--muted);max-width:740px}
+  .actions{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:8px;text-decoration:none;font-size:13.5px;font-weight:600;border:1px solid var(--line);color:var(--ink);background:var(--card)}
+  .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .hero{margin:26px 0;background:#4A5D6B;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+  .hero img{display:block;width:100%;height:auto}
+  .cap{padding:12px 18px;background:var(--card);font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:18px;margin-top:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 22px}
+  h2{margin:0 0 12px;font-size:17px;color:var(--accent)}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th,td{padding:7px 8px;border-bottom:1px solid #ECE7DC;text-align:left}
+  th{color:var(--muted);font-weight:600}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:#F3EFE7;padding:1px 5px;border-radius:4px;color:var(--rust)}
+  ul{margin:0;padding-left:18px}
+  li{margin:6px 0}
+  .note{margin-top:22px;padding:16px 20px;border-left:3.5px solid var(--rust);background:#FDF8F4;border-radius:6px;font-size:13.5px;color:#47352E}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <span class="badge">格物工坊 · C2-01 R2 · Blender 4.3+ / Unity Built-in · URP · HDRP</span>
+      <h1>檐兽 · 五块斜缝青釉雕塑（工业引擎资产包）</h1>
+      <p class="lead">同一“檐兽”文化母题的高精雕塑分件与商业重引擎交接示范：四道斜缝切分五块独立可动网格，保留程序化青釉开片露胎节点与 4K PBR 贴图通道，支持 Unity 一键建材与抓取吸附拆装。</p>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="../blueprint-brief/index.html">对照 R1 蓝图立项台 ↗</a>
+      <a class="btn" href="../../portal/index.html">返回格物工坊门户</a>
+    </div>
+  </header>
+
+  <figure class="hero">
+    <img src="./Assembly.png" alt="五块斜缝青釉露胎檐兽的整体展开位置（Blender Cycles 渲染）">
+    <figcaption class="cap">由包内 <code>Unity/YS_Chiwen_R2/YS_Chiwen_R2.fbx</code> 重新导入 Blender 经 Cycles 渲染。按左上至右下依次为 1 至 5 号件；装配总包络 123.67 × 90.80 × 33.51 mm，共 493,620 三角面，五件共享一套 4K UV 与单一青釉材质。</figcaption>
+  </figure>
+
+  <div class="grid">
+    <section class="card">
+      <h2>一、五块独立斜缝网格（米制 · Y 向上）</h2>
+      <table>
+        <thead><tr><th>编号</th><th>节点名称</th><th>雕塑部位</th><th class="num">三角面</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td><code>YS01_Crest</code></td><td>上部卷脊与鳞纹</td><td class="num">209,754</td></tr>
+          <tr><td>2</td><td><code>YS02_Watcher</code></td><td>回首小兽与云纹</td><td class="num">78,098</td></tr>
+          <tr><td>3</td><td><code>YS03_Haunch</code></td><td>肩腹与爪</td><td class="num">65,042</td></tr>
+          <tr><td>4</td><td><code>YS04_Dragon</code></td><td>主兽、双眼与枝角</td><td class="num">115,978</td></tr>
+          <tr><td>5</td><td><code>YS05_Jaw</code></td><td>下颌与须纹</td><td class="num">24,748</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>二、Unity 一键管线建材与拆装 API</h2>
+      <ul>
+        <li>复制 <code>Unity/YS_Chiwen_R2/</code> 至 Unity 项目的 <code>Assets/</code> 目录。</li>
+        <li>选中 <code>YS_Chiwen_R2.fbx</code>，执行菜单 <strong>Assets → C201 → Build R2 Prefab</strong>，<code>YSR2Builder.cs</code> 自动识别 Built-in / URP / HDRP 并绑定 4K PBR 通道（<code>Mask</code>：R 金属度 0、G 单件 AO、A 光滑度）。</li>
+        <li>运行时通过 <code>C201.RidgeBeast.YSR2Assembly</code> 驱动：<code>SetPart(id, t)</code> 单件滑出、<code>SetExploded(t)</code> 整体展开、<code>TakePart(id, hand)</code> 手柄自由抓取、<code>TrySnap(id, range)</code> 距离吸附归位与 <code>RestoreAll()</code> 复位。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>三、Blender 4.3+ 源工程与 4K PBR 资产目录</h2>
+      <ul>
+        <li><strong>源工程</strong>：<code>Blender/YS_Chiwen_R2.blend</code>（保留程序化青釉、露胎与开片节点，釉层粗糙度 <code>0.265</code>；自定义属性 <code>pull_mm</code> / <code>spread_mm</code> 存单件与整体位移）。</li>
+        <li><strong>Unity 贴图</strong>：<code>YS_BaseColor.png</code>（sRGB）、<code>YS_Normal.png</code>（+Y 切线空间）、<code>YS_Mask.png</code>（Linear + Alpha）、<code>YS_Roughness.png</code>。</li>
+        <li><strong>独立 PBR 通道</strong>：外层 <code>PBR/</code> 另附 <code>YS_AO.png</code>、<code>YS_Coat.png</code>、<code>YS_Metallic.png</code> 供自研着色器或 DCC 管线使用。</li>
+      </ul>
+    </section>
+  </div>
+
+  <aside class="note">
+    <strong>与 R1 蓝图台的分工边界与实测提示</strong>：本包为商业引擎级三维分件资产包，与 <code>special/blueprint-brief/</code>（R1：<code>76×64×52 mm</code> 萌态双圆屏端侧 AI 压书伴侣概念立项台）属于同一“檐兽”母题的两条深化路线。本包不含浏览器实时 WebGL 运行时、刚体碰撞器或硬件电路；493,620 面保留了近景雕琢细节，部署至移动或 XR 终端前请在目标设备实测显存与帧率，或制作对应 LOD 层级。详见同目录 <code>README.md</code> 与 <code>CREDITS.md</code>。
+  </aside>
+</div>
+</body>
+</html>

@@ -1,0 +1,320 @@
+{
+  "caseId": "B-01",
+  "title": "手性晶格与宋瓷冰裂",
+  "revision": "r1",
+  "basePackage": "格物工坊_正式总工程 / Pack-00 听瓷 R2",
+  "generatedAt": "2026-12-22T07:54:28.205Z",
+  "status": "auto-passed-pending-human-review",
+  "reviewed": false,
+  "reviewNote": "自动验收通过；出版署名、审美裁决与人工复核尚未签署。",
+  "environment": {
+    "platform": "darwin/arm64",
+    "node": "v24.21.0",
+    "browser": "HeadlessChrome 159 via Playwright",
+    "fullAcceptanceRenderer": "WebGPU · TSL",
+    "assetSource": "Blender GLB · Draco",
+    "unitRequiresPlaywright": false
+  },
+  "commands": [
+    "node works/B-01/verify.mjs --unit",
+    "CHROME_PATH=<local-chrome> node works/B-01/verify.mjs"
+  ],
+  "results": {
+    "full": {
+      "passed": 13,
+      "total": 13,
+      "warnings": 0,
+      "skipped": 0,
+      "report": "works/B-01/evidence/report.json"
+    },
+    "unit": {
+      "passed": 7,
+      "total": 7,
+      "checks": [
+        {
+          "name": "KNOBS、示例与 Schema",
+          "status": "通过"
+        },
+        {
+          "name": "科学方程与边界",
+          "status": "通过"
+        },
+        {
+          "name": "SKILL、CREDITS 与重建文档",
+          "status": "通过"
+        },
+        {
+          "name": "资产清单、GLB、贴图与遮蔽",
+          "status": "通过"
+        },
+        {
+          "name": "离线红线、接入路径与页面约定",
+          "status": "通过"
+        },
+        {
+          "name": "只读静态服务",
+          "status": "通过"
+        },
+        {
+          "name": "已生成实测数据与预览（如已运行浏览器验收）",
+          "status": "通过"
+        }
+      ],
+      "report": "works/B-01/evidence/unit.json"
+    },
+    "checks": [
+      {
+        "name": "KNOBS、示例与 Schema",
+        "status": "通过"
+      },
+      {
+        "name": "科学方程与边界",
+        "status": "通过"
+      },
+      {
+        "name": "SKILL、CREDITS 与重建文档",
+        "status": "通过"
+      },
+      {
+        "name": "资产清单、GLB、贴图与遮蔽",
+        "status": "通过"
+      },
+      {
+        "name": "离线红线、接入路径与页面约定",
+        "status": "通过"
+      },
+      {
+        "name": "只读静态服务",
+        "status": "通过"
+      },
+      {
+        "name": "三态 4K 试片、同机位与均值坍缩实测",
+        "status": "通过"
+      },
+      {
+        "name": "原理实验页交互与实测数据",
+        "status": "通过"
+      },
+      {
+        "name": "WebGL2 工作台与真实读出",
+        "status": "通过"
+      },
+      {
+        "name": "WebGPU / WebGL2 TSL / 参数化降级",
+        "status": "通过"
+      },
+      {
+        "name": "十次重挂与释放",
+        "status": "通过"
+      },
+      {
+        "name": "移动端布局冒烟",
+        "status": "通过"
+      },
+      {
+        "name": "已生成实测数据与预览（如已运行浏览器验收）",
+        "status": "通过"
+      }
+    ]
+  },
+  "measured": {
+    "method": "GPU 画布下采样 160×90，真实像素；sRGB→线性→WCAG 相对亮度→CIELAB L*；空白阈值 L* < 22；32 阶直方图。",
+    "tick": 360,
+    "timeSeconds": 3,
+    "viewport": [
+      3840,
+      2160
+    ],
+    "probe": {
+      "width": 160,
+      "height": 90,
+      "blankThresholdL": 22
+    },
+    "sameCameraAcrossStates": true,
+    "camera": {
+      "ortho": false,
+      "pos": [
+        0.5429443709751085,
+        0.47933690219156133,
+        1.1560602143684937
+      ],
+      "target": [
+        0.022000000000000002,
+        0.16,
+        -0.014000000000000002
+      ],
+      "zoom": 1
+    },
+    "baseline": {
+      "meanCollapse": 0,
+      "blankPct": 67.51388888888889,
+      "yContrast": 7.8229542693523735,
+      "centroidL": 13.338975694444445,
+      "deltaLstar": 64.89191613915412,
+      "p15L": 0.5098554491996765,
+      "p98L": 65.40177154541016,
+      "p15Y": 0.0005644388147629797,
+      "p98Y": 0.34556329250335693,
+      "histBins": 32,
+      "samples": 14400
+    },
+    "collapse": {
+      "meanCollapse": 90,
+      "blankPct": 19.90972222222222,
+      "yContrast": 6.6012748802045165,
+      "centroidL": 42.037326388888886,
+      "deltaLstar": 54.66144031651906,
+      "p15L": 17.593168258666992,
+      "p98L": 72.25460815429688,
+      "p15Y": 0.024287281557917595,
+      "p98Y": 0.44039076566696167,
+      "histBins": 32,
+      "samples": 14400
+    },
+    "assertions": {
+      "baselineBlankAtLeast65": true,
+      "blankDropsByOver20Points": true,
+      "centroidMovesRightByOver10L": true,
+      "contrastFalls": true
+    }
+  },
+  "physicalChecks": {
+    "supports": {
+      "CeladonVase": 0,
+      "QuartzL": 0.07001039385795593,
+      "QuartzR": 0.07001063227653503,
+      "TartrateSpecimen": 0,
+      "Polarimeter": 0,
+      "Altar": -0.09000000357627869
+    },
+    "glbNonRuntimeMeshes": 42,
+    "normalMinMean": 0.9770102961978537,
+    "normalMaxNegPct": 0.000003290928784871494,
+    "triangles": 122722,
+    "nodes": 49,
+    "materials": 10,
+    "embeddedImages": 0,
+    "vertexAO": {
+      "bytes": 61830,
+      "orderSum": 61830
+    },
+    "anchorCheck": "verify.mjs 浏览器：support 底部高度、所有非运行时网格的支撑归属、逐面法线面积加权朝向。"
+  },
+  "artifacts": {
+    "stills": [
+      {
+        "path": "works/B-01/evidence/game.png",
+        "bytes": 4043957,
+        "sha256": "b3c2e9ac2fd2d6ba78c09d78e47121953f34112b61e02e3d59e0d7ef24601aba",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "tick": 360,
+        "mode": "game",
+        "xray": false,
+        "guide": "none",
+        "renderer": "WebGPU · TSL"
+      },
+      {
+        "path": "works/B-01/evidence/dissolve.png",
+        "bytes": 4100941,
+        "sha256": "cdb81a50553963e1984e03ba0f0f13480783e59e15ec48252184aa5805a10369",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "tick": 360,
+        "mode": "dissolve",
+        "xray": false,
+        "guide": "none",
+        "renderer": "WebGPU · TSL"
+      },
+      {
+        "path": "works/B-01/evidence/xray.png",
+        "bytes": 4212286,
+        "sha256": "9bd9407684b9c5b3408d1fbcb76200e5ad204eab0900a22f62a5abf4c06dd143",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "tick": 360,
+        "mode": "scene",
+        "xray": true,
+        "guide": "block",
+        "renderer": "WebGPU · TSL"
+      }
+    ],
+    "previews": [
+      {
+        "path": "works/B-01/assets/previews/game.webp",
+        "bytes": 68688,
+        "sha256": "041a90d54904d98009c0b4ef871009ce8581e6864928866e7f269b1cfec44fbc"
+      },
+      {
+        "path": "works/B-01/assets/previews/dissolve.webp",
+        "bytes": 135088,
+        "sha256": "08f013f4affe1d207b92b315c246e9092bb70775a0a4cd85ca7fdc273b1b1444"
+      },
+      {
+        "path": "works/B-01/assets/previews/xray.webp",
+        "bytes": 95902,
+        "sha256": "5b4d869967f0582d8893fea7a3ee2fcfa4065ed00dfe8c10bc0e1a8077c04d24"
+      }
+    ],
+    "opticalMetrics": {
+      "path": "works/B-01/assets/optical-metrics.json",
+      "bytes": 1990,
+      "sha256": "0a8519afaca80775d88a00a3f48af218c74f9f03c163d4e5fc61f724a0b18552"
+    },
+    "capture": {
+      "path": "works/B-01/evidence/capture.json",
+      "bytes": 4564,
+      "sha256": "bd718987a10c8ab4fc7ac9103eba66b1c790cfa3226263c41244131bca1858f2"
+    },
+    "assetManifest": {
+      "path": "works/B-01/assets/asset-manifest.json",
+      "bytes": 7349,
+      "sha256": "79fb1b1f74ff570f05edc950e41cf4bc9ac8448bc7d56e05014973347281acde"
+    },
+    "glb": {
+      "path": "works/B-01/assets/chiral_celadon.glb",
+      "bytes": 887128,
+      "sha256": "662ee1089aada309b916f767dfa0c0b1249d105420786818348ace8ba262b82b"
+    },
+    "blend": {
+      "path": "works/B-01/assets/chiral_celadon.blend",
+      "bytes": 11823694,
+      "sha256": "a116a51b9608853845e163bc12f825a9b99a5a8850fad81318f3a68c64e579fb"
+    },
+    "vertexAO": {
+      "path": "works/B-01/assets/vertex-ao.bin",
+      "bytes": 61830,
+      "sha256": "3620075b0c6db9b869af8f5abb668dd9d58312f478795a46f3a7d166b9adfd90"
+    },
+    "report": {
+      "path": "works/B-01/evidence/report.json",
+      "bytes": 5334,
+      "sha256": "0797ef6abb4ea62b910497cbb64add4488b4103f932d5556608539e29bf2709f"
+    },
+    "unitReport": {
+      "path": "works/B-01/evidence/unit.json",
+      "bytes": 2156,
+      "sha256": "916544e10bc756b719d6ed1daf0a44c13d2b8852b5475016ceb77bd6710b6ddd"
+    }
+  },
+  "backendChecks": {
+    "webgl": "WebGL2 · GLSL",
+    "webgpu": "WebGPU · TSL",
+    "nodes": "WebGL2 · TSL",
+    "procedural": "同源参数化",
+    "gpuAvailableInTestBrowser": true
+  },
+  "limits": [
+    "这是课程数字设计资产与实时模拟，不是馆藏文物测绘、材料试验或化学操作指南。",
+    "2400 K 灯是黑体艺术光源，不是钠灯；α 的指针读数为钠 D 线条件的教学示意。",
+    "E=70 GPa、ν=0.22 等热失配参数是示例量级；程序化晶簇不是晶体学指标化结果。",
+    "自动读数取决于本次 WebGPU/WebGL 与 GPU 驱动；跨设备不承诺逐像素相同。",
+    "人工署名、出版审查、主观听感与审美裁决未在本文件中签发。"
+  ]
+}

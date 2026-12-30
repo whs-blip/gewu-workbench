@@ -1,0 +1,344 @@
+{
+  "scene": "B01",
+  "authoring": "Blender 4.5.3 LTS",
+  "unit": "m",
+  "up": "Y",
+  "seed": 20210410,
+  "triangles": 122722,
+  "vertices": 61830,
+  "primitives": 42,
+  "draco": true,
+  "ao": "10 cosine-weighted rays per vertex, max 70 mm, linear COLOR_0; raw stream 61830 bytes",
+  "aoOrder": [
+    {
+      "name": "BasaltAltar",
+      "start": 0,
+      "count": 4669
+    },
+    {
+      "name": "AltarTrim",
+      "start": 4669,
+      "count": 2304
+    },
+    {
+      "name": "VaseBody",
+      "start": 6973,
+      "count": 31073
+    },
+    {
+      "name": "VaseFoot",
+      "start": 38046,
+      "count": 1290
+    },
+    {
+      "name": "PolarimeterDeck",
+      "start": 39336,
+      "count": 56
+    },
+    {
+      "name": "Rail1",
+      "start": 39392,
+      "count": 56
+    },
+    {
+      "name": "Rail2",
+      "start": 39448,
+      "count": 56
+    },
+    {
+      "name": "Collimator",
+      "start": 39504,
+      "count": 432
+    },
+    {
+      "name": "CollimatorBand1",
+      "start": 39936,
+      "count": 1024
+    },
+    {
+      "name": "CollimatorBand2",
+      "start": 40960,
+      "count": 1024
+    },
+    {
+      "name": "CollimatorRear",
+      "start": 41984,
+      "count": 336
+    },
+    {
+      "name": "LampEmitter",
+      "start": 42320,
+      "count": 432
+    },
+    {
+      "name": "CollimatorSaddle",
+      "start": 42752,
+      "count": 56
+    },
+    {
+      "name": "PolarizerRing",
+      "start": 42808,
+      "count": 1344
+    },
+    {
+      "name": "PolarizerLens",
+      "start": 44152,
+      "count": 432
+    },
+    {
+      "name": "PolarizerStem",
+      "start": 44584,
+      "count": 56
+    },
+    {
+      "name": "PolarizerBolt-1",
+      "start": 44640,
+      "count": 144
+    },
+    {
+      "name": "PolarizerBolt1",
+      "start": 44784,
+      "count": 144
+    },
+    {
+      "name": "SampleStage1",
+      "start": 44928,
+      "count": 384
+    },
+    {
+      "name": "SampleStageRim1",
+      "start": 45312,
+      "count": 1152
+    },
+    {
+      "name": "SampleStageClamp1",
+      "start": 46464,
+      "count": 56
+    },
+    {
+      "name": "SampleStage2",
+      "start": 46520,
+      "count": 384
+    },
+    {
+      "name": "SampleStageRim2",
+      "start": 46904,
+      "count": 1152
+    },
+    {
+      "name": "SampleStageClamp2",
+      "start": 48056,
+      "count": 56
+    },
+    {
+      "name": "AnalyzerRing",
+      "start": 48112,
+      "count": 1400
+    },
+    {
+      "name": "AnalyzerBezel",
+      "start": 49512,
+      "count": 1600
+    },
+    {
+      "name": "AnalyzerLens",
+      "start": 51112,
+      "count": 456
+    },
+    {
+      "name": "AnalyzerStem",
+      "start": 51568,
+      "count": 56
+    },
+    {
+      "name": "AnalyzerKnob",
+      "start": 51624,
+      "count": 192
+    },
+    {
+      "name": "AnalyzerNeedle",
+      "start": 51816,
+      "count": 56
+    },
+    {
+      "name": "DetectorBody",
+      "start": 51872,
+      "count": 336
+    },
+    {
+      "name": "DetectorLens",
+      "start": 52208,
+      "count": 288
+    },
+    {
+      "name": "DetectorPost",
+      "start": 52496,
+      "count": 56
+    },
+    {
+      "name": "AnalyzerSaddle",
+      "start": 52552,
+      "count": 56
+    },
+    {
+      "name": "QuartzL_Crystals",
+      "start": 52608,
+      "count": 899
+    },
+    {
+      "name": "QuartzR_Crystals",
+      "start": 53507,
+      "count": 899
+    },
+    {
+      "name": "WatchGlass",
+      "start": 54406,
+      "count": 1261
+    },
+    {
+      "name": "TartrateCrystals",
+      "start": 55667,
+      "count": 603
+    },
+    {
+      "name": "BenchFeet",
+      "start": 56270,
+      "count": 960
+    },
+    {
+      "name": "BenchPads",
+      "start": 57230,
+      "count": 960
+    },
+    {
+      "name": "BenchScale",
+      "start": 58190,
+      "count": 1624
+    },
+    {
+      "name": "AnalyzerScale",
+      "start": 59814,
+      "count": 2016
+    }
+  ],
+  "boundsRuntimeYUp": {
+    "x": [
+      -0.5603,
+      0.5603
+    ],
+    "y": [
+      -0.09,
+      0.3486
+    ],
+    "z": [
+      -0.5603,
+      0.5603
+    ]
+  },
+  "supports": [
+    "CeladonVase",
+    "QuartzL",
+    "QuartzR",
+    "TartrateSpecimen",
+    "Polarimeter",
+    "Altar"
+  ],
+  "notes": "程序化课程再设计，不是馆藏文物测绘；材质参数为设计值。",
+  "files": [
+    {
+      "path": "chiral_celadon.glb",
+      "bytes": 887128,
+      "sha256": "662ee1089aada309b916f767dfa0c0b1249d105420786818348ace8ba262b82b"
+    },
+    {
+      "path": "vertex-ao.bin",
+      "bytes": 61830,
+      "sha256": "3620075b0c6db9b869af8f5abb668dd9d58312f478795a46f3a7d166b9adfd90"
+    },
+    {
+      "path": "textures/basalt-color.webp",
+      "bytes": 1198208,
+      "sha256": "87e53647110b83e1f8114b82b475837bc606c517a397e17d774359d211a05144"
+    },
+    {
+      "path": "textures/basalt-normal.webp",
+      "bytes": 522174,
+      "sha256": "176042c05451086347f02b5fab09cb9318f49478cb3e202205a7b4a4f40e96f1"
+    },
+    {
+      "path": "textures/basalt-surface.webp",
+      "bytes": 778322,
+      "sha256": "3e78a7f177d14cdd2157a17e266a761be4dcd325c289457b8bbf7bd79e4092db"
+    },
+    {
+      "path": "textures/brass-color.webp",
+      "bytes": 215652,
+      "sha256": "fde0726beae81378af168ea2f1e72e4bd7bb18bf60622faa2bc389d5903c6296"
+    },
+    {
+      "path": "textures/brass-normal.webp",
+      "bytes": 6316,
+      "sha256": "5ccda393cd1a257959982cdc5c11f15e24e2a00ca09f0e98e8e6f7521c05afd2"
+    },
+    {
+      "path": "textures/brass-surface.webp",
+      "bytes": 163260,
+      "sha256": "41b95e652987f025c161e5bdbb62b2a47559b05ddd1d3495a5ef30da269a724b"
+    },
+    {
+      "path": "textures/celadon-coat-normal.webp",
+      "bytes": 24426,
+      "sha256": "4a07a8009e8df21a11d76515c15fc624e08598595d4313939f4b6bcdea1fcea7"
+    },
+    {
+      "path": "textures/celadon-color.webp",
+      "bytes": 210728,
+      "sha256": "98f48b54b5c1010a2c70257f7fb6e15ea6eb1e1234e6042e645e9347528413f3"
+    },
+    {
+      "path": "textures/celadon-normal.webp",
+      "bytes": 144710,
+      "sha256": "3013da7c0ede56a7cb9a111a660dfd3caf484b2dd1ff5b004a7b6501b806216f"
+    },
+    {
+      "path": "textures/celadon-surface.webp",
+      "bytes": 142422,
+      "sha256": "68e50d17c182587f3634f9b050e6cdf03a6d2f8333f7d818e0d19820bf62d050"
+    },
+    {
+      "path": "textures/quartz-color.webp",
+      "bytes": 15638,
+      "sha256": "11ef2d15375bcf409e3e9564510f9e6b5002fab69bd89165a2befc92dbf2cca3"
+    },
+    {
+      "path": "textures/quartz-normal.webp",
+      "bytes": 3098,
+      "sha256": "85e69d1b69097b57eaf669364d6a6049ac37141fb96c163d4499e600207bdc04"
+    },
+    {
+      "path": "textures/quartz-surface.webp",
+      "bytes": 28728,
+      "sha256": "7c0388424361c91490b41a2ac330f397106b57197932baa7c62f095efce8905b"
+    },
+    {
+      "path": "textures/stoneware-color.webp",
+      "bytes": 88666,
+      "sha256": "8dc05ba5e14fc302fe59774e2b079fb01737eabe3101f06060d3427efc52cfcf"
+    },
+    {
+      "path": "textures/stoneware-normal.webp",
+      "bytes": 14900,
+      "sha256": "99569dffb95777f3890576ca334570c886038858f47853fc10740ce5ace51e78"
+    },
+    {
+      "path": "textures/stoneware-surface.webp",
+      "bytes": 182110,
+      "sha256": "17d5a4c823924112c1c82f3b41d50398f8bf6e3babbd27db2d97876504f2fd6b"
+    },
+    {
+      "path": "textures/crackle-topology.json",
+      "bytes": 13497,
+      "sha256": "f59c8f6f7370a412a8f30ad9ea1b7a62c09a1e26a39453e7d1071fd6cb90b517"
+    }
+  ]
+}
