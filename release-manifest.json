@@ -8,6 +8,11 @@
       "sha256": "2776dbb94d85238114049a45d9f646920c42d87fd4ed38b3aa100444aab9bf80"
     },
     {
+      "path": ".github/workflows/pages.yml",
+      "size": 3900,
+      "sha256": "12957dcf3613b3b21be3765bd8b7d90d1873f9f263fd2224c06c5991e0a2cd69"
+    },
+    {
       "path": ".github/workflows/verify.yml",
       "size": 636,
       "sha256": "d918a65ba5a42c90481cd495a6a8bbf781d259792ac10056f033e10e68313306"
@@ -19,13 +24,13 @@
     },
     {
       "path": "CATALOG.md",
-      "size": 12837,
-      "sha256": "f4bf5c6e7c5a6877703b78f889a46cad765908dcb2a0650082eb4cbd2603da8d"
+      "size": 12441,
+      "sha256": "4a7afe7d90da367e9ad12988e8e8007418ff75c325b1ddb239156ad83e5fe7d5"
     },
     {
       "path": "CONTRIBUTING.md",
-      "size": 4726,
-      "sha256": "1660502c8972222aebfe5c642babcd5d0858f1217c2016c36aaa23544a627cd0"
+      "size": 4832,
+      "sha256": "96d04171571ecb57e4b0bb3ad70b7afd319e3662041744bd5f9ea9f8ef83430c"
     },
     {
       "path": "CREDITS.md",
@@ -49,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "size": 8700,
-      "sha256": "283b044c72ea77706eaf1b2a52d5c24e01604ee78840fea4bfef06b4dac18cca"
+      "size": 9845,
+      "sha256": "78282d0fceb3005a320c72b173e004f2687fd0f663f12fc8c75501b921c87dc0"
     },
     {
       "path": "SKILL.md",
@@ -266,6 +271,11 @@
       "path": "figure_manifest.json",
       "size": 60049,
       "sha256": "63c48a8962ebc885c2a57c27d865a9e29d37083e4f10c1796da6b47811912771"
+    },
+    {
+      "path": "index.html",
+      "size": 816,
+      "sha256": "5d11baed84438c75f1b18d26021197c762d7493d44832a690a6058691d222538"
     },
     {
       "path": "labs/action-to-hardware/index.html",

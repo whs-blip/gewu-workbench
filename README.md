@@ -1,7 +1,16 @@
 # 格物工坊 · Gewu Workbench
 
-> **国家级新形态教材《智能艺术与创新设计》随书 100% 离线实时三维交互引擎、白盒原理微台与跨媒介数字展馆**  
+> **国家级新形态教材《智能艺术与创新设计》随书实时三维交互引擎、白盒原理微台与跨媒介数字展馆**  
 > `WebGPU + TSL / WebGL 2` · `120 Hz 确定性物理` · `零外部 CDN 离线运行` · `SHA-256 逐字节门禁核验`
+
+### 🌐 在线直接试玩（免下载 · 浏览器点开即玩全部 42 个 3D 案例）
+
+- **🏛️ 《格物工坊》在线总门户展馆**：**https://whs-blip.github.io/gewu-workbench/portal/index.html**
+- **🔔 `Pack-00`《听瓷 · 青釉悬钟》共享校准台**：**https://whs-blip.github.io/gewu-workbench/live.html**
+- **👑 全书序曲 `B-00`《凤衔珠 · 第九只凤》（九龙九凤冠 R2）**：**https://whs-blip.github.io/gewu-workbench/special/phoenix-crown/index.html**
+- **🎬 《千禧旅馆 1999 · Hôtel de l’An 2000》R9 七层三维油画长镜**：**https://whs-blip.github.io/gewu-workbench/special/hotel-1999/index.html**（穿门漫游：**[passage.html](https://whs-blip.github.io/gewu-workbench/special/hotel-1999/passage.html)**）
+- **🏝️ 《点彩成岛 · 细彩版》画作粒子化漫游与 3D 打印工坊**：**https://whs-blip.github.io/gewu-workbench/special/pointcloud-island/index.html**
+- **📖 全部 42 个案例在线直玩总表**：见 **[CATALOG.md](CATALOG.md)**（点每行右侧 `在线试玩 ↗` 即可直接运行，请勿在 GitHub 代码列表直接点 `.html` 源码文件）
 
 ![格物工坊总门户](docs/views/portal.png)
 

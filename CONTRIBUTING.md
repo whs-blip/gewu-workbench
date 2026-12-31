@@ -6,7 +6,8 @@
 
 ## 一、GitHub 仓库架构与 >100 MiB 大影片托管策略（免 LFS 配额方案）
 
-远程仓库：**`https://github.com/whs-blip/gewu-workbench`**（Private 私有仓库）
+远程仓库：**`https://github.com/whs-blip/gewu-workbench`**（Public 公开仓库）  
+在线直玩展馆（GitHub Pages）：**`https://whs-blip.github.io/gewu-workbench/portal/index.html`**
 
 - **主分支（`main`）直接托管全部 `2,620` 个交互工程与三维资产文件**（均 `< 45 MiB`，无需安装 `git-lfs`，零 LFS 流量扣费）；
 - **两部超过 GitHub 单文件 `100 MiB` 硬限制的无损导演成片**（`special/asia-city/film/ASIA-CITY_R2.2_35s.mp4` `154 MiB` 与 `special/hotel-1999/hotel_1999_director_cut.mp4` `135 MiB`）保留在本机原路径供 `http://127.0.0.1:4173` 离线放映，在 [`.gitignore`](.gitignore) 中排除进普通 Git 历史，并作为免费附件托管于本仓库 **GitHub Release `v3.2`**（单文件支持最高 `2 GiB`）：
