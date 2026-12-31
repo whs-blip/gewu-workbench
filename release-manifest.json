@@ -19,8 +19,8 @@
     },
     {
       "path": ".gitignore",
-      "size": 517,
-      "sha256": "5081b58d762e1d7820fa2d2d02a852b14c30a23fa866035fac40e38a39e524ff"
+      "size": 545,
+      "sha256": "896b56d548ad63fe6a09ee23e4d091c51b0e8c5990df7807e0047e809be1fdf5"
     },
     {
       "path": "CATALOG.md",
@@ -804,8 +804,8 @@
     },
     {
       "path": "portal/portal.js",
-      "size": 29669,
-      "sha256": "2a4288db8395141621dcbd6b1d44a0042bb71def1d990b297ee5824d82f46c51"
+      "size": 29874,
+      "sha256": "c3d3f51dcb94a788546278580f3d7787022fd3416580503b25616f960f582caf"
     },
     {
       "path": "portal/registry.json",

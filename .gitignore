@@ -6,6 +6,7 @@ __MACOSX/
 Thumbs.db
 __pycache__/
 *.log
+!works/G-04/lab/wing/qa.log
 .env
 .env.*
 

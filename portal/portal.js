@@ -430,18 +430,21 @@ async function boot() {
   const paths=new Set(bundled?.files.map(f=>f.path));
   manifestPaths=new Set(paths);
 
-  // Confirm actual HTTP availability for registered resources via bounded HEAD probes (avoids 1,300+ concurrent GETs / GB memory spike).
-  const required=[...new Set(['shared/engine-shell.js',...registry.flatMap(c=>[c.entry,...c.resources,c.evidence].filter(Boolean))])].filter(p=>paths.has(p));
+  // Confirm actual HTTP availability: full file probe on localhost, fast entry-level probe on remote static hosting (avoids 1,370 WAN HEAD round-trips).
+  const isLocalHost=/^(?:127\.0\.0\.1|localhost|\[::1\])$/i.test(location.hostname);
+  const required=[...new Set(['shared/engine-shell.js',...(isLocalHost
+    ? registry.flatMap(c=>[c.entry,...c.resources,c.evidence].filter(Boolean))
+    : registry.map(c=>c.entry).filter(Boolean))])].filter(p=>paths.has(p));
   let cursor=0;
   const probe=async()=>{
     while(cursor<required.length){
       const p=required[cursor++];
       try{
-        const resource=await fetch('../'+relative(p),{method:'HEAD',cache:'no-store'});
+        const resource=await fetch('../'+relative(p),{method:'HEAD',cache:isLocalHost?'no-store':'default'});
         const len=resource.headers.get('content-length');
         await resource.arrayBuffer().catch(()=>{});
         if(!resource.ok||(len!==null&&Number(len)<=0))paths.delete(p);
-      }catch{paths.delete(p);}
+      }catch{if(isLocalHost)paths.delete(p);}
     }
   };
   await Promise.all(Array.from({length:Math.min(12,required.length)},probe));
