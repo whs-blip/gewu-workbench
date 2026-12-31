@@ -76,4 +76,4 @@
 | **`[C]`** | `lingfu-pcb` | **《灵凫 · 翼下藏光》自绘羽脉 PCB 工坊 R1** | [`special/lingfu-pcb/`](special/lingfu-pcb/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/special/lingfu-pcb/index.html)** |
 | **`[C]`** | `banquet-popup` | **《一拉就开席》三跨页无电家宴立体书 R2** | [`special/banquet-popup/`](special/banquet-popup/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/special/banquet-popup/index.html)** |
 | **`[C]`** | `blueprint-brief` | **《檐兽》开源硬件产品蓝图立项台** | [`special/blueprint-brief/`](special/blueprint-brief/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/special/blueprint-brief/index.html)** |
-| **`[X]`** | `yanshou-r2-unity` | **《檐兽 · 螭吻 R2》五块青釉商业引擎资产包** | [`special/yanshou-r2-unity/`](special/yanshou-r2-unity/) | **[在线图鉴页 ↗](https://whs-blip.github.io/gewu-workbench/special/yanshou-r2-unity/index.html)** |
+| **`[X]`** | `yanshou-r2-unity` | **《檐兽》青釉螭吻 · 五件拆合与 R2 模型资产** | [`special/yanshou-r2-unity/`](special/yanshou-r2-unity/) | **[3D 展物台 ↗](https://whs-blip.github.io/gewu-workbench/portal/yanshou/live.html)** · [制作档案](https://whs-blip.github.io/gewu-workbench/special/yanshou-r2-unity/index.html) |

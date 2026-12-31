@@ -30,7 +30,8 @@ function navigate() {
     else tab.removeAttribute('aria-current');
   }
   document.title=BRAND_NAME+' · '+current.textContent;
-  window.scrollTo(0,0);
+  if (location.hash === '#gw-ys') $('gw-ys').scrollIntoView({block: 'center'});
+  else window.scrollTo(0,0);
 }
 addEventListener('hashchange',navigate);
 
@@ -489,6 +490,10 @@ function switchAtlasTab(which) {
   }
 }
 
+function hasEntry(path) {
+  return Boolean(path && manifestPaths.has(path.split(/[?#]/, 1)[0]));
+}
+
 function renderTreeCards() {
   const grid = $('treeGrid');
   if (!grid || !treeData) return;
@@ -504,7 +509,17 @@ function renderTreeCards() {
     for (const br of dir.branches) {
       const card = el('article', '', 'branch-card');
       const top = el('div', '', 'branch-top');
-      top.append(el('span', br.branchId, 'branch-id'), el('strong', br.foundation));
+      const toStage = br.branchId === 'C2-01' && manifestPaths.has(br.special?.path);
+      function title(tag, text) {
+        const heading = el(tag, text);
+        if (toStage) {
+          const link = el('a', text, 'ys-entry');
+          link.href = '../' + relative(br.special.path);
+          heading.replaceChildren(link);
+        }
+        return heading;
+      }
+      top.append(el('span', br.branchId, 'branch-id'), title('strong', br.foundation));
       card.append(top);
 
       // L1 Core works chips
@@ -525,7 +540,7 @@ function renderTreeCards() {
       card.append(l1Row);
 
       // L2 Lab + L3 micro-task (never render empty/dead link for planned items)
-      const labDelivered = Boolean(br.lab?.path && manifestPaths.has(br.lab.path));
+      const labDelivered = hasEntry(br.lab?.path);
       const l2Row = el('div', '', 'branch-row');
       l2Row.append(el('span', 'L2/L3 基础微台', 'tier-tag ' + (labDelivered ? 'is-live' : 'is-plan')));
       const l2Body = el('div', '', 'branch-detail');
@@ -546,13 +561,19 @@ function renderTreeCards() {
       l4Row.append(el('span', 'L4 进阶特展', 'tier-tag ' + (spDelivered ? 'is-live' : 'is-plan')));
       const l4Body = el('div', '', 'branch-detail');
       const l4Head = el('div', '', 'branch-item-head');
-      l4Head.append(el('b', br.special.title), el('span', phaseLabel(br.special.phase, spDelivered), 'phase-pill ' + (spDelivered ? 'live' : br.special.phase.toLowerCase())));
+      l4Head.append(title('b', br.special.title), el('span', phaseLabel(br.special.phase, spDelivered), 'phase-pill ' + (spDelivered ? 'live' : br.special.phase.toLowerCase())));
       l4Body.append(l4Head, el('p', br.special.summary, 'branch-note'));
       if (spDelivered) {
         const acts = el('div', '', 'branch-actions');
-        const a = el('a', '进入体验 ↗', 'button primary sm');
+        const a = el('a', (br.special.label || '进入体验') + ' ↗', 'button primary sm');
         a.href = '../' + relative(br.special.path);
         acts.append(a);
+        for (const {label, path} of br.special.resources || []) {
+          if (!hasEntry(path)) continue;
+          const item = el('a', label + ' ↗', 'button ghost sm');
+          item.href = '../' + relative(path);
+          acts.append(item);
+        }
         if (br.special.explainer && manifestPaths.has(br.special.explainer)) {
           const e = el('a', '解剖长文', 'button ghost sm');
           e.href = '../' + relative(br.special.explainer);
@@ -657,7 +678,7 @@ function renderAtlas() {
   if (!wrap || !treeData) return;
   wrap.hidden = false;
 
-  const deliveredLabs = treeData.directions.flatMap(d => d.branches).filter(b => b.lab?.path && manifestPaths.has(b.lab.path)).length;
+  const deliveredLabs = treeData.directions.flatMap(d => d.branches).filter(b => hasEntry(b.lab?.path)).length;
   const deliveredSpecials = treeData.directions.flatMap(d => d.branches).filter(b => b.special?.path && manifestPaths.has(b.special.path)).length;
   const mountedCore = cases.filter(c => c.mounted).length;
   const stats = $('atlasStats');

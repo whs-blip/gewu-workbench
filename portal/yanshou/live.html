@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>檐兽 · 青釉螭吻｜格物工坊</title>
+  <meta name="theme-color" content="#091211">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./stage.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="../index.html#gw-ys" aria-label="返回格物工坊檐兽档案">
+      <svg viewBox="0 0 34 36" class="mark"><path d="m17 2 14 8v16l-14 8-14-8V10zM3 10l14 8 14-8M17 18v16M10 6l14 8v9l-7 4M10 30V14l14-8"/></svg>
+      格物工坊 <small>C2-01</small>
+    </a>
+    <nav aria-label="展陈方式">
+      <button data-mode="whole" aria-pressed="true">赏器</button>
+      <button data-mode="split" aria-pressed="false">拆合</button>
+      <button data-mode="macro" aria-pressed="false">近观</button>
+    </nav>
+    <div class="tools">
+      <button id="light" title="切换展灯" aria-pressed="false" aria-label="切换展灯">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span>柔光</span>
+      </button>
+      <button id="full" aria-label="全屏" title="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/></svg></button>
+      <a class="back" href="../index.html#gw-ys">返回展馆 <span>↗</span></a>
+    </div>
+  </header>
+  <main id="booth" data-mode="whole">
+    <canvas id="view" aria-label="檐兽三维展台。拖动旋转，滚轮或双指缩放，双击釉面近看，空格拆合，R 复位。" tabindex="0"></canvas>
+    <section class="label">
+      <div class="kicker"><i></i> 第三篇 <span>／</span> 器物与人</div>
+      <h1>檐兽<b>守脊</b></h1>
+      <h2 id="topic">青釉螭吻</h2>
+      <p id="story">卷脊上藏着一只回首的小兽。<br>顺着鳞纹，找一找它的眼睛。</p>
+      <div id="picker" hidden aria-label="选择雕塑部件"></div>
+      <div class="cta">
+        <button id="split"><span>拆成五件</span><svg viewBox="0 0 24 24"><path d="M3 12h18m-6-6 6 6-6 6"/></svg></button>
+        <button id="info">展签 <span>＋</span></button>
+      </div>
+    </section>
+    <button id="dial" aria-label="转到另一面" title="转到另一面"><svg viewBox="0 0 82 82"><g id="ticks"></g><path d="M41 1v7m-2-2 2 2 2-2"/></svg><output>0°</output></button>
+    <section class="foot" aria-label="展台控制">
+      <div class="tip"><span class="desktop">拖动旋转　·　滚轮缩放　·　双击近看</span><span class="touch">拖动旋转　·　双指缩放　·　双击近看</span></div>
+      <div class="adjust">
+        <button id="spin" aria-label="自动旋转" title="自动旋转" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M7 8c-3 .9-5 2.6-5 4.4 0 3 4.4 5.6 10 5.6s10-2.6 10-5.6S17.5 7 12 7M15 4l-3 3 3 3"/><path d="M12 13v1"/></svg><span>转台</span></button>
+        <i></i>
+        <button aria-label="缩小" title="缩小" id="out"><svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg></button>
+        <output id="scale">1.0×</output>
+        <button aria-label="放大" title="放大" id="in"><svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></button>
+        <i></i>
+        <button id="reset" title="视角复位 (R)" aria-label="视角复位"><svg viewBox="0 0 24 24"><path d="M4 5v5h5M4 10a8.5 8.5 0 1 1 .5 6"/></svg><span>复位</span></button>
+      </div>
+      <button id="status" title="查看作品与模型来源">三维展台</button>
+    </section>
+    <div id="loading" role="status"><div><strong>檐兽</strong><i></i><span>正在装配五件青釉</span></div></div>
+  </main>
+  <dialog aria-labelledby="title">
+    <form method="dialog"><button title="关闭展签" aria-label="关闭展签">×</button></form>
+    <div class="kicker"><i></i> 格物工坊　／　C2-01</div><h2 id="title">檐兽 · 青釉螭吻</h2>
+    <p id="provenance"></p>
+    <dl><dt>形制</dt><dd>四道斜缝，五件合为一兽</dd><dt>尺度</dt><dd id="size"></dd><dt>网格</dt><dd id="triangles"></dd><dt>釉面</dt><dd id="surface"></dd></dl>
+    <p>拆开后，点选任意一件就能单独翻看切面。选择「全部」回到分件全景。想看釉层反光，切到「近观」再换一束侧光。</p>
+    <p class="help">右键或双指平移，空格拆合，R 复位。<br>向下翻转时，展座会自动让开。</p>
+    <a href="../../special/yanshou-r2-unity/index.html" class="archive">原作与制作档案 ↗</a>
+  </dialog>
+  <script type="module" src="./stage.js"></script>
+</body>
+</html>

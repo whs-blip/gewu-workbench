@@ -8,6 +8,7 @@
 - **🏛️ 《格物工坊》在线总门户展馆**：**https://whs-blip.github.io/gewu-workbench/portal/index.html**
 - **🔔 `Pack-00`《听瓷 · 青釉悬钟》共享校准台**：**https://whs-blip.github.io/gewu-workbench/live.html**
 - **👑 全书序曲 `B-00`《凤衔珠 · 第九只凤》（九龙九凤冠 R2）**：**https://whs-blip.github.io/gewu-workbench/special/phoenix-crown/index.html**
+- **[《檐兽》3D 展物台](https://whs-blip.github.io/gewu-workbench/portal/yanshou/live.html)**　旋转青釉螭吻，放大看釉面，拆开五件再合拢。
 - **🎬 《千禧旅馆 1999 · Hôtel de l’An 2000》R9 七层三维油画长镜**：**https://whs-blip.github.io/gewu-workbench/special/hotel-1999/index.html**（穿门漫游：**[passage.html](https://whs-blip.github.io/gewu-workbench/special/hotel-1999/passage.html)**）
 - **🏝️ 《点彩成岛 · 细彩版》画作粒子化漫游与 3D 打印工坊**：**https://whs-blip.github.io/gewu-workbench/special/pointcloud-island/index.html**
 - **📖 全部 42 个案例在线直玩总表**：见 **[CATALOG.md](CATALOG.md)**（点每行右侧 `在线试玩 ↗` 即可直接运行，请勿在 GitHub 代码列表直接点 `.html` 源码文件）
@@ -87,7 +88,7 @@ flowchart TB
 | **`[G]` 第一篇 · 游戏**<br/>第 5–8 章 | `G-01` 日晷石苑 · `G-02` 沉眠圣所<br/>`G-03` 暗阁守藏人 · `G-04` 熄灯以北 | [`recoil-risk`](labs/recoil-risk/) 倍率回弹<br/>[`tray-inertia`](labs/tray-inertia/) 滑行容错<br/>`G-04/lab/wing` 燕鸥振翅 | [`mistport-v8`](special/mistport-v8/) 雾港夜航开放街区<br/>[`tide-station`](special/tide-station/) 子夜水闸 R2<br/>[`steady-tray`](special/steady-tray/) 端稳了 R2.3<br/>[`aftermath-diorama`](special/aftermath-diorama/) 12.2m 流动沙盘 |
 | **`[M]` 第二篇 · 媒体**<br/>第 9–12 章 | `M-01` 飞檐与字骨 · `M-02` 典籍循证<br/>`M-03` 玫瑰与手术刀 · `M-04` 清水美术馆 | [`impasto-hotel`](labs/impasto-hotel/) 油画与门缝声场（含《云上点彩》）<br/>[`diorama-cinema`](labs/diorama-cinema/) 12fps 定格<br/>[`lie-factor`](labs/lie-factor/) 数据谎言台 | [`hotel-1999`](special/hotel-1999/) 千禧旅馆 1999 R9（长镜+穿门）<br/>[`asia-city`](special/asia-city/) 亚洲城市海报穿屏展廊<br/>[`cat-express`](special/cat-express/) 午夜喵专列景箱<br/>[`scutari-walk`](special/scutari-walk/) 1855 红砖数据长廊<br/>[`bamboo-atlas`](special/bamboo-atlas/) 竹境全球三维竹海 |
 | **`[C]` 第三篇 · 文创**<br/>第 13–16 章 | `C-01` 活态五器 · `C-02` 宋尊《灵凫》<br/>`C-03` 平静电路 · `C-04` 不倒翁开料 | [`wing-pcb-fit`](labs/wing-pcb-fit/) 翼下接口四步追踪<br/>[`paper-fold`](labs/paper-fold/) 折纸闭合<br/>[`action-to-hardware`](labs/action-to-hardware/) 动作选型 | [`pointcloud-island`](special/pointcloud-island/) 点彩成岛·细彩 3D 打印工坊<br/>[`lingfu-pcb`](special/lingfu-pcb/) 灵凫·翼下藏光自绘 PCB<br/>[`banquet-popup`](special/banquet-popup/) 一拉就开席 R2 立体书<br/>[`blueprint-brief`](special/blueprint-brief/) 檐兽硬件立项台 |
-| **`[X]` 第四篇 · 跨媒介**<br/>第 17 章 & 资产 | `X-01` 格物美术馆三厅同源联展 | 多厅同源信号剖面与展陈校核 | [`yanshou-r2-unity`](special/yanshou-r2-unity/) 檐兽·螭吻 R2 五块青釉商业引擎资产包（Blender + Unity） |
+| **`[X]` 第四篇 · 跨媒介**<br/>第 17 章 & 资产 | `X-01` 格物美术馆三厅同源联展 | 多厅同源信号剖面与展陈校核 | [`yanshou-r2-unity`](special/yanshou-r2-unity/) [《檐兽》3D 展物台](https://whs-blip.github.io/gewu-workbench/portal/yanshou/live.html) · 五件青釉雕塑与 Blender、Unity 资产 |
 
 ---
 

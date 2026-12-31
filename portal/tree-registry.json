@@ -15,17 +15,17 @@
       "patina-codex"
     ],
     "labs": {
-      "delivered": 16,
+      "delivered": 15,
       "p2a": 8,
       "p2b": 3,
-      "total": 27
+      "total": 26
     },
     "specials": {
-      "delivered": 17,
+      "delivered": 16,
       "p2a": 2,
       "p2b": 5,
       "p3": 3,
-      "total": 27
+      "total": 26
     }
   },
   "icebreaker": {
@@ -628,55 +628,50 @@
         },
         {
           "branchId": "C2-01",
-          "foundation": "三轨决策矩阵（¥32 / ¥105 / ¥168）× 垂脊骨线提取 × 去皮盲测与端侧伴侣教学蓝图（第 13 / 16 章 ST-08 R1）",
+          "foundation": "檐兽 · 从屋脊到书桌（第 13、14、16 章 · ST-08）",
           "coreIds": [
             "C-01",
+            "C-02",
             "C-04"
           ],
           "motifIds": [
-            "M04",
-            "M01"
+            "M01",
+            "M03",
+            "M04"
           ],
           "lab": {
             "path": "labs/action-to-hardware/index.html",
             "title": "动作选型与去皮盲测微台",
             "phase": "P2-A",
             "status": "delivered",
-            "l3Task": "L3 · 先定动作再选硬件：根据真实生活动作判定是否需要通电、核验去皮盲测，并导出立项分界单与三轨方案比选。"
+            "l3Task": "只看动作，先试试一只镇纸怎样回应轻抚，再比较无电纸艺、曲木电路和端侧伴侣的取舍。"
           },
           "special": {
-            "path": "special/blueprint-brief/index.html",
+            "path": "portal/yanshou/live.html",
             "explainer": "special/blueprint-brief/explainer.html",
-            "title": "《檐兽蓝图立项台 · R1》三轨对照与硬件立项台",
+            "title": "《檐兽》青釉雕塑与桌面伴侣",
             "phase": "P2-A",
             "status": "delivered",
-            "summary": "R1 实机已交付并入库：Blueprint 式纯离线立项台，串联《一拉就开席 R2》（¥32）、《灵凫》（¥105）与《檐兽》（¥168）三轨对照、垂脊三骨线提取、IID 三环与 76×64×52 mm 教学占位蓝图。"
-          }
-        },
-        {
-          "branchId": "C2-01-R2",
-          "foundation": "四道斜缝五分件雕塑 × 青釉露胎 4K PBR 打包 × Blender 4.3 至 Unity Built-in/URP/HDRP 规范交接（第 14 / 16 章 ST-08 R2）",
-          "coreIds": [
-            "C-02",
-            "C-04"
-          ],
-          "motifIds": [
-            "M04",
-            "M03"
-          ],
-          "lab": {
-            "path": "special/blueprint-brief/plates.html",
-            "title": "《檐兽》4K 实机图版卷与 X 光内部占位对照",
-            "phase": "P2-A",
-            "status": "delivered",
-            "l3Task": "L3 · 区分概念蓝图与商业引擎分件资产：对照 R1（76×64×52 mm 硬件教学占位）与 R2（123.67×90.80×33.51 mm 五块青釉雕塑资产包）两条并行支线。"
-          },
-          "special": {
-            "path": "special/yanshou-r2-unity/index.html",
-            "title": "《檐兽 · 五块斜缝青釉雕塑（R2）》Blender 4.3 + Unity 商业引擎资产包",
-            "phase": "P2-A",
-            "status": "delivered",
-            "summary": "R2 工业资产包已交付并入库：YS01–YS05 五块独立斜缝网格（493,620 三角面、统一 4K UV 与 YS_Mask 通道打包）、原生 Blender 双参拆装工程及 Unity 一键建预制件与四轴心吸附 C# 脚本。"
+            "summary": "转动青釉檐兽，逆光看釉层的开片。沿四道斜缝展开五件，翻看切面，再将它们合拢。",
+            "label": "进入 3D 展台",
+            "resources": [
+              {
+                "label": "伴侣蓝图",
+                "path": "special/blueprint-brief/index.html"
+              },
+              {
+                "label": "五件雕塑",
+                "path": "special/yanshou-r2-unity/index.html"
+              },
+              {
+                "label": "内部布局",
+                "path": "special/blueprint-brief/index.html?plate=xray-layout"
+              },
+              {
+                "label": "4K 图版",
+                "path": "special/blueprint-brief/plates.html"
+              }
+            ]
           }
         },
         {

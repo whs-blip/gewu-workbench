@@ -24,8 +24,8 @@
     },
     {
       "path": "CATALOG.md",
-      "size": 12441,
-      "sha256": "4a7afe7d90da367e9ad12988e8e8007418ff75c325b1ddb239156ad83e5fe7d5"
+      "size": 12525,
+      "sha256": "583eb5bc953a2046a508f0fc3b1e11e717b21a05e006ff52356828aa6edfe0a8"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -54,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "size": 9845,
-      "sha256": "78282d0fceb3005a320c72b173e004f2687fd0f663f12fc8c75501b921c87dc0"
+      "size": 10082,
+      "sha256": "2c3198f8346bb9eeb5500d743e57ea05a55bf518b6cff983109e0e1127f14248"
     },
     {
       "path": "SKILL.md",
@@ -789,8 +789,8 @@
     },
     {
       "path": "portal/index.html",
-      "size": 48676,
-      "sha256": "840039292987b991d40aa78f02c2998f44875c82defc2d2b72f6c3f03b41b39a"
+      "size": 57587,
+      "sha256": "ae3d1cbfd1bed8fb8cd1f9ef42077cfc6cda59de778e5d055a04fca61932e48a"
     },
     {
       "path": "portal/manifest.mjs",
@@ -804,8 +804,8 @@
     },
     {
       "path": "portal/portal.js",
-      "size": 29874,
-      "sha256": "c3d3f51dcb94a788546278580f3d7787022fd3416580503b25616f960f582caf"
+      "size": 30667,
+      "sha256": "599058a55d7ae5fa7c5198c6f1db7f8deaac3cfb1c17776045a4f392ad70e218"
     },
     {
       "path": "portal/registry.json",
@@ -834,8 +834,88 @@
     },
     {
       "path": "portal/tree-registry.json",
-      "size": 40304,
-      "sha256": "0670635eefaea350b18af18cf965ca2cd7c33566e4725976cd32654af09a379d"
+      "size": 39358,
+      "sha256": "5434888ebab71e1678f1ac6c6aaabc311b02b59cada331fb716a9ef3c516e124"
+    },
+    {
+      "path": "portal/yanshou/LICENSES.txt",
+      "size": 3233,
+      "sha256": "00e6d32e83f02319501f78bc5da2c70d9da1a1b015ee68026d8ca8553844d12c"
+    },
+    {
+      "path": "portal/yanshou/artifact.js",
+      "size": 2671,
+      "sha256": "b5103ccb45dddf4a26ab1658511e47475701f51c96d3524854353494d2868018"
+    },
+    {
+      "path": "portal/yanshou/case.js",
+      "size": 6373,
+      "sha256": "024463c34e023cf2b4a073e5ee362a32b42707a86717b492b5fd1f923e921f1a"
+    },
+    {
+      "path": "portal/yanshou/exhibit.css",
+      "size": 12970,
+      "sha256": "f9dfa6aeced2b6ca7123d6e3f3690ce8b0b687f3c205e8e4f17e8452c73f4ff7"
+    },
+    {
+      "path": "portal/yanshou/exhibit.js",
+      "size": 2508,
+      "sha256": "0392eef9e87126a063c5ab6c3c26ec439c7286ae41db20b69ee79d3f08327e9e"
+    },
+    {
+      "path": "portal/yanshou/live.html",
+      "size": 4661,
+      "sha256": "79c3f67e9cabc7b79d54400821e49474d9cc762e2e9de66a99c2b77b9df36094"
+    },
+    {
+      "path": "portal/yanshou/model/YS_Chiwen_R2.glb",
+      "size": 8484684,
+      "sha256": "8796b61cb40beecf39a9102dd85b89fa536587d21cd6392301c8324234236ab9"
+    },
+    {
+      "path": "portal/yanshou/model/base.webp",
+      "size": 6952712,
+      "sha256": "68bb88d716f980cd051c297930cdb9ab36b488e895aa9f7d44ac7a2f35b4b9e9"
+    },
+    {
+      "path": "portal/yanshou/model/coat.webp",
+      "size": 33310,
+      "sha256": "de7942074ca8438f95e12005dfe1463dad5ec3db1d370f3c62025520dd3cd805"
+    },
+    {
+      "path": "portal/yanshou/model/normal.webp",
+      "size": 7749876,
+      "sha256": "312b7067b336f61351687fe4a16edcecb506c4b389c5398750aa69d9095391bc"
+    },
+    {
+      "path": "portal/yanshou/model/orm.webp",
+      "size": 2151816,
+      "sha256": "5c5e56de3e6b8b32e210bf5606abf1de36553a7819d00ab6aaf80014734eab90"
+    },
+    {
+      "path": "portal/yanshou/reader.webp",
+      "size": 155326,
+      "sha256": "629f444c216ca7cc637141f4d5d028b072a4c1ad50c9f0c3b6ba4328f9ed768b"
+    },
+    {
+      "path": "portal/yanshou/ridge.webp",
+      "size": 200158,
+      "sha256": "14c909834fed282153b80e2414c52f711e9833ae4410269d874523b35baeee99"
+    },
+    {
+      "path": "portal/yanshou/runtime.js",
+      "size": 674359,
+      "sha256": "9c1f924ff3ed089c541416db8439325da93a8287ad9f074d34939ad6f0994244"
+    },
+    {
+      "path": "portal/yanshou/stage.css",
+      "size": 10531,
+      "sha256": "2f2c0a7ac969142475ffa829bd3c496500fa5d572ce893fce42b579a7d3361ee"
+    },
+    {
+      "path": "portal/yanshou/stage.js",
+      "size": 13374,
+      "sha256": "9f3a4d3cf865bd87b631343712591b6341a93b636d33f192cd5805635a2ebd6a"
     },
     {
       "path": "schemas/book_truth.schema.json",
@@ -5604,8 +5684,8 @@
     },
     {
       "path": "special/yanshou-r2-unity/index.html",
-      "size": 6904,
-      "sha256": "b7c9fde3eda17a88b4b9a9e2b1995ad0bbb771ad9c2e73229a3cca654faad0b1"
+      "size": 7008,
+      "sha256": "2c35086782fa3da2ba496848d1323975a92ee96aaac92e6c138fd11a7afabc73"
     },
     {
       "path": "src/bell-motion.js",
