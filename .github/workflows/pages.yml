@@ -1,0 +1,113 @@
+name: Deploy Gewu Workbench to GitHub Pages
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python for web bundle optimization
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Stage <1GB WebGPU/WebGL2 playable site for GitHub Pages
+        run: |
+          pip install -q Pillow
+          rsync -a \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='node_modules' \
+            --exclude='special/yanshou-r2-unity/Unity' \
+            --exclude='special/yanshou-r2-unity/PBR' \
+            --exclude='special/yanshou-r2-unity/Blender' \
+            ./ _site/
+          touch _site/.nojekyll
+          python3 - << 'PY'
+          import base64, os, re
+          from PIL import Image
+
+          root = "_site"
+          TINY_PNG = base64.b64decode(
+              "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="
+          )
+          BLEND_STUB = b"BLENDER-v403-STUB: full authoring source in https://github.com/whs-blip/gewu-workbench\n"
+
+          all_files = []
+          for dp, _, fns in os.walk(root):
+              for fn in fns:
+                  rel = os.path.relpath(os.path.join(dp, fn), root).replace("\\", "/")
+                  all_files.append(rel)
+
+          ev_media = {
+              p for p in all_files
+              if "/evidence/" in "/" + p and p.lower().endswith((".png", ".mp4", ".webm"))
+          }
+          referenced_ev = set()
+          for p in all_files:
+              if not p.lower().endswith((".html", ".js", ".mjs", ".css")):
+                  continue
+              txt = open(os.path.join(root, p), errors="ignore").read()
+              if "evidence/" in txt:
+                  d = os.path.dirname(p)
+                  for m in re.findall(r"evidence/[A-Za-z0-9_./-]+\.(?:png|mp4|webm)", txt):
+                      cand = os.path.normpath(os.path.join(d, m)).replace("\\", "/")
+                      if cand in ev_media:
+                          referenced_ev.add(cand)
+
+          for p in all_files:
+              full = os.path.join(root, p)
+              low = p.lower()
+              if low.endswith((".blend", ".fbx", ".zip")):
+                  with open(full, "wb") as fh:
+                      fh.write(BLEND_STUB)
+              elif p in ev_media:
+                  if p in referenced_ev and low.endswith(".png"):
+                      try:
+                          with Image.open(full) as im:
+                              im.thumbnail((1920, 1920))
+                              im.save(full, optimize=True)
+                      except Exception:
+                          pass
+                  else:
+                      with open(full, "wb") as fh:
+                          fh.write(TINY_PNG if low.endswith(".png") else BLEND_STUB)
+
+          total = sum(
+              os.path.getsize(os.path.join(dp, fn))
+              for dp, _, fns in os.walk(root)
+              for fn in fns
+          )
+          print(f"Staged _site size: {total / 1e6:.1f} MB decimal ({total / 1048576:.1f} MiB), referenced evidence kept: {len(referenced_ev)}")
+          assert total < 960_000_000, f"_site exceeds 960 MB safety budget: {total}"
+          PY
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '_site'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
