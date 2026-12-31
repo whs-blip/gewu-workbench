@@ -1,4 +1,4 @@
-# 《格物工坊》全量单元分类检索与在线试玩总目（42 Units Master Catalog）
+# 《格物工坊》全量单元分类检索与在线试玩总目（40 个独立入口）
 
 > **🌐 在线总门户（一键进入全部展柜）**：**https://whs-blip.github.io/gewu-workbench/portal/index.html**  
 > *(提示：在 GitHub 代码页点左列「源码路径」会查看 HTML 代码；**请直接点击每行最右列「`在线试玩 ↗`」在浏览器运行 3D 交互画面**！)*
@@ -42,7 +42,7 @@
 
 ---
 
-## 二、`L2` 单点原理微实验台层（`labs/` · 9 座独立微台 + 子印画室）
+## 二、`L2` 单点原理微实验台层（`labs/` · 8 座独立微台 + 子印画室）
 
 | 领域 | 目录名 | 微台名称与核心实验 | 源码路径 | 在线直玩网址 |
 | :---: | :--- | :--- | :--- | :--- |
@@ -52,13 +52,12 @@
 | **`[M]`** | `impasto-hotel` | **油画着色、电梯转场与门缝声场微台**（含《云上点彩》） | [`labs/impasto-hotel/`](labs/impasto-hotel/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/labs/impasto-hotel/index.html)** · [云上点彩 ↗](https://whs-blip.github.io/gewu-workbench/labs/impasto-hotel/points/index.html) |
 | **`[M]`** | `diorama-cinema` | **尺度、定格抽帧与声画发条微台**（12fps vs 60fps） | [`labs/diorama-cinema/`](labs/diorama-cinema/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/labs/diorama-cinema/index.html)** |
 | **`[M]`** | `lie-factor` | **一秒戳穿数据谎言台**（`LF=1.000` vs `2.778`） | [`labs/lie-factor/`](labs/lie-factor/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/labs/lie-factor/index.html)** |
-| **`[C]`** | `action-to-hardware` | **动作到硬件选型微台**（动作与传感器选型盲测） | [`labs/action-to-hardware/`](labs/action-to-hardware/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/labs/action-to-hardware/index.html)** |
 | **`[C]`** | `wing-pcb-fit` | **翼下显隐、接口追踪与光色微台**（J1–J4 四步追踪） | [`labs/wing-pcb-fit/`](labs/wing-pcb-fit/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/labs/wing-pcb-fit/index.html)** |
 | **`[C]`** | `paper-fold` | **折纸机关与闭合微台**（起折刚度、越边与纸厚余量） | [`labs/paper-fold/`](labs/paper-fold/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/labs/paper-fold/index.html)** |
 
 ---
 
-## 三、`L3` 破箱完整实玩特展与工业资产层（`special/` · 15 座旗舰单元）
+## 三、`L3` 破箱完整实玩特展与工业资产层（14 座旗舰单元）
 
 | 领域 | 目录名 | 作品名称与版本 | 源码路径 | 在线直玩网址 |
 | :---: | :--- | :--- | :--- | :--- |
@@ -75,5 +74,4 @@
 | **`[C]`** | `pointcloud-island` | **《点彩成岛 · 细彩版》画作立体块与 3D 打印工坊** | [`special/pointcloud-island/`](special/pointcloud-island/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/special/pointcloud-island/index.html)** |
 | **`[C]`** | `lingfu-pcb` | **《灵凫 · 翼下藏光》自绘羽脉 PCB 工坊 R1** | [`special/lingfu-pcb/`](special/lingfu-pcb/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/special/lingfu-pcb/index.html)** |
 | **`[C]`** | `banquet-popup` | **《一拉就开席》三跨页无电家宴立体书 R2** | [`special/banquet-popup/`](special/banquet-popup/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/special/banquet-popup/index.html)** |
-| **`[C]`** | `blueprint-brief` | **《檐兽》开源硬件产品蓝图立项台** | [`special/blueprint-brief/`](special/blueprint-brief/) | **[在线试玩 ↗](https://whs-blip.github.io/gewu-workbench/special/blueprint-brief/index.html)** |
-| **`[X]`** | `yanshou-r2-unity` | **《檐兽》青釉螭吻 · 五件拆合与 R2 模型资产** | [`special/yanshou-r2-unity/`](special/yanshou-r2-unity/) | **[3D 展物台 ↗](https://whs-blip.github.io/gewu-workbench/portal/yanshou/live.html)** · [制作档案](https://whs-blip.github.io/gewu-workbench/special/yanshou-r2-unity/index.html) |
+| **`[C]`** | `C2-01` | **《檐兽 · 脊上回眸》** 青釉螭吻、五件拆合与制作档案 | [`portal/yanshou/`](portal/yanshou/) | **[进入 3D 展台 ↗](https://whs-blip.github.io/gewu-workbench/portal/yanshou/live.html)** |

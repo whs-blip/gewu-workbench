@@ -15,10 +15,10 @@
       "patina-codex"
     ],
     "labs": {
-      "delivered": 15,
+      "delivered": 14,
       "p2a": 8,
       "p2b": 3,
-      "total": 26
+      "total": 25
     },
     "specials": {
       "delivered": 16,
@@ -628,7 +628,7 @@
         },
         {
           "branchId": "C2-01",
-          "foundation": "檐兽 · 从屋脊到书桌（第 13、14、16 章 · ST-08）",
+          "foundation": "屋脊上的青釉螭吻（第 13、14、16 章 · ST-08）",
           "coreIds": [
             "C-01",
             "C-02",
@@ -639,39 +639,13 @@
             "M03",
             "M04"
           ],
-          "lab": {
-            "path": "labs/action-to-hardware/index.html",
-            "title": "动作选型与去皮盲测微台",
-            "phase": "P2-A",
-            "status": "delivered",
-            "l3Task": "只看动作，先试试一只镇纸怎样回应轻抚，再比较无电纸艺、曲木电路和端侧伴侣的取舍。"
-          },
           "special": {
             "path": "portal/yanshou/live.html",
-            "explainer": "special/blueprint-brief/explainer.html",
-            "title": "《檐兽》青釉雕塑与桌面伴侣",
+            "title": "檐兽 · 脊上回眸",
             "phase": "P2-A",
             "status": "delivered",
-            "summary": "转动青釉檐兽，逆光看釉层的开片。沿四道斜缝展开五件，翻看切面，再将它们合拢。",
-            "label": "进入 3D 展台",
-            "resources": [
-              {
-                "label": "伴侣蓝图",
-                "path": "special/blueprint-brief/index.html"
-              },
-              {
-                "label": "五件雕塑",
-                "path": "special/yanshou-r2-unity/index.html"
-              },
-              {
-                "label": "内部布局",
-                "path": "special/blueprint-brief/index.html?plate=xray-layout"
-              },
-              {
-                "label": "4K 图版",
-                "path": "special/blueprint-brief/plates.html"
-              }
-            ]
+            "summary": "旋转青釉螭吻，找出卷脊下的小兽。沿四道斜缝拆开五件，翻看切面，再让鳞纹接回原处。",
+            "label": "进入 3D 展台"
           }
         },
         {

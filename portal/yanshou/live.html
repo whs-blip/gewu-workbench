@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>檐兽 · 青釉螭吻｜格物工坊</title>
+  <title>檐兽 · 脊上回眸｜格物工坊</title>
   <meta name="theme-color" content="#091211">
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="./stage.css">
+  <link rel="stylesheet" href="./stage.css?v=2">
 </head>
 <body>
   <header>
@@ -30,14 +30,19 @@
   <main id="booth" data-mode="whole">
     <canvas id="view" aria-label="檐兽三维展台。拖动旋转，滚轮或双指缩放，双击釉面近看，空格拆合，R 复位。" tabindex="0"></canvas>
     <section class="label">
-      <div class="kicker"><i></i> 第三篇 <span>／</span> 器物与人</div>
+      <div class="kicker"><i></i> 第三篇 <span>／</span> 青釉螭吻</div>
       <h1>檐兽<b>守脊</b></h1>
-      <h2 id="topic">青釉螭吻</h2>
-      <p id="story">卷脊上藏着一只回首的小兽。<br>顺着鳞纹，找一找它的眼睛。</p>
+      <h2 id="topic">脊上回眸</h2>
+      <p id="story">一双眼睛望着檐下。<br>顺着鳞纹，找找另一双。</p>
       <div id="picker" hidden aria-label="选择雕塑部件"></div>
+      <label id="spread" hidden>
+        <span>分缝</span>
+        <input id="amount" type="range" min="0" max="100" value="100" aria-label="五件展开程度">
+        <output for="amount">100%</output>
+      </label>
       <div class="cta">
         <button id="split"><span>拆成五件</span><svg viewBox="0 0 24 24"><path d="M3 12h18m-6-6 6 6-6 6"/></svg></button>
-        <button id="info">展签 <span>＋</span></button>
+        <button id="seek">寻小兽 <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15 15 6 6"/></svg></button>
       </div>
     </section>
     <button id="dial" aria-label="转到另一面" title="转到另一面"><svg viewBox="0 0 82 82"><g id="ticks"></g><path d="M41 1v7m-2-2 2 2 2-2"/></svg><output>0°</output></button>
@@ -52,19 +57,25 @@
         <i></i>
         <button id="reset" title="视角复位 (R)" aria-label="视角复位"><svg viewBox="0 0 24 24"><path d="M4 5v5h5M4 10a8.5 8.5 0 1 1 .5 6"/></svg><span>复位</span></button>
       </div>
-      <button id="status" title="查看作品与模型来源">三维展台</button>
+      <button id="status" title="查看作品与模型来源" aria-haspopup="dialog">展签 ＋</button>
     </section>
     <div id="loading" role="status"><div><strong>檐兽</strong><i></i><span>正在装配五件青釉</span></div></div>
   </main>
   <dialog aria-labelledby="title">
     <form method="dialog"><button title="关闭展签" aria-label="关闭展签">×</button></form>
-    <div class="kicker"><i></i> 格物工坊　／　C2-01</div><h2 id="title">檐兽 · 青釉螭吻</h2>
+    <div class="kicker"><i></i> 格物工坊　／　C2-01</div><h2 id="title">檐兽 · 脊上回眸</h2>
     <p id="provenance"></p>
     <dl><dt>形制</dt><dd>四道斜缝，五件合为一兽</dd><dt>尺度</dt><dd id="size"></dd><dt>网格</dt><dd id="triangles"></dd><dt>釉面</dt><dd id="surface"></dd></dl>
     <p>拆开后，点选任意一件就能单独翻看切面。选择「全部」回到分件全景。想看釉层反光，切到「近观」再换一束侧光。</p>
     <p class="help">右键或双指平移，空格拆合，R 复位。<br>向下翻转时，展座会自动让开。</p>
-    <a href="../../special/yanshou-r2-unity/index.html" class="archive">原作与制作档案 ↗</a>
+    <details class="archive">
+      <summary>制作档案</summary>
+      <p>从屋脊到书桌，创作中曾设想让檐兽在掌下回应轻抚。早期手稿保留了这段探索。展台上的青釉雕塑由五件数字模型拼合而成。</p>
+      <a href="../../special/yanshou-r2-unity/index.html?archive=1">五件分模与原作尺寸 ↗</a>
+      <a href="../../special/blueprint-brief/explainer.html">造型考据与设计手稿 ↗</a>
+      <a href="../../special/blueprint-brief/plates.html">早期蓝图图版 ↗</a>
+    </details>
   </dialog>
-  <script type="module" src="./stage.js"></script>
+  <script type="module" src="./stage.js?v=2"></script>
 </body>
 </html>

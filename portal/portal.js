@@ -540,20 +540,22 @@ function renderTreeCards() {
       card.append(l1Row);
 
       // L2 Lab + L3 micro-task (never render empty/dead link for planned items)
-      const labDelivered = hasEntry(br.lab?.path);
-      const l2Row = el('div', '', 'branch-row');
-      l2Row.append(el('span', 'L2/L3 基础微台', 'tier-tag ' + (labDelivered ? 'is-live' : 'is-plan')));
-      const l2Body = el('div', '', 'branch-detail');
-      const l2Head = el('div', '', 'branch-item-head');
-      l2Head.append(el('b', br.lab.title), el('span', phaseLabel(br.lab.phase, labDelivered), 'phase-pill ' + (labDelivered ? 'live' : br.lab.phase.toLowerCase())));
-      l2Body.append(l2Head, el('p', br.lab.l3Task, 'branch-note'));
-      if (labDelivered) {
-        const a = el('a', '进入微台 ↗', 'button primary sm');
-        a.href = '../' + relative(br.lab.path);
-        l2Body.append(a);
+      if (br.lab) {
+        const labDelivered = hasEntry(br.lab?.path);
+        const l2Row = el('div', '', 'branch-row');
+        l2Row.append(el('span', 'L2/L3 基础微台', 'tier-tag ' + (labDelivered ? 'is-live' : 'is-plan')));
+        const l2Body = el('div', '', 'branch-detail');
+        const l2Head = el('div', '', 'branch-item-head');
+        l2Head.append(el('b', br.lab.title), el('span', phaseLabel(br.lab.phase, labDelivered), 'phase-pill ' + (labDelivered ? 'live' : br.lab.phase.toLowerCase())));
+        l2Body.append(l2Head, el('p', br.lab.l3Task, 'branch-note'));
+        if (labDelivered) {
+          const a = el('a', '进入微台 ↗', 'button primary sm');
+          a.href = '../' + relative(br.lab.path);
+          l2Body.append(a);
+        }
+        l2Row.append(l2Body);
+        card.append(l2Row);
       }
-      l2Row.append(l2Body);
-      card.append(l2Row);
 
       // L4 Special showcase (live links ONLY when verified present in manifestPaths)
       const spDelivered = Boolean(br.special?.path && manifestPaths.has(br.special.path));
@@ -568,12 +570,6 @@ function renderTreeCards() {
         const a = el('a', (br.special.label || '进入体验') + ' ↗', 'button primary sm');
         a.href = '../' + relative(br.special.path);
         acts.append(a);
-        for (const {label, path} of br.special.resources || []) {
-          if (!hasEntry(path)) continue;
-          const item = el('a', label + ' ↗', 'button ghost sm');
-          item.href = '../' + relative(path);
-          acts.append(item);
-        }
         if (br.special.explainer && manifestPaths.has(br.special.explainer)) {
           const e = el('a', '解剖长文', 'button ghost sm');
           e.href = '../' + relative(br.special.explainer);

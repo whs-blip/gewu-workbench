@@ -30,7 +30,6 @@ const UNIT_DOMAIN_MAP = {
   'labs/diorama-cinema': 'M',
   'labs/impasto-hotel': 'M',
   'labs/lie-factor': 'M',
-  'labs/action-to-hardware': 'C',
   'labs/paper-fold': 'C',
   'labs/wing-pcb-fit': 'C',
   'special/aftermath-diorama': 'G',
@@ -43,11 +42,9 @@ const UNIT_DOMAIN_MAP = {
   'special/hotel-1999': 'M',
   'special/scutari-walk': 'M',
   'special/banquet-popup': 'C',
-  'special/blueprint-brief': 'C',
   'special/lingfu-pcb': 'C',
   'special/phoenix-crown': 'B',
-  'special/pointcloud-island': 'C',
-  'special/yanshou-r2-unity': 'X'
+  'special/pointcloud-island': 'C'
 };
 
 async function cleanSystemJunk(dir) {
@@ -121,7 +118,7 @@ const l1Works = truth.cases
 
 const l2Labs = [];
 for (const slug of (await readdir(join(root, 'labs'))).sort()) {
-  if (slug.startsWith('.')) continue;
+  if (slug.startsWith('.') || slug === 'action-to-hardware') continue;
   const relDir = `labs/${slug}`;
   const entry = existsSync(join(root, relDir, 'index.html'))
     ? `${relDir}/index.html`
@@ -142,7 +139,7 @@ for (const slug of (await readdir(join(root, 'labs'))).sort()) {
 
 const l3Specials = [];
 for (const slug of (await readdir(join(root, 'special'))).sort()) {
-  if (slug.startsWith('.')) continue;
+  if (slug.startsWith('.') || slug === 'blueprint-brief' || slug === 'yanshou-r2-unity') continue;
   const relDir = `special/${slug}`;
   const entry = existsSync(join(root, relDir, 'index.html'))
     ? `${relDir}/index.html`
@@ -162,6 +159,15 @@ for (const slug of (await readdir(join(root, 'special'))).sort()) {
     explainer
   });
 }
+
+// The two prototypes and the model package are materials of one exhibit.
+const tree = JSON.parse(await readFile(join(root, 'portal/tree-registry.json'), 'utf8'));
+const yanshou = tree.directions.flatMap(d => d.branches).find(b => b.branchId === 'C2-01');
+l3Specials.push({
+  id: yanshou.branchId, slug: 'yanshou', layer: 'L3', domain: 'C',
+  title: yanshou.special.title, dir: 'portal/yanshou', entry: yanshou.special.path,
+  explainer: yanshou.special.path + '#label'
+});
 
 const largeFiles = await findLargeFiles(root);
 const ignoredLines = new Set(

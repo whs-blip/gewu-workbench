@@ -24,8 +24,8 @@
     },
     {
       "path": "CATALOG.md",
-      "size": 12525,
-      "sha256": "583eb5bc953a2046a508f0fc3b1e11e717b21a05e006ff52356828aa6edfe0a8"
+      "size": 11881,
+      "sha256": "322155167930377320c1d6111781f8ad75a2fd1676d7f92085a1473569f3ad1f"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -54,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "size": 10082,
-      "sha256": "2c3198f8346bb9eeb5500d743e57ea05a55bf518b6cff983109e0e1127f14248"
+      "size": 9796,
+      "sha256": "be3c1cf6e7f37c13649b475b1cfecf9737a7a5c864d572bf21caa4327f227467"
     },
     {
       "path": "SKILL.md",
@@ -189,8 +189,8 @@
     },
     {
       "path": "docs/catalog.json",
-      "size": 13890,
-      "sha256": "5d7ca101975ac870956145eaaaf34bd395d797f968a2d553f8c784812f180b28"
+      "size": 13173,
+      "sha256": "91fb4f8c934d986fec17bd6509dccc2ef6c163a26a0e9d10fcefd88ff9da0a88"
     },
     {
       "path": "docs/g1_telemetry.json",
@@ -279,8 +279,8 @@
     },
     {
       "path": "labs/action-to-hardware/index.html",
-      "size": 665,
-      "sha256": "5cdc1e8e57040c6b1a51cb48064c8f5df88870865aa0415b53d09f311e6cb0d3"
+      "size": 725,
+      "sha256": "3f1fdae9ee9967e42c9d9d2e850894b9fdefc0b24e3083a7492bee61976d75f3"
     },
     {
       "path": "labs/action-to-hardware/preview.webp",
@@ -789,8 +789,8 @@
     },
     {
       "path": "portal/index.html",
-      "size": 57587,
-      "sha256": "ae3d1cbfd1bed8fb8cd1f9ef42077cfc6cda59de778e5d055a04fca61932e48a"
+      "size": 46163,
+      "sha256": "5f3c2a7682b9880456d449e421633b7704a5f8a8f8f4083de06454586f881ced"
     },
     {
       "path": "portal/manifest.mjs",
@@ -804,8 +804,8 @@
     },
     {
       "path": "portal/portal.js",
-      "size": 30667,
-      "sha256": "599058a55d7ae5fa7c5198c6f1db7f8deaac3cfb1c17776045a4f392ad70e218"
+      "size": 30464,
+      "sha256": "d2434118ffb68b4e4efa9c8a9bc59fbb2def0df95833de895ad543a5f139748f"
     },
     {
       "path": "portal/registry.json",
@@ -834,8 +834,8 @@
     },
     {
       "path": "portal/tree-registry.json",
-      "size": 39358,
-      "sha256": "5434888ebab71e1678f1ac6c6aaabc311b02b59cada331fb716a9ef3c516e124"
+      "size": 38321,
+      "sha256": "ee800c013708c5a9b0eb4afa29e4c879c58a01a91b695b2c81df0f41c7b47688"
     },
     {
       "path": "portal/yanshou/LICENSES.txt",
@@ -854,18 +854,18 @@
     },
     {
       "path": "portal/yanshou/exhibit.css",
-      "size": 12970,
-      "sha256": "f9dfa6aeced2b6ca7123d6e3f3690ce8b0b687f3c205e8e4f17e8452c73f4ff7"
+      "size": 977,
+      "sha256": "9d5592e76a94423a036cdbdb178a490bc33be24863425b2d7279185bcbc8d1c7"
     },
     {
       "path": "portal/yanshou/exhibit.js",
-      "size": 2508,
-      "sha256": "0392eef9e87126a063c5ab6c3c26ec439c7286ae41db20b69ee79d3f08327e9e"
+      "size": 459,
+      "sha256": "e1c3a2573181f331a117ec6685a89d64fe9dd6100e6d4c73adac02cf2cd866da"
     },
     {
       "path": "portal/yanshou/live.html",
-      "size": 4661,
-      "sha256": "79c3f67e9cabc7b79d54400821e49474d9cc762e2e9de66a99c2b77b9df36094"
+      "size": 5439,
+      "sha256": "12cd8a68a84123dd642183f9424452f4e518b58cc9971bc7fa995ee90e033a3b"
     },
     {
       "path": "portal/yanshou/model/YS_Chiwen_R2.glb",
@@ -909,13 +909,18 @@
     },
     {
       "path": "portal/yanshou/stage.css",
-      "size": 10531,
-      "sha256": "2f2c0a7ac969142475ffa829bd3c496500fa5d572ce893fce42b579a7d3361ee"
+      "size": 11342,
+      "sha256": "c4ff685185b38696f444a18b060d44c02ba4acdcfe28265028627866cac528a8"
     },
     {
       "path": "portal/yanshou/stage.js",
-      "size": 13374,
-      "sha256": "9f3a4d3cf865bd87b631343712591b6341a93b636d33f192cd5805635a2ebd6a"
+      "size": 14254,
+      "sha256": "ebc0fddbb6d03ca954fb4a6ce3ee899de879b6dfbd3b0c5ef64d07136f0fc949"
+    },
+    {
+      "path": "portal/yanshou/watcher.webp",
+      "size": 298698,
+      "sha256": "3c86d708b60814b6a9fa1d8aafdcab89f19d67ca22e236e511ca62a8d322ccb7"
     },
     {
       "path": "schemas/book_truth.schema.json",
@@ -939,8 +944,8 @@
     },
     {
       "path": "scripts/sync-catalog.mjs",
-      "size": 7840,
-      "sha256": "6a7f5e27b782992f9effc04e8103e22351941370ff9e4c74e2d9c00aa0f91de2"
+      "size": 8306,
+      "sha256": "b6d3b7b0feb2b919ff64f361fece4ffaeaa2b5e14d3b7b84fa1bac31f6427a34"
     },
     {
       "path": "serve.mjs",
@@ -2534,13 +2539,13 @@
     },
     {
       "path": "special/blueprint-brief/README.md",
-      "size": 3926,
-      "sha256": "225f9589020f1bd353e28a753e012526207ec27cf4404a4ad66cb9ed4065c0ff"
+      "size": 4167,
+      "sha256": "fc0964771a588e63fd413e13d0a09648a3b460fb9495271e0ee7308de43f3e4e"
     },
     {
       "path": "special/blueprint-brief/SHA256SUMS",
-      "size": 2817,
-      "sha256": "c13c5c66679203995253bc143d0c2bc99fdd4d654a7a5e33fd117aad6d720ae7"
+      "size": 2896,
+      "sha256": "c4dea60037fe1a3d226e36108b75d7e6bd123a1f0c090a918b7a9b45624f8cbb"
     },
     {
       "path": "special/blueprint-brief/SKILL.md",
@@ -2594,13 +2599,18 @@
     },
     {
       "path": "special/blueprint-brief/explainer.html",
-      "size": 3912,
-      "sha256": "9083682f2b7c9de1c8cff5f397744e6276d7cd7dbc08101dc339e3e3dea35aee"
+      "size": 3972,
+      "sha256": "48412b359f748f5d07a8ad214d8768f1a41be62d0b1bb135d0c02871b60e7d6e"
     },
     {
       "path": "special/blueprint-brief/index.html",
-      "size": 512,
-      "sha256": "72812ef41c126b9d943072c404510c12a9b914c959fd0bd0766ef910c0cbe76a"
+      "size": 572,
+      "sha256": "d8293f83f5118721b539bcc0cba925deb904ac3304947f0ba43d4066f897e62f"
+    },
+    {
+      "path": "special/blueprint-brief/package.json",
+      "size": 44,
+      "sha256": "a51bff776fdd53226e2e67d8f654d17dadfe3decc8bf8bf869cba3aff9813826"
     },
     {
       "path": "special/blueprint-brief/plates.html",
@@ -2659,8 +2669,8 @@
     },
     {
       "path": "special/blueprint-brief/serve.mjs",
-      "size": 2073,
-      "sha256": "b9936b55d81d10be506fcba32df96d86a5868b9134f43c4fc4930e6a053cacd6"
+      "size": 2263,
+      "sha256": "ec8e52891f92b947df71fc811fe2fedeb8b5ce9664e8599a271a084d3148a274"
     },
     {
       "path": "special/blueprint-brief/tests/browser.mjs",
@@ -2674,8 +2684,8 @@
     },
     {
       "path": "special/blueprint-brief/verify.mjs",
-      "size": 12113,
-      "sha256": "e61e728b8ef5a238e3561c8f55c80e97a6e6d3e68891ba4eee68fdfa78550f1c"
+      "size": 12133,
+      "sha256": "afd50400a5853f2a154c9237cf8eecdfb2501d55f3e04b24167548c74402f321"
     },
     {
       "path": "special/cat-express/CREDITS.md",
@@ -5684,8 +5694,8 @@
     },
     {
       "path": "special/yanshou-r2-unity/index.html",
-      "size": 7008,
-      "sha256": "2c35086782fa3da2ba496848d1323975a92ee96aaac92e6c138fd11a7afabc73"
+      "size": 7071,
+      "sha256": "d288023fbde38776b72806b4703d83f57c1946d51d46814f42b1a7ba755efcc6"
     },
     {
       "path": "src/bell-motion.js",
