@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta name="AIGC" content='{"AIGC":{"Label":"1","ContentProducer":"OpenAI","ProduceID":"UP1-R3-47da-9a08-manual","ReservedCode1":"","ContentPropagator":"OpenAI","PropagateID":"UP1-R3-47da-9a08-manual","ReservedCode2":""}}'>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>风灯如何截住一场雪 · 导论 03</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f5f7f6;color:#142a32;max-width:1120px;padding:0 6vw 6vw;font:16px/1.85 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}header,nav,footer{display:flex;justify-content:space-between;align-items:center;gap:20px}header,footer{padding:23px 0;font-size:13px;border-bottom:1px solid #c4d3d0;flex-wrap:wrap}a{color:#006f68;text-underline-offset:4px}h1,h2{font-family:"Noto Serif CJK SC","Songti SC",serif;line-height:1.35}h1{font-size:clamp(31px,4.8vw,58px);margin:46px 0 10px}h2{font-size:25px;margin:38px 0 12px}h2 span,b{color:#016f63}p{margin:10px 0 18px}img{display:block;width:100%;border-radius:3px}figure{margin:31px 0}figcaption{padding:7px 0;font-size:13px;color:#465f68}code,pre{font:14px/1.8 ui-monospace,monospace}pre{background:#0b2735;color:#daf2ef;padding:22px;white-space:pre-wrap;word-break:break-word;border-left:4px solid #e4aa59}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:10px 8px;text-align:left;border-bottom:1px solid #c5d3d0;vertical-align:top}td:first-child{white-space:nowrap}details{margin:22px 0}summary{cursor:pointer;color:#006f68}footer{border-top:1px solid #c4d3d0;border-bottom:0}
+</style></head>
+<body>
+<header><b>格物工坊　/　导论 03</b><nav><a href="./">握灯入江</a><a href="../../labs/time-cone/">微原理台 ↗</a></nav></header>
+<main>
+<h1>风灯如何截住一场雪</h1>
+<p>试着把光从一颗水滴上移开。水滴停在半空，速度仍保存在内存中。再照一次，它从刚才的位置接着落。过桥用的也是这个办法。</p>
+<figure><a href="./"><img alt="风灯扫过冰浪，暖光穿过飞雪照亮木绞盘" src="assets/previews/game.webp"></a><figcaption>图 1　默认视角。光束越过左侧浪尖，绞盘在栈桥尽头。</figcaption></figure>
+<details><summary>放大看模型 · 三处值得停灯的细节</summary>
+<p><a href="evidence/01-frost.png">渡口 4K 原图</a>　看右下角的提梁风灯。从屋檐形的铜顶数到下方的六块霜玻璃，能看见里面另有灯芯和油盏。熄灯后，铜圈和铆钉仍能映出冷光。</p>
+<p><a href="evidence/04-ice.png">踏冰 4K 原图</a>　对照远处的雁阵。回到第一幕，把光从近景苍鹭身上移开。翼尖相对翼根有相位差，两节翼共用同一只局部时钟。再照亮时，刚才的弯折会接着展开。</p>
+<p><a href="evidence/05-dissolve.png">孤舟 4K 原图</a>　沿船舷找铆钉、绳圈和竹篓。细看斗笠的压雪边缘，再观察金色波前经过时，哪一段水面先亮起来。</p>
+</details>
+<h2>沿江走一遍</h2>
+<p>移动指针或单指拖动转向。滚轮上滚、两指分开或按减号收窄，反向操作或按等号放宽。右键或 L 切换灯，M 切换声音，X 观察时间场，R 重来。也可以用方向键移动光束。触屏可使用底部灯钮和动作钮。</p>
+<table><thead><tr><th>位置</th><th>操作</th><th>观察</th></tr></thead><tbody>
+<tr><td>渡口</td><td>收至 16° 以内，照绞盘直到船靠岸。</td><td>缆绳收短。按空格登船。</td></tr>
+<tr><td>断口</td><td>照桅根，角度进入 ±4.6° 时熄灯或移开。</td><td>断桅停在六米断口上。按空格过桥。</td></tr>
+<tr><td>浮冰</td><td>打开灯，追随冰块。冰面落在 0.76–1.30 m 时停灯。</td><td>金环标记 1.03 m。按空格踏冰。</td></tr>
+<tr><td>江心</td><td>重新点灯，持续照亮蓑翁身旁的主灯。</td><td>看金环经过鸟群，听箫声和江涛。</td></tr>
+</tbody></table>
+<p>早停可续照，越过窗口会回到本步起点。过关镜头沿预设路线行进。<a href="./?free=1">沙盒</a>允许随时切换四个视点，按 1–4 选择位置，WASD 平移，Q、E 改变高度。切换模式会重新载入场景。</p>
+<h2><span>3.1</span>　光锥给每个位置一只钟</h2>
+<p>令 r 为采样点到灯芯的距离，a 为入射方向与光轴的夹角余弦。S 是三次平滑阶跃。余弦随角度增大而减小，所以外锥的余弦放在前面。</p>
+<pre>r = |p − c|
+a = dot((p − c) / r, d)
+S(l,h,x) = q²(3 − 2q)     q = clamp((x − l) / (h − l), 0, 1)
+
+A = S(cos θ_outer, cos θ_inner, a)
+B = 1 − S(R / 4, R, r)
+s = Δt(p) = clamp(A × B, 0, 1)</pre>
+<p>灯芯本身没有方向，取 s = 0。θ 为外半角，内半角取 0.61θ。在内锥和前四分之一射程内，s 为 1。在射程的 5/8 处，B 为 0.5。若同时位于角向衰减的中点，s 变成 0.25。CPU 和 TSL 调用同一个核函数，距离项采用升序边界，再取补值。</p>
+<figure><img alt="两层时间等值面、涡街流线和局部步长读数" src="assets/previews/xray.webp"><figcaption>图 2　X 打开透视。青色表示 0.25，琥珀色表示 0.75。圆截面在射程末端收拢。</figcaption></figure>
+<p>X 的数值取自准星与当前机关深度平面的交点，沙盒固定取镜头前方 7.5 m。线框反解手灯的局部场，主灯引发的全江扩散单独显示为金环。涡线以交替异号的平滑涡核近似障碍物尾流，可透过水面观察。它是卡门涡街的运动学示意，未计算真实河道的压力与黏性。</p>
+<h2><span>3.2</span>　收窄时，什么量守恒</h2>
+<p>微台固定光通量 Φ = 1 lm。将角向权重在半球积分得到有效立体角 Ω。三次阶跃在过渡带的平均权重为一半，故 Ω = 2π[1 − (cos θ_inner + cos θ_outer)/2]。轴向光强 I = Φ / Ω。将光束从 48° 收至 8°，试着预测光强增大的倍数。</p>
+<p>游戏的焦距手感另行设计。令 u = (θ − 8°) / 40°，倍率为 1.5 − 0.8u，射程为 34 − 20u 米。光强与时间倍率的单位不同，后者是人为设定。</p>
+<h2><span>3.3</span>　慢帧会漏掉什么</h2>
+<pre>dt_local = min(0.05, max(0, dt_raw × s × rate))
+v_next = v + gravity × dt_local
+p_next = p + v_next × dt_local</pre>
+<p>输入 0.25 s，以 5 m/s 运动的小球一步跨过 1.25 m。若只检查落点，它会漏掉位于 0.91–1.19 m 的挡板。微台让两条轨迹都运行 0.5 s，细步方案分五步消耗每段 0.25 s。主场景对每帧乘过倍率的局部增量做最终封顶，丢弃多余时间。低帧率会放慢进度。对任意薄墙仍可能穿透，连续碰撞检测可进一步处理。</p>
+<h2><span>3.4</span>　冻结、余韵和可重复的回退</h2>
+<p>飞雪、水珠、浪面网格、苇丛和鸟各自积分。绞盘、桅杆和冰块用机关采样点驱动整体，过关时锁定相应姿态。右键熄灯，暗区位置及速度不再推进。再按一次，保留的速度继续生效。微台保存 77 个示踪点在 0、0.25、0.50 s 的状态。点 V1，重复推进，比较新坐标与上一版的最大距离。</p>
+<p>声音有意慢半拍。噪声经带通滤波形成风、苇叶与低浪。水声用重叠颗粒分别控制读取速度与音高，视线所指深度的变化提供径向速度近似。离开水域或熄灯时，已有声音在 180 ms 内降调并收至零。首次播放需要点击声音按钮。主灯一旦点燃，波前所过之处由主灯接管，手灯无法再冻结这些区域。</p>
+<figure><img alt="江心主灯点燃，金色波前穿过孤舟" src="assets/previews/dissolve.webp"><figcaption>图 3　主灯从江心以 4.1 m/s 向外传播。局部场与波前后的解冻权重取较大值。</figcaption></figure>
+<details><summary>如何核对浏览器读回数据</summary>
+<p>从本页所在目录启动服务。在本页的浏览器开发者控制台依次运行下列代码。强制 WebGL2 的一行用于核对回退路径。若机器只支持 WebGL2，前两次返回的后端名称相同。</p>
+<pre>const test = await import('./tests/probe.mjs')
+await test.fieldProbe()
+await test.fieldProbe(true)
+await test.soundProbe()</pre>
+<p>每轮渲染 80 个测试像素，每像素用三个通道分别保存角度、距离和组合值。比较 8 位读回值与 CPU 的浮点数。音频探针在离线上下文施加同一停带包络，比较起始段与尾段的均方根和过零次数。该测试无法衡量真实耳机、扬声器或听众体验。</p>
+<p><a href="EVIDENCE.json">实测记录</a>　<a href="KNOBS.json">参数索引</a>　<a href="CREDITS.md">来源与许可</a></p></details>
+</main>
+<footer><span>格物工坊　/　AI 生成</span><a href="../../labs/time-cone/">进入四格实验 →</a></footer>
+</body></html>

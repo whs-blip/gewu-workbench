@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta name="AIGC" content='{"AIGC":{"Label":"1","ContentProducer":"OpenAI","ProduceID":"UP1-R3-47da-9a08-game-html","ReservedCode1":"","ContentPropagator":"OpenAI","PropagateID":"UP1-R3-47da-9a08-game-html","ReservedCode2":""}}'>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#091825">
+<title>刹那风灯 · 照到哪儿时间才流动｜格物工坊</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="world" aria-label="冻结的寒江。移动光束解冻，滚轮调角，右键熄灯"></canvas>
+<div class="vignette"></div>
+<div id="hud">
+<header>
+ <div class="signature"><span class="seal">格物<br>工坊</span><div><h1>刹那风灯</h1><div class="english">LANTERN OF STILL TIME</div></div></div>
+ <nav>
+ <button id="audio" title="声音 M"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="quiet" d="m16 10 5 5m0-5-5 5"/><path class="loud" d="M16 9q3 3 0 6m3-9q5 6 0 12"/></svg><span>记得开声音🌻</span></button>
+ <button id="mode" title="在自由沙盒与三幕旅程间切换"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 7-2 7-6 3 2-7z"/></svg><span>沙盒</span></button>
+ <a href="../../labs/time-cone/" aria-label="去微原理台"><svg viewBox="0 0 24 24"><path d="M9 3h6m-5 0v6l-6 10q-.5 2 2 2h12q2.5 0 2-2L14 9V3M7 14h10"/></svg><span>微原理台</span></a>
+ <a class="help" href="explainer.html" title="玩法和原理" aria-label="玩法和原理">?</a>
+ </nav>
+</header>
+<div id="aim"><i></i></div>
+<div id="mark" hidden><i></i><span></span></div>
+<section id="measure" hidden>
+ <div class="micro">FIELD &nbsp; / &nbsp; <b id="backend"></b></div>
+ <strong>局部时间场</strong>
+ <div id="sample"></div>
+ <div class="bar"><i></i></div>
+ <div class="barKey"><span>0</span><span>dt ≤ 0.05 s</span></div>
+ <div class="levels"><b>◇ 0.25</b>　<em>◇ 0.75</em>　等值面</div>
+ <div id="stream">交替涡列 · 水下流线</div>
+</section>
+<footer>
+ <section class="task"><div class="track"><span id="act"></span><i></i><i></i><i></i></div>
+  <div class="goal"><strong id="title"></strong><span id="state"></span></div>
+  <div id="hint"></div>
+ </section>
+ <button id="go" hidden></button>
+ <div class="tools">
+  <button id="light"><kbd>右键</kbd><span>熄灯</span></button>
+  <button id="xray"><kbd>X</kbd><span>透视</span></button>
+  <button id="reset" title="从头开始"><kbd>R</kbd><span>重来</span></button>
+ </div>
+ <div class="dial">
+  <div><label for="angle">光锥</label> <output id="degrees">18°</output><span id="rate">1.30×</span></div>
+  <input type="range" id="angle" min="8" max="48" step="1" value="18" aria-label="光锥外半角">
+ </div>
+</footer>
+</div>
+<div id="byline">AI 生成</div>
+<aside id="loading">寒江凝息</aside>
+<script type="module" src="./main.mjs"></script>
+</body></html>
