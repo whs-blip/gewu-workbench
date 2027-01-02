@@ -9,6 +9,7 @@
 *.blend binary
 *.fbx binary
 *.glb binary
+*.drc binary
 *.ply binary
 *.stl binary
 *.pdf binary

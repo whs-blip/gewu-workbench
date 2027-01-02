@@ -9,7 +9,25 @@ const V=T.Vector3;
 
 export async function loadArtifact(scene,compact){
   const gltf=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
-  const {scene:model}=await gltf.loadAsync('./model/YS_Chiwen_R2.glb');
+  const data=document.querySelector('#model');
+  let block;
+  if(data){
+    const str=atob(data.textContent.trim());
+    const bytes=new Uint8Array(str.length);
+    for(let i=0;i<str.length;i++)bytes[i]=str.charCodeAt(i);
+    data.remove();block=bytes.buffer;
+    const link=document.getElementById('export');
+    if(link){
+      const url=URL.createObjectURL(new Blob([block],{type:'model/gltf-binary'}));
+      link.href=url;
+      window.addEventListener('pagehide',e=>{if(!e.persisted)URL.revokeObjectURL(url)});
+    }
+  }else{
+    const response=await fetch('./YS_Chiwen_R2.glb');
+    if(!response.ok)throw Error('无法读取 YS_Chiwen_R2.glb');
+    block=await response.arrayBuffer();
+  }
+  const {scene:model}=await gltf.parseAsync(block,'');
   const parts=[];
   model.updateMatrixWorld(true);
   model.traverse(o=>{if(o.isMesh)parts.push(o)});

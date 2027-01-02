@@ -15,17 +15,17 @@
       "patina-codex"
     ],
     "labs": {
-      "delivered": 14,
+      "delivered": 17,
       "p2a": 8,
       "p2b": 3,
-      "total": 25
+      "total": 28
     },
     "specials": {
-      "delivered": 16,
+      "delivered": 18,
       "p2a": 2,
       "p2b": 5,
       "p3": 3,
-      "total": 26
+      "total": 28
     }
   },
   "icebreaker": {
@@ -42,6 +42,35 @@
       "name": "创新游戏设计",
       "domain": "虚拟规则自洽界（第 5–8 章 · G1–G7 / M1–M8）",
       "branches": [
+        {
+          "branchId": "B-UP1",
+          "foundation": "聚光圆锥局部时间场 Δt(p) × 8°–48° 立体角光通量守恒 × 冻浪凝桅搭桥与 dt ≤ 0.05 s 封顶（导论第 3 章高阶升维 × 第 5–6 章）",
+          "coreIds": [
+            "B-03",
+            "G-01",
+            "G-02"
+          ],
+          "motifIds": [
+            "M01",
+            "M05",
+            "M07"
+          ],
+          "lab": {
+            "path": "labs/time-cone/index.html",
+            "title": "《光锥局部时间场、步长封顶与惯性余韵微台》",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 一束光，两道边界：拖动二维手电观察 400 粒子 Δt(p) 解冻边界，调节 8°↔48° 验证立体角光通量天平，故意拉大 dt=0.25s 对比封顶保护。"
+          },
+          "special": {
+            "path": "special/still-lantern/index.html",
+            "explainer": "special/still-lantern/explainer.html",
+            "title": "《刹那风灯 · 照到哪儿时间才流动》（R3）",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R3 实机已入库：暴雪寒江怒浪、飞雪与苍鹭冻结于零时，手持黄铜聚焦风灯照哪儿哪儿才解冻流淌；三幕闯关（收窄 16° 解冻绞盘 → 单点照落断桅即时熄灯凝作 6m 独木桥 → 引燃孤舟主灯唤醒万里寒江）⇄ 沙盒态，配 X 光等值面与磁带停声合成。"
+          }
+        },
         {
           "branchId": "G-I",
           "foundation": "即时手感 × 风险止盈（G1/G5 · M2/M3/M4）",
@@ -214,7 +243,7 @@
       "branches": [
         {
           "branchId": "M2-01",
-          "foundation": "视觉基因不变量 × 16 张亚洲城市海报穿屏破纸与星环变阵（第 9 章当代主案 · 上篇）",
+          "foundation": "视觉基因不变量 × 12 张展陈亚洲城市海报（含 8 组破纸分层）穿屏破纸与星环变阵（第 9 章当代主案 · 上篇）",
           "coreIds": [
             "M-01"
           ],
@@ -224,17 +253,17 @@
           ],
           "lab": {
             "path": "special/asia-city/original/Asia-City.html",
-            "title": "《ASIA CITY》原始平面互动研究台（16 张海报穿屏前态）",
+            "title": "《ASIA CITY》原始平面互动研究台（4 幅基础轮播穿屏前态）",
             "phase": "P2-A",
             "status": "delivered",
-            "l3Task": "L3 · 16 张亚洲城市海报动态对照：核验暖白纸基（7.07:1 AAA）、朱红视觉焦标与字体骨架在平面到立体的不变量守恒。"
+            "l3Task": "L3 · 亚洲城市海报动态对照：核验纯色暖白纸基（7.07:1 AAA）、朱红视觉焦标与字体骨架在平面到立体的不变量守恒。"
           },
           "special": {
             "path": "special/asia-city/index.html",
             "title": "《ASIA CITY · 海报突破纸面》上篇（第 1–3 幕视觉基因与星环变阵 · R2.2.1）",
             "phase": "P2-A",
             "status": "delivered",
-            "summary": "R2.2.1 实机已入库并修复双壁 UV 镜像：16 张亚洲城市文化国际海报从静帧展壁破纸立起、列阵成星环，横向拖曳可逐帧检视平面版式与三维光影基因守恒。"
+            "summary": "R2.2.1 已入库并修复双壁 UV 镜像：12 张亚洲城市文化国际海报（配 8 组破纸分层资产）从静帧展壁破纸立起、列阵成星环，横向拖曳可逐帧检视平面版式与三维光影基因守恒。"
           }
         },
         {
@@ -266,7 +295,7 @@
         },
         {
           "branchId": "M2-03",
-          "foundation": "只读热岛台账 × 谎言因子与 L1–L4 红蓝铅笔 Diff 审稿（第 11 章当代主案）",
+          "foundation": "只读热岛台账 × 谎言因子与四档红蓝铅笔 Diff 审稿（第 11 章纸上方案 · S1，尚未上线）",
           "coreIds": [
             "M-02",
             "M-03"
@@ -277,18 +306,18 @@
           ],
           "lab": {
             "path": "labs/honest-chart-diff/index.html",
-            "title": "诚实图表与 AI 审稿微台",
+            "title": "诚实图表与 AI 审稿微台（规划中 · 课堂请用 LAB-L04 一秒戳穿数据谎言台）",
             "phase": "P2-A",
             "status": "planned",
-            "l3Task": "L3 · 遮数估倍数 11A、亲手拖断纵轴看 LF 飙升与铅笔 3D 错觉、去出处盲审 11B 与单源口径联动。"
+            "l3Task": "L3 · 遮数估倍数 11A、亲手拖断纵轴看 LF 飙升（可用已上线 LAB-L04 完成）、去出处盲审 11B 与单源口径联动。"
           },
           "special": {
             "path": "special/heat-night/index.html",
             "explainer": "special/heat-night/explainer.html",
-            "title": "《城市热夜》24h 数据新闻与 AI 核查编辑台",
+            "title": "《城市热夜》24h 数据新闻与 AI 核查编辑台（S1 纸上方案 · 尚未上线）",
             "phase": "P2-A",
             "status": "planned",
-            "summary": "第 11 章全新当代主案（书稿与 Pack-M203 提示词已就绪）：教学基准台账只读 SHA-256 验真、环形热瓣平滑展平柱尺、L3 Diff 拦截越界因果与四态容错。"
+            "summary": "第 11 章当代界面方案与教学推演（尚未上线，课堂实操请对照已上线的 M-02《典籍循证策展》、M-03《玫瑰与手术刀》与 LAB-L04）：只读台账核验、环形热瓣展平柱尺与四档 Diff 审稿机制。"
           }
         },
         {
@@ -628,24 +657,67 @@
         },
         {
           "branchId": "C2-01",
-          "foundation": "屋脊上的青釉螭吻（第 13、14、16 章 · ST-08）",
+          "foundation": "三轨决策矩阵（¥32 / ¥105 / ¥168）× 垂脊骨线提取 × 去皮盲测与端侧伴侣教学蓝图（第 13 / 16 章 ST-08 R1）",
           "coreIds": [
             "C-01",
+            "C-04"
+          ],
+          "motifIds": [
+            "M04",
+            "M01"
+          ],
+          "lab": {
+            "path": "labs/action-to-hardware/index.html",
+            "title": "动作选型与去皮盲测微台",
+            "phase": "P2-A",
+            "status": "delivered",
+            "l3Task": "L3 · 先定动作再选硬件：根据真实生活动作判定是否需要通电、核验去皮盲测，并导出立项分界单与三轨方案比选。"
+          },
+          "special": {
+            "path": "special/blueprint-brief/index.html",
+            "explainer": "special/blueprint-brief/explainer.html",
+            "title": "《檐兽蓝图立项台 · R1》三轨对照与硬件立项台",
+            "phase": "P2-A",
+            "status": "delivered",
+            "summary": "R1 实机已交付并入库：Blueprint 式纯离线立项台，串联《一拉就开席 R2》（¥32）、《灵凫》（¥105）与《檐兽》（¥168）三轨对照、垂脊三骨线提取、IID 三环与 76×64×52 mm 教学占位蓝图。"
+          }
+        },
+        {
+          "branchId": "C2-01-R2",
+          "foundation": "四道斜缝五分件雕塑 × 青釉露胎 4K PBR 打包 × Blender 4.3 至 Unity Built-in/URP/HDRP 规范交接（第 14 / 16 章 ST-08 R2）",
+          "coreIds": [
             "C-02",
             "C-04"
           ],
           "motifIds": [
-            "M01",
-            "M03",
-            "M04"
+            "M04",
+            "M03"
           ],
-          "special": {
-            "path": "portal/yanshou/live.html",
-            "title": "檐兽 · 脊上回眸",
+          "lab": {
+            "path": "special/blueprint-brief/plates.html",
+            "title": "《檐兽》4K 实机图版卷与 X 光内部占位对照",
             "phase": "P2-A",
             "status": "delivered",
-            "summary": "旋转青釉螭吻，找出卷脊下的小兽。沿四道斜缝拆开五件，翻看切面，再让鳞纹接回原处。",
-            "label": "进入 3D 展台"
+            "l3Task": "L3 · 区分概念蓝图与商业引擎分件资产：对照 R1（76×64×52 mm 硬件教学占位）与 R2（123.67×90.80×33.51 mm 五块青釉雕塑资产包）两条并行支线。"
+          },
+          "special": {
+            "path": "portal/yanshou/live.html",
+            "explainer": "special/blueprint-brief/explainer.html",
+            "title": "《檐兽 · 青釉螭吻五分件实时 3D 展台 & Unity 资产包（R2）》",
+            "phase": "P2-A",
+            "status": "delivered",
+            "label": "进入 3D 展台",
+            "resources": [
+              {
+                "label": "五件雕塑与 Unity 规范",
+                "path": "special/yanshou-r2-unity/index.html"
+              },
+              {
+                "label": "伴侣蓝图 R1",
+                "path": "special/blueprint-brief/index.html"
+              }
+            ],
+            "summary": "实时 3D 展台与 R2 工业资产包已合璧上线：转动青釉螭吻逆光看开片，沿四道斜缝一键展开 YS01–YS05 五件（493,620 三角面）并单独翻看切面，配套原生 Blender 4.3 与 Unity Built-in/URP/HDRP 一键建材 C# 脚本。"
           }
         },
         {
@@ -965,5 +1037,19 @@
         "M-03"
       ]
     }
+  ],
+  "motifsPaper": [
+    { "id": "T13", "name": "收月司·银币月轮", "carrier": "月龄圆轮 + 竹筹账簿", "starter": "画三态月轮（满/缺/晦），定 3 条规则，用硬币试玩 3 分钟" },
+    { "id": "T14", "name": "花神档案·节气异花", "carrier": "二十四节气植物压花标本卡", "starter": "自采 3 枚本地落叶拍自然光静帧，做一套三色+两字重卡片" },
+    { "id": "T15", "name": "旧城路灯·夜归光晕", "carrier": "旧街铁艺路灯 + 雾夜地面水洼", "starter": "拍两张同一条街熄灯前后照片，标注 3 个最暗与最亮区" },
+    { "id": "T16", "name": "百工造物·一木三器", "carrier": "三块标准椴木条 + 榫槽试梳", "starter": "用厚卡纸剪 3 个榫口试插，记录松/紧/崩裂三个宽度" },
+    { "id": "T17", "name": "声景地图·一城十音", "carrier": "城市十处公共声点地图与频谱签", "starter": "手机录 3 段 10 秒校园环境音，标明时间、地点与主体声源" },
+    { "id": "T18", "name": "时间标本·百年旧信", "carrier": "泛黄家书信笺 + 折痕年代记号", "starter": "找一封旧信或公开信件，手写 3 条 [F] 事实与 2 条 [D] 推演" },
+    { "id": "T19", "name": "星轨仪·四季夜空", "carrier": "纸盘旋转星图 + 四季地平窗", "starter": "用两张圆卡纸做旋转视窗，标出本地冬夏两季主亮星" },
+    { "id": "T20", "name": "水墨生态·一滴墨入水", "carrier": "清水碗 + 浓淡两滴墨晕扩散", "starter": "慢动作拍一滴墨入清水的 3 秒扩散，圈出初速与停滞时刻" },
+    { "id": "T21", "name": "风的形状·吹过禾田", "carrier": "纸条阵风帘 + 吹风方向标记", "starter": "排 5 根纸条用风扇低/高两档吹，记录相位延迟" },
+    { "id": "T22", "name": "手作器物·一块土的旅程", "carrier": "陶泥生坯、素烧与釉烧三态样本", "starter": "拍下同一泥团塑形/阴干/裂纹三张照，写下 3 项材料边界" },
+    { "id": "T23", "name": "未来书房·安静的桌面", "carrier": "一盏灯、一只器物与 2200 K 暖光角", "starter": "清空书桌只留 3 件物，测自然光与台灯下文字阅读舒适度" },
+    { "id": "T24", "name": "失物招领处·一页旧账", "carrier": "编号纸牌 + 领物登记台账", "starter": "写 6 条虚构失物记录，设计“核对特征才能领走”的 3 条验证规则" }
   ]
 }

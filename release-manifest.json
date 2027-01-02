@@ -4,13 +4,13 @@
   "files": [
     {
       "path": ".gitattributes",
-      "size": 435,
-      "sha256": "2776dbb94d85238114049a45d9f646920c42d87fd4ed38b3aa100444aab9bf80"
+      "size": 448,
+      "sha256": "d82b349cf30468dab14164a42adb3e97c6c5fca4c90eb037c00de0f684fba72d"
     },
     {
       "path": ".github/workflows/pages.yml",
-      "size": 3900,
-      "sha256": "12957dcf3613b3b21be3765bd8b7d90d1873f9f263fd2224c06c5991e0a2cd69"
+      "size": 4336,
+      "sha256": "e438478a163e270b62cb5faa222fcd799c1deeec711d162ac8b6eb1f84524b89"
     },
     {
       "path": ".github/workflows/verify.yml",
@@ -24,8 +24,8 @@
     },
     {
       "path": "CATALOG.md",
-      "size": 11881,
-      "sha256": "322155167930377320c1d6111781f8ad75a2fd1676d7f92085a1473569f3ad1f"
+      "size": 13302,
+      "sha256": "c3b76014063b39f9d552a601b21bd41d9a61ca22360149778b78e49dc77a1da5"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -54,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "size": 9796,
-      "sha256": "be3c1cf6e7f37c13649b475b1cfecf9737a7a5c864d572bf21caa4327f227467"
+      "size": 10281,
+      "sha256": "0e5db2d3dc50b843f1a6f28fa36a160481518e85c2d32a0da7c421bbfa1cff42"
     },
     {
       "path": "SKILL.md",
@@ -189,8 +189,8 @@
     },
     {
       "path": "docs/catalog.json",
-      "size": 13173,
-      "sha256": "91fb4f8c934d986fec17bd6509dccc2ef6c163a26a0e9d10fcefd88ff9da0a88"
+      "size": 14508,
+      "sha256": "2474bcb686df657c75ae84c515165aba3448ea06944e5d8a4c4724fb605ed2f7"
     },
     {
       "path": "docs/g1_telemetry.json",
@@ -279,8 +279,8 @@
     },
     {
       "path": "labs/action-to-hardware/index.html",
-      "size": 725,
-      "sha256": "3f1fdae9ee9967e42c9d9d2e850894b9fdefc0b24e3083a7492bee61976d75f3"
+      "size": 665,
+      "sha256": "5cdc1e8e57040c6b1a51cb48064c8f5df88870865aa0415b53d09f311e6cb0d3"
     },
     {
       "path": "labs/action-to-hardware/preview.webp",
@@ -668,6 +668,26 @@
       "sha256": "28fcc97a38e7f3fd063934ac66c4a6d1d20e329e4c0af0f05e5ce6328a77cc26"
     },
     {
+      "path": "labs/time-cone/index.html",
+      "size": 2974,
+      "sha256": "bade312ca7905a73152d91b911f710d0e62c5b9f0807d9695478243f1b5ce659"
+    },
+    {
+      "path": "labs/time-cone/lab.css",
+      "size": 3560,
+      "sha256": "ebd19918dd78c4199d259c8f871d25088c388d01e22f57f9101364f84a3cfb66"
+    },
+    {
+      "path": "labs/time-cone/lab.mjs",
+      "size": 8802,
+      "sha256": "baf138c5d385096f247563efe9fdc28c260a3c535bfcbac10a508c805d8cf4bb"
+    },
+    {
+      "path": "labs/time-cone/preview.webp",
+      "size": 100374,
+      "sha256": "249201584edeebc97f8d8c9a71b84b56767bfc5a178cd387406bb9cdbb3d2ade"
+    },
+    {
       "path": "labs/tray-inertia/CREDITS.md",
       "size": 691,
       "sha256": "50465b277671f81f70c4613850a84cd874d3855c02cc46b58727ca53dacab9c0"
@@ -679,8 +699,8 @@
     },
     {
       "path": "labs/tray-inertia/index.html",
-      "size": 45220,
-      "sha256": "7e11f30363a83f95beb079120b0147b40d8a46aba1cc7b6f5044a0b7dc215e0e"
+      "size": 45227,
+      "sha256": "c42baa6679702c67408f37dedbe15c51e41b92fbfe804422a67f46940ea4fc89"
     },
     {
       "path": "labs/tray-inertia/lab.css",
@@ -709,8 +729,8 @@
     },
     {
       "path": "labs/tray-inertia/template.html",
-      "size": 2698,
-      "sha256": "2067f0a54e07a16c96b5375857a2a5ccda7d5c411aba39e0b27844bc5b6998ce"
+      "size": 2705,
+      "sha256": "46947f9e526b038f85c4c65f1000959fcaabba5d862bee6346bdf068aa7a9cdd"
     },
     {
       "path": "labs/wing-pcb-fit/CREDITS.md",
@@ -720,7 +740,7 @@
     {
       "path": "labs/wing-pcb-fit/index.html",
       "size": 7064,
-      "sha256": "21b0bd083517156d43d08e28a279b8a4c235314b07854a3acb75eb7821b70bf3"
+      "sha256": "545336ff6445bc75f6b309d361b86721d45db65218d5473f4680bea5bd621a79"
     },
     {
       "path": "labs/wing-pcb-fit/lab.css",
@@ -789,8 +809,8 @@
     },
     {
       "path": "portal/index.html",
-      "size": 46163,
-      "sha256": "5f3c2a7682b9880456d449e421633b7704a5f8a8f8f4083de06454586f881ced"
+      "size": 62663,
+      "sha256": "17093780e8d571fcd4613740889894a6d87e42fe07d3a300e0d5229950e6ccb3"
     },
     {
       "path": "portal/manifest.mjs",
@@ -799,13 +819,13 @@
     },
     {
       "path": "portal/portal.css",
-      "size": 30115,
-      "sha256": "1073a56d971bb79922e972a74a93ef0d1852431cc7c7d8142d40aa57f48ab18b"
+      "size": 32513,
+      "sha256": "a54f7264877efde8779475e22b4938730612c8e1512dfcd8e3b90d2690232ffd"
     },
     {
       "path": "portal/portal.js",
-      "size": 30464,
-      "sha256": "d2434118ffb68b4e4efa9c8a9bc59fbb2def0df95833de895ad543a5f139748f"
+      "size": 44016,
+      "sha256": "8cc680aee0b876b64a50510c4035a22ae87c102c69402d13495f4f7f8e80a6ef"
     },
     {
       "path": "portal/registry.json",
@@ -834,8 +854,8 @@
     },
     {
       "path": "portal/tree-registry.json",
-      "size": 38321,
-      "sha256": "ee800c013708c5a9b0eb4afa29e4c879c58a01a91b695b2c81df0f41c7b47688"
+      "size": 44975,
+      "sha256": "707caa40652759fbda9823c9325f91cad36dce3a69ec3fda049366e0ed61d64b"
     },
     {
       "path": "portal/yanshou/LICENSES.txt",
@@ -843,9 +863,14 @@
       "sha256": "00e6d32e83f02319501f78bc5da2c70d9da1a1b015ee68026d8ca8553844d12c"
     },
     {
+      "path": "portal/yanshou/YS_Chiwen_R2.glb",
+      "size": 25372584,
+      "sha256": "d1d837d6b769a05614faea00b27bec5ce4d6e329639db8f1172f15324e4856a2"
+    },
+    {
       "path": "portal/yanshou/artifact.js",
-      "size": 2671,
-      "sha256": "b5103ccb45dddf4a26ab1658511e47475701f51c96d3524854353494d2868018"
+      "size": 3350,
+      "sha256": "7ed5fb7b92951d54a86b49ae3f6002a79716aba09faf7b840aea736ad867270d"
     },
     {
       "path": "portal/yanshou/case.js",
@@ -854,43 +879,18 @@
     },
     {
       "path": "portal/yanshou/exhibit.css",
-      "size": 977,
-      "sha256": "9d5592e76a94423a036cdbdb178a490bc33be24863425b2d7279185bcbc8d1c7"
+      "size": 12912,
+      "sha256": "7c3341f72632b61a209934be87ca2db822add9728e7bfb6eaceefb32a39b51d9"
     },
     {
       "path": "portal/yanshou/exhibit.js",
-      "size": 459,
-      "sha256": "e1c3a2573181f331a117ec6685a89d64fe9dd6100e6d4c73adac02cf2cd866da"
+      "size": 3012,
+      "sha256": "c7c2e160f09b004144d1d393f0274e70869325f7c39270b8afb82136da1590ad"
     },
     {
       "path": "portal/yanshou/live.html",
-      "size": 5439,
-      "sha256": "12cd8a68a84123dd642183f9424452f4e518b58cc9971bc7fa995ee90e033a3b"
-    },
-    {
-      "path": "portal/yanshou/model/YS_Chiwen_R2.glb",
-      "size": 8484684,
-      "sha256": "8796b61cb40beecf39a9102dd85b89fa536587d21cd6392301c8324234236ab9"
-    },
-    {
-      "path": "portal/yanshou/model/base.webp",
-      "size": 6952712,
-      "sha256": "68bb88d716f980cd051c297930cdb9ab36b488e895aa9f7d44ac7a2f35b4b9e9"
-    },
-    {
-      "path": "portal/yanshou/model/coat.webp",
-      "size": 33310,
-      "sha256": "de7942074ca8438f95e12005dfe1463dad5ec3db1d370f3c62025520dd3cd805"
-    },
-    {
-      "path": "portal/yanshou/model/normal.webp",
-      "size": 7749876,
-      "sha256": "312b7067b336f61351687fe4a16edcecb506c4b389c5398750aa69d9095391bc"
-    },
-    {
-      "path": "portal/yanshou/model/orm.webp",
-      "size": 2151816,
-      "sha256": "5c5e56de3e6b8b32e210bf5606abf1de36553a7819d00ab6aaf80014734eab90"
+      "size": 4661,
+      "sha256": "79c3f67e9cabc7b79d54400821e49474d9cc762e2e9de66a99c2b77b9df36094"
     },
     {
       "path": "portal/yanshou/reader.webp",
@@ -909,18 +909,13 @@
     },
     {
       "path": "portal/yanshou/stage.css",
-      "size": 11342,
-      "sha256": "c4ff685185b38696f444a18b060d44c02ba4acdcfe28265028627866cac528a8"
+      "size": 10531,
+      "sha256": "2f2c0a7ac969142475ffa829bd3c496500fa5d572ce893fce42b579a7d3361ee"
     },
     {
       "path": "portal/yanshou/stage.js",
-      "size": 14254,
-      "sha256": "ebc0fddbb6d03ca954fb4a6ce3ee899de879b6dfbd3b0c5ef64d07136f0fc949"
-    },
-    {
-      "path": "portal/yanshou/watcher.webp",
-      "size": 298698,
-      "sha256": "3c86d708b60814b6a9fa1d8aafdcab89f19d67ca22e236e511ca62a8d322ccb7"
+      "size": 13374,
+      "sha256": "9f3a4d3cf865bd87b631343712591b6341a93b636d33f192cd5805635a2ebd6a"
     },
     {
       "path": "schemas/book_truth.schema.json",
@@ -944,8 +939,8 @@
     },
     {
       "path": "scripts/sync-catalog.mjs",
-      "size": 8306,
-      "sha256": "b6d3b7b0feb2b919ff64f361fece4ffaeaa2b5e14d3b7b84fa1bac31f6427a34"
+      "size": 7897,
+      "sha256": "fb9c9cb363044008100eb7acd923f2d6df0ac432843274255028b0efd8fc2a44"
     },
     {
       "path": "serve.mjs",
@@ -2539,13 +2534,13 @@
     },
     {
       "path": "special/blueprint-brief/README.md",
-      "size": 4167,
-      "sha256": "fc0964771a588e63fd413e13d0a09648a3b460fb9495271e0ee7308de43f3e4e"
+      "size": 3926,
+      "sha256": "225f9589020f1bd353e28a753e012526207ec27cf4404a4ad66cb9ed4065c0ff"
     },
     {
       "path": "special/blueprint-brief/SHA256SUMS",
-      "size": 2896,
-      "sha256": "c4dea60037fe1a3d226e36108b75d7e6bd123a1f0c090a918b7a9b45624f8cbb"
+      "size": 2817,
+      "sha256": "c13c5c66679203995253bc143d0c2bc99fdd4d654a7a5e33fd117aad6d720ae7"
     },
     {
       "path": "special/blueprint-brief/SKILL.md",
@@ -2599,18 +2594,13 @@
     },
     {
       "path": "special/blueprint-brief/explainer.html",
-      "size": 3972,
-      "sha256": "48412b359f748f5d07a8ad214d8768f1a41be62d0b1bb135d0c02871b60e7d6e"
+      "size": 3912,
+      "sha256": "9083682f2b7c9de1c8cff5f397744e6276d7cd7dbc08101dc339e3e3dea35aee"
     },
     {
       "path": "special/blueprint-brief/index.html",
-      "size": 572,
-      "sha256": "d8293f83f5118721b539bcc0cba925deb904ac3304947f0ba43d4066f897e62f"
-    },
-    {
-      "path": "special/blueprint-brief/package.json",
-      "size": 44,
-      "sha256": "a51bff776fdd53226e2e67d8f654d17dadfe3decc8bf8bf869cba3aff9813826"
+      "size": 512,
+      "sha256": "72812ef41c126b9d943072c404510c12a9b914c959fd0bd0766ef910c0cbe76a"
     },
     {
       "path": "special/blueprint-brief/plates.html",
@@ -2669,8 +2659,8 @@
     },
     {
       "path": "special/blueprint-brief/serve.mjs",
-      "size": 2263,
-      "sha256": "ec8e52891f92b947df71fc811fe2fedeb8b5ce9664e8599a271a084d3148a274"
+      "size": 2073,
+      "sha256": "b9936b55d81d10be506fcba32df96d86a5868b9134f43c4fc4930e6a053cacd6"
     },
     {
       "path": "special/blueprint-brief/tests/browser.mjs",
@@ -2684,8 +2674,8 @@
     },
     {
       "path": "special/blueprint-brief/verify.mjs",
-      "size": 12133,
-      "sha256": "afd50400a5853f2a154c9237cf8eecdfb2501d55f3e04b24167548c74402f321"
+      "size": 12113,
+      "sha256": "e61e728b8ef5a238e3561c8f55c80e97a6e6d3e68891ba4eee68fdfa78550f1c"
     },
     {
       "path": "special/cat-express/CREDITS.md",
@@ -5143,6 +5133,221 @@
       "sha256": "ce185ce942ed200f139c8e3a64c436fef10bc65bdb9e1ed27fd11084831a4e60"
     },
     {
+      "path": "special/still-lantern/CREDITS.md",
+      "size": 4001,
+      "sha256": "0e4b38b40f2b4a4df79286d53bfa7d0970183b4f26b7cd9c13a4dc43715d8e37"
+    },
+    {
+      "path": "special/still-lantern/EVIDENCE.json",
+      "size": 16307,
+      "sha256": "96111263997da5f8d1b374393b00c86db9a2e4ccefa330ab23ef2a616afd81b0"
+    },
+    {
+      "path": "special/still-lantern/KNOBS.json",
+      "size": 2003,
+      "sha256": "509aa4dcac4f56ad35950d95d7743fbea07399896ba53c2079d1a4b33629ab0c"
+    },
+    {
+      "path": "special/still-lantern/SKILL.md",
+      "size": 5231,
+      "sha256": "16de0b086185a81bd3fe6f177bc4cc63996c165f01af62294aebcf33bf897257"
+    },
+    {
+      "path": "special/still-lantern/assets/previews/dissolve.webp",
+      "size": 522032,
+      "sha256": "91dcc8babf4da78e2b68591fa3ac73468edfeb1e499e117e4b0d854246a02c65"
+    },
+    {
+      "path": "special/still-lantern/assets/previews/game.webp",
+      "size": 567532,
+      "sha256": "e8f8a54cc6dc5ebbcc7761124257aeecb98b0d3faa973bb7cbb616484b5bba8e"
+    },
+    {
+      "path": "special/still-lantern/assets/previews/xray.webp",
+      "size": 636766,
+      "sha256": "1a0a6b3e2d42b9a613f717dace30d2e645ac7262100944674c6be80e10390266"
+    },
+    {
+      "path": "special/still-lantern/evidence/01-frost.png",
+      "size": 10054593,
+      "sha256": "65339444e2a74955b81beb00f446120130a676a9b4d0ae95495af4cb48eada7c"
+    },
+    {
+      "path": "special/still-lantern/evidence/02-field.png",
+      "size": 10437583,
+      "sha256": "bf9aa814847cd175dcdf862d08ece203424f3ab36d808bfad8bdcc454f02811a"
+    },
+    {
+      "path": "special/still-lantern/evidence/03-bridge.png",
+      "size": 9375169,
+      "sha256": "18ad99a9aed85df5b7fb93bfad12f626b920709131763bdad11a9c294d80c516"
+    },
+    {
+      "path": "special/still-lantern/evidence/04-ice.png",
+      "size": 8888263,
+      "sha256": "f46759bfc4743d69c724503148fb57c77b4d0a5dcd63f6a838dd357b07c1f927"
+    },
+    {
+      "path": "special/still-lantern/evidence/05-dissolve.png",
+      "size": 9452531,
+      "sha256": "8d5fdaa70945e8603d3ffa7d6f03e2cddddf22ecc51e8b20bac406939baed5e7"
+    },
+    {
+      "path": "special/still-lantern/evidence/06-dawn.png",
+      "size": 9011233,
+      "sha256": "8ed3e0132d71d9ec58c0e37a4e89969fb260b0aa3fb834949c49e19019acc157"
+    },
+    {
+      "path": "special/still-lantern/explainer.html",
+      "size": 8876,
+      "sha256": "08b562d9f11ae346d2ad240c84e7518f9263955f452443833df0f832901d8c16"
+    },
+    {
+      "path": "special/still-lantern/index.html",
+      "size": 3021,
+      "sha256": "9436fdda05f4728f272eba69adcf6eb617878c7fc936acd709ba700cf7aad506"
+    },
+    {
+      "path": "special/still-lantern/main.mjs",
+      "size": 11826,
+      "sha256": "3bbd7e6fc0ffdc2a1acbc645e6cd8fc6e0086ce01476be9ed44c47449b130884"
+    },
+    {
+      "path": "special/still-lantern/runtime/LICENSE.draco.txt",
+      "size": 11352,
+      "sha256": "f51a2a3131be6c2cc42e209b8a5d4c86c8b0ffcc9fef7c66ee844b840337acac"
+    },
+    {
+      "path": "special/still-lantern/runtime/LICENSE.three.txt",
+      "size": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "special/still-lantern/runtime/craft.mjs",
+      "size": 23906,
+      "sha256": "90aa4d0f4896711aa21d993991b7fee659b7cdf719345826201cae52662375b3"
+    },
+    {
+      "path": "special/still-lantern/runtime/decode.mjs",
+      "size": 1329,
+      "sha256": "4951470eddc14cccff6b3e7308d4e928ae366a96021bd961a6e2cfa95bedd44f"
+    },
+    {
+      "path": "special/still-lantern/runtime/draco.js",
+      "size": 719444,
+      "sha256": "f6139bd103b19d945d5050236b7751ed0bcbe4ca047625d29fa2e1fb289b856c"
+    },
+    {
+      "path": "special/still-lantern/runtime/field.mjs",
+      "size": 2260,
+      "sha256": "3155779d3d907fb4e47db7786c4afd1a9f391e9c33b4ce942a4d1ffdc08b6ff3"
+    },
+    {
+      "path": "special/still-lantern/runtime/frost.glb",
+      "size": 6033308,
+      "sha256": "45a1859956d52b0643874545d97a1d295dcf231e24903508a416e8e0a9bd22c0"
+    },
+    {
+      "path": "special/still-lantern/runtime/glow.mjs",
+      "size": 633,
+      "sha256": "9e2856b55f534ad423d29160635f6709587ae095a88827daf20de76adb2e26a2"
+    },
+    {
+      "path": "special/still-lantern/runtime/gorge.webp",
+      "size": 203932,
+      "sha256": "d6c11ab7d6a0a1ac7795e41e0688727678b3ab642d508fd61bfebf8c03c92ad0"
+    },
+    {
+      "path": "special/still-lantern/runtime/life.mjs",
+      "size": 6612,
+      "sha256": "5c6ec6cc37622a044f075a7d141cb14bdc4f1b2a5604f5e6c46f25b504bb1835"
+    },
+    {
+      "path": "special/still-lantern/runtime/light.mjs",
+      "size": 13310,
+      "sha256": "25710c27e39447426f6ab571a76531bfca9c9e95f9965aca9626f5f16aa3f5ed"
+    },
+    {
+      "path": "special/still-lantern/runtime/package.json",
+      "size": 42,
+      "sha256": "609158e6c5fbc237939fa3ddf7faab80ab690bdc0c8d584414a885130103c4e8"
+    },
+    {
+      "path": "special/still-lantern/runtime/quay.drc",
+      "size": 944796,
+      "sha256": "233bc1fe805f8d6699c4e707ce6f80a99c5ea1a38aa686cb1f6032dff6d29746"
+    },
+    {
+      "path": "special/still-lantern/runtime/river.mjs",
+      "size": 9567,
+      "sha256": "ee74cf8483dc243638b46a1c34b84fffb10e14493f78e426b8387d44b847203d"
+    },
+    {
+      "path": "special/still-lantern/runtime/sound.mjs",
+      "size": 5455,
+      "sha256": "ea52939ce44bb2a1a4a8ea0731ab84dcce6510710344527ad79a47cf474f642a"
+    },
+    {
+      "path": "special/still-lantern/runtime/studio.mjs",
+      "size": 1167,
+      "sha256": "a0c2acfddbd894bcfa195873b779bbfa7305f15867eef4df4a176af4a216af8b"
+    },
+    {
+      "path": "special/still-lantern/runtime/three.core.js",
+      "size": 395840,
+      "sha256": "cd7a92d776f94598274d97f007db77b0590e46eaf52024d5f5b96e04b5f87d3a"
+    },
+    {
+      "path": "special/still-lantern/runtime/three.tsl.js",
+      "size": 314942,
+      "sha256": "2c091bb3eaf87369b853e4f18ec6473f53fc3e4e7b79d34837405051684328cd"
+    },
+    {
+      "path": "special/still-lantern/runtime/three.webgpu.js",
+      "size": 450270,
+      "sha256": "1d8ad06769d8031b9b2939f050c6a9a015b3ac88779a3be077bc6abc2bc2ae16"
+    },
+    {
+      "path": "special/still-lantern/runtime/voyage.mjs",
+      "size": 3579,
+      "sha256": "18b8da932ede9e769e59b435bb19a4e92acf03313def9aed95ad3a0a74871f63"
+    },
+    {
+      "path": "special/still-lantern/runtime/xray.mjs",
+      "size": 3176,
+      "sha256": "56719c7113955a315cc7b82a403bedf43df6f3fd37479b8a88733e2db430d960"
+    },
+    {
+      "path": "special/still-lantern/serve.mjs",
+      "size": 1595,
+      "sha256": "01b5d5987a98677c54021a915ab9bfcd3b6b11cf9247571df6f4e90003226a34"
+    },
+    {
+      "path": "special/still-lantern/style.css",
+      "size": 7444,
+      "sha256": "eb0481fa3149df96b792d0d6cb5025e0d6c9e1f6cc0cdee59707ebf298ad85d6"
+    },
+    {
+      "path": "special/still-lantern/tests/probe.mjs",
+      "size": 2455,
+      "sha256": "c1f08f61ae82452d4e6663c2d5d196344bf04b9de69eaac7d07a405ef2a81410"
+    },
+    {
+      "path": "special/still-lantern/tests/replay.mjs",
+      "size": 1830,
+      "sha256": "eab07c3dc12b487099528be350f2807ad5f1a424be39c57413111190d6754266"
+    },
+    {
+      "path": "special/still-lantern/tests/unit.mjs",
+      "size": 7146,
+      "sha256": "12a1eabb449d214e93ae7768747a6b5eba872aabd103363512886809cde6acfa"
+    },
+    {
+      "path": "special/still-lantern/verify.mjs",
+      "size": 4092,
+      "sha256": "948270886fc77342e15229d4edfcdfe840ce333378328b5394df90e4ffee1078"
+    },
+    {
       "path": "special/tide-station/CREDITS.md",
       "size": 1759,
       "sha256": "a11ae96f91eba821049f34d31067d61d8ae90a12408d740837f02e9da4155268"
@@ -5694,8 +5899,8 @@
     },
     {
       "path": "special/yanshou-r2-unity/index.html",
-      "size": 7071,
-      "sha256": "d288023fbde38776b72806b4703d83f57c1946d51d46814f42b1a7ba755efcc6"
+      "size": 7009,
+      "sha256": "ecdbbe0d6d2d1e2d42267c7ab72918525e31c7411eb3fb22efbc4be4811c1383"
     },
     {
       "path": "src/bell-motion.js",

@@ -11,8 +11,6 @@ export async function serve(port=0){
    const url=new URL(req.url,'http://localhost')
    if(!['GET','HEAD'].includes(req.method))return res.writeHead(405).end()
    let path=decodeURIComponent(url.pathname)
-   // This server only mounts the archived prototypes, without the exhibition portal.
-   if(path==='/portal/yanshou/exhibit.js')return res.writeHead(204,{'Content-Type':types['.js']}).end()
    if(path==='/')return res.writeHead(302,{location:'/special/blueprint-brief/'}).end()
    if(path.endsWith('/'))path+='index.html'
    const file=await realpath(resolve(base,'.'+path))

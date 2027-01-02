@@ -5,7 +5,6 @@ import {loadArtifact,names,titles,notes} from './artifact.js';
 
 const $=s=>document.querySelector(s);
 const canvas=$('#view'),booth=$('#booth'),loading=$('#loading'),sheet=$('dialog');
-const amount=$('#amount'),intro=$('#story').innerHTML;
 const nav=[...document.querySelectorAll('button[data-mode]')];
 const V=T.Vector3, tau=2*Math.PI;
 const compact=matchMedia('(pointer:coarse)').matches||innerWidth<760;
@@ -47,27 +46,25 @@ async function init(){
   const isMacro=()=>mode==='macro';
   const isOpen=()=>mode==='split';
   const face=()=>[.18,-.18,.24,.19,.35][item]??homeAngle;
-  const panelHeight=()=>mode==='whole'?240:isOpen()&&!isSolo()?322:285;
-  function cameraPose(detail=isMacro()){
+  function cameraPose(){
     const solo=isSolo();
-    const box=solo?bounds[item].clone().translate(offsets[item].clone().multiplyScalar(split)):isOpen()?opened:total;
+    const box=solo?bounds[item].clone().translate(offsets[item]):isOpen()?opened:total;
     const target=box.getCenter(new V()),size=box.getSize(new V());
     const col=portrait?.92:.61;
-    const row=portrait?Math.max(.24,(height-panelHeight())/height):(solo?.78:isOpen()?.711:.683);
+    const row=portrait?Math.max(.24,(height-(mode==='whole'?240:285))/height):(solo?.78:isOpen()?.711:.683);
     const a=size.x+.012, b=size.y+.013;
     const w=solo?a:Math.max(a,.158), h=solo?b:b+.009;
     const fit=Math.max(w/(col*width/height),h/row)/(2*Math.tan(14*Math.PI/180));
     let distance=fit, yaw=solo?face():homeAngle, elev=solo?.23:isOpen()?.075:.125;
     if(!solo)target.y-=.005;
-    if(detail){
+    if(isMacro()){
       const at=bounds[item],center=at.getCenter(new V());
-      const f=[[.33,.61],[.18,.54],[.33,.43],[.77,.573],[.60,.41]][item];
+      const f=[[.33,.61],[.16,.63],[.33,.43],[.77,.573],[.60,.41]][item];
       center.x=lerp(at.min.x,at.max.x,f[0]);
       center.y=lerp(at.min.y,at.max.y,f[1]);
       center.z=at.max.z-.004;
       target.copy(center);
       distance=fit*(portrait?.37:.32);yaw=face();elev=.08;
-      if(item===1){yaw=-.42;elev=.17;if(!portrait)distance=fit*.265}
     }
     return {distance,yaw,elev,target};
   }
@@ -91,12 +88,12 @@ async function init(){
     const ratio=Math.min(2,devicePixelRatio,Math.sqrt(pixels/(width*height)));
     renderer.setDrawingBufferSize(width,height,ratio);
     rig.aspect=width/height;
-    const bottom=panelHeight()-39;
+    const bottom=mode==='whole'?201:247;
     const cy=portrait?Math.max(.21,((height-bottom)*.5+12)/height):.412;
     const cx=portrait?.5:width<1050?.638:.596;
     rig.setViewOffset(width,height,width*(.5-cx),height*(.5-cy),width,height);
     const pose=cameraPose();
-    base=isMacro()?cameraPose(false).distance:pose.distance;
+    base=pose.distance/(isMacro()?(portrait?.37:.32):1);
     if(!view){
       place(pose);orbit.cursor.copy(pose.target);orbit.update();
     }else{
@@ -114,11 +111,9 @@ async function init(){
   function labels(){
     booth.dataset.mode=mode;
     nav.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
-    text('#topic',item>=0?titles[item]:isOpen()?'四缝 · 五件':'脊上回眸');
-    $('#story').innerHTML=item>=0?notes[item]:isOpen()?'点选任一件，单独翻看切面。<br>再合起来，看鳞纹如何相接。':intro;
+    text('#topic',item>=0?titles[item]:isOpen()?'四缝 · 五件':'青釉螭吻');
+    $('#story').innerHTML=item>=0?notes[item]:isOpen()?'点选任一件，单独翻看切面。<br>再合起来，看鳞纹如何相接。':'卷脊上藏着一只回首的小兽。<br>顺着鳞纹，找一找它的眼睛。';
     text('#split span',isOpen()?'一键合拢':'拆成五件');
-    $('#spread').hidden=!isOpen()||isSolo();
-    $('#seek').hidden=mode!=='whole';
     const picker=$('#picker');
     picker.hidden=mode==='whole';
     picker.replaceChildren();
@@ -135,10 +130,8 @@ async function init(){
   }
   function select(next,index=-1,instant=false){
     const was=isOpen(),oldPose=current();
-    const seek=mode==='whole'&&next==='macro'&&index===1;
     setSpin(false);
     mode=next;item=index;
-    if(isSolo()&&(!was||motion)) {motion=null;spread(1)}
     labels();resize();
     const pose=cameraPose();
     if(was!==isOpen()||instant)motion={from:split,to:isOpen()?1:0,at:performance.now(),duration:instant||reduce.matches?0:1050};
@@ -146,21 +139,8 @@ async function init(){
     parts.forEach((p,i)=>p.visible=!isSolo()||i===item);
     dirty=true;
     place(oldPose);orbit.update();
-    animate(pose,instant?0:seek?1550:was!==isOpen()?1050:680);
+    animate(pose,instant?0:was!==isOpen()?1050:680);
   }
-  function spread(value){
-    split=value;
-    for(const [i,p] of parts.entries())p.position.copy(rest[i]).addScaledVector(offsets[i],split);
-    amount.value=Math.round(split*100);
-    text('#spread output',amount.value+'%');
-    dirty=true;
-  }
-  amount.oninput=()=>{
-    motion=null;
-    setSpin(false);
-    spread(Number(amount.value)/100);
-  };
-  amount.onchange=()=>{if(!split)select('whole')};
   function draw(time){
     id=0;drawing=true;
     const dt=Math.min(.065,(time-last)/1000);
@@ -168,7 +148,9 @@ async function init(){
     const progress=effect=>effect.duration?clamp((time-effect.at)/effect.duration,0,1):1;
     if(motion){
       const u=progress(motion);
-      spread(lerp(motion.from,motion.to,smooth(u)));
+      split=lerp(motion.from,motion.to,smooth(u));
+      for(let i=0;i<5;i++)parts[i].position.copy(rest[i]).addScaledVector(offsets[i],split);
+      dirty=true;
       if(u>=1)motion=null;
     }
     if(pan){
@@ -205,7 +187,6 @@ async function init(){
   nav.forEach(b=>b.onclick=()=>select(b.dataset.mode,b.dataset.mode==='macro'?3:-1));
   const toggle=()=>select(isOpen()?'whole':'split');
   $('#split').onclick=toggle;
-  $('#seek').onclick=()=>select('macro',1);
   $('#reset').onclick=()=>{setSpin(false);animate(cameraPose(),680)};
   $('#spin').onclick=()=>{pan=null;setSpin(!spin)};
   $('#dial').onclick=()=>{
@@ -238,9 +219,6 @@ async function init(){
     ray.setFromCamera(ndc,camera);
     const hit=ray.intersectObjects(parts.filter(p=>p.visible),false)[0];
     if(!hit)return;
-    if(mode==='whole'&&hit.object===parts[1]){
-      select('macro',1);tap=null;return;
-    }
     if(isOpen()&&!isSolo()){
       select('split',parts.indexOf(hit.object));tap=null;return;
     }
@@ -251,7 +229,7 @@ async function init(){
     }else tap=e;
   });
   const showInfo=()=>{setSpin(false);sheet.showModal()};
-  $('#status').onclick=showInfo;
+  $('#info').onclick=$('#status').onclick=showInfo;
   sheet.addEventListener('click',e=>{
     const b=sheet.getBoundingClientRect();
     if(e.target===sheet&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))sheet.close();
@@ -259,7 +237,7 @@ async function init(){
   if(!document.fullscreenEnabled)$('#full').hidden=true;
   $('#full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
   window.addEventListener('keydown',e=>{
-    if(sheet.open||e.altKey||e.ctrlKey||e.metaKey||e.target===amount)return;
+    if(sheet.open||e.altKey||e.ctrlKey||e.metaKey)return;
     if(e.code==='KeyR')$('#reset').click();
     if(e.key==='Escape'&&mode!=='whole')select('whole');
     if(e.code==='Space'&&!e.target.closest('button,a')){e.preventDefault();toggle()}
@@ -269,19 +247,17 @@ async function init(){
       e.preventDefault();pan=null;setSpin(false);orbit.rotateLeft(e.key==='ArrowLeft'?.15:-.15);tick();
     }
   });
-  text('#provenance','格物工坊从屋脊走兽与螭吻取形，创作了这件青釉雕塑。主兽向下望，小兽却转过头去。两道视线，从同一条屋脊上分开。作品由人机协同创作。');
+  text('#provenance','格物工坊从屋脊走兽与螭吻取形，创作了这件青釉雕塑。这里展出的是 R2 原作的五个网格，沿原工程的四道斜缝拆合。作品由人机协同创作，非文物扫描件。');
   text('#size','123.67 × 90.80 × 33.51 mm');
   text('#triangles',counts.reduce((a,b)=>a+b,0).toLocaleString('en-US')+' 个三角面');
   text('#surface',res+' px 色彩与法线，2K 粗糙度、遮蔽与釉层');
-  text('#status','展签 ＋　'+(res/1024)+'K 青釉');
+  text('#status','原作 R2　·　'+(res/1024)+'K 青釉');
   const observer=new ResizeObserver(resize);
   observer.observe(canvas);resize();
   function fromLocation(instant){
     const part=/^#part-([1-5])$/.exec(location.hash);
     if(part)select('split',Number(part[1])-1,instant);
     else if(location.hash==='#split')select('split',-1,instant);
-    else if(location.hash==='#watcher')select('macro',1,instant);
-    else if(location.hash==='#label')showInfo();
     else if(location.hash==='#macro')select('macro',3,instant);
     else if(!instant)select('whole');
   }

@@ -99,7 +99,7 @@ try{
   const offenders=await ev(`[...document.querySelectorAll('.exp,.sheet,.track,.verdict,.detail,.spread,dialog,.controls')].filter(n=>n.scrollWidth>n.clientWidth+2||n.scrollHeight>n.clientHeight+2).map(n=>[n.className,n.scrollHeight,n.clientHeight,n.scrollWidth,n.clientWidth])`)
   assert.deepEqual(offenders,[])
  }
- await open(root+'index.html?archive=1')
+ await open(root+'index.html')
  await remount('main')
  await key('Tab');assert(await ev('!!document.querySelector("dialog[open] .table")'))
  await key('Escape');assert(await ev('!document.querySelector("dialog")'))
@@ -151,7 +151,7 @@ try{
  for(let plate of plates){
   console.log('Checking '+plate)
   await metrics(3840,2160)
-  await open(plate==='lab'?lab+'index.html?archive=1':root+'index.html?plate='+plate)
+  await open(plate==='lab'?lab+'index.html':root+'index.html?plate='+plate)
   assert.equal((await stat()).mode,plate)
   await noOverflow()
   const layout=await ev(`({w:innerWidth,h:innerHeight,loaded:[...document.fonts].map(f=>f.status),scroll:document.documentElement.scrollHeight>innerHeight||document.documentElement.scrollWidth>innerWidth,external:[...document.querySelectorAll('[href],[src]')].map(n=>n.href||n.src).filter(x=>typeof x==='string'&&/^https?:/.test(x)&&!x.startsWith(location.origin+'/'))})`)

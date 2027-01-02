@@ -23,14 +23,19 @@ async function request(url) {
 for(const item of document.querySelectorAll('[data-brand]')) item.textContent=BRAND_NAME;
 function navigate() {
   const nav=[...document.querySelectorAll('nav a')];
-  const current=nav.find(a=>a.hash===location.hash)??nav[0];
+  let hash=location.hash;
+  const wantCatalog=hash==='#catalog';
+  const wantYs=hash==='#gw-ys';
+  if(hash==='#w'||wantCatalog||wantYs) hash='#works';
+  const current=nav.find(a=>a.hash===hash)??nav[0];
   for (const tab of nav) {
     $(tab.hash.slice(1)).hidden=tab!==current;
     if(tab===current) tab.setAttribute('aria-current','page');
     else tab.removeAttribute('aria-current');
   }
   document.title=BRAND_NAME+' · '+current.textContent;
-  if (location.hash === '#gw-ys') $('gw-ys').scrollIntoView({block: 'center'});
+  if(wantCatalog && $('catalog')) $('catalog').scrollIntoView({behavior:'smooth',block:'start'});
+  else if(wantYs && $('gw-ys')) $('gw-ys').scrollIntoView({block:'center'});
   else window.scrollTo(0,0);
 }
 addEventListener('hashchange',navigate);
@@ -157,13 +162,128 @@ function renderShowcase() {
   }
 }
 
+const CASE_ALIASES = {
+  'B-01': 'BASE-B01 宋瓷 冰裂 审美 视觉秩序 清五凤钿',
+  'B-02': 'BASE-B02 海绵城市 效果契约 边界评测',
+  'B-03': 'BASE-B03 寒江涡雪 调音台 白盒 参数回退 第一次上课 刹那风灯 时间手电',
+  'B-04': 'BASE-B04 百窗复廊 工具桥接 技能封装',
+  'G-01': 'GAME-G01 日晷石苑 机制 玩法 宽容窗',
+  'G-02': 'GAME-G02 沉眠圣所 灰盒 关卡 空间引导',
+  'G-03': 'GAME-G03 天一阁 守藏人 角色 状态锁 NPC',
+  'G-04': 'GAME-G04 熄灯以北 燕鸥 试玩 生理防晕 骑行',
+  'M-01': 'ARCH-M01 飞檐与字骨 营造法式 设计令牌 视觉系统',
+  'M-02': 'ARCH-M02 典籍循证策展 四态 委托 审稿',
+  'M-03': 'ARCH-M03 玫瑰与手术刀 南丁格尔 谎言因子 数据叙事',
+  'M-04': 'ARCH-M04 清水美术馆 视距 人体工效 声场',
+  'C-01': 'CRAFT-C01 活态文创五器 文化转译 材质 桌面',
+  'C-02': 'CRAFT-C02 灵凫 凫尊 四连杆 镂空',
+  'C-03': 'CRAFT-C03 平静书案 候息 迟滞 呼吸 电路',
+  'C-04': 'CRAFT-C04 不倒翁 重心 开料 刀模 激光',
+  'X-01': 'CROSS-X01 格物美术馆 联展 一源三态 六滴雨 跨媒介'
+};
+
+const EXTRA_CATALOG = [
+  { id: 'Pack-00 / P-00', title: '听瓷 · 青釉悬钟校准台', desc: '全书公共底座 · 120Hz 物理钟槌与球形空间溶解', href: '../live.html', status: 'online', keys: '听瓷 Pack-00 P-00 校准台 底座 青釉悬钟' },
+  { id: 'BASE-B00 R2', title: '凤衔珠 · 第九只凤（明冠数字演绎 R2）', desc: '序曲 B-00 R2 · 明定陵九龙九凤冠悬珠余摆与拆解', href: '../special/phoenix-crown/index.html', status: 'online', keys: 'BASE-B00 B-00 凤衔珠 凤冠 九龙九凤冠 悬珠 余摆 序曲' },
+  { id: 'BASE-B00（纸上）', title: '清五凤钿 · 凤衔珠（第 1 章纸上构思）', desc: '第 1 章纸书物性构思（S1），线上请对照明冠数字演绎 R2', href: '../special/phoenix-crown/index.html', status: 'paper', altLabel: '看明冠 R2 对照 ↗', keys: 'BASE-B00 清五凤钿 五凤钿 凤衔珠 故00012190 纸上' },
+  { id: 'GAME-S01 / G-S1', title: '端稳了！小满饭庄跑堂物理街机', desc: '第 5–8 章双主案 #1 · 汤面二阶摆与三关实玩', href: '../special/steady-tray/index.html', status: 'online', keys: 'GAME-S01 G-S1 G-05 端稳了 汤碗 跑堂 小满饭庄 街机' },
+  { id: 'GAME-S02 / G-I', title: '子夜水闸 · 观澜守夜', desc: '第一篇 G-I · 风险止盈与三闸联防街机', href: '../special/tide-station/index.html', status: 'online', keys: 'GAME-S02 G-I 子夜水闸 观澜守夜 止盈 回弹' },
+  { id: 'GAME-S03 / G-III', title: '雾港夜航 V8 · 雨夜海港开放街区', desc: '第一篇 G-III · 开放街区、步态与角色状态锁', href: '../special/mistport-v8/index.html', status: 'online', keys: 'GAME-S03 G-III 雾港夜航 开放街区' },
+  { id: 'GAME-S04 / G-S2', title: '流动沙盘 · 12.2 米无限路', desc: '第 4/6 章 · 双段流式剖面、TSL 压草与 959KB 轻量版', href: '../special/aftermath-diorama/index.html', status: 'online', keys: 'GAME-S04 G-S2 流动沙盘 无限路 压草' },
+  { id: 'MEDIA-C01 / C04', title: 'ASIA CITY · 海报突破纸面（R2.2.1）', desc: '第 9/12 章双章主案 · 12 张亚洲海报六幕穿屏展廊', href: '../special/asia-city/index.html', status: 'online', keys: 'MEDIA-C01 MEDIA-C04 M2-01 M2-04 ASIA CITY 亚洲海报 穿屏 拱顶展廊' },
+  { id: 'MEDIA-C02 / M2-02', title: '午夜喵专列 · 黄铜微缩定格景箱', desc: '第 10 章主案 · 100:1 移轴尺度、12fps 定格与发条转场', href: '../special/cat-express/index.html', status: 'online', keys: 'MEDIA-C02 M2-02 午夜喵专列 橘猫 定格 景箱 黄铜' },
+  { id: 'MEDIA-C03 / M2-03', title: '城市热夜 · 24h 数据新闻与 AI 核查编辑台', desc: '第 11 章界面方案（S1，尚未上线）；实操请进 LAB-L04 与 M-02/M-03', href: '../labs/lie-factor/index.html', status: 'paper', altLabel: '去 LAB-L04 实操 ↗', keys: 'MEDIA-C03 M2-03 城市热夜 热岛 数据新闻 Diff 审稿 纸上方案' },
+  { id: 'ARCH-M05 / M-III', title: '1855 长廊 · 24 拱红砖数据长廊', desc: '第 11 章空间数据主案 · 南丁格尔 1858 原档验真', href: '../special/scutari-walk/index.html', status: 'online', keys: 'ARCH-M05 M-III 1855长廊 红砖长廊 南丁格尔 玫瑰图' },
+  { id: 'MEDIA-S05 / M-S5', title: '竹境 · Bamboo Atlas', desc: '跨篇数字人文特展 · 23 处三维竹林与金绢《竹境纲目》', href: '../special/bamboo-atlas/index.html?lang=zh', status: 'online', keys: 'MEDIA-S05 M-S5 竹境 Bamboo Atlas 竹林 纲目 SIGGRAPH' },
+  { id: 'MEDIA-S07 / M-S7', title: '千禧旅馆 1999 · R9 七层油画电影与传送门', desc: '第 10/12 章 · 90s 一镜到底与实时空间穿门', href: '../special/hotel-1999/index.html', status: 'online', keys: 'MEDIA-S07 M-S7 千禧旅馆 1999 油画 传送门 电梯' },
+  { id: 'CRAFT-S03 / C-S3', title: '灵凫 · 翼下藏光（自绘羽脉 PCB 工坊）', desc: '第 14–16 章双主案 #1 · 深青沉金 PCB 与 Rev.A/B 改版', href: '../special/lingfu-pcb/index.html', status: 'online', keys: 'CRAFT-S03 C-S3 灵凫 翼下藏光 PCB 羽脉 电路板' },
+  { id: 'CRAFT-S04 / C-S4', title: '一拉就开席 R2 · 无电家宴立体书', desc: '第 13–16 章双主案 #2 · 三跨页折纸机关与 9×A3 刀模', href: '../special/banquet-popup/index.html', status: 'online', keys: 'CRAFT-S04 C-S4 一拉就开席 立体书 纸艺 刀模 家宴' },
+  { id: 'CRAFT-S05 / C-S5', title: '点彩成岛 · 细彩版（点云与 3D 打印工坊）', desc: '第 9/12/16 章 · 哑光细彩画作浮岛与 STL/PLY/SVG 导出', href: '../special/pointcloud-island/index.html', status: 'online', keys: 'CRAFT-S05 C-S5 点彩成岛 点云 3D打印 STL 修拉 星夜' },
+  { id: 'Pack-UP1 / B-UP1', title: '刹那风灯 · 照到哪儿时间才流动（R3）', desc: '第 3 章高阶升维 × 空间时间锥解谜 · 暴雪怒浪冻结、断桅凝桥与局部时间场 Δt(p)', href: '../special/still-lantern/index.html', status: 'online', keys: 'Pack-UP1 UP1 刹那风灯 时间手电 寒江 局部时间场 冻结 断桅 B-03' },
+  { id: 'LAB-UP1', title: '光锥局部时间场、步长封顶与惯性余韵微台', desc: '第 3 章 3.1–3.4 · 400 粒子热力解冻边界、8°–48° 聚焦天平与 dt≤0.05s 封顶', href: '../labs/time-cone/index.html', status: 'online', keys: 'LAB-UP1 time-cone 光锥 时间场 步长封顶 刹那风灯 微台 第3章' },
+  { id: 'ST-08 R2 3D / C2-01', title: '檐兽 · 青釉螭吻五分件实时 3D 拆装展台', desc: '第 14/16 章 · 实时转动青釉开片、四道斜缝五件拆合与单件切面近观', href: './yanshou/live.html', status: 'online', keys: 'ST-08 R2 C2-01 檐兽 青釉 螭吻 3D展台 五件拆解 实时3D' },
+  { id: 'ST-08 R1 / C2-01', title: '檐兽蓝图立项台 · R1（三轨对照）', desc: '第 13/16 章 · 无电/电路/端侧三轨成本决策与垂脊骨线', href: '../special/blueprint-brief/index.html', status: 'online', keys: 'ST-08 C2-01 檐兽 蓝图立项 三轨 垂脊 去皮盲测' },
+  { id: 'ST-08 R2 / C2-01-R2', title: '檐兽 · 五块斜缝青釉雕塑（R2 Unity 资产）', desc: '第 14/16 章 · 五块斜缝网格与 Blender→Unity 规范交接', href: '../special/yanshou-r2-unity/index.html', status: 'online', keys: 'ST-08 R2 C2-01-R2 檐兽 青釉 雕塑 Unity Blender 五分件 YS01' },
+  { id: 'LAB-L01', title: '滑行、容错与惯性微台', desc: '第 5 章 5.3 节 · 松手滑行、90ms 宽容窗与去分盲测', href: '../labs/tray-inertia/index.html', status: 'online', keys: 'LAB-L01 L01 滑行 惯性 宽容窗 端稳了 微台 第5章' },
+  { id: 'LAB-L02', title: '倍率与回弹临界台', desc: '第 5 章 · 二阶阻尼与风险止盈拐点实验', href: '../labs/recoil-risk/index.html', status: 'online', keys: 'LAB-L02 L02 倍率 回弹 临界台 二阶阻尼 微台' },
+  { id: 'LAB-L03', title: '尺度、定格抽帧与声画发条微台', desc: '第 10 章 · 12fps vs 60fps 盲比与发条余韵', href: '../labs/diorama-cinema/index.html', status: 'online', keys: 'LAB-L03 L03 定格 抽帧 12fps 发条 午夜喵专列 微台' },
+  { id: 'LAB-L04', title: '一秒戳穿数据谎言台', desc: '第 11 章 · 9 vs 16 面积开方、截轴与 SHA-256 验真', href: '../labs/lie-factor/index.html', status: 'online', keys: 'LAB-L04 L04 谎言因子 数据谎言 LF 开方 截轴 第11章 微台' },
+  { id: 'LAB-L05', title: '折纸机关与闭合微台', desc: '第 14 章 · 起折刚度、三机关闭合与纸厚槽余量', href: '../labs/paper-fold/index.html', status: 'online', keys: 'LAB-L05 L05 折纸 闭合 纸厚 一拉就开席 第14章 微台' },
+  { id: 'LAB-L06', title: '翼下显隐、接口追踪与光色微台', desc: '第 15 章 15.3 节 · A/B/C 三态、羽脉防压字 DRC 与 J1–J4 追踪', href: '../labs/wing-pcb-fit/index.html', status: 'online', keys: 'LAB-L06 L06 翼下显隐 接口追踪 PCB 羽脉 灵凫 第15章 微台' },
+  { id: 'LAB-L07', title: '动作选型与去皮盲测微台', desc: '第 13 章 · 无电 vs 通电动作分界与去皮盲测', href: '../labs/action-to-hardware/index.html', status: 'online', keys: 'LAB-L07 L07 动作选型 去皮盲测 檐兽 第13章 微台' },
+  { id: 'LAB-L08（规划中）', title: '诚实图表与 AI 审稿微台', desc: '第 11 章规划态（S1，尚未上线）；课堂请先用 LAB-L04', href: '../labs/lie-factor/index.html', status: 'paper', altLabel: '去 LAB-L04 实操 ↗', keys: 'LAB-L08 L08 诚实图表 审稿 城市热夜 纸上方案' },
+  { id: 'LAB-L09', title: '一杆清台 · 代码拍片八步剥层微台', desc: '第 4/10 章 · 1920Hz 60 杆寻优与八步白盒口令', href: '../labs/code2video-pool/index.html', status: 'online', keys: 'LAB-L09 L09 一杆清台 代码拍片 台球 八步剥层 微台' }
+];
+
+function buildQuickNode(item) {
+  const row = el('div', '', 'quick-item');
+  const main = el('div', '', 'quick-item-main');
+  main.append(el('strong', item.id + ' · ' + item.title), el('small', item.desc));
+  const right = el('div', '', 'quick-item-right');
+  const pill = el('span', item.status === 'paper' ? '纸上方案 · S1' : '已上线', item.status === 'paper' ? 'status-paper' : 'status-online');
+  right.append(pill);
+  if (item.href) {
+    const a = el('a', item.altLabel || '打开 ↗', item.status === 'paper' ? 'button ghost sm' : 'button primary sm');
+    a.href = item.href;
+    right.append(a);
+  }
+  row.append(main, right);
+  return row;
+}
+
+function searchAllItems(rawQ) {
+  const q = rawQ.trim().toLowerCase();
+  if (!q) return [];
+  const coreHits = cases
+    .filter(c => [c.id, c.title, c.focus, '第' + c.chapter + '章', 'ch' + c.chapter, PART_NAMES[c.id[0]] || '', CASE_ALIASES[c.id] || ''].join(' ').toLowerCase().includes(q))
+    .map(c => ({
+      id: 'CH ' + String(c.chapter).padStart(2, '0') + ' · ' + c.id,
+      title: c.title,
+      desc: c.focus,
+      href: c.mounted ? '../' + relative(c.entry) : '',
+      status: c.mounted ? 'online' : 'paper'
+    }));
+  const extraHits = EXTRA_CATALOG.filter(x => [x.id, x.title, x.desc, x.keys].join(' ').toLowerCase().includes(q));
+  return [...coreHits, ...extraHits];
+}
+
+function renderQuickSearch() {
+  const input = $('quickSearch'), box = $('quickResults');
+  if (!input || !box) return;
+  const q = input.value.trim();
+  if (!q) { box.hidden = true; box.replaceChildren(); return; }
+  const hits = searchAllItems(q);
+  box.hidden = false;
+  box.replaceChildren();
+  if (!hits.length) {
+    box.append(el('p', '未找到匹配条目。可尝试：B-03 / BASE-B03 / 凤衔珠 / 端稳了 / L06 / 城市热夜 / 檐兽 / 平静书案', 'meta'));
+    return;
+  }
+  for (const h of hits.slice(0, 12)) box.append(buildQuickNode(h));
+}
+
 function showCases() {
   const q=$('query').value.trim().toLowerCase();
-  const rows=cases.filter(c=>c.id.startsWith(filter)&&[c.id,c.title,c.focus,c.state,'第'+c.chapter+'章',PART_NAMES[c.id[0]]||''].join(' ').toLowerCase().includes(q));
+  const rows=cases.filter(c=>c.id.startsWith(filter)&&[c.id,c.title,c.focus,c.state,'第'+c.chapter+'章',PART_NAMES[c.id[0]]||'',CASE_ALIASES[c.id]||''].join(' ').toLowerCase().includes(q));
   const mountedCount=cases.filter(c=>c.mounted).length;
-  $('mounts').textContent='已挂载 '+mountedCount+' / '+cases.length+'　·　当前显示 '+rows.length+' 项';
+  $('mounts').textContent='已上线 '+mountedCount+' / '+cases.length+'　·　当前显示 '+rows.length+' 项';
   const badge=$('liveBadge')?.querySelector('span');
-  if (badge) badge.textContent='已实装 '+mountedCount+' / '+cases.length;
+  if (badge) badge.textContent='已上线 '+mountedCount+' / '+cases.length;
+
+  const extraBox = $('extraMatches');
+  if (extraBox) {
+    const extraHits = q ? EXTRA_CATALOG.filter(x => [x.id, x.title, x.desc, x.keys].join(' ').toLowerCase().includes(q)) : [];
+    if (extraHits.length) {
+      extraBox.hidden = false;
+      extraBox.replaceChildren(el('div', '关联特展、微实验台与纸上方案（' + extraHits.length + ' 项）', 'extra-matches-head'));
+      const list = el('div', '', 'extra-matches-list');
+      for (const h of extraHits.slice(0, 8)) list.append(buildQuickNode(h));
+      extraBox.append(list);
+    } else {
+      extraBox.hidden = true;
+      extraBox.replaceChildren();
+    }
+  }
 
   $('cases').replaceChildren();
   for(const c of rows) {
@@ -249,11 +369,12 @@ for (const [prefix,label] of Object.entries({'':'全部',B:'导论',G:'游戏',M
   $('filters').append(button);
 }
 $('query').oninput=showCases;
+if ($('quickSearch')) $('quickSearch').oninput=renderQuickSearch;
 
 function loadReference(data) {
   const count=data?baselineMap(data).size:0;
   baseline=data;
-  $('refStatus').textContent=data?'已读取 '+count+' 个文件的独立摘要':'没有可信基准。扫描仅能生成待核草稿。';
+  $('refStatus').textContent=data?'已读取 '+count+' 个文件的独立摘要（尚未执行目录核验）':'没有可信基准。扫描仅能生成待核草稿。';
 }
 $('reference').onchange=()=>{
   cancelScan();
@@ -284,7 +405,7 @@ function cancelScan() {
   generation++;
   resetWorker();
   $('report').hidden=true;
-  $('progress').textContent='等待选择本地目录';
+  $('progress').textContent='未核验（请先选择或拖入本地项目目录）';
 }
 function displayReport(report) {
   $('report').hidden=false;
@@ -411,7 +532,7 @@ async function boot() {
     .map(m=>[m.metricId,m.value]));
   const dia='Ø '+Math.round(design.lipRadius*2000)+' mm';
   const arm='L '+Math.round(design.length*1000)+' mm';
-  const rad='r '+design.radius+' m';
+  const rad='r = '+design.radius+' m';
   $('diameter').textContent=dia;
   $('arm').textContent=arm;
   $('radius').textContent=rad;
@@ -469,7 +590,15 @@ async function boot() {
   }
   redraw();
 }
-if(/^https?:$/.test(location.protocol))boot().catch(err=>{console.error(err);$('offline').textContent='门户清单不可用。请检查本地服务、registry.json 和 book_truth.json。';});
+if(/^https?:$/.test(location.protocol))boot().catch(err=>{
+  console.error(err);
+  const pill=$('liveBadge');
+  if(pill){ pill.classList.add('is-error'); const sp=pill.querySelector('span'); if(sp) sp.textContent='加载失败'; }
+  $('offline').textContent='门户索引加载失败。请检查本地服务、registry.json 和 book_truth.json。';
+}); else {
+  const pill=$('liveBadge');
+  if(pill){ pill.classList.add('is-error'); const sp=pill.querySelector('span'); if(sp) sp.textContent='需本机服务'; }
+}
 
 // --- v3.2 Ecosystem Tree, Appendix A Motifs & L0 Shared Extensions ---
 function phaseLabel(phase, delivered) {
@@ -509,17 +638,7 @@ function renderTreeCards() {
     for (const br of dir.branches) {
       const card = el('article', '', 'branch-card');
       const top = el('div', '', 'branch-top');
-      const toStage = br.branchId === 'C2-01' && manifestPaths.has(br.special?.path);
-      function title(tag, text) {
-        const heading = el(tag, text);
-        if (toStage) {
-          const link = el('a', text, 'ys-entry');
-          link.href = '../' + relative(br.special.path);
-          heading.replaceChildren(link);
-        }
-        return heading;
-      }
-      top.append(el('span', br.branchId, 'branch-id'), title('strong', br.foundation));
+      top.append(el('span', br.branchId, 'branch-id'), el('strong', br.foundation));
       card.append(top);
 
       // L1 Core works chips
@@ -540,37 +659,41 @@ function renderTreeCards() {
       card.append(l1Row);
 
       // L2 Lab + L3 micro-task (never render empty/dead link for planned items)
-      if (br.lab) {
-        const labDelivered = hasEntry(br.lab?.path);
-        const l2Row = el('div', '', 'branch-row');
-        l2Row.append(el('span', 'L2/L3 基础微台', 'tier-tag ' + (labDelivered ? 'is-live' : 'is-plan')));
-        const l2Body = el('div', '', 'branch-detail');
-        const l2Head = el('div', '', 'branch-item-head');
-        l2Head.append(el('b', br.lab.title), el('span', phaseLabel(br.lab.phase, labDelivered), 'phase-pill ' + (labDelivered ? 'live' : br.lab.phase.toLowerCase())));
-        l2Body.append(l2Head, el('p', br.lab.l3Task, 'branch-note'));
-        if (labDelivered) {
-          const a = el('a', '进入微台 ↗', 'button primary sm');
-          a.href = '../' + relative(br.lab.path);
-          l2Body.append(a);
-        }
-        l2Row.append(l2Body);
-        card.append(l2Row);
+      const labDelivered = hasEntry(br.lab?.path);
+      const l2Row = el('div', '', 'branch-row');
+      l2Row.append(el('span', 'L2/L3 基础微台', 'tier-tag ' + (labDelivered ? 'is-live' : 'is-plan')));
+      const l2Body = el('div', '', 'branch-detail');
+      const l2Head = el('div', '', 'branch-item-head');
+      l2Head.append(el('b', br.lab.title), el('span', phaseLabel(br.lab.phase, labDelivered), 'phase-pill ' + (labDelivered ? 'live' : br.lab.phase.toLowerCase())));
+      l2Body.append(l2Head, el('p', br.lab.l3Task, 'branch-note'));
+      if (labDelivered) {
+        const a = el('a', '进入微台 ↗', 'button primary sm');
+        a.href = '../' + relative(br.lab.path);
+        l2Body.append(a);
       }
+      l2Row.append(l2Body);
+      card.append(l2Row);
 
       // L4 Special showcase (live links ONLY when verified present in manifestPaths)
-      const spDelivered = Boolean(br.special?.path && manifestPaths.has(br.special.path));
+      const spDelivered = hasEntry(br.special?.path);
       const l4Row = el('div', '', 'branch-row');
       l4Row.append(el('span', 'L4 进阶特展', 'tier-tag ' + (spDelivered ? 'is-live' : 'is-plan')));
       const l4Body = el('div', '', 'branch-detail');
       const l4Head = el('div', '', 'branch-item-head');
-      l4Head.append(title('b', br.special.title), el('span', phaseLabel(br.special.phase, spDelivered), 'phase-pill ' + (spDelivered ? 'live' : br.special.phase.toLowerCase())));
+      l4Head.append(el('b', br.special.title), el('span', phaseLabel(br.special.phase, spDelivered), 'phase-pill ' + (spDelivered ? 'live' : br.special.phase.toLowerCase())));
       l4Body.append(l4Head, el('p', br.special.summary, 'branch-note'));
       if (spDelivered) {
         const acts = el('div', '', 'branch-actions');
         const a = el('a', (br.special.label || '进入体验') + ' ↗', 'button primary sm');
         a.href = '../' + relative(br.special.path);
         acts.append(a);
-        if (br.special.explainer && manifestPaths.has(br.special.explainer)) {
+        for (const {label, path} of br.special.resources || []) {
+          if (!hasEntry(path)) continue;
+          const item = el('a', label + ' ↗', 'button ghost sm');
+          item.href = '../' + relative(path);
+          acts.append(item);
+        }
+        if (br.special.explainer && hasEntry(br.special.explainer)) {
           const e = el('a', '解剖长文', 'button ghost sm');
           e.href = '../' + relative(br.special.explainer);
           acts.append(e);
@@ -612,8 +735,9 @@ function renderMotifs() {
   for (const m of treeData.motifs || []) {
     const card = el('article', '', 'motif-card');
     card.dataset.motif = m.id;
+    const tCode = 'T' + m.id.slice(1);
     const head = el('div', '', 'motif-head');
-    head.append(el('span', m.id, 'branch-id'), el('h4', m.name), el('span', m.level + ' · ' + m.budget, 'meta'));
+    head.append(el('span', tCode + ' / ' + m.id, 'branch-id'), el('h4', m.name), el('span', m.level + ' · ' + m.budget, 'meta'));
     card.append(head);
     card.append(el('p', '物象载体：' + m.carrier, 'branch-note'));
     card.append(el('p', '核心动作：' + m.verb, 'branch-note'));
@@ -636,6 +760,16 @@ function renderMotifs() {
       links.append(el('span', '支线 ' + bid, 'chip chip-branch'));
     }
     card.append(links);
+    grid.append(card);
+  }
+  for (const pm of treeData.motifsPaper || []) {
+    const card = el('article', '', 'motif-card is-planned');
+    card.dataset.motif = pm.id;
+    const head = el('div', '', 'motif-head');
+    head.append(el('span', pm.id, 'branch-id'), el('h4', pm.name), el('span', 'S0 纸上起题', 'status-paper'));
+    card.append(head);
+    card.append(el('p', '物象载体：' + pm.carrier, 'branch-note'));
+    card.append(el('p', '起步动作：' + pm.starter, 'branch-note'));
     grid.append(card);
   }
 }
@@ -675,7 +809,7 @@ function renderAtlas() {
   wrap.hidden = false;
 
   const deliveredLabs = treeData.directions.flatMap(d => d.branches).filter(b => hasEntry(b.lab?.path)).length;
-  const deliveredSpecials = treeData.directions.flatMap(d => d.branches).filter(b => b.special?.path && manifestPaths.has(b.special.path)).length;
+  const deliveredSpecials = treeData.directions.flatMap(d => d.branches).filter(b => hasEntry(b.special?.path)).length;
   const mountedCore = cases.filter(c => c.mounted).length;
   const stats = $('atlasStats');
   if (stats) {

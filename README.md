@@ -3,15 +3,16 @@
 > **国家级新形态教材《智能艺术与创新设计》随书实时三维交互引擎、白盒原理微台与跨媒介数字展馆**  
 > `WebGPU + TSL / WebGL 2` · `120 Hz 确定性物理` · `零外部 CDN 离线运行` · `SHA-256 逐字节门禁核验`
 
-### 🌐 在线直接试玩（免下载 · 共 40 个独立入口）
+### 🌐 在线直接试玩（免下载 · 浏览器点开即玩全部 42 个 3D 案例）
 
 - **🏛️ 《格物工坊》在线总门户展馆**：**https://whs-blip.github.io/gewu-workbench/portal/index.html**
+- **🔦 最新升维旗舰 `Pack-UP1`《刹那风灯 · 照到哪儿时间才流动》R3**：**https://whs-blip.github.io/gewu-workbench/special/still-lantern/index.html**（时间锥微台：**[labs/time-cone](https://whs-blip.github.io/gewu-workbench/labs/time-cone/index.html)**）
+- **🐉 《檐兽 · 青釉螭吻》五分件斜缝实时 3D 拆装展台**：**https://whs-blip.github.io/gewu-workbench/portal/yanshou/live.html**
 - **🔔 `Pack-00`《听瓷 · 青釉悬钟》共享校准台**：**https://whs-blip.github.io/gewu-workbench/live.html**
 - **👑 全书序曲 `B-00`《凤衔珠 · 第九只凤》（九龙九凤冠 R2）**：**https://whs-blip.github.io/gewu-workbench/special/phoenix-crown/index.html**
-- **[《檐兽 · 脊上回眸》3D 展台](https://whs-blip.github.io/gewu-workbench/portal/yanshou/live.html)**　找出回首小兽，转看青釉，拆开五件再合拢。蓝图与硬件实验归入展签中的制作档案。
 - **🎬 《千禧旅馆 1999 · Hôtel de l’An 2000》R9 七层三维油画长镜**：**https://whs-blip.github.io/gewu-workbench/special/hotel-1999/index.html**（穿门漫游：**[passage.html](https://whs-blip.github.io/gewu-workbench/special/hotel-1999/passage.html)**）
 - **🏝️ 《点彩成岛 · 细彩版》画作粒子化漫游与 3D 打印工坊**：**https://whs-blip.github.io/gewu-workbench/special/pointcloud-island/index.html**
-- **📖 全部 40 个在线入口**：见 **[CATALOG.md](CATALOG.md)**（点每行右侧 `在线试玩 ↗` 即可直接运行，请勿在 GitHub 代码列表直接点 `.html` 源码文件）
+- **📖 全部 42 个案例在线直玩总表**：见 **[CATALOG.md](CATALOG.md)**（点每行右侧 `在线试玩 ↗` 即可直接运行，请勿在 GitHub 代码列表直接点 `.html` 源码文件）
 
 ![格物工坊总门户](docs/views/portal.png)
 
@@ -32,7 +33,7 @@
 
 ---
 
-## 二、仓库分类框架：四纵层 × 五横域（共 40 个独立入口）
+## 二、仓库分类框架：四纵层 × 五横域（共 42 个交互与工业资产单元）
 
 为便于随书教学检索与后续在 GitHub 持续实时更新，全仓严格按 **「四层工程定位（决定目录落位）× 五大学科领域（决定章节归属）」** 组织，所有单元完整名录见 **[CATALOG.md](CATALOG.md)**（机器可读索引见 [docs/catalog.json](docs/catalog.json)）：
 
@@ -50,15 +51,15 @@ flowchart TB
         W_X["[X] 跨媒介 1 案<br/>works/X-01"]
     end
 
-    subgraph L2["L2 · 单点原理微实验台层 (labs/ · 8 座独立微台 + 2 座内嵌子台)"]
-        L_ALL["5 分钟 1-4 个滑块看懂单一临界点<br/>code2video-pool · impasto-hotel · lie-factor · recoil-risk<br/>tray-inertia · diorama-cinema · wing-pcb-fit · paper-fold"]
+    subgraph L2["L2 · 单点原理微实验台层 (labs/ · 9 座独立微台 + 2 座内嵌子台)"]
+        L_ALL["5 分钟 1-4 个滑块看懂单一临界点<br/>code2video-pool · impasto-hotel · lie-factor · recoil-risk<br/>tray-inertia · diorama-cinema · wing-pcb-fit · paper-fold · action-to-hardware"]
     end
 
-    subgraph L3["L3 · 破箱完整实玩特展与工业资产层 (14 座旗舰现场)"]
+    subgraph L3["L3 · 破箱完整实玩特展与工业资产层 (special/ · 15 座旗舰现场)"]
         S_B["[B] 序曲重器 1 座<br/>phoenix-crown (九龙九凤冠 R2)"]
         S_G["[G] 游戏实玩 4 座<br/>mistport-v8 · tide-station<br/>steady-tray · aftermath-diorama"]
         S_M["[M] 媒体与空间 5 座<br/>hotel-1999 · asia-city · cat-express<br/>scutari-walk · bamboo-atlas"]
-        S_C["[C] 文创智造 4 座<br/>pointcloud-island · lingfu-pcb · banquet-popup<br/>檐兽 · 脊上回眸"]
+        S_C["[C/X] 文创智造与商业资产 5 座<br/>pointcloud-island · lingfu-pcb · banquet-popup<br/>blueprint-brief · yanshou-r2-unity"]
     end
 
     L0 --> L1
@@ -87,8 +88,8 @@ flowchart TB
 | **`[B]` 导论篇**<br/>序曲 & 第 1–4 章 | `B-01` 手性晶格 · `B-02` 海绵城市<br/>`B-03` 寒江涡雪 · `B-04` 百窗复廊 | [`code2video-pool`](labs/code2video-pool/)<br/>一杆清台·代码拍片八步剥层 | [`phoenix-crown`](special/phoenix-crown/) 序曲 B-00《凤衔珠·第九只凤》九龙九凤冠 R2（含 `?lab=pearl` 悬珠余摆微台） |
 | **`[G]` 第一篇 · 游戏**<br/>第 5–8 章 | `G-01` 日晷石苑 · `G-02` 沉眠圣所<br/>`G-03` 暗阁守藏人 · `G-04` 熄灯以北 | [`recoil-risk`](labs/recoil-risk/) 倍率回弹<br/>[`tray-inertia`](labs/tray-inertia/) 滑行容错<br/>`G-04/lab/wing` 燕鸥振翅 | [`mistport-v8`](special/mistport-v8/) 雾港夜航开放街区<br/>[`tide-station`](special/tide-station/) 子夜水闸 R2<br/>[`steady-tray`](special/steady-tray/) 端稳了 R2.3<br/>[`aftermath-diorama`](special/aftermath-diorama/) 12.2m 流动沙盘 |
 | **`[M]` 第二篇 · 媒体**<br/>第 9–12 章 | `M-01` 飞檐与字骨 · `M-02` 典籍循证<br/>`M-03` 玫瑰与手术刀 · `M-04` 清水美术馆 | [`impasto-hotel`](labs/impasto-hotel/) 油画与门缝声场（含《云上点彩》）<br/>[`diorama-cinema`](labs/diorama-cinema/) 12fps 定格<br/>[`lie-factor`](labs/lie-factor/) 数据谎言台 | [`hotel-1999`](special/hotel-1999/) 千禧旅馆 1999 R9（长镜+穿门）<br/>[`asia-city`](special/asia-city/) 亚洲城市海报穿屏展廊<br/>[`cat-express`](special/cat-express/) 午夜喵专列景箱<br/>[`scutari-walk`](special/scutari-walk/) 1855 红砖数据长廊<br/>[`bamboo-atlas`](special/bamboo-atlas/) 竹境全球三维竹海 |
-| **`[C]` 第三篇 · 文创**<br/>第 13–16 章 | `C-01` 活态五器 · `C-02` 宋尊《灵凫》<br/>`C-03` 平静电路 · `C-04` 不倒翁开料 | [`wing-pcb-fit`](labs/wing-pcb-fit/) 翼下接口四步追踪<br/>[`paper-fold`](labs/paper-fold/) 折纸闭合 | [`pointcloud-island`](special/pointcloud-island/) 点彩成岛·细彩 3D 打印工坊<br/>[`lingfu-pcb`](special/lingfu-pcb/) 灵凫·翼下藏光自绘 PCB<br/>[`banquet-popup`](special/banquet-popup/) 一拉就开席 R2 立体书<br/>[C2-01 《檐兽 · 脊上回眸》](https://whs-blip.github.io/gewu-workbench/portal/yanshou/live.html) |
-| **`[X]` 第四篇 · 跨媒介**<br/>第 17 章 & 资产 | `X-01` 格物美术馆三厅同源联展 | 多厅同源信号剖面与展陈校核 | 见第 17 章联展 |
+| **`[C]` 第三篇 · 文创**<br/>第 13–16 章 | `C-01` 活态五器 · `C-02` 宋尊《灵凫》<br/>`C-03` 平静电路 · `C-04` 不倒翁开料 | [`wing-pcb-fit`](labs/wing-pcb-fit/) 翼下接口四步追踪<br/>[`paper-fold`](labs/paper-fold/) 折纸闭合<br/>[`action-to-hardware`](labs/action-to-hardware/) 动作选型 | [`pointcloud-island`](special/pointcloud-island/) 点彩成岛·细彩 3D 打印工坊<br/>[`lingfu-pcb`](special/lingfu-pcb/) 灵凫·翼下藏光自绘 PCB<br/>[`banquet-popup`](special/banquet-popup/) 一拉就开席 R2 立体书<br/>[`blueprint-brief`](special/blueprint-brief/) 檐兽硬件立项台 |
+| **`[X]` 第四篇 · 跨媒介**<br/>第 17 章 & 资产 | `X-01` 格物美术馆三厅同源联展 | 多厅同源信号剖面与展陈校核 | [`yanshou-r2-unity`](special/yanshou-r2-unity/) 檐兽·螭吻 R2 五块青釉商业引擎资产包（Blender + Unity） |
 
 ---
 
@@ -114,7 +115,7 @@ flowchart TB
 
 ## 四、合规、文档与自动化核验导航
 
-- **[CATALOG.md](CATALOG.md)**：40 个独立入口的分类检索总目
+- **[CATALOG.md](CATALOG.md)**：全量 42 个交互展台、微台与工业资产包完整分类检索总目
 - **[CONTRIBUTING.md](CONTRIBUTING.md)**：GitHub 首次推送指南、实时热更新规范与新案例接入决策树
 - **[PACK_CONTRACT.md](PACK_CONTRACT.md)**：教材 17 章标准展台（`works/*`）接入协议
 - **[CREDITS.md](CREDITS.md)**：开源引擎许可、馆藏公版溯源与 `GB 45438—2025` 生成合成内容透明披露

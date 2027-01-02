@@ -3,11 +3,11 @@
   "repository": "gewu-workbench",
   "bookTitle": "《智能艺术与创新设计》随书实时交互引擎 · 格物工坊",
   "counts": {
-    "totalUnits": 40,
+    "totalUnits": 44,
     "l0Base": 1,
     "l1CoreWorks": 17,
-    "l2PrincipleLabs": 8,
-    "l3PlayableSpecials": 14
+    "l2PrincipleLabs": 10,
+    "l3PlayableSpecials": 16
   },
   "domains": {
     "B": {
@@ -203,6 +203,15 @@
     ],
     "l2Labs": [
       {
+        "id": "LAB-action-to-hardware",
+        "slug": "action-to-hardware",
+        "layer": "L2",
+        "domain": "C",
+        "title": "格物工坊 · 动作到硬件选型微台",
+        "dir": "labs/action-to-hardware",
+        "entry": "labs/action-to-hardware/index.html"
+      },
+      {
         "id": "LAB-code2video-pool",
         "slug": "code2video-pool",
         "layer": "L2",
@@ -255,6 +264,15 @@
         "title": "倍率与回弹临界台 · 格物工坊",
         "dir": "labs/recoil-risk",
         "entry": "labs/recoil-risk/index.html"
+      },
+      {
+        "id": "LAB-time-cone",
+        "slug": "time-cone",
+        "layer": "L2",
+        "domain": "B",
+        "title": "时间锥微台 · 格物工坊",
+        "dir": "labs/time-cone",
+        "entry": "labs/time-cone/index.html"
       },
       {
         "id": "LAB-tray-inertia",
@@ -315,6 +333,16 @@
         "dir": "special/banquet-popup",
         "entry": "special/banquet-popup/index.html",
         "explainer": "special/banquet-popup/explainer.html"
+      },
+      {
+        "id": "SPEC-blueprint-brief",
+        "slug": "blueprint-brief",
+        "layer": "L3",
+        "domain": "C",
+        "title": "格物工坊 · 檐兽蓝图立项台",
+        "dir": "special/blueprint-brief",
+        "entry": "special/blueprint-brief/index.html",
+        "explainer": "special/blueprint-brief/explainer.html"
       },
       {
         "id": "SPEC-cat-express",
@@ -397,6 +425,16 @@
         "explainer": "special/steady-tray/explainer.html"
       },
       {
+        "id": "SPEC-still-lantern",
+        "slug": "still-lantern",
+        "layer": "L3",
+        "domain": "B",
+        "title": "刹那风灯 · 照到哪儿时间才流动｜格物工坊",
+        "dir": "special/still-lantern",
+        "entry": "special/still-lantern/index.html",
+        "explainer": "special/still-lantern/explainer.html"
+      },
+      {
         "id": "SPEC-tide-station",
         "slug": "tide-station",
         "layer": "L3",
@@ -407,14 +445,14 @@
         "explainer": "special/tide-station/explainer.html"
       },
       {
-        "id": "C2-01",
-        "slug": "yanshou",
+        "id": "SPEC-yanshou-r2-unity",
+        "slug": "yanshou-r2-unity",
         "layer": "L3",
-        "domain": "C",
-        "title": "檐兽 · 脊上回眸",
-        "dir": "portal/yanshou",
-        "entry": "portal/yanshou/live.html",
-        "explainer": "portal/yanshou/live.html#label"
+        "domain": "X",
+        "title": "檐兽 · R2 五块青釉雕塑工业资产包（Blender + Unity）",
+        "dir": "special/yanshou-r2-unity",
+        "entry": "special/yanshou-r2-unity/index.html",
+        "explainer": null
       }
     ]
   },
