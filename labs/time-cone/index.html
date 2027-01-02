@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta name="AIGC" content='{"AIGC":{"Label":"1","ContentProducer":"OpenAI","ProduceID":"UP1-R1-1a9e34cc-lab","ReservedCode1":"","ContentPropagator":"OpenAI","PropagateID":"UP1-R1-1a9e34cc-lab","ReservedCode2":""}}'>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>时间锥微台 · 格物工坊</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="lab.css"></head>
+<body>
+<header>
+ <div class="seal">格物<br>工坊</div>
+ <div class="lead"><div class="small">导论　03　 /　 物理互动</div><h1>时间锥微台</h1></div>
+ <span class="tag">光锥局部时间场、步长封顶与惯性余韵</span>
+ <nav><a href="../../special/still-lantern/explainer.html">原理手册</a><a class="back" href="../../special/still-lantern/">回到刹那风灯　↗</a></nav>
+</header>
+<main>
+<section>
+ <h2><span>3.1</span> 拖动光束，解冻飞雪 <button id="freeze">熄灯</button></h2>
+ <div class="desc">拖动橙点移动灯位，拖动空白处转向。暗区的坐标保持不变。</div>
+ <div class="paper"><canvas id="field" aria-label="四百个粒子的时间场"></canvas></div>
+ <div class="foot"><b id="counter"></b><span>静止　<i class="heat"></i>　满速</span></div>
+</section>
+<section>
+ <h2><span>3.2</span> 聚焦与光通量 <output id="speed"></output></h2>
+ <div class="desc">光通量保持为 1 lm。光束越窄，轴向光强越大。倍率另由游戏设定。</div>
+ <div class="paper"><canvas id="balance" aria-label="光强和有效立体角的守恒天平"></canvas></div>
+ <div class="foot range"><label for="spread">8°</label><input type="range" min="8" max="48" value="24" id="spread" aria-label="调整光锥半角"><span>48°</span><b id="value"></b></div>
+</section>
+<section>
+ <h2><span>3.3</span> 一大步会错过什么 <button id="repeat">重放碰撞 ↻</button></h2>
+ <div class="desc">同一小球以 5 m/s 撞向薄挡板。只在落点检测碰撞，观察 0.5 秒。</div>
+ <div class="paper"><canvas id="impact" aria-label="两种步长的碰撞对比"></canvas></div>
+ <div class="foot"><span><i class="dot red"></i>0.25 s　穿透</span><span><i class="dot"></i>0.05 s × 5　命中并反弹</span></div>
+</section>
+<section>
+ <h2><span>3.4</span> 风雪快照与涡街 <button id="diff" aria-pressed="true">隐藏差分</button></h2>
+ <div class="desc">青线记录涡流中的位移。选一帧回退，再推进 0.25 秒，检查能否重现。</div>
+ <div class="paper"><canvas id="history" aria-label="同一批粒子的三版快照"></canvas></div>
+ <div class="foot shots"><div id="choices"><button>V1</button><button>V2</button><button>V3</button></div><b id="stamp"></b><button id="step">推进一步 →</button></div>
+</section>
+</main>
+<footer><span>格物工坊　 /　智能艺术与创新设计</span><span>AI 生成</span></footer>
+<script type="module" src="lab.mjs"></script>
+</body></html>
