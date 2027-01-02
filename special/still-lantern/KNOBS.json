@@ -1,0 +1,103 @@
+{
+  "edition": "UP1-R3",
+  "role": "参数索引。运行时的唯一取值见各模块，改动后须重测并重拍图版。",
+  "field": {
+    "module": "runtime/field.mjs",
+    "outerHalfAngleDegrees": [
+      8,
+      48
+    ],
+    "initialAngleDegrees": 18,
+    "innerAngleRatio": 0.61,
+    "rangeMetres": [
+      34,
+      14
+    ],
+    "fullSpeedRangeFraction": 0.25,
+    "speedAtEndpoints": [
+      1.5,
+      0.7
+    ],
+    "maxLocalStepSeconds": 0.05,
+    "isoLevels": [
+      0.25,
+      0.75
+    ]
+  },
+  "scene": {
+    "module": "runtime/voyage.mjs",
+    "metresPerUnit": 1,
+    "maximumWinchAngleDegrees": 16,
+    "reelLocalSeconds": 9.2,
+    "gapMetres": 6,
+    "mastLengthMetres": 6.52,
+    "mastStartDegrees": 56,
+    "mastToleranceDegrees": 4.6,
+    "iceStartMetres": 4.32,
+    "iceTargetMetres": 1.03,
+    "iceToleranceMetres": 0.27,
+    "returnDelaySeconds": 1.6,
+    "flameLocalSeconds": 8,
+    "waveSpeedMetresPerSecond": 4.1,
+    "crossingSeconds": [
+      12,
+      9,
+      8
+    ]
+  },
+  "sound": {
+    "module": "runtime/sound.mjs",
+    "stopSeconds": 0.18,
+    "soundSpeedMetresPerSecond": 343,
+    "waterGrainSeconds": 0.208,
+    "hopSeconds": 0.084,
+    "source": "实时生成"
+  },
+  "lab": {
+    "module": "../../labs/time-cone/lab.mjs",
+    "particles": 400,
+    "inputStepSeconds": 0.25,
+    "speedMetresPerSecond": 5,
+    "barrierMetres": [
+      0.91,
+      1.19
+    ],
+    "snapshotsSeconds": [
+      0,
+      0.25,
+      0.5
+    ],
+    "snapshotSubstepSeconds": 0.01
+  },
+  "seeds": {
+    "river": 137,
+    "dock": 807,
+    "plankDetail": 123,
+    "spray": 696,
+    "angler": 47,
+    "tassel": 132,
+    "reeds": 953,
+    "noiseMap": 1234,
+    "audio": 832,
+    "lab": 37
+  },
+  "blender": {
+    "asset": "runtime/frost.glb",
+    "sourceVersion": "5.3.1",
+    "leadingWall": [
+      256,
+      237
+    ],
+    "flightParts": [
+      "heron",
+      "wing0",
+      "tip0",
+      "wing1",
+      "tip1"
+    ],
+    "lampParts": [
+      "lamp",
+      "panes"
+    ]
+  }
+}

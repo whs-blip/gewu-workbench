@@ -1,0 +1,455 @@
+{
+  "edition": "Pack-UP1 / R3",
+  "title": "刹那风灯 · 照到哪儿时间才流动",
+  "produced": "2026-12-31",
+  "capture": {
+    "context": "Chromium headless + SwiftShader，软件渲染。使用本机回环服务加载两个离线目录。",
+    "pixels": [
+      3840,
+      2160
+    ],
+    "cssViewport": [
+      1600,
+      900
+    ],
+    "deviceScaleFactor": 2.4,
+    "format": "PNG",
+    "method": "场景按显式 dt 步进，CSS 保留任务区与角标并收起导航。每帧从浏览器截图，插入 PNG tEXt 元数据，不缩放、不拼接。复拍操作见 SKILL.md 与 tests/replay.mjs。",
+    "proof": "重放时检查雪与飞沫几何位置。测试固定镜头，先熄灯 0.04 s，再点灯 0.04 s，分别断言位置没有变化和确有变化。通关测试驱动目标跟踪、光束、灯和过关动作。",
+    "paths": "evidence/{name}.png",
+    "captions": [
+      "渡口悬雪与左浪",
+      "输入 250 ms 的局部步长与流线",
+      "断桅锁在水平附近",
+      "冰面落至金环",
+      "主灯点燃与初始波前",
+      "时间波穿过近场后的晨江"
+    ],
+    "previews": {
+      "assets/previews/game.webp": "01-frost",
+      "assets/previews/xray.webp": "02-field",
+      "assets/previews/dissolve.webp": "05-dissolve",
+      "../../labs/time-cone/preview.webp": "1440 × 860 的微台截图"
+    }
+  },
+  "browser": "158.0.8127.0",
+  "frames": [
+    {
+      "name": "01-frost",
+      "backend": "WebGPU",
+      "camera": [
+        0,
+        2.72,
+        8
+      ],
+      "aim": [
+        -0.509,
+        -0.14
+      ],
+      "angle": 18,
+      "lit": true,
+      "xray": false,
+      "simulation": {
+        "stage": 0,
+        "reel": 0,
+        "theta": 56,
+        "height": 4.32,
+        "fire": 0,
+        "ready": false,
+        "travel": 0,
+        "warning": 0,
+        "elapsed": 0,
+        "hit": 0.4085438976213128,
+        "radius": -1
+      }
+    },
+    {
+      "name": "02-field",
+      "backend": "WebGPU",
+      "camera": [
+        0,
+        2.72,
+        8
+      ],
+      "aim": [
+        -0.51,
+        -0.31
+      ],
+      "angle": 21,
+      "lit": true,
+      "xray": true,
+      "simulation": {
+        "stage": 0,
+        "reel": 1,
+        "theta": 56,
+        "height": 4.32,
+        "fire": 0,
+        "ready": true,
+        "travel": 0,
+        "warning": 0,
+        "elapsed": 9.630000000000003,
+        "hit": 0.8462138736278342,
+        "radius": -1
+      }
+    },
+    {
+      "name": "03-bridge",
+      "backend": "WebGPU",
+      "camera": [
+        3.43,
+        3.51,
+        -4.77
+      ],
+      "aim": [
+        -0.20820061880938873,
+        -0.5334683832946558
+      ],
+      "angle": 21,
+      "lit": false,
+      "xray": false,
+      "simulation": {
+        "stage": 1,
+        "reel": 1,
+        "theta": 1.6944558996331303,
+        "height": 4.32,
+        "fire": 0,
+        "ready": true,
+        "travel": 0,
+        "warning": 0,
+        "elapsed": 29.85700000000029,
+        "hit": 0,
+        "radius": -1
+      }
+    },
+    {
+      "name": "04-ice",
+      "backend": "WebGPU",
+      "camera": [
+        2.18,
+        2.94,
+        -12.97
+      ],
+      "aim": [
+        -0.58,
+        0.08
+      ],
+      "angle": 21,
+      "lit": true,
+      "xray": false,
+      "simulation": {
+        "stage": 2,
+        "reel": 1,
+        "theta": 1.6944558996331303,
+        "height": 1.0442890536742928,
+        "fire": 0,
+        "ready": true,
+        "travel": 0,
+        "warning": 0,
+        "elapsed": 46.75299999999948,
+        "hit": 0,
+        "radius": -1
+      }
+    },
+    {
+      "name": "05-dissolve",
+      "backend": "WebGPU",
+      "camera": [
+        0.5337531147912266,
+        2.4613130460379447,
+        -18.895892739118317
+      ],
+      "aim": [
+        0.30439156057013356,
+        0.07871131846686029
+      ],
+      "angle": 13,
+      "lit": true,
+      "xray": false,
+      "simulation": {
+        "stage": 4,
+        "reel": 1,
+        "theta": 1.6944558996331303,
+        "height": 1.0442890536742928,
+        "fire": 1,
+        "ready": false,
+        "travel": 0,
+        "warning": 0,
+        "elapsed": 63.62899999999852,
+        "hit": 1,
+        "radius": 3.3456000000000006
+      }
+    },
+    {
+      "name": "06-dawn",
+      "backend": "WebGPU",
+      "camera": [
+        1.14,
+        2.96,
+        -16.07
+      ],
+      "aim": [
+        0.30439156057013356,
+        0.07871131846686029
+      ],
+      "angle": 13,
+      "lit": true,
+      "xray": false,
+      "simulation": {
+        "stage": 4,
+        "reel": 1,
+        "theta": 1.6944558996331303,
+        "height": 1.0442890536742928,
+        "fire": 1,
+        "ready": false,
+        "travel": 0,
+        "warning": 0,
+        "elapsed": 76.39499999999781,
+        "hit": 1,
+        "radius": 55.68619999999968
+      }
+    }
+  ],
+  "errors": [],
+  "requests": [
+    "/special/still-lantern/",
+    "/special/still-lantern/style.css",
+    "/special/still-lantern/main.mjs",
+    "/special/still-lantern/runtime/gorge.webp",
+    "/special/still-lantern/runtime/field.mjs",
+    "/special/still-lantern/runtime/life.mjs",
+    "/special/still-lantern/runtime/light.mjs",
+    "/special/still-lantern/runtime/river.mjs",
+    "/special/still-lantern/runtime/craft.mjs",
+    "/special/still-lantern/runtime/decode.mjs",
+    "/special/still-lantern/runtime/studio.mjs",
+    "/special/still-lantern/runtime/glow.mjs",
+    "/special/still-lantern/runtime/xray.mjs",
+    "/special/still-lantern/runtime/sound.mjs",
+    "/special/still-lantern/runtime/voyage.mjs",
+    "/special/still-lantern/runtime/three.webgpu.js",
+    "/special/still-lantern/runtime/three.tsl.js",
+    "/special/still-lantern/runtime/three.core.js",
+    "/special/still-lantern/runtime/draco.js",
+    "/special/still-lantern/runtime/gorge.webp",
+    "/special/still-lantern/runtime/quay.drc",
+    "/special/still-lantern/runtime/frost.glb",
+    "/special/still-lantern/tests/replay.mjs"
+  ],
+  "tests": {
+    "replay": true,
+    "particleFreeze": "断光冻结与复照位移断言通过",
+    "endRadius": 55.68619999999968
+  },
+  "models": {
+    "source": {
+      "blender": "5.3.1",
+      "render": [
+        1920,
+        1080
+      ],
+      "samples": 14,
+      "seconds": 161.63,
+      "collections": [
+        [
+          "01   •   CAMERA  /  moonlight",
+          5
+        ],
+        [
+          "02   •   LANTERN  /  champlevé & glass",
+          123
+        ],
+        [
+          "03   •   PIER  /  weathered elm",
+          106
+        ],
+        [
+          "04   •   RIVER  /  reflections",
+          5
+        ],
+        [
+          "05   •   ARDEA  /  folded neck & remiges",
+          287
+        ],
+        [
+          "06   •   LONE BOAT   /   fisherman",
+          59
+        ],
+        [
+          "07   •   BREAKER  /  barrel, foam, capillaries",
+          14
+        ],
+        [
+          "08   •   ATMOSPHERE   /   cones & snow",
+          5
+        ]
+      ]
+    },
+    "file": "runtime/frost.glb",
+    "glb": {
+      "lamp": {
+        "vertices": 49414,
+        "triangles": 92528
+      },
+      "panes": {
+        "vertices": 12,
+        "triangles": 12
+      },
+      "heron": {
+        "vertices": 9758,
+        "triangles": 19300
+      },
+      "wing0": {
+        "vertices": 8666,
+        "triangles": 13928
+      },
+      "tip0": {
+        "vertices": 882,
+        "triangles": 1404
+      },
+      "wing1": {
+        "vertices": 8666,
+        "triangles": 13928
+      },
+      "tip1": {
+        "vertices": 882,
+        "triangles": 1404
+      },
+      "breaker": {
+        "vertices": 60672,
+        "triangles": 120360
+      }
+    },
+    "partNotes": "原始工程是离线静帧用的 Blender 场景。GLB 含游戏采用的分组，首道浪在加载后按取景镜头变换，再由各顶点时间步更新。手灯和近景苍鹭在游戏中重新着色。远山是单层静态绘景。各网格的统计来自离线导出。",
+    "compression": {
+      "codec": "KHR_draco_mesh_compression",
+      "compressedBytes": 6033308,
+      "identity": "6 张图版拍摄所用的几何数据来自同版未压缩 GLB。交付版按顺序压缩，逐网格检查解码后的坐标、法向、UV、颜色、材质和索引，与拍摄版逐字节相同。下面为 8 组数组拼接后的 SHA-256。",
+      "decodedSha256": "447e5d6ee6c89ea8e0860f2b6e597833afffea470aa7e2ada5945d12e3a961b2"
+    }
+  },
+  "probes": [
+    {
+      "sampleRate": 48000,
+      "stopSeconds": 0.18,
+      "before": {
+        "rms": 0.38863953670237444,
+        "crossings": 53
+      },
+      "tail": {
+        "rms": 0.0702085384390671,
+        "crossings": 10
+      },
+      "after": {
+        "rms": 5.41214566226336e-10,
+        "crossings": 0
+      },
+      "pass": true
+    },
+    {
+      "backend": "WebGPU",
+      "samples": 240,
+      "maxAbsError": 0.0019533632897602987,
+      "pass": true
+    },
+    {
+      "backend": "WebGL2",
+      "samples": 240,
+      "maxAbsError": 0.0019533632897602987,
+      "pass": true
+    }
+  ],
+  "lab": {
+    "counter": "0 / 400　局部解冻",
+    "speed": "0.70×",
+    "value": "48°　·　0.69 cd",
+    "stamp": "当前 V2　0.25 s",
+    "diff": "显示差分",
+    "freeze": "点灯",
+    "returned": "../../special/still-lantern/",
+    "mobile": 390
+  },
+  "controls": {
+    "backend": "WebGL2",
+    "state": [
+      [
+        18,
+        false,
+        true
+      ],
+      [
+        16,
+        true,
+        false
+      ],
+      [
+        16,
+        false,
+        true
+      ]
+    ],
+    "bird": "heron",
+    "panes": "panes"
+  },
+  "verification": {
+    "visual": "六张图版依次检查。首幕核对翼尖和灯芯可见性。按 GLB 的分组和索引检查数据，检验停灯和复照时的鸟翼。",
+    "unit": "node --test tests/unit.mjs，14 项。verify.mjs 会重新执行。",
+    "probes": "tests/probe.mjs 实测。先对 660 Hz 信号应用停带函数，再在两种后端各读回 80 × 3 个标量，容差为 1.01/255。",
+    "controls": "用查询参数 gl 强制使用 WebGL2。按 X、L 和减号，再按 X、L。读取张角、点灯和透视状态，核对 GLB 主鸟和霜玻璃网格。",
+    "lab": "微台点击熄灯、回退 V1、推进至 V2、切换差分、重放碰撞并设为 48°，核对 390 像素宽度和回程链接。微台及微台预览沿用原文件。",
+    "limits": [
+      "没有独立显卡、实体触摸屏、耳机或扬声器上的实测。软件后端的图形渲染速度不能作为课堂设备的性能指标。",
+      "自动通关的 elapsed 为累计模拟秒数。未开展真人三分钟通关研究。",
+      "音频探针检查独立包络，不代表完整混音的主观听感。多普勒用采样深度差近似。",
+      "主浪由 Blender 截面生成。波面按顶点积分，涡街为解析近似。过桥使用引导镜头与姿态窗口。游戏内图版、单独提供的离线静帧和概念图分别成像。",
+      "标识与哈希供本地复查。没有第三方合规认证或平台签名。"
+    ]
+  },
+  "sha256": {
+    "labs/time-cone/index.html": "bade312ca7905a73152d91b911f710d0e62c5b9f0807d9695478243f1b5ce659",
+    "labs/time-cone/lab.css": "ebd19918dd78c4199d259c8f871d25088c388d01e22f57f9101364f84a3cfb66",
+    "labs/time-cone/lab.mjs": "baf138c5d385096f247563efe9fdc28c260a3c535bfcbac10a508c805d8cf4bb",
+    "labs/time-cone/preview.webp": "249201584edeebc97f8d8c9a71b84b56767bfc5a178cd387406bb9cdbb3d2ade",
+    "special/still-lantern/CREDITS.md": "0e4b38b40f2b4a4df79286d53bfa7d0970183b4f26b7cd9c13a4dc43715d8e37",
+    "special/still-lantern/KNOBS.json": "509aa4dcac4f56ad35950d95d7743fbea07399896ba53c2079d1a4b33629ab0c",
+    "special/still-lantern/SKILL.md": "16de0b086185a81bd3fe6f177bc4cc63996c165f01af62294aebcf33bf897257",
+    "special/still-lantern/assets/previews/dissolve.webp": "91dcc8babf4da78e2b68591fa3ac73468edfeb1e499e117e4b0d854246a02c65",
+    "special/still-lantern/assets/previews/game.webp": "e8f8a54cc6dc5ebbcc7761124257aeecb98b0d3faa973bb7cbb616484b5bba8e",
+    "special/still-lantern/assets/previews/xray.webp": "1a0a6b3e2d42b9a613f717dace30d2e645ac7262100944674c6be80e10390266",
+    "special/still-lantern/evidence/01-frost.png": "65339444e2a74955b81beb00f446120130a676a9b4d0ae95495af4cb48eada7c",
+    "special/still-lantern/evidence/02-field.png": "bf9aa814847cd175dcdf862d08ece203424f3ab36d808bfad8bdcc454f02811a",
+    "special/still-lantern/evidence/03-bridge.png": "18ad99a9aed85df5b7fb93bfad12f626b920709131763bdad11a9c294d80c516",
+    "special/still-lantern/evidence/04-ice.png": "f46759bfc4743d69c724503148fb57c77b4d0a5dcd63f6a838dd357b07c1f927",
+    "special/still-lantern/evidence/05-dissolve.png": "8d5fdaa70945e8603d3ffa7d6f03e2cddddf22ecc51e8b20bac406939baed5e7",
+    "special/still-lantern/evidence/06-dawn.png": "8ed3e0132d71d9ec58c0e37a4e89969fb260b0aa3fb834949c49e19019acc157",
+    "special/still-lantern/explainer.html": "08b562d9f11ae346d2ad240c84e7518f9263955f452443833df0f832901d8c16",
+    "special/still-lantern/index.html": "9436fdda05f4728f272eba69adcf6eb617878c7fc936acd709ba700cf7aad506",
+    "special/still-lantern/main.mjs": "3bbd7e6fc0ffdc2a1acbc645e6cd8fc6e0086ce01476be9ed44c47449b130884",
+    "special/still-lantern/runtime/LICENSE.draco.txt": "f51a2a3131be6c2cc42e209b8a5d4c86c8b0ffcc9fef7c66ee844b840337acac",
+    "special/still-lantern/runtime/LICENSE.three.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "special/still-lantern/runtime/craft.mjs": "90aa4d0f4896711aa21d993991b7fee659b7cdf719345826201cae52662375b3",
+    "special/still-lantern/runtime/decode.mjs": "4951470eddc14cccff6b3e7308d4e928ae366a96021bd961a6e2cfa95bedd44f",
+    "special/still-lantern/runtime/draco.js": "f6139bd103b19d945d5050236b7751ed0bcbe4ca047625d29fa2e1fb289b856c",
+    "special/still-lantern/runtime/field.mjs": "3155779d3d907fb4e47db7786c4afd1a9f391e9c33b4ce942a4d1ffdc08b6ff3",
+    "special/still-lantern/runtime/frost.glb": "45a1859956d52b0643874545d97a1d295dcf231e24903508a416e8e0a9bd22c0",
+    "special/still-lantern/runtime/glow.mjs": "9e2856b55f534ad423d29160635f6709587ae095a88827daf20de76adb2e26a2",
+    "special/still-lantern/runtime/gorge.webp": "d6c11ab7d6a0a1ac7795e41e0688727678b3ab642d508fd61bfebf8c03c92ad0",
+    "special/still-lantern/runtime/life.mjs": "5c6ec6cc37622a044f075a7d141cb14bdc4f1b2a5604f5e6c46f25b504bb1835",
+    "special/still-lantern/runtime/light.mjs": "25710c27e39447426f6ab571a76531bfca9c9e95f9965aca9626f5f16aa3f5ed",
+    "special/still-lantern/runtime/package.json": "609158e6c5fbc237939fa3ddf7faab80ab690bdc0c8d584414a885130103c4e8",
+    "special/still-lantern/runtime/quay.drc": "233bc1fe805f8d6699c4e707ce6f80a99c5ea1a38aa686cb1f6032dff6d29746",
+    "special/still-lantern/runtime/river.mjs": "ee74cf8483dc243638b46a1c34b84fffb10e14493f78e426b8387d44b847203d",
+    "special/still-lantern/runtime/sound.mjs": "ea52939ce44bb2a1a4a8ea0731ab84dcce6510710344527ad79a47cf474f642a",
+    "special/still-lantern/runtime/studio.mjs": "a0c2acfddbd894bcfa195873b779bbfa7305f15867eef4df4a176af4a216af8b",
+    "special/still-lantern/runtime/three.core.js": "cd7a92d776f94598274d97f007db77b0590e46eaf52024d5f5b96e04b5f87d3a",
+    "special/still-lantern/runtime/three.tsl.js": "2c091bb3eaf87369b853e4f18ec6473f53fc3e4e7b79d34837405051684328cd",
+    "special/still-lantern/runtime/three.webgpu.js": "1d8ad06769d8031b9b2939f050c6a9a015b3ac88779a3be077bc6abc2bc2ae16",
+    "special/still-lantern/runtime/voyage.mjs": "18b8da932ede9e769e59b435bb19a4e92acf03313def9aed95ad3a0a74871f63",
+    "special/still-lantern/runtime/xray.mjs": "56719c7113955a315cc7b82a403bedf43df6f3fd37479b8a88733e2db430d960",
+    "special/still-lantern/serve.mjs": "01b5d5987a98677c54021a915ab9bfcd3b6b11cf9247571df6f4e90003226a34",
+    "special/still-lantern/style.css": "eb0481fa3149df96b792d0d6cb5025e0d6c9e1f6cc0cdee59707ebf298ad85d6",
+    "special/still-lantern/tests/probe.mjs": "c1f08f61ae82452d4e6663c2d5d196344bf04b9de69eaac7d07a405ef2a81410",
+    "special/still-lantern/tests/replay.mjs": "eab07c3dc12b487099528be350f2807ad5f1a424be39c57413111190d6754266",
+    "special/still-lantern/tests/unit.mjs": "12a1eabb449d214e93ae7768747a6b5eba872aabd103363512886809cde6acfa",
+    "special/still-lantern/verify.mjs": "948270886fc77342e15229d4edfcdfe840ce333378328b5394df90e4ffee1078"
+  }
+}
