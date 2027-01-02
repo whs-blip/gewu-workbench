@@ -36,6 +36,9 @@ jobs:
             --exclude='.git' \
             --exclude='.github' \
             --exclude='node_modules' \
+            --exclude='docs' \
+            --exclude='scripts' \
+            --exclude='tests' \
             --exclude='special/yanshou-r2-unity/Unity' \
             --exclude='special/yanshou-r2-unity/PBR' \
             --exclude='special/yanshou-r2-unity/Blender' \
@@ -79,6 +82,13 @@ jobs:
               if low.endswith((".blend", ".fbx", ".zip")):
                   with open(full, "wb") as fh:
                       fh.write(BLEND_STUB)
+              elif ("/prints/" in "/" + p or "/stills/" in "/" + p) and low.endswith(".png"):
+                  try:
+                      with Image.open(full) as im:
+                          im.thumbnail((1920, 1920))
+                          im.save(full, optimize=True)
+                  except Exception:
+                      pass
               elif p in ev_media:
                   if p in referenced_ev and low.endswith(".png"):
                       try:
